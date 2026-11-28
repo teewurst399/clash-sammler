@@ -1407,6 +1407,17 @@
    "p": 99,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#G0GGL0R2Y",
+   "ath": 19,
+   "d": "#9QQCLYLCL",
+   "dth": 19,
+   "dur": 180,
+   "o": 129,
+   "p": 93,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1690,7 +1701,7 @@
  },
  "end": "20261129T021440.000Z",
  "opponent": {
-  "destruction": 98.6,
+  "destruction": 98.888885,
   "members": [
    {
     "name": "Tyler/Neo",
@@ -1964,7 +1975,7 @@
    }
   ],
   "name": "War Maniacs",
-  "stars": 129,
+  "stars": 130,
   "tag": "#9VVU2Q0V"
  },
  "start": "20261128T021440.000Z",
