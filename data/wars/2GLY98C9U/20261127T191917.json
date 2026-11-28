@@ -54,11 +54,110 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#RR8U80YC",
+   "ath": 19,
+   "d": "#9JYGGJPPP",
+   "dth": 19,
+   "dur": 140,
+   "o": 6,
+   "p": 88,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#RR8U80YC",
+   "ath": 19,
+   "d": "#P0UPCC2QG",
+   "dth": 19,
+   "dur": 140,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GCGUVCGL2",
+   "ath": 17,
+   "d": "#GL9CP9U9C",
+   "dth": 16,
+   "dur": 73,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GCGUVCGL2",
+   "ath": 17,
+   "d": "#Y9VVYVPQ0",
+   "dth": 16,
+   "dur": 78,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9GYQJJRPL",
+   "ath": 14,
+   "d": "#G0LCRLPU",
+   "dth": 14,
+   "dur": 180,
+   "o": 10,
+   "p": 83,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#G0LCRLPU",
+   "ath": 14,
+   "d": "#QCUVVJVP2",
+   "dth": 15,
+   "dur": 71,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#G0LCRLPU",
+   "ath": 14,
+   "d": "#9GYQJJRPL",
+   "dth": 14,
+   "dur": 92,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9JYGGJPPP",
+   "ath": 19,
+   "d": "#GYYPJJV99",
+   "dth": 19,
+   "dur": 149,
+   "o": 13,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9JYGGJPPP",
+   "ath": 19,
+   "d": "#VGJY082R",
+   "dth": 19,
+   "dur": 127,
+   "o": 14,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 2.857143,
+  "destruction": 16.314285,
   "members": [
    {
     "name": "JonyNation",
@@ -272,12 +371,12 @@
    }
   ],
   "name": "#Black Stone# 5",
-  "stars": 3,
+  "stars": 15,
   "tag": "#2GLY98C9U"
  },
  "end": "20261129T181917.000Z",
  "opponent": {
-  "destruction": 9.171429,
+  "destruction": 16.485714,
   "members": [
    {
     "name": "NanoMech",
@@ -491,7 +590,7 @@
    }
   ],
   "name": "Mughal Empire",
-  "stars": 9,
+  "stars": 17,
   "tag": "#PLPLRRY"
  },
  "start": "20261128T181917.000Z",

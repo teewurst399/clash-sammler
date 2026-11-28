@@ -197,11 +197,176 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#9RPCJ2UR2",
+   "ath": 19,
+   "d": "#8Q929PJLV",
+   "dth": 19,
+   "dur": 83,
+   "o": 19,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LCQC9ULY",
+   "ath": 19,
+   "d": "#LR8PPC2VR",
+   "dth": 19,
+   "dur": 170,
+   "o": 20,
+   "p": 82,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#LCQC9ULY",
+   "ath": 19,
+   "d": "#9RPCJ2UR2",
+   "dth": 19,
+   "dur": 180,
+   "o": 21,
+   "p": 79,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q902JUQL9",
+   "ath": 19,
+   "d": "#PL8LCYQVY",
+   "dth": 19,
+   "dur": 180,
+   "o": 22,
+   "p": 94,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#9GU992C98",
+   "ath": 19,
+   "d": "#J9VVL9R2",
+   "dth": 19,
+   "dur": 89,
+   "o": 23,
+   "p": 47,
+   "s": 0,
+   "side": "clan"
+  },
+  {
+   "a": "#GPU2PJGVY",
+   "ath": 19,
+   "d": "#GY0RPCPC2",
+   "dth": 19,
+   "dur": 129,
+   "o": 24,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#JRYCYQVL",
+   "ath": 19,
+   "d": "#PGGRYQP0U",
+   "dth": 19,
+   "dur": 144,
+   "o": 25,
+   "p": 82,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#JRYCYQVL",
+   "ath": 19,
+   "d": "#QRJ89Y9P8",
+   "dth": 19,
+   "dur": 180,
+   "o": 26,
+   "p": 98,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#RVVVL9U0",
+   "ath": 19,
+   "d": "#L9Q90RPU2",
+   "dth": 19,
+   "dur": 132,
+   "o": 27,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9ULR9YJQU",
+   "ath": 19,
+   "d": "#YVGU9Q2G",
+   "dth": 19,
+   "dur": 145,
+   "o": 28,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#RVVVL9U0",
+   "ath": 19,
+   "d": "#J0Q2YUP",
+   "dth": 19,
+   "dur": 175,
+   "o": 29,
+   "p": 83,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#GPU2PJGVY",
+   "ath": 19,
+   "d": "#PPLLCQPC",
+   "dth": 19,
+   "dur": 159,
+   "o": 30,
+   "p": 94,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#9ULR9YJQU",
+   "ath": 19,
+   "d": "#P9QRCGRU",
+   "dth": 19,
+   "dur": 159,
+   "o": 31,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LYJ00U0R9",
+   "ath": 19,
+   "d": "#209YL8YY8",
+   "dth": 19,
+   "dur": 180,
+   "o": 32,
+   "p": 94,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#LYJ00U0R9",
+   "ath": 19,
+   "d": "#GYLY8UCG",
+   "dth": 19,
+   "dur": 159,
+   "o": 33,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 30.942858,
+  "destruction": 49.25714,
   "members": [
    {
     "name": "Whislybär",
@@ -415,12 +580,12 @@
    }
   ],
   "name": "BrawlerBaller",
-  "stars": 30,
+  "stars": 47,
   "tag": "#2GCRL8L8L"
  },
  "end": "20261129T183627.000Z",
  "opponent": {
-  "destruction": 18.057142,
+  "destruction": 30.942858,
   "members": [
    {
     "name": "clashing Torre",
@@ -634,7 +799,7 @@
    }
   ],
   "name": "BabarienRage",
-  "stars": 15,
+  "stars": 28,
   "tag": "#809LJ9C8"
  },
  "start": "20261128T183627.000Z",

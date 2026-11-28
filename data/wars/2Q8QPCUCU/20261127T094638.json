@@ -879,11 +879,33 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#G0GV20PUP",
+   "ath": 19,
+   "d": "#8ULRPCUJQ",
+   "dth": 18,
+   "dur": 116,
+   "o": 81,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#G0GV20PUP",
+   "ath": 19,
+   "d": "#9RC2VP2JV",
+   "dth": 18,
+   "dur": 107,
+   "o": 82,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 95.0,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Travel327",
@@ -1127,7 +1149,7 @@
    }
   ],
   "name": "Der Obstorden",
-  "stars": 114,
+  "stars": 120,
   "tag": "#2Q8QPCUCU"
  },
  "end": "20261129T084638.000Z",
