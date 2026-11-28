@@ -120,11 +120,88 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#PGL0QUC0",
+   "ath": 19,
+   "d": "#JRYCYQVL",
+   "dth": 19,
+   "dur": 98,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GYLY8UCG",
+   "ath": 19,
+   "d": "#YCPYRVGLR",
+   "dth": 19,
+   "dur": 103,
+   "o": 13,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GYLY8UCG",
+   "ath": 19,
+   "d": "#L9Q90RPU2",
+   "dth": 19,
+   "dur": 180,
+   "o": 14,
+   "p": 87,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#VPUPQCQL",
+   "ath": 19,
+   "d": "#LLP9QJ9J0",
+   "dth": 19,
+   "dur": 180,
+   "o": 15,
+   "p": 95,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#PYQUVJ88",
+   "ath": 19,
+   "d": "#PPLLCQPC",
+   "dth": 19,
+   "dur": 180,
+   "o": 16,
+   "p": 97,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#PYQUVJ88",
+   "ath": 19,
+   "d": "#YRUURLU9Y",
+   "dth": 19,
+   "dur": 109,
+   "o": 17,
+   "p": 86,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#9RPCJ2UR2",
+   "ath": 19,
+   "d": "#Q2QJGUJV",
+   "dth": 19,
+   "dur": 108,
+   "o": 18,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 20.0,
+  "destruction": 30.942858,
   "members": [
    {
     "name": "Whislybär",
@@ -338,12 +415,12 @@
    }
   ],
   "name": "BrawlerBaller",
-  "stars": 21,
+  "stars": 30,
   "tag": "#2GCRL8L8L"
  },
  "end": "20261129T183627.000Z",
  "opponent": {
-  "destruction": 10.0,
+  "destruction": 18.057142,
   "members": [
    {
     "name": "clashing Torre",
@@ -557,7 +634,7 @@
    }
   ],
   "name": "BabarienRage",
-  "stars": 9,
+  "stars": 15,
   "tag": "#809LJ9C8"
  },
  "start": "20261128T183627.000Z",

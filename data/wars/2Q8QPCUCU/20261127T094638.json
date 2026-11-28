@@ -813,11 +813,77 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#2QLQL9YC0",
+   "ath": 19,
+   "d": "#Q2QQ8V0PJ",
+   "dth": 18,
+   "dur": 92,
+   "o": 75,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2QLQL9YC0",
+   "ath": 19,
+   "d": "#2082PU29V",
+   "dth": 18,
+   "dur": 86,
+   "o": 76,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9QUL8CVCL",
+   "ath": 19,
+   "d": "#2Q8P8P9J0",
+   "dth": 19,
+   "dur": 180,
+   "o": 77,
+   "p": 97,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#VV22RY28",
+   "ath": 19,
+   "d": "#22PJ0PLYR",
+   "dth": 19,
+   "dur": 180,
+   "o": 78,
+   "p": 86,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#9QUL8CVCL",
+   "ath": 19,
+   "d": "#Q9Q82U9L0",
+   "dth": 19,
+   "dur": 180,
+   "o": 79,
+   "p": 98,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#VV22RY28",
+   "ath": 19,
+   "d": "#Q2RC8YY9U",
+   "dth": 19,
+   "dur": 154,
+   "o": 80,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 92.125,
+  "destruction": 95.0,
   "members": [
    {
     "name": "Travel327",
@@ -1061,12 +1127,12 @@
    }
   ],
   "name": "Der Obstorden",
-  "stars": 109,
+  "stars": 114,
   "tag": "#2Q8QPCUCU"
  },
  "end": "20261129T084638.000Z",
  "opponent": {
-  "destruction": 58.2,
+  "destruction": 67.725,
   "members": [
    {
     "name": "Albert",
@@ -1310,7 +1376,7 @@
    }
   ],
   "name": "CLAN OF MON",
-  "stars": 64,
+  "stars": 73,
   "tag": "#2YQ2V92YC"
  },
  "start": "20261128T084638.000Z",

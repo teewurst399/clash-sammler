@@ -1,8 +1,174 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#PQ0LJ9UL9",
+   "ath": 19,
+   "d": "#88VL2QUYG",
+   "dth": 19,
+   "dur": 155,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QVR098PJQ",
+   "ath": 19,
+   "d": "#80JQP20RV",
+   "dth": 19,
+   "dur": 129,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QVR098PJQ",
+   "ath": 19,
+   "d": "#2PQQCRVYQ",
+   "dth": 19,
+   "dur": 98,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PQ0LJ9UL9",
+   "ath": 19,
+   "d": "#YU28U8JU",
+   "dth": 19,
+   "dur": 130,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2LGPJV0CQ",
+   "ath": 19,
+   "d": "#RVG0YQQJ",
+   "dth": 19,
+   "dur": 110,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2LGPJV0CQ",
+   "ath": 19,
+   "d": "#RP8LCUGC",
+   "dth": 19,
+   "dur": 112,
+   "o": 6,
+   "p": 91,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#QG8CP09L",
+   "ath": 19,
+   "d": "#QPPLJ2CYL",
+   "dth": 19,
+   "dur": 162,
+   "o": 7,
+   "p": 85,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#QG8CP09L",
+   "ath": 19,
+   "d": "#UY2URGUQ",
+   "dth": 19,
+   "dur": 133,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#90JGU9UVL",
+   "ath": 19,
+   "d": "#8JRRJLV0U",
+   "dth": 19,
+   "dur": 108,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#20P2R90JC",
+   "ath": 19,
+   "d": "#QVR098PJQ",
+   "dth": 19,
+   "dur": 104,
+   "o": 10,
+   "p": 52,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#G9G0VR28",
+   "ath": 19,
+   "d": "#QG8CP09L",
+   "dth": 19,
+   "dur": 161,
+   "o": 11,
+   "p": 83,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#G9G0VR28",
+   "ath": 19,
+   "d": "#QVR098PJQ",
+   "dth": 19,
+   "dur": 116,
+   "o": 12,
+   "p": 62,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#2CLGY2G8J",
+   "ath": 19,
+   "d": "#2R80CYY2G",
+   "dth": 19,
+   "dur": 122,
+   "o": 13,
+   "p": 93,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2CLGY2G8J",
+   "ath": 19,
+   "d": "#QVR098PJQ",
+   "dth": 19,
+   "dur": 138,
+   "o": 14,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#90JGU9UVL",
+   "ath": 19,
+   "d": "#QG8CP09L",
+   "dth": 19,
+   "dur": 123,
+   "o": 15,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 15.52,
   "members": [
    {
     "name": "EG⚡️KING",
@@ -306,12 +472,12 @@
    }
   ],
   "name": "Get Cooked!",
-  "stars": 0,
+  "stars": 21,
   "tag": "#2J922VYQ0"
  },
  "end": "20261129T192320.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 7.86,
   "members": [
    {
     "name": "Dudu3366",
@@ -615,7 +781,7 @@
    }
   ],
   "name": "La Fosse",
-  "stars": 0,
+  "stars": 11,
   "tag": "#2CVPURGGG"
  },
  "start": "20261128T192320.000Z",

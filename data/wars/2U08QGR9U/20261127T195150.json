@@ -87,11 +87,132 @@
    "p": 83,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#L8RJ0YC28",
+   "ath": 19,
+   "d": "#8J0VUYPR9",
+   "dth": 19,
+   "dur": 120,
+   "o": 9,
+   "p": 86,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#QVQUYUYUL",
+   "ath": 19,
+   "d": "#GR9QCPVC",
+   "dth": 19,
+   "dur": 180,
+   "o": 10,
+   "p": 92,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#22V0Q9GJC",
+   "ath": 19,
+   "d": "#8JG90C2VC",
+   "dth": 19,
+   "dur": 168,
+   "o": 11,
+   "p": 86,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#22V0Q9GJC",
+   "ath": 19,
+   "d": "#G0G8C9VJU",
+   "dth": 19,
+   "dur": 98,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PQ900UC8",
+   "ath": 18,
+   "d": "#8Y0R2GLYY",
+   "dth": 18,
+   "dur": 119,
+   "o": 13,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LLY9C9RJC",
+   "ath": 19,
+   "d": "#GR9QCPVC",
+   "dth": 19,
+   "dur": 180,
+   "o": 14,
+   "p": 82,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#PQ900UC8",
+   "ath": 18,
+   "d": "#P8GG9RULU",
+   "dth": 19,
+   "dur": 130,
+   "o": 15,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LLY9C9RJC",
+   "ath": 19,
+   "d": "#2RRV98GYC",
+   "dth": 19,
+   "dur": 153,
+   "o": 16,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QVQUYUYUL",
+   "ath": 19,
+   "d": "#J2RUY9LV",
+   "dth": 19,
+   "dur": 180,
+   "o": 17,
+   "p": 94,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#P90U2CLC0",
+   "ath": 19,
+   "d": "#PVCQ2QCC",
+   "dth": 19,
+   "dur": 161,
+   "o": 18,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#P90U2CLC0",
+   "ath": 19,
+   "d": "#8GQ9VRC28",
+   "dth": 19,
+   "dur": 125,
+   "o": 19,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 5.0,
+  "destruction": 14.65,
   "members": [
    {
     "name": "huk",
@@ -335,12 +456,12 @@
    }
   ],
   "name": "Obstgarten",
-  "stars": 6,
+  "stars": 17,
   "tag": "#2U08QGR9U"
  },
  "end": "20261129T185150.000Z",
  "opponent": {
-  "destruction": 14.575,
+  "destruction": 28.875,
   "members": [
    {
     "name": "ABU_KARAM",
@@ -584,7 +705,7 @@
    }
   ],
   "name": "SHIE LD . EGYPT",
-  "stars": 17,
+  "stars": 32,
   "tag": "#202UQPR28"
  },
  "start": "20261128T185150.000Z",

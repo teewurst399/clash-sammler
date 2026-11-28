@@ -1275,6 +1275,61 @@
    "p": 15,
    "s": 1,
    "side": "clan"
+  },
+  {
+   "a": "#9JVUGVGY8",
+   "ath": 19,
+   "d": "#2CRVJQJY",
+   "dth": 19,
+   "dur": 76,
+   "o": 117,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PLU0RJ0G2",
+   "ath": 19,
+   "d": "#YQJPGJQ2",
+   "dth": 19,
+   "dur": 180,
+   "o": 118,
+   "p": 78,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#9JVUGVGY8",
+   "ath": 19,
+   "d": "#PLU0RJ0G2",
+   "dth": 19,
+   "dur": 92,
+   "o": 119,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#RY8LUQL2",
+   "ath": 19,
+   "d": "#2UVGVRQP",
+   "dth": 19,
+   "dur": 65,
+   "o": 120,
+   "p": 51,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#RY8LUQL2",
+   "ath": 19,
+   "d": "#8UP0U0JC2",
+   "dth": 19,
+   "dur": 49,
+   "o": 121,
+   "p": 50,
+   "s": 1,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1498,7 +1553,7 @@
  },
  "end": "20261128T201052.000Z",
  "opponent": {
-  "destruction": 98.942856,
+  "destruction": 100.0,
   "members": [
    {
     "name": "SRG⭐️Warden",
@@ -1712,11 +1767,11 @@
    }
   ],
   "name": "SRG GAMING I",
-  "stars": 104,
+  "stars": 105,
   "tag": "#28Y2U099L"
  },
  "start": "20261127T201052.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 35,
  "type": "krieg"
 }
