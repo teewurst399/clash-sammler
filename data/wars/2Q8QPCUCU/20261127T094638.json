@@ -945,6 +945,61 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#9R0GYQG0U",
+   "ath": 19,
+   "d": "#92G98920U",
+   "dth": 19,
+   "dur": 25,
+   "o": 87,
+   "p": 21,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#9R0GYQG0U",
+   "ath": 19,
+   "d": "#8GCLJJVQY",
+   "dth": 19,
+   "dur": 23,
+   "o": 88,
+   "p": 28,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#2L8YGQR29",
+   "ath": 19,
+   "d": "#GGV0VVL0C",
+   "dth": 19,
+   "dur": 154,
+   "o": 89,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2L8YGQR29",
+   "ath": 19,
+   "d": "#9PYJ0PJUY",
+   "dth": 19,
+   "dur": 118,
+   "o": 90,
+   "p": 66,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#QY9L80RVU",
+   "ath": 19,
+   "d": "#YG8CPV2V2",
+   "dth": 18,
+   "dur": 121,
+   "o": 91,
+   "p": 64,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1198,7 +1253,7 @@
  },
  "end": "20261129T084638.000Z",
  "opponent": {
-  "destruction": 67.725,
+  "destruction": 70.225,
   "members": [
    {
     "name": "Albert",
@@ -1442,7 +1497,7 @@
    }
   ],
   "name": "CLAN OF MON",
-  "stars": 73,
+  "stars": 76,
   "tag": "#2YQ2V92YC"
  },
  "start": "20261128T084638.000Z",

@@ -87,11 +87,77 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#9R2UVQ9CU",
+   "ath": 19,
+   "d": "#QVVPY0VVP",
+   "dth": 19,
+   "dur": 124,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8Q0JQVLQR",
+   "ath": 17,
+   "d": "#8QCPL82UG",
+   "dth": 18,
+   "dur": 128,
+   "o": 10,
+   "p": 86,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#8CUUVR8P8",
+   "ath": 18,
+   "d": "#8G000CPLY",
+   "dth": 19,
+   "dur": 123,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8CUUVR8P8",
+   "ath": 18,
+   "d": "#2JUJC028C",
+   "dth": 19,
+   "dur": 133,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#G0CVYLQ0G",
+   "ath": 13,
+   "d": "#9RUG98QRR",
+   "dth": 16,
+   "dur": 130,
+   "o": 13,
+   "p": 58,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#G0CVYLQ0G",
+   "ath": 13,
+   "d": "#PRRV0P2G",
+   "dth": 15,
+   "dur": 173,
+   "o": 14,
+   "p": 41,
+   "s": 1,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 33.5,
+  "destruction": 43.5,
   "members": [
    {
     "name": "Rediza2",
@@ -215,12 +281,12 @@
    }
   ],
   "name": "Beta-Beeren",
-  "stars": 19,
+  "stars": 25,
   "tag": "#2LQJP2L0P"
  },
  "end": "20261129T200502.000Z",
  "opponent": {
-  "destruction": 5.0,
+  "destruction": 19.25,
   "members": [
    {
     "name": "Omar Al_Basrawi",
@@ -344,7 +410,7 @@
    }
   ],
   "name": "عراق المحبه",
-  "stars": 3,
+  "stars": 9,
   "tag": "#2PYVQPY0"
  },
  "start": "20261128T200502.000Z",
