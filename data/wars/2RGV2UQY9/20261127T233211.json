@@ -252,11 +252,110 @@
    "p": 99,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#VLQVY0J9",
+   "ath": 19,
+   "d": "#PVLQ9GJG9",
+   "dth": 19,
+   "dur": 172,
+   "o": 24,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2CL2LCUV",
+   "ath": 19,
+   "d": "#P88C8U0LC",
+   "dth": 19,
+   "dur": 103,
+   "o": 25,
+   "p": 77,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#LJRLQ88YC",
+   "ath": 19,
+   "d": "#LGYUQQUU0",
+   "dth": 19,
+   "dur": 137,
+   "o": 26,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2CL2LCUV",
+   "ath": 19,
+   "d": "#YL2GQVUP",
+   "dth": 19,
+   "dur": 102,
+   "o": 27,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Y8YVCJGL",
+   "ath": 19,
+   "d": "#P2R8VJURL",
+   "dth": 19,
+   "dur": 110,
+   "o": 28,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LJRLQ88YC",
+   "ath": 19,
+   "d": "#9GQGG08QP",
+   "dth": 19,
+   "dur": 154,
+   "o": 29,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Y8YVCJGL",
+   "ath": 19,
+   "d": "#QC0RCJU8",
+   "dth": 19,
+   "dur": 141,
+   "o": 30,
+   "p": 90,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#9PRY0QULR",
+   "ath": 19,
+   "d": "#82908L9LL",
+   "dth": 19,
+   "dur": 152,
+   "o": 31,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9PRY0QULR",
+   "ath": 19,
+   "d": "#22Y2L0U0Q",
+   "dth": 19,
+   "dur": 170,
+   "o": 32,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 4.05,
+  "destruction": 8.475,
   "members": [
    {
     "name": "pAx",
@@ -500,12 +599,12 @@
    }
   ],
   "name": "FruchtLabor III",
-  "stars": 3,
+  "stars": 7,
   "tag": "#2RGV2UQY9"
  },
  "end": "20261129T223211.000Z",
  "opponent": {
-  "destruction": 44.75,
+  "destruction": 62.0,
   "members": [
    {
     "name": "remy",
@@ -749,7 +848,7 @@
    }
   ],
   "name": "TwentyWarSeven",
-  "stars": 50,
+  "stars": 70,
   "tag": "#2RV8CCQJP"
  },
  "start": "20261128T223211.000Z",
