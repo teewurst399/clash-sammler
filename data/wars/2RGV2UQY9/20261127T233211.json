@@ -351,6 +351,17 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#P9G2GPGP",
+   "ath": 19,
+   "d": "#8VCJRY9J",
+   "dth": 19,
+   "dur": 156,
+   "o": 33,
+   "p": 91,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -604,7 +615,7 @@
  },
  "end": "20261129T223211.000Z",
  "opponent": {
-  "destruction": 62.0,
+  "destruction": 64.275,
   "members": [
    {
     "name": "remy",
@@ -848,7 +859,7 @@
    }
   ],
   "name": "TwentyWarSeven",
-  "stars": 70,
+  "stars": 72,
   "tag": "#2RV8CCQJP"
  },
  "start": "20261128T223211.000Z",
