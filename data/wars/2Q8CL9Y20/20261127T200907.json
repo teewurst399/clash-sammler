@@ -1000,11 +1000,55 @@
    "p": 11,
    "s": 1,
    "side": "gegner"
+  },
+  {
+   "a": "#9R2V8VQQ2",
+   "ath": 19,
+   "d": "#U2LUC088",
+   "dth": 19,
+   "dur": 105,
+   "o": 92,
+   "p": 77,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#9R2V8VQQ2",
+   "ath": 19,
+   "d": "#2YC0U2RQU",
+   "dth": 19,
+   "dur": 135,
+   "o": 93,
+   "p": 79,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2QV82JC0J",
+   "ath": 19,
+   "d": "#U2LUC088",
+   "dth": 19,
+   "dur": 127,
+   "o": 94,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q0YCR88CC",
+   "ath": 19,
+   "d": "#R8RV28PQ",
+   "dth": 19,
+   "dur": 125,
+   "o": 95,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 98.0,
+  "destruction": 98.37143,
   "members": [
    {
     "name": "tojamane",
@@ -1218,7 +1262,7 @@
    }
   ],
   "name": "Obstsalat",
-  "stars": 99,
+  "stars": 101,
   "tag": "#2Q8CL9Y20"
  },
  "end": "20261129T190907.000Z",
