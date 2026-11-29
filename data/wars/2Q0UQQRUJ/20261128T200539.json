@@ -32,11 +32,110 @@
    "p": 71,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#LRYGY0CC",
+   "ath": 16,
+   "d": "#R08LJPV22",
+   "dth": 16,
+   "dur": 180,
+   "o": 4,
+   "p": 98,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#GYPUR0GCG",
+   "ath": 19,
+   "d": "#GVCG02RQQ",
+   "dth": 18,
+   "dur": 148,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GYPUR0GCG",
+   "ath": 19,
+   "d": "#GRCLGPPG",
+   "dth": 19,
+   "dur": 158,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2VC9RLGPL",
+   "ath": 15,
+   "d": "#YRUGVP8JP",
+   "dth": 16,
+   "dur": 153,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2VC9RLGPL",
+   "ath": 15,
+   "d": "#2C0RC290U",
+   "dth": 16,
+   "dur": 180,
+   "o": 8,
+   "p": 98,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#PR8R0L29U",
+   "ath": 19,
+   "d": "#YL8J8LYVP",
+   "dth": 19,
+   "dur": 159,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2Q8V8VUY8",
+   "ath": 18,
+   "d": "#L2UG890Q",
+   "dth": 18,
+   "dur": 121,
+   "o": 10,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PR8R0L29U",
+   "ath": 19,
+   "d": "#9CUCPJCPV",
+   "dth": 19,
+   "dur": 146,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GVCG02RQQ",
+   "ath": 18,
+   "d": "#GYPUR0GCG",
+   "dth": 19,
+   "dur": 175,
+   "o": 12,
+   "p": 92,
+   "s": 1,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 9.733334,
   "members": [
    {
     "name": "28",
@@ -220,12 +319,12 @@
    }
   ],
   "name": "Sigmazone",
-  "stars": 0,
+  "stars": 7,
   "tag": "#2Q0UQQRUJ"
  },
  "end": "20261130T190539.000Z",
  "opponent": {
-  "destruction": 9.033334,
+  "destruction": 28.9,
   "members": [
    {
     "name": "_MaStEr_",
@@ -409,7 +508,7 @@
    }
   ],
   "name": "Отстранённые",
-  "stars": 8,
+  "stars": 24,
   "tag": "#2QCRVUC99"
  },
  "start": "20261129T190539.000Z",

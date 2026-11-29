@@ -945,6 +945,160 @@
    "p": 88,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#GG8CU0UY8",
+   "ath": 18,
+   "d": "#QRU89Q8Q",
+   "dth": 19,
+   "dur": 15,
+   "o": 87,
+   "p": 12,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#GG8CU0UY8",
+   "ath": 18,
+   "d": "#29QPU9U9Y",
+   "dth": 19,
+   "dur": 24,
+   "o": 88,
+   "p": 39,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#20PP2GGCU",
+   "ath": 19,
+   "d": "#QRU89Q8Q",
+   "dth": 19,
+   "dur": 10,
+   "o": 89,
+   "p": 6,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#Y9RRQ22J8",
+   "ath": 18,
+   "d": "#GGQ8UL9GY",
+   "dth": 19,
+   "dur": 116,
+   "o": 90,
+   "p": 79,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#20PP2GGCU",
+   "ath": 19,
+   "d": "#29QPU9U9Y",
+   "dth": 19,
+   "dur": 135,
+   "o": 91,
+   "p": 20,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#P08LVGR0U",
+   "ath": 19,
+   "d": "#QRU89Q8Q",
+   "dth": 19,
+   "dur": 20,
+   "o": 92,
+   "p": 6,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#P08LVGR0U",
+   "ath": 19,
+   "d": "#29QPU9U9Y",
+   "dth": 19,
+   "dur": 31,
+   "o": 93,
+   "p": 24,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#QRG0P2J20",
+   "ath": 17,
+   "d": "#QRU89Q8Q",
+   "dth": 19,
+   "dur": 23,
+   "o": 94,
+   "p": 8,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#QY8LY9VQU",
+   "ath": 18,
+   "d": "#GGQ8UL9GY",
+   "dth": 19,
+   "dur": 148,
+   "o": 95,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QRG0P2J20",
+   "ath": 17,
+   "d": "#29QPU9U9Y",
+   "dth": 19,
+   "dur": 35,
+   "o": 96,
+   "p": 25,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#LR0CQPJ8C",
+   "ath": 17,
+   "d": "#QRU89Q8Q",
+   "dth": 19,
+   "dur": 15,
+   "o": 97,
+   "p": 2,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#LR0CQPJ8C",
+   "ath": 17,
+   "d": "#29QPU9U9Y",
+   "dth": 19,
+   "dur": 16,
+   "o": 98,
+   "p": 9,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#GGQ8UL9GY",
+   "ath": 19,
+   "d": "#QRU89Q8Q",
+   "dth": 19,
+   "dur": 145,
+   "o": 99,
+   "p": 86,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#GGQ8UL9GY",
+   "ath": 19,
+   "d": "#P0Y2JPLV",
+   "dth": 19,
+   "dur": 144,
+   "o": 100,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
@@ -1138,7 +1292,7 @@
  },
  "end": "20261129T203513.000Z",
  "opponent": {
-  "destruction": 99.933334,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Ира и Лёша",
@@ -1322,11 +1476,11 @@
    }
   ],
   "name": "OOPS",
-  "stars": 89,
+  "stars": 90,
   "tag": "#8UQYQJ8J"
  },
  "start": "20261128T203513.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 30,
  "type": "krieg"
 }

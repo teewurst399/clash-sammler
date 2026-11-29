@@ -1286,6 +1286,83 @@
    "p": 57,
    "s": 1,
    "side": "clan"
+  },
+  {
+   "a": "#PCV8VRVCY",
+   "ath": 19,
+   "d": "#PL8URQ99",
+   "dth": 19,
+   "dur": 132,
+   "o": 118,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PCV8VRVCY",
+   "ath": 19,
+   "d": "#GQLGLGV2C",
+   "dth": 19,
+   "dur": 15,
+   "o": 119,
+   "p": 12,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#82PRPLP2R",
+   "ath": 19,
+   "d": "#GQLGLGV2C",
+   "dth": 19,
+   "dur": 15,
+   "o": 120,
+   "p": 14,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#82PRPLP2R",
+   "ath": 19,
+   "d": "#GR98QLUPL",
+   "dth": 19,
+   "dur": 7,
+   "o": 121,
+   "p": 8,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#2QYL0Q8V2",
+   "ath": 19,
+   "d": "#2CVRRGP9",
+   "dth": 19,
+   "dur": 12,
+   "o": 122,
+   "p": 11,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#2QYL0Q8V2",
+   "ath": 19,
+   "d": "#L0CCJR0UR",
+   "dth": 19,
+   "dur": 9,
+   "o": 123,
+   "p": 7,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#GLU0JPY02",
+   "ath": 19,
+   "d": "#G0QLC29JR",
+   "dth": 19,
+   "dur": 11,
+   "o": 124,
+   "p": 13,
+   "s": 1,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1539,7 +1616,7 @@
  },
  "end": "20261129T195540.000Z",
  "opponent": {
-  "destruction": 99.725,
+  "destruction": 100.0,
   "members": [
    {
     "name": "LS ✧ KAS ✨",
@@ -1783,11 +1860,11 @@
    }
   ],
   "name": "Lost Souls",
-  "stars": 119,
+  "stars": 120,
   "tag": "#2JLUG982Y"
  },
  "start": "20261128T195540.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 40,
  "type": "krieg"
 }

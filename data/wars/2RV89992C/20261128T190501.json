@@ -109,6 +109,28 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#Y0PY28LUR",
+   "ath": 17,
+   "d": "#GC2CURPRP",
+   "dth": 18,
+   "dur": 144,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Y0PY28LUR",
+   "ath": 17,
+   "d": "#2GY0QC80R",
+   "dth": 18,
+   "dur": 180,
+   "o": 12,
+   "p": 90,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -272,7 +294,7 @@
  },
  "end": "20261130T180501.000Z",
  "opponent": {
-  "destruction": 22.4,
+  "destruction": 30.0,
   "members": [
    {
     "name": "ZERO_NULL",
@@ -426,7 +448,7 @@
    }
   ],
   "name": "Latvija uzvar!",
-  "stars": 16,
+  "stars": 21,
   "tag": "#2VUGPC0P"
  },
  "start": "20261129T180501.000Z",
