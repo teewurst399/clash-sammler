@@ -1385,6 +1385,182 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#CC222QVG",
+   "ath": 19,
+   "d": "#99JJULYC",
+   "dth": 19,
+   "dur": 28,
+   "o": 127,
+   "p": 14,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#8R0228VYY",
+   "ath": 19,
+   "d": "#PQQY80RLC",
+   "dth": 19,
+   "dur": 158,
+   "o": 128,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#P0VYCQ2Q",
+   "ath": 19,
+   "d": "#20LCQQ9LY",
+   "dth": 19,
+   "dur": 171,
+   "o": 129,
+   "p": 85,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#P0VYCQ2Q",
+   "ath": 19,
+   "d": "#JQRU0C9C",
+   "dth": 19,
+   "dur": 146,
+   "o": 130,
+   "p": 91,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#RQ2CGRVY",
+   "ath": 19,
+   "d": "#9JVPVCJ0J",
+   "dth": 19,
+   "dur": 25,
+   "o": 131,
+   "p": 28,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#RQ2CGRVY",
+   "ath": 19,
+   "d": "#8VY0CJC0V",
+   "dth": 19,
+   "dur": 34,
+   "o": 132,
+   "p": 33,
+   "s": 0,
+   "side": "clan"
+  },
+  {
+   "a": "#9JVPVCJ0J",
+   "ath": 19,
+   "d": "#209JPGGV9",
+   "dth": 19,
+   "dur": 180,
+   "o": 133,
+   "p": 98,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2PJGRP09C",
+   "ath": 19,
+   "d": "#28PL0QLYL",
+   "dth": 19,
+   "dur": 150,
+   "o": 134,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2G0UQRGJQ",
+   "ath": 19,
+   "d": "#9JVPVCJ0J",
+   "dth": 19,
+   "dur": 50,
+   "o": 135,
+   "p": 33,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#9JVPVCJ0J",
+   "ath": 19,
+   "d": "#JQRU0C9C",
+   "dth": 19,
+   "dur": 135,
+   "o": 136,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2G0UQRGJQ",
+   "ath": 19,
+   "d": "#8VY0CJC0V",
+   "dth": 19,
+   "dur": 25,
+   "o": 137,
+   "p": 26,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#JV2PV",
+   "ath": 19,
+   "d": "#QYR0PVJU",
+   "dth": 19,
+   "dur": 98,
+   "o": 138,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2PJGRP09C",
+   "ath": 19,
+   "d": "#20LCQQ9LY",
+   "dth": 19,
+   "dur": 101,
+   "o": 139,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#JV2PV",
+   "ath": 19,
+   "d": "#2G2CRYVJ",
+   "dth": 19,
+   "dur": 112,
+   "o": 140,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Y2Q0GC08",
+   "ath": 19,
+   "d": "#99JJULYC",
+   "dth": 19,
+   "dur": 7,
+   "o": 141,
+   "p": 11,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#Y2Q0GC08",
+   "ath": 19,
+   "d": "#2L92RGPYY",
+   "dth": 19,
+   "dur": 8,
+   "o": 142,
+   "p": 14,
+   "s": 1,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
@@ -1668,7 +1844,7 @@
  },
  "end": "20261129T192105.000Z",
  "opponent": {
-  "destruction": 97.71111,
+  "destruction": 99.2,
   "members": [
    {
     "name": "John",
@@ -1942,7 +2118,7 @@
    }
   ],
   "name": "THE IMMORTALS",
-  "stars": 128,
+  "stars": 132,
   "tag": "#JR0UCU0C"
  },
  "start": "20261128T192105.000Z",

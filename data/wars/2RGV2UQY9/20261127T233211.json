@@ -736,11 +736,176 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#22J8G28VC",
+   "ath": 18,
+   "d": "#LGVQ8YYPV",
+   "dth": 19,
+   "dur": 180,
+   "o": 68,
+   "p": 88,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#22J8G28VC",
+   "ath": 18,
+   "d": "#GCCPPVU8",
+   "dth": 19,
+   "dur": 166,
+   "o": 69,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#200L0JJ2L",
+   "ath": 19,
+   "d": "#2Y0YJ0UJY",
+   "dth": 19,
+   "dur": 122,
+   "o": 70,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QLG29YYJ0",
+   "ath": 19,
+   "d": "#Q0QG0Q2V2",
+   "dth": 9,
+   "dur": 72,
+   "o": 71,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#JVYUUY98",
+   "ath": 18,
+   "d": "#2J2URURQL",
+   "dth": 19,
+   "dur": 154,
+   "o": 72,
+   "p": 84,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#JVYUUY98",
+   "ath": 18,
+   "d": "#LGVQ8YYPV",
+   "dth": 19,
+   "dur": 180,
+   "o": 73,
+   "p": 77,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#200L0JJ2L",
+   "ath": 19,
+   "d": "#LGVQ8YYPV",
+   "dth": 19,
+   "dur": 98,
+   "o": 74,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QPL89CVUV",
+   "ath": 19,
+   "d": "#9UVRLQQLG",
+   "dth": 19,
+   "dur": 155,
+   "o": 75,
+   "p": 90,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#QPL89CVUV",
+   "ath": 19,
+   "d": "#2J2URURQL",
+   "dth": 19,
+   "dur": 161,
+   "o": 76,
+   "p": 96,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#LGVQ8YYPV",
+   "ath": 19,
+   "d": "#QC9GR0PYJ",
+   "dth": 19,
+   "dur": 179,
+   "o": 77,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LGVQ8YYPV",
+   "ath": 19,
+   "d": "#YCPCQ2CU0",
+   "dth": 19,
+   "dur": 132,
+   "o": 78,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9GQGG08QP",
+   "ath": 19,
+   "d": "#8J2U929L9",
+   "dth": 19,
+   "dur": 90,
+   "o": 79,
+   "p": 79,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#Y0R2LPPJC",
+   "ath": 19,
+   "d": "#9UVRLQQLG",
+   "dth": 19,
+   "dur": 180,
+   "o": 80,
+   "p": 99,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#VQ2PC9G9",
+   "ath": 19,
+   "d": "#2J2URURQL",
+   "dth": 19,
+   "dur": 117,
+   "o": 81,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#VQ2PC9G9",
+   "ath": 19,
+   "d": "#9UVRLQQLG",
+   "dth": 19,
+   "dur": 148,
+   "o": 82,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 48.6,
+  "destruction": 55.575,
   "members": [
    {
     "name": "pAx",
@@ -984,12 +1149,12 @@
    }
   ],
   "name": "FruchtLabor III",
-  "stars": 54,
+  "stars": 62,
   "tag": "#2RGV2UQY9"
  },
  "end": "20261129T223211.000Z",
  "opponent": {
-  "destruction": 87.475,
+  "destruction": 100.0,
   "members": [
    {
     "name": "remy",
@@ -1233,7 +1398,7 @@
    }
   ],
   "name": "TwentyWarSeven",
-  "stars": 104,
+  "stars": 120,
   "tag": "#2RV8CCQJP"
  },
  "start": "20261128T223211.000Z",

@@ -1407,11 +1407,143 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#GLG89YQP",
+   "ath": 19,
+   "d": "#QR29UC9Y",
+   "dth": 19,
+   "dur": 163,
+   "o": 129,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LUYP0LR8C",
+   "ath": 19,
+   "d": "#2R0CC2RCL",
+   "dth": 19,
+   "dur": 122,
+   "o": 130,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9G0RUCPJG",
+   "ath": 19,
+   "d": "#JYGL88G0",
+   "dth": 19,
+   "dur": 174,
+   "o": 131,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QCGGUJP2",
+   "ath": 19,
+   "d": "#LGQJQP2GQ",
+   "dth": 19,
+   "dur": 122,
+   "o": 132,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9G0RUCPJG",
+   "ath": 19,
+   "d": "#UQ0G82JP",
+   "dth": 19,
+   "dur": 148,
+   "o": 133,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#CR20G9RG",
+   "ath": 19,
+   "d": "#89JRPJGC2",
+   "dth": 19,
+   "dur": 161,
+   "o": 134,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#CR20G9RG",
+   "ath": 19,
+   "d": "#Q9GUQ0J2Q",
+   "dth": 19,
+   "dur": 151,
+   "o": 135,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#JVJ9RGPR",
+   "ath": 19,
+   "d": "#JY88JQLU",
+   "dth": 19,
+   "dur": 102,
+   "o": 136,
+   "p": 39,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#LQJVYG8Y8",
+   "ath": 19,
+   "d": "#YRPL0RJ2",
+   "dth": 19,
+   "dur": 148,
+   "o": 137,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#JVJ9RGPR",
+   "ath": 19,
+   "d": "#90R9QUPYU",
+   "dth": 19,
+   "dur": 153,
+   "o": 138,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LQJVYG8Y8",
+   "ath": 19,
+   "d": "#Q9GUQ0J2Q",
+   "dth": 19,
+   "dur": 94,
+   "o": 139,
+   "p": 69,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#LVPVQPY8G",
+   "ath": 19,
+   "d": "#P9Y2Q8LC",
+   "dth": 19,
+   "dur": 170,
+   "o": 140,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 99.2,
+  "destruction": 99.8,
   "members": [
    {
     "name": "Hunga Munga",
@@ -1715,12 +1847,12 @@
    }
   ],
   "name": "Get Dazed!",
-  "stars": 145,
+  "stars": 147,
   "tag": "#2JQ09R8PG"
  },
  "end": "20261129T190350.000Z",
  "opponent": {
-  "destruction": 98.7,
+  "destruction": 100.0,
   "members": [
    {
     "name": "niebieski",
@@ -2024,7 +2156,7 @@
    }
   ],
   "name": "Polish Power",
-  "stars": 144,
+  "stars": 150,
   "tag": "#2V8P0Q8"
  },
  "start": "20261128T190350.000Z",
