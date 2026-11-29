@@ -1242,6 +1242,171 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#UJ028R80",
+   "ath": 19,
+   "d": "#2L2QUG02",
+   "dth": 19,
+   "dur": 108,
+   "o": 114,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9RC29C0R",
+   "ath": 19,
+   "d": "#P8QPCJVJ",
+   "dth": 19,
+   "dur": 180,
+   "o": 115,
+   "p": 99,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#Y00YPJUG",
+   "ath": 19,
+   "d": "#92QCQ0UC8",
+   "dth": 19,
+   "dur": 169,
+   "o": 116,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Y00YPJUG",
+   "ath": 19,
+   "d": "#RUU2LC9C",
+   "dth": 19,
+   "dur": 148,
+   "o": 117,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#RUU2LC9C",
+   "ath": 19,
+   "d": "#8UY882YU2",
+   "dth": 19,
+   "dur": 180,
+   "o": 118,
+   "p": 96,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#RUU2LC9C",
+   "ath": 19,
+   "d": "#P8QPCJVJ",
+   "dth": 19,
+   "dur": 124,
+   "o": 119,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2CPUPC9C",
+   "ath": 19,
+   "d": "#YLQ9VR992",
+   "dth": 19,
+   "dur": 169,
+   "o": 120,
+   "p": 77,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#2CPUPC9C",
+   "ath": 19,
+   "d": "#8UY882YU2",
+   "dth": 19,
+   "dur": 180,
+   "o": 121,
+   "p": 78,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#92QCQ0UC8",
+   "ath": 19,
+   "d": "#8UY882YU2",
+   "dth": 19,
+   "dur": 164,
+   "o": 122,
+   "p": 80,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#PPL8ULQQ",
+   "ath": 19,
+   "d": "#YLQ9VR992",
+   "dth": 19,
+   "dur": 168,
+   "o": 123,
+   "p": 85,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#PPL8ULQQ",
+   "ath": 19,
+   "d": "#8UY882YU2",
+   "dth": 19,
+   "dur": 180,
+   "o": 124,
+   "p": 92,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#LUJPLCYR",
+   "ath": 19,
+   "d": "#GG9LRV9",
+   "dth": 19,
+   "dur": 173,
+   "o": 125,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#CGLRU8RC",
+   "ath": 19,
+   "d": "#YLQ9VR992",
+   "dth": 19,
+   "dur": 113,
+   "o": 126,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#CGLRU8RC",
+   "ath": 19,
+   "d": "#8UY882YU2",
+   "dth": 19,
+   "dur": 122,
+   "o": 127,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LUJPLCYR",
+   "ath": 19,
+   "d": "#2CCP02P8",
+   "dth": 19,
+   "dur": 163,
+   "o": 128,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
@@ -1495,7 +1660,7 @@
  },
  "end": "20261129T205720.000Z",
  "opponent": {
-  "destruction": 99.5,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Luigi〽️",
@@ -1739,7 +1904,7 @@
    }
   ],
   "name": "MEGA ITALY",
-  "stars": 117,
+  "stars": 120,
   "tag": "#8GLCP2CU"
  },
  "start": "20261128T205720.000Z",

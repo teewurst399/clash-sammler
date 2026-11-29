@@ -1,8 +1,119 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#LV0Y9RRG",
+   "ath": 16,
+   "d": "#Y0CV22VY2",
+   "dth": 18,
+   "dur": 112,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LY2PCYUCP",
+   "ath": 19,
+   "d": "#YUGPC882G",
+   "dth": 19,
+   "dur": 91,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8VJJCQYVV",
+   "ath": 16,
+   "d": "#R0QCP9RC9",
+   "dth": 16,
+   "dur": 101,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8VJJCQYVV",
+   "ath": 16,
+   "d": "#P0GUC880G",
+   "dth": 16,
+   "dur": 94,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LY2PCYUCP",
+   "ath": 19,
+   "d": "#C8U900LP",
+   "dth": 19,
+   "dur": 120,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LV0Y9RRG",
+   "ath": 16,
+   "d": "#L02GLPPVC",
+   "dth": 17,
+   "dur": 94,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#89L2VGJY",
+   "ath": 19,
+   "d": "#2G2G02LG",
+   "dth": 19,
+   "dur": 170,
+   "o": 7,
+   "p": 95,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#L28UUPU2",
+   "ath": 19,
+   "d": "#CY082UQ0",
+   "dth": 19,
+   "dur": 101,
+   "o": 8,
+   "p": 65,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#99URUVQLG",
+   "ath": 16,
+   "d": "#GVJLJJYQ0",
+   "dth": 16,
+   "dur": 158,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#99URUVQLG",
+   "ath": 16,
+   "d": "#LV0Y9RRG",
+   "dth": 16,
+   "dur": 141,
+   "o": 10,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 16.0,
   "members": [
    {
     "name": "Dschini -L-",
@@ -156,12 +267,12 @@
    }
   ],
   "name": "FruchtLabor V",
-  "stars": 0,
+  "stars": 12,
   "tag": "#2RV89992C"
  },
  "end": "20261130T180501.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 22.4,
   "members": [
    {
     "name": "ZERO_NULL",
@@ -315,7 +426,7 @@
    }
   ],
   "name": "Latvija uzvar!",
-  "stars": 0,
+  "stars": 16,
   "tag": "#2VUGPC0P"
  },
  "start": "20261129T180501.000Z",

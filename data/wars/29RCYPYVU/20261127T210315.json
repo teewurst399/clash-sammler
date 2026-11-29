@@ -923,6 +923,83 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#PVLYGYC8Y",
+   "ath": 18,
+   "d": "#GPP0PG8RG",
+   "dth": 18,
+   "dur": 159,
+   "o": 85,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PVLYGYC8Y",
+   "ath": 18,
+   "d": "#QYRR2808C",
+   "dth": 18,
+   "dur": 133,
+   "o": 86,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8R8PP8G0J",
+   "ath": 19,
+   "d": "#90CQPQ9U",
+   "dth": 19,
+   "dur": 180,
+   "o": 87,
+   "p": 88,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#L0URPCYG2",
+   "ath": 19,
+   "d": "#GCC8LVL",
+   "dth": 19,
+   "dur": 112,
+   "o": 88,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LRLVV0P",
+   "ath": 19,
+   "d": "#2V8CRCP00",
+   "dth": 19,
+   "dur": 38,
+   "o": 89,
+   "p": 43,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#LRLVV0P",
+   "ath": 19,
+   "d": "#90CQPQ9U",
+   "dth": 19,
+   "dur": 39,
+   "o": 90,
+   "p": 51,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#20C0URP00",
+   "ath": 19,
+   "d": "#YUPG8PVYJ",
+   "dth": 19,
+   "dur": 180,
+   "o": 91,
+   "p": 95,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1086,7 +1163,7 @@
  },
  "end": "20261129T200315.000Z",
  "opponent": {
-  "destruction": 99.92,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Soli",
@@ -1240,7 +1317,7 @@
    }
   ],
   "name": "TT Flingueurs V",
-  "stars": 74,
+  "stars": 75,
   "tag": "#2LU29U92V"
  },
  "start": "20261128T200315.000Z",

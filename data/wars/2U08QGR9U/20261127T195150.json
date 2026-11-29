@@ -1396,6 +1396,105 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#8V99UUP2",
+   "ath": 19,
+   "d": "#8YVUC80UQ",
+   "dth": 19,
+   "dur": 100,
+   "o": 128,
+   "p": 83,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#UCUJVRC",
+   "ath": 19,
+   "d": "#QP8CRC9L",
+   "dth": 19,
+   "dur": 171,
+   "o": 129,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GLLVPVCLY",
+   "ath": 19,
+   "d": "#2Y8L8PJ80",
+   "dth": 19,
+   "dur": 129,
+   "o": 130,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8V99UUP2",
+   "ath": 19,
+   "d": "#QC0C0P2J",
+   "dth": 19,
+   "dur": 77,
+   "o": 131,
+   "p": 64,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#GLLVPVCLY",
+   "ath": 19,
+   "d": "#8YVUC80UQ",
+   "dth": 19,
+   "dur": 180,
+   "o": 132,
+   "p": 98,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#P8GG9RULU",
+   "ath": 19,
+   "d": "#QC0C0P2J",
+   "dth": 19,
+   "dur": 143,
+   "o": 133,
+   "p": 63,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#9UJRVYRCV",
+   "ath": 19,
+   "d": "#Y9V000QY",
+   "dth": 19,
+   "dur": 158,
+   "o": 134,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GPJC8QR2J",
+   "ath": 19,
+   "d": "#8YVUC80UQ",
+   "dth": 19,
+   "dur": 144,
+   "o": 135,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#L8C9P8V",
+   "ath": 19,
+   "d": "#QC0C0P2J",
+   "dth": 19,
+   "dur": 149,
+   "o": 136,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1649,7 +1748,7 @@
  },
  "end": "20261129T185150.000Z",
  "opponent": {
-  "destruction": 97.2,
+  "destruction": 100.0,
   "members": [
    {
     "name": "ABU_KARAM",
@@ -1893,11 +1992,11 @@
    }
   ],
   "name": "SHIE LD . EGYPT",
-  "stars": 114,
+  "stars": 120,
   "tag": "#202UQPR28"
  },
  "start": "20261128T185150.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 40,
  "type": "krieg"
 }

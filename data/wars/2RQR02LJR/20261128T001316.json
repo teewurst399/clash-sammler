@@ -1143,6 +1143,149 @@
    "p": 84,
    "s": 2,
    "side": "clan"
+  },
+  {
+   "a": "#80LRQJQUU",
+   "ath": 19,
+   "d": "#G029U88V2",
+   "dth": 19,
+   "dur": 5,
+   "o": 105,
+   "p": 19,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#80LRQJQUU",
+   "ath": 19,
+   "d": "#LV9YVCJ2V",
+   "dth": 19,
+   "dur": 4,
+   "o": 106,
+   "p": 18,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#P90PUYV9",
+   "ath": 19,
+   "d": "#8GPRQPLR0",
+   "dth": 19,
+   "dur": 126,
+   "o": 107,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#P90PUYV9",
+   "ath": 19,
+   "d": "#G9RVL8U29",
+   "dth": 19,
+   "dur": 110,
+   "o": 108,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9Q2YYUCUQ",
+   "ath": 19,
+   "d": "#2UJPCCL8C",
+   "dth": 19,
+   "dur": 11,
+   "o": 109,
+   "p": 6,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#9Q2YYUCUQ",
+   "ath": 19,
+   "d": "#LV9YVCJ2V",
+   "dth": 19,
+   "dur": 10,
+   "o": 110,
+   "p": 6,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#82CP2QP9J",
+   "ath": 19,
+   "d": "#2UJPCCL8C",
+   "dth": 19,
+   "dur": 14,
+   "o": 111,
+   "p": 7,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#82CP2QP9J",
+   "ath": 19,
+   "d": "#LV9YVCJ2V",
+   "dth": 19,
+   "dur": 18,
+   "o": 112,
+   "p": 8,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#2YP82GU0R",
+   "ath": 19,
+   "d": "#2UJPCCL8C",
+   "dth": 19,
+   "dur": 11,
+   "o": 113,
+   "p": 6,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#2YP82GU0R",
+   "ath": 19,
+   "d": "#LV9YVCJ2V",
+   "dth": 19,
+   "dur": 18,
+   "o": 114,
+   "p": 5,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#29R8GVLV",
+   "ath": 19,
+   "d": "#2UJPCCL8C",
+   "dth": 19,
+   "dur": 10,
+   "o": 115,
+   "p": 6,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#29R8GVLV",
+   "ath": 19,
+   "d": "#LV9YVCJ2V",
+   "dth": 19,
+   "dur": 15,
+   "o": 116,
+   "p": 13,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#LLY8YGQ0",
+   "ath": 19,
+   "d": "#C892GPCY",
+   "dth": 19,
+   "dur": 142,
+   "o": 117,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1426,7 +1569,7 @@
  },
  "end": "20261129T231316.000Z",
  "opponent": {
-  "destruction": 99.08889,
+  "destruction": 100.0,
   "members": [
    {
     "name": "knight",
@@ -1700,7 +1843,7 @@
    }
   ],
   "name": "PsyQo_DRiFT",
-  "stars": 133,
+  "stars": 135,
   "tag": "#8CCP02VL"
  },
  "start": "20261128T231316.000Z",

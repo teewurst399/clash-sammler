@@ -10,11 +10,121 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#QQ9UPPYC2",
+   "ath": 17,
+   "d": "#P0L2RRVUR",
+   "dth": 15,
+   "dur": 129,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QQ9UPPYC2",
+   "ath": 17,
+   "d": "#QPJRR88Y9",
+   "dth": 19,
+   "dur": 142,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9PV8UR02J",
+   "ath": 19,
+   "d": "#G9VR0CPGU",
+   "dth": 19,
+   "dur": 177,
+   "o": 4,
+   "p": 94,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#G9VR0CPGU",
+   "ath": 19,
+   "d": "#9PV8UR02J",
+   "dth": 19,
+   "dur": 98,
+   "o": 5,
+   "p": 90,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#9PV8UR02J",
+   "ath": 19,
+   "d": "#2CGLPRGQU",
+   "dth": 19,
+   "dur": 163,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#G9VR0CPGU",
+   "ath": 19,
+   "d": "#20J9R8G2V",
+   "dth": 19,
+   "dur": 126,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GRVY0YC2R",
+   "ath": 19,
+   "d": "#QPV228RRY",
+   "dth": 19,
+   "dur": 107,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GRVY0YC2R",
+   "ath": 19,
+   "d": "#CUYLQCJG",
+   "dth": 19,
+   "dur": 121,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GCU2YPJ2U",
+   "ath": 19,
+   "d": "#YU9LC2L2L",
+   "dth": 18,
+   "dur": 98,
+   "o": 10,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GCU2YPJ2U",
+   "ath": 19,
+   "d": "#88C2P822J",
+   "dth": 19,
+   "dur": 88,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 31.6,
   "members": [
    {
     "name": "~Fighter~☆☆",
@@ -168,12 +278,12 @@
    }
   ],
   "name": "Gammazone",
-  "stars": 0,
+  "stars": 23,
   "tag": "#YG20CR0U"
  },
  "end": "20261130T175711.000Z",
  "opponent": {
-  "destruction": 4.0,
+  "destruction": 11.76,
   "members": [
    {
     "name": "⚡SADDAM⚡",
@@ -327,7 +437,7 @@
    }
   ],
   "name": "bd",
-  "stars": 3,
+  "stars": 8,
   "tag": "#8GJ0GUJG"
  },
  "start": "20261129T175711.000Z",

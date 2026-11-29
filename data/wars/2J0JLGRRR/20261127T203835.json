@@ -736,6 +736,39 @@
    "p": 43,
    "s": 0,
    "side": "gegner"
+  },
+  {
+   "a": "#JV22GYQG",
+   "ath": 16,
+   "d": "#GQLU99U2C",
+   "dth": 18,
+   "dur": 117,
+   "o": 68,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#R9CP02GCY",
+   "ath": 17,
+   "d": "#U0L0VQ8U",
+   "dth": 18,
+   "dur": 8,
+   "o": 69,
+   "p": 4,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#R9CP02GCY",
+   "ath": 17,
+   "d": "#PU0JRR8G",
+   "dth": 17,
+   "dur": 25,
+   "o": 70,
+   "p": 13,
+   "s": 1,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
@@ -899,7 +932,7 @@
  },
  "end": "20261129T193835.000Z",
  "opponent": {
-  "destruction": 99.56,
+  "destruction": 100.0,
   "members": [
    {
     "name": "کوروش کبیر",
@@ -1053,7 +1086,7 @@
    }
   ],
   "name": "New school",
-  "stars": 74,
+  "stars": 75,
   "tag": "#2CQ20YPLC"
  },
  "start": "20261128T193835.000Z",

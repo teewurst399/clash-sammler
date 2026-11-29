@@ -1154,11 +1154,77 @@
    "p": 99,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#2P9QJRRC",
+   "ath": 19,
+   "d": "#22Y2CJ9PQ",
+   "dth": 19,
+   "dur": 180,
+   "o": 106,
+   "p": 99,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#2P9QJRRC",
+   "ath": 19,
+   "d": "#22J8G28VC",
+   "dth": 18,
+   "dur": 135,
+   "o": 107,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Q0JV0C0G2",
+   "ath": 19,
+   "d": "#98PQYQLP0",
+   "dth": 19,
+   "dur": 27,
+   "o": 108,
+   "p": 8,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#2PUCJUVQ0",
+   "ath": 19,
+   "d": "#YPR2Y2V9U",
+   "dth": 18,
+   "dur": 130,
+   "o": 109,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Q0JV0C0G2",
+   "ath": 19,
+   "d": "#L202VGU22",
+   "dth": 19,
+   "dur": 19,
+   "o": 110,
+   "p": 3,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#2PUCJUVQ0",
+   "ath": 19,
+   "d": "#JVYUUY98",
+   "dth": 18,
+   "dur": 166,
+   "o": 111,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 87.675,
+  "destruction": 97.65,
   "members": [
    {
     "name": "pAx",
@@ -1402,7 +1468,7 @@
    }
   ],
   "name": "FruchtLabor III",
-  "stars": 97,
+  "stars": 108,
   "tag": "#2RGV2UQY9"
  },
  "end": "20261129T223211.000Z",
