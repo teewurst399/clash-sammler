@@ -274,11 +274,88 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#8GVC80QV9",
+   "ath": 19,
+   "d": "#2898V9QG2",
+   "dth": 19,
+   "dur": 173,
+   "o": 26,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8GVC80QV9",
+   "ath": 19,
+   "d": "#VQY0RGQ",
+   "dth": 19,
+   "dur": 130,
+   "o": 27,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8CUYY0V2U",
+   "ath": 19,
+   "d": "#Q98C992R",
+   "dth": 19,
+   "dur": 97,
+   "o": 28,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8CUYY0V2U",
+   "ath": 19,
+   "d": "#2VJV28JVJ",
+   "dth": 19,
+   "dur": 143,
+   "o": 29,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QL2LRVJ0",
+   "ath": 19,
+   "d": "#PPVJRVUP8",
+   "dth": 19,
+   "dur": 115,
+   "o": 30,
+   "p": 89,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#V9J2RL0G",
+   "ath": 19,
+   "d": "#8GVC80QV9",
+   "dth": 19,
+   "dur": 172,
+   "o": 31,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#V9J2RL0G",
+   "ath": 19,
+   "d": "#8GRLUP99",
+   "dth": 19,
+   "dur": 119,
+   "o": 32,
+   "p": 74,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 64.0,
+  "destruction": 80.0,
   "members": [
    {
     "name": "Herold",
@@ -432,12 +509,12 @@
    }
   ],
   "name": "German⚡️Elite™️",
-  "stars": 48,
+  "stars": 60,
   "tag": "#29RCYPYVU"
  },
  "end": "20261129T200315.000Z",
  "opponent": {
-  "destruction": 33.72,
+  "destruction": 41.0,
   "members": [
    {
     "name": "Soli",
@@ -591,7 +668,7 @@
    }
   ],
   "name": "TT Flingueurs V",
-  "stars": 22,
+  "stars": 28,
   "tag": "#2LU29U92V"
  },
  "start": "20261128T200315.000Z",

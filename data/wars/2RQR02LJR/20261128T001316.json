@@ -329,11 +329,66 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#PV2V2J9LP",
+   "ath": 19,
+   "d": "#2UJPCCL8C",
+   "dth": 19,
+   "dur": 180,
+   "o": 31,
+   "p": 88,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#PV2V2J9LP",
+   "ath": 19,
+   "d": "#LV9YVCJ2V",
+   "dth": 19,
+   "dur": 154,
+   "o": 32,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YQJ99R008",
+   "ath": 19,
+   "d": "#YLCJ8GUCG",
+   "dth": 19,
+   "dur": 178,
+   "o": 33,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YQJ99R008",
+   "ath": 19,
+   "d": "#9YY9L0GL",
+   "dth": 19,
+   "dur": 171,
+   "o": 34,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YV8RR99U",
+   "ath": 19,
+   "d": "#20GVY828P",
+   "dth": 19,
+   "dur": 140,
+   "o": 35,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 17.0,
+  "destruction": 17.022223,
   "members": [
    {
     "name": "⇢♕☆下尺丹爪モ☆♕⇠",
@@ -607,12 +662,12 @@
    }
   ],
   "name": "Legacy",
-  "stars": 22,
+  "stars": 23,
   "tag": "#2RQR02LJR"
  },
  "end": "20261129T231316.000Z",
  "opponent": {
-  "destruction": 43.755554,
+  "destruction": 52.377777,
   "members": [
    {
     "name": "knight",
@@ -886,7 +941,7 @@
    }
   ],
   "name": "PsyQo_DRiFT",
-  "stars": 56,
+  "stars": 67,
   "tag": "#8CCP02VL"
  },
  "start": "20261128T231316.000Z",

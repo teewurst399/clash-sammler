@@ -450,11 +450,77 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#L2J0LQQG",
+   "ath": 19,
+   "d": "#2QCYU8C2G",
+   "dth": 19,
+   "dur": 150,
+   "o": 42,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#L2J0LQQG",
+   "ath": 19,
+   "d": "#QUULPQ209",
+   "dth": 19,
+   "dur": 176,
+   "o": 43,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9JRYG8880",
+   "ath": 19,
+   "d": "#889J008P0",
+   "dth": 19,
+   "dur": 147,
+   "o": 44,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9JRYG8880",
+   "ath": 19,
+   "d": "#QPJY29QC2",
+   "dth": 19,
+   "dur": 117,
+   "o": 45,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q2R0LY0Y9",
+   "ath": 19,
+   "d": "#9JG0L89R",
+   "dth": 19,
+   "dur": 151,
+   "o": 46,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QUULPQ209",
+   "ath": 19,
+   "d": "#GLQ8L8GU",
+   "dth": 19,
+   "dur": 111,
+   "o": 47,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 40.0,
+  "destruction": 42.5,
   "members": [
    {
     "name": "huk",
@@ -698,12 +764,12 @@
    }
   ],
   "name": "Obstgarten",
-  "stars": 48,
+  "stars": 51,
   "tag": "#2U08QGR9U"
  },
  "end": "20261129T185150.000Z",
  "opponent": {
-  "destruction": 47.325,
+  "destruction": 59.825,
   "members": [
    {
     "name": "ABU_KARAM",
@@ -947,7 +1013,7 @@
    }
   ],
   "name": "SHIE LD . EGYPT",
-  "stars": 53,
+  "stars": 68,
   "tag": "#202UQPR28"
  },
  "start": "20261128T185150.000Z",

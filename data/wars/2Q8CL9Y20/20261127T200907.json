@@ -626,11 +626,77 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#8PQ2YRQL",
+   "ath": 19,
+   "d": "#LPVJY0R8P",
+   "dth": 19,
+   "dur": 145,
+   "o": 58,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8PQ2YRQL",
+   "ath": 19,
+   "d": "#U2LUC088",
+   "dth": 19,
+   "dur": 32,
+   "o": 59,
+   "p": 19,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#VJVUCPP8",
+   "ath": 19,
+   "d": "#LPVJY0R8P",
+   "dth": 19,
+   "dur": 130,
+   "o": 60,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#UQVVJQJ0",
+   "ath": 19,
+   "d": "#QGUQPQC98",
+   "dth": 19,
+   "dur": 142,
+   "o": 61,
+   "p": 77,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#2PJVPJRU",
+   "ath": 19,
+   "d": "#U2LUC088",
+   "dth": 19,
+   "dur": 13,
+   "o": 62,
+   "p": 43,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#2PJVPJRU",
+   "ath": 19,
+   "d": "#2YC0U2RQU",
+   "dth": 19,
+   "dur": 15,
+   "o": 63,
+   "p": 10,
+   "s": 1,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 52.54286,
+  "destruction": 52.62857,
   "members": [
    {
     "name": "tojamane",
@@ -844,12 +910,12 @@
    }
   ],
   "name": "Obstsalat",
-  "stars": 51,
+  "stars": 52,
   "tag": "#2Q8CL9Y20"
  },
  "end": "20261129T190907.000Z",
  "opponent": {
-  "destruction": 99.6,
+  "destruction": 100.0,
   "members": [
    {
     "name": "SA: ⭐️Slider⭐️",
@@ -1063,7 +1129,7 @@
    }
   ],
   "name": "Silent army",
-  "stars": 104,
+  "stars": 105,
   "tag": "#2LCLLP9UJ"
  },
  "start": "20261128T190907.000Z",
