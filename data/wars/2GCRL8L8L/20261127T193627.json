@@ -769,11 +769,121 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#PJ9U2YVQR",
+   "ath": 19,
+   "d": "#LG22CVLJR",
+   "dth": 19,
+   "dur": 124,
+   "o": 71,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#L9Q90RPU2",
+   "ath": 19,
+   "d": "#GY0RPCPC2",
+   "dth": 19,
+   "dur": 43,
+   "o": 72,
+   "p": 43,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#L9Q90RPU2",
+   "ath": 19,
+   "d": "#PPLLCQPC",
+   "dth": 19,
+   "dur": 10,
+   "o": 73,
+   "p": 17,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#UJVRRV99",
+   "ath": 19,
+   "d": "#J9VVL9R2",
+   "dth": 19,
+   "dur": 77,
+   "o": 74,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8YJVUL9R",
+   "ath": 19,
+   "d": "#PPLLCQPC",
+   "dth": 19,
+   "dur": 151,
+   "o": 75,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2P8GRQ2PP",
+   "ath": 19,
+   "d": "#PUCCY828L",
+   "dth": 19,
+   "dur": 146,
+   "o": 76,
+   "p": 90,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#2P8GRQ2PP",
+   "ath": 19,
+   "d": "#G8C82J80R",
+   "dth": 19,
+   "dur": 161,
+   "o": 77,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QPVCLVVR9",
+   "ath": 19,
+   "d": "#2GCQ2GGYL",
+   "dth": 19,
+   "dur": 180,
+   "o": 78,
+   "p": 97,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#8YJVUL9R",
+   "ath": 19,
+   "d": "#QPVCLVVR9",
+   "dth": 19,
+   "dur": 180,
+   "o": 79,
+   "p": 93,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#QPVCLVVR9",
+   "ath": 19,
+   "d": "#GP9CLQ98L",
+   "dth": 19,
+   "dur": 109,
+   "o": 80,
+   "p": 88,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 97.14286,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Whislybär",
@@ -987,12 +1097,12 @@
    }
   ],
   "name": "BrawlerBaller",
-  "stars": 102,
+  "stars": 105,
   "tag": "#2GCRL8L8L"
  },
  "end": "20261129T183627.000Z",
  "opponent": {
-  "destruction": 59.45714,
+  "destruction": 70.171425,
   "members": [
    {
     "name": "clashing Torre",
@@ -1206,7 +1316,7 @@
    }
   ],
   "name": "BabarienRage",
-  "stars": 57,
+  "stars": 65,
   "tag": "#809LJ9C8"
  },
  "start": "20261128T183627.000Z",

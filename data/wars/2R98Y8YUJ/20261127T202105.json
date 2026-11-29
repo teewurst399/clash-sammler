@@ -923,11 +923,66 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#PPLYUJLR",
+   "ath": 19,
+   "d": "#P0VYCQ2Q",
+   "dth": 19,
+   "dur": 159,
+   "o": 85,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PPLYUJLR",
+   "ath": 19,
+   "d": "#8YJ2UP9QQ",
+   "dth": 19,
+   "dur": 162,
+   "o": 86,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#L08CGQPQC",
+   "ath": 19,
+   "d": "#LCR99GQQY",
+   "dth": 19,
+   "dur": 109,
+   "o": 87,
+   "p": 60,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#L08CGQPQC",
+   "ath": 19,
+   "d": "#QURJ9QCQU",
+   "dth": 19,
+   "dur": 134,
+   "o": 88,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QYR0PVJU",
+   "ath": 19,
+   "d": "#L08CGQPQC",
+   "dth": 19,
+   "dur": 157,
+   "o": 89,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 75.0,
+  "destruction": 83.0,
   "members": [
    {
     "name": "Marius",
@@ -1201,12 +1256,12 @@
    }
   ],
   "name": "Get Buttered!",
-  "stars": 99,
+  "stars": 110,
   "tag": "#2R98Y8YUJ"
  },
  "end": "20261129T192105.000Z",
  "opponent": {
-  "destruction": 76.8,
+  "destruction": 79.022224,
   "members": [
    {
     "name": "John",
@@ -1480,7 +1535,7 @@
    }
   ],
   "name": "THE IMMORTALS",
-  "stars": 93,
+  "stars": 96,
   "tag": "#JR0UCU0C"
  },
  "start": "20261128T192105.000Z",
