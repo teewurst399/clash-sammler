@@ -307,11 +307,44 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#98922800P",
+   "ath": 19,
+   "d": "#LUP90GP9",
+   "dth": 19,
+   "dur": 130,
+   "o": 29,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#C9J89CGU",
+   "ath": 19,
+   "d": "#2VPP9J9CV",
+   "dth": 19,
+   "dur": 179,
+   "o": 30,
+   "p": 85,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#YJ89PRL0",
+   "ath": 19,
+   "d": "#29VL00R8P",
+   "dth": 19,
+   "dur": 112,
+   "o": 31,
+   "p": 81,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 34.0,
+  "destruction": 36.42857,
   "members": [
    {
     "name": "Huligan",
@@ -525,12 +558,12 @@
    }
   ],
   "name": "Pokerzone",
-  "stars": 35,
+  "stars": 37,
   "tag": "#2JPJ8J8CQ"
  },
  "end": "20261130T200543.000Z",
  "opponent": {
-  "destruction": 34.285713,
+  "destruction": 39.45714,
   "members": [
    {
     "name": "ThePunisher",
@@ -744,7 +777,7 @@
    }
   ],
   "name": "Walhalla",
-  "stars": 36,
+  "stars": 41,
   "tag": "#98YYC9LR"
  },
  "start": "20261129T200543.000Z",

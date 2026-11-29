@@ -1528,6 +1528,138 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#P2QYCQ2V",
+   "ath": 19,
+   "d": "#8JR282YGY",
+   "dth": 19,
+   "dur": 152,
+   "o": 140,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2CLPCCR98",
+   "ath": 19,
+   "d": "#QYRVYV0Q",
+   "dth": 19,
+   "dur": 3,
+   "o": 141,
+   "p": 11,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#2CLPCCR98",
+   "ath": 19,
+   "d": "#PR0YVJG8",
+   "dth": 19,
+   "dur": 3,
+   "o": 142,
+   "p": 10,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#Y0JGV8Q0L",
+   "ath": 19,
+   "d": "#8JR282YGY",
+   "dth": 19,
+   "dur": 2,
+   "o": 143,
+   "p": 7,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#PUUGYGLQ",
+   "ath": 19,
+   "d": "#2CGQ0QGYC",
+   "dth": 19,
+   "dur": 163,
+   "o": 144,
+   "p": 97,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#Y0JGV8Q0L",
+   "ath": 19,
+   "d": "#LL8YPYVLY",
+   "dth": 19,
+   "dur": 11,
+   "o": 145,
+   "p": 12,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#PUUGYGLQ",
+   "ath": 19,
+   "d": "#8JR282YGY",
+   "dth": 19,
+   "dur": 159,
+   "o": 146,
+   "p": 92,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#8JQ8QG80C",
+   "ath": 19,
+   "d": "#R8VCCYR8J",
+   "dth": 19,
+   "dur": 140,
+   "o": 147,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8JQ8QG80C",
+   "ath": 19,
+   "d": "#QPUP080LP",
+   "dth": 19,
+   "dur": 162,
+   "o": 148,
+   "p": 96,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#29RQGV0L9",
+   "ath": 19,
+   "d": "#9P009Q09",
+   "dth": 19,
+   "dur": 39,
+   "o": 149,
+   "p": 50,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#29RQGV0L9",
+   "ath": 19,
+   "d": "#ULCQVJG9",
+   "dth": 19,
+   "dur": 29,
+   "o": 150,
+   "p": 32,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#LRQ0Q8LQC",
+   "ath": 19,
+   "d": "#PJGL0V9LG",
+   "dth": 19,
+   "dur": 14,
+   "o": 151,
+   "p": 50,
+   "s": 1,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
@@ -2089,7 +2221,7 @@
   "tag": "#2LU2U00QJ"
  },
  "start": "20261128T220825.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 45,
  "type": "krieg"
 }

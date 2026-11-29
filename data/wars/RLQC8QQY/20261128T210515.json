@@ -241,11 +241,121 @@
    "p": 91,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#8J8JC8QLJ",
+   "ath": 19,
+   "d": "#Y2C8PJVCR",
+   "dth": 19,
+   "dur": 127,
+   "o": 23,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#22J8LG2Y",
+   "ath": 19,
+   "d": "#U2VGY99G",
+   "dth": 19,
+   "dur": 130,
+   "o": 24,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9CC2YGGY",
+   "ath": 19,
+   "d": "#CQQQYVUQ",
+   "dth": 19,
+   "dur": 169,
+   "o": 25,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9CC2YGGY",
+   "ath": 19,
+   "d": "#8GL0L82Q",
+   "dth": 19,
+   "dur": 92,
+   "o": 26,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#22J8LG2Y",
+   "ath": 19,
+   "d": "#YVYJRVPCG",
+   "dth": 19,
+   "dur": 130,
+   "o": 27,
+   "p": 85,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#CGV0902L",
+   "ath": 19,
+   "d": "#98V2RY00J",
+   "dth": 19,
+   "dur": 113,
+   "o": 28,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#CGV0902L",
+   "ath": 19,
+   "d": "#GYQ8VJLRQ",
+   "dth": 19,
+   "dur": 119,
+   "o": 29,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Y9VRUCJLQ",
+   "ath": 19,
+   "d": "#2999UQJVY",
+   "dth": 19,
+   "dur": 144,
+   "o": 30,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YCLRU0G9",
+   "ath": 19,
+   "d": "#Y9V0GLRV2",
+   "dth": 19,
+   "dur": 139,
+   "o": 31,
+   "p": 79,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#YCLRU0G9",
+   "ath": 19,
+   "d": "#9GUPL9JL2",
+   "dth": 19,
+   "dur": 155,
+   "o": 32,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 26.95,
+  "destruction": 37.05,
   "members": [
    {
     "name": "Gsälzbrot",
@@ -489,12 +599,12 @@
    }
   ],
   "name": "headstart",
-  "stars": 30,
+  "stars": 43,
   "tag": "#RLQC8QQY"
  },
  "end": "20261130T200515.000Z",
  "opponent": {
-  "destruction": 23.325,
+  "destruction": 32.95,
   "members": [
    {
     "name": "original",
@@ -738,7 +848,7 @@
    }
   ],
   "name": "CY REBELLION",
-  "stars": 26,
+  "stars": 36,
   "tag": "#2PVGVY0LC"
  },
  "start": "20261129T200515.000Z",

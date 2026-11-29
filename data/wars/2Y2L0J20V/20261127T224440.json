@@ -1473,6 +1473,28 @@
    "p": 75,
    "s": 1,
    "side": "gegner"
+  },
+  {
+   "a": "#CVPLY29Y",
+   "ath": 19,
+   "d": "#LURVUPJ2C",
+   "dth": 19,
+   "dur": 6,
+   "o": 135,
+   "p": 12,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#CVPLY29Y",
+   "ath": 19,
+   "d": "#29P0YJV8C",
+   "dth": 19,
+   "dur": 19,
+   "o": 136,
+   "p": 59,
+   "s": 1,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1974,7 +1996,7 @@
   "tag": "#2RYL9CV00"
  },
  "start": "20261128T214440.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 40,
  "type": "krieg"
 }
