@@ -1297,6 +1297,61 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#PPLLCQPC",
+   "ath": 19,
+   "d": "#LLP9QJ9J0",
+   "dth": 19,
+   "dur": 138,
+   "o": 119,
+   "p": 69,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#QC8YRGGYL",
+   "ath": 19,
+   "d": "#LLP9QJ9J0",
+   "dth": 19,
+   "dur": 172,
+   "o": 120,
+   "p": 87,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#QC8YRGGYL",
+   "ath": 19,
+   "d": "#LYJ00U0R9",
+   "dth": 19,
+   "dur": 155,
+   "o": 121,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QY0U080L",
+   "ath": 19,
+   "d": "#PPLLCQPC",
+   "dth": 19,
+   "dur": 36,
+   "o": 122,
+   "p": 27,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#QY0U080L",
+   "ath": 19,
+   "d": "#GY0RPCPC2",
+   "dth": 19,
+   "dur": 99,
+   "o": 123,
+   "p": 48,
+   "s": 0,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
@@ -1520,7 +1575,7 @@
  },
  "end": "20261129T183627.000Z",
  "opponent": {
-  "destruction": 98.34286,
+  "destruction": 98.37143,
   "members": [
    {
     "name": "clashing Torre",
@@ -1734,11 +1789,11 @@
    }
   ],
   "name": "BabarienRage",
-  "stars": 100,
+  "stars": 101,
   "tag": "#809LJ9C8"
  },
  "start": "20261128T183627.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 35,
  "type": "krieg"
 }
