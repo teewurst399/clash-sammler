@@ -1539,6 +1539,72 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#28JL90VU",
+   "ath": 19,
+   "d": "#2LQP8JUJ",
+   "dth": 19,
+   "dur": 180,
+   "o": 141,
+   "p": 93,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#VJLLC80R",
+   "ath": 19,
+   "d": "#9QQCLYLCL",
+   "dth": 19,
+   "dur": 143,
+   "o": 142,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#L8CR092Q",
+   "ath": 19,
+   "d": "#YP20PVLCU",
+   "dth": 19,
+   "dur": 143,
+   "o": 143,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#VJLLC80R",
+   "ath": 19,
+   "d": "#YJVPGVYC9",
+   "dth": 19,
+   "dur": 180,
+   "o": 144,
+   "p": 95,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#C9YC22Y2",
+   "ath": 19,
+   "d": "#YJVPGVYC9",
+   "dth": 19,
+   "dur": 124,
+   "o": 145,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#C9YC22Y2",
+   "ath": 19,
+   "d": "#28028PVYC",
+   "dth": 19,
+   "dur": 91,
+   "o": 146,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1822,7 +1888,7 @@
  },
  "end": "20261129T021440.000Z",
  "opponent": {
-  "destruction": 99.26667,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Tyler/Neo",
@@ -2096,7 +2162,7 @@
    }
   ],
   "name": "War Maniacs",
-  "stars": 131,
+  "stars": 135,
   "tag": "#9VVU2Q0V"
  },
  "start": "20261128T021440.000Z",
