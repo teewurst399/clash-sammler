@@ -252,6 +252,83 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#P0YUQC28U",
+   "ath": 19,
+   "d": "#RJY2P9Q8",
+   "dth": 19,
+   "dur": 127,
+   "o": 24,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#P0YUQC28U",
+   "ath": 19,
+   "d": "#229P9C2JR",
+   "dth": 19,
+   "dur": 180,
+   "o": 25,
+   "p": 97,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#92PULY8V8",
+   "ath": 19,
+   "d": "#Q2GYVL00",
+   "dth": 19,
+   "dur": 176,
+   "o": 26,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#80VYRR2Q",
+   "ath": 19,
+   "d": "#LCJQGQL2R",
+   "dth": 19,
+   "dur": 146,
+   "o": 27,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#92PULY8V8",
+   "ath": 19,
+   "d": "#8J0YQQRL0",
+   "dth": 19,
+   "dur": 169,
+   "o": 28,
+   "p": 94,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#80VYRR2Q",
+   "ath": 19,
+   "d": "#82Y2URVGJ",
+   "dth": 19,
+   "dur": 149,
+   "o": 29,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q9J8RL0P",
+   "ath": 19,
+   "d": "#CVUQLG2C",
+   "dth": 19,
+   "dur": 133,
+   "o": 30,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -535,7 +612,7 @@
  },
  "end": "20261129T231316.000Z",
  "opponent": {
-  "destruction": 30.266666,
+  "destruction": 43.755554,
   "members": [
    {
     "name": "knight",
@@ -809,7 +886,7 @@
    }
   ],
   "name": "PsyQo_DRiFT",
-  "stars": 39,
+  "stars": 56,
   "tag": "#8CCP02VL"
  },
  "start": "20261128T231316.000Z",

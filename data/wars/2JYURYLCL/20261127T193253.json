@@ -76,6 +76,17 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#QG2RUYCR",
+   "ath": 19,
+   "d": "#28CVLRLU",
+   "dth": 19,
+   "dur": 169,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -119,7 +130,7 @@
  },
  "end": "20261129T183253.000Z",
  "opponent": {
-  "destruction": 80.0,
+  "destruction": 100.0,
   "members": [
    {
     "name": "KURD POWER",
@@ -153,7 +164,7 @@
    }
   ],
   "name": "OSCAR",
-  "stars": 12,
+  "stars": 15,
   "tag": "#9VCJ0YP"
  },
  "start": "20261128T183253.000Z",

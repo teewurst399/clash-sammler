@@ -274,11 +274,33 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#G0VRJLJR9",
+   "ath": 15,
+   "d": "#R0U9JJUGU",
+   "dth": 15,
+   "dur": 101,
+   "o": 26,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#R0U9JJUGU",
+   "ath": 15,
+   "d": "#LUVPY9RPY",
+   "dth": 16,
+   "dur": 142,
+   "o": 27,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 20.866667,
+  "destruction": 24.2,
   "members": [
    {
     "name": "Doxos_NM",
@@ -462,12 +484,12 @@
    }
   ],
   "name": "Alphazone",
-  "stars": 17,
+  "stars": 20,
   "tag": "#2YCUCPCC0"
  },
  "end": "20261129T203513.000Z",
  "opponent": {
-  "destruction": 42.466667,
+  "destruction": 43.333332,
   "members": [
    {
     "name": "Ира и Лёша",
@@ -651,7 +673,7 @@
    }
   ],
   "name": "OOPS",
-  "stars": 37,
+  "stars": 39,
   "tag": "#8UQYQJ8J"
  },
  "start": "20261128T203513.000Z",
