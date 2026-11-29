@@ -978,11 +978,88 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#9UGGUQ0C",
+   "ath": 19,
+   "d": "#2LY0P82GL",
+   "dth": 18,
+   "dur": 116,
+   "o": 90,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PC0VUUY8Y",
+   "ath": 19,
+   "d": "#YR09QJQ2",
+   "dth": 19,
+   "dur": 117,
+   "o": 91,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9UGGUQ0C",
+   "ath": 19,
+   "d": "#LLRLYCC9P",
+   "dth": 18,
+   "dur": 161,
+   "o": 92,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9VRQ9L9J",
+   "ath": 19,
+   "d": "#8PYQCG9G",
+   "dth": 19,
+   "dur": 124,
+   "o": 93,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9VRQ9L9J",
+   "ath": 19,
+   "d": "#PC0VUUY8Y",
+   "dth": 19,
+   "dur": 130,
+   "o": 94,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QY0QVYCJY",
+   "ath": 19,
+   "d": "#LY9VJVPG9",
+   "dth": 19,
+   "dur": 175,
+   "o": 95,
+   "p": 93,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#QY0QVYCJY",
+   "ath": 19,
+   "d": "#92R9G80Y",
+   "dth": 19,
+   "dur": 105,
+   "o": 96,
+   "p": 72,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 88.57143,
+  "destruction": 100.0,
   "members": [
    {
     "name": "vllo",
@@ -1196,12 +1273,12 @@
    }
   ],
   "name": "Rising Phoenix",
-  "stars": 93,
+  "stars": 105,
   "tag": "#Y9VU09JL"
  },
  "end": "20261129T130346.000Z",
  "opponent": {
-  "destruction": 99.91428,
+  "destruction": 100.0,
   "members": [
    {
     "name": "hema.❤",
@@ -1415,7 +1492,7 @@
    }
   ],
   "name": "Egypt",
-  "stars": 104,
+  "stars": 105,
   "tag": "#2QQ9C2PUJ"
  },
  "start": "20261128T130346.000Z",

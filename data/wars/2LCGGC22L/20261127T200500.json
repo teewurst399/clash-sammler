@@ -846,11 +846,77 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#2RV80LPR",
+   "ath": 19,
+   "d": "#20YVJUG0J",
+   "dth": 19,
+   "dur": 151,
+   "o": 78,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YRRCCQLR8",
+   "ath": 19,
+   "d": "#QUGQYCLLG",
+   "dth": 19,
+   "dur": 153,
+   "o": 79,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#20YVJUG0J",
+   "ath": 19,
+   "d": "#YGVP82VCQ",
+   "dth": 19,
+   "dur": 114,
+   "o": 80,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#20YVJUG0J",
+   "ath": 19,
+   "d": "#9J98Y9LGY",
+   "dth": 19,
+   "dur": 113,
+   "o": 81,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#C2PYPQLL",
+   "ath": 19,
+   "d": "#9LJPUJ8CV",
+   "dth": 19,
+   "dur": 78,
+   "o": 82,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QUR20CLG",
+   "ath": 19,
+   "d": "#UUV2R80",
+   "dth": 19,
+   "dur": 144,
+   "o": 83,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 81.45,
+  "destruction": 89.15,
   "members": [
    {
     "name": "WB Teewurst",
@@ -1094,12 +1160,12 @@
    }
   ],
   "name": "Wurstbude",
-  "stars": 95,
+  "stars": 105,
   "tag": "#2LCGGC22L"
  },
  "end": "20261129T190500.000Z",
  "opponent": {
-  "destruction": 80.05,
+  "destruction": 83.3,
   "members": [
    {
     "name": ".:raket6:.",
@@ -1343,7 +1409,7 @@
    }
   ],
   "name": "RoyalGhosts",
-  "stars": 94,
+  "stars": 98,
   "tag": "#22YLV90LJ"
  },
  "start": "20261128T190500.000Z",

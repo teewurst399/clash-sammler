@@ -1176,11 +1176,66 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#RR29J2YV",
+   "ath": 19,
+   "d": "#Q9JRU8G2",
+   "dth": 19,
+   "dur": 104,
+   "o": 108,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#RR29J2YV",
+   "ath": 19,
+   "d": "#29V9QV8LC",
+   "dth": 19,
+   "dur": 99,
+   "o": 109,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GGP0UJP8",
+   "ath": 19,
+   "d": "#2GG9LLLQQ",
+   "dth": 19,
+   "dur": 165,
+   "o": 110,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2GP0GVGC",
+   "ath": 19,
+   "d": "#LUYP0LR8C",
+   "dth": 19,
+   "dur": 110,
+   "o": 111,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2GP0GVGC",
+   "ath": 19,
+   "d": "#CR20G9RG",
+   "dth": 19,
+   "dur": 102,
+   "o": 112,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 89.76,
+  "destruction": 92.6,
   "members": [
    {
     "name": "Hunga Munga",
@@ -1484,12 +1539,12 @@
    }
   ],
   "name": "Get Dazed!",
-  "stars": 129,
+  "stars": 134,
   "tag": "#2JQ09R8PG"
  },
  "end": "20261129T190350.000Z",
  "opponent": {
-  "destruction": 93.82,
+  "destruction": 96.2,
   "members": [
    {
     "name": "niebieski",
@@ -1793,7 +1848,7 @@
    }
   ],
   "name": "Polish Power",
-  "stars": 134,
+  "stars": 138,
   "tag": "#2V8P0Q8"
  },
  "start": "20261128T190350.000Z",
