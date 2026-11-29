@@ -373,11 +373,55 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#Q82JVYLPR",
+   "ath": 17,
+   "d": "#2L2UVUQUV",
+   "dth": 16,
+   "dur": 130,
+   "o": 35,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PGYYJ89Y9",
+   "ath": 19,
+   "d": "#2CYYL9J2",
+   "dth": 19,
+   "dur": 140,
+   "o": 36,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PGYYJ89Y9",
+   "ath": 19,
+   "d": "#9RR0J28UL",
+   "dth": 19,
+   "dur": 148,
+   "o": 37,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Q82JVYLPR",
+   "ath": 17,
+   "d": "#Q9VQ292P9",
+   "dth": 16,
+   "dur": 138,
+   "o": 38,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 27.533333,
+  "destruction": 40.866665,
   "members": [
    {
     "name": "Doxos_NM",
@@ -561,7 +605,7 @@
    }
   ],
   "name": "Alphazone",
-  "stars": 23,
+  "stars": 35,
   "tag": "#2YCUCPCC0"
  },
  "end": "20261129T203513.000Z",

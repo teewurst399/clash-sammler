@@ -813,11 +813,165 @@
    "p": 97,
    "s": 1,
    "side": "gegner"
+  },
+  {
+   "a": "#8J0VUYPR9",
+   "ath": 19,
+   "d": "#LLUVYJ80",
+   "dth": 19,
+   "dur": 142,
+   "o": 75,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QPVU09VYG",
+   "ath": 19,
+   "d": "#PYP88RC22",
+   "dth": 19,
+   "dur": 122,
+   "o": 76,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8J0VUYPR9",
+   "ath": 19,
+   "d": "#2PJPVGGJV",
+   "dth": 19,
+   "dur": 149,
+   "o": 77,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QPVU09VYG",
+   "ath": 19,
+   "d": "#8YVU2V0Q8",
+   "dth": 19,
+   "dur": 100,
+   "o": 78,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2RRV98GYC",
+   "ath": 19,
+   "d": "#LCPJ0C029",
+   "dth": 19,
+   "dur": 149,
+   "o": 79,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2RRV98GYC",
+   "ath": 19,
+   "d": "#Y9V000QY",
+   "dth": 19,
+   "dur": 121,
+   "o": 80,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YQ8QRVJGP",
+   "ath": 19,
+   "d": "#J2RUY9LV",
+   "dth": 19,
+   "dur": 170,
+   "o": 81,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2Y8L8PJ80",
+   "ath": 19,
+   "d": "#QQLQ2Y98Y",
+   "dth": 19,
+   "dur": 129,
+   "o": 82,
+   "p": 97,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#YQ8QRVJGP",
+   "ath": 19,
+   "d": "#QC0C0P2J",
+   "dth": 19,
+   "dur": 180,
+   "o": 83,
+   "p": 97,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#889J008P0",
+   "ath": 19,
+   "d": "#Y9V000QY",
+   "dth": 19,
+   "dur": 17,
+   "o": 84,
+   "p": 13,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#889J008P0",
+   "ath": 19,
+   "d": "#P8GG9RULU",
+   "dth": 19,
+   "dur": 85,
+   "o": 85,
+   "p": 36,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#2Y8L8PJ80",
+   "ath": 19,
+   "d": "#QR2Q2YUCR",
+   "dth": 19,
+   "dur": 107,
+   "o": 86,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2QCYU8C2G",
+   "ath": 19,
+   "d": "#Y9V000QY",
+   "dth": 19,
+   "dur": 38,
+   "o": 87,
+   "p": 33,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#2QCYU8C2G",
+   "ath": 19,
+   "d": "#9QQRQ0RU8",
+   "dth": 19,
+   "dur": 15,
+   "o": 88,
+   "p": 9,
+   "s": 1,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 90.75,
+  "destruction": 100.0,
   "members": [
    {
     "name": "huk",
@@ -1061,12 +1215,12 @@
    }
   ],
   "name": "Obstgarten",
-  "stars": 107,
+  "stars": 120,
   "tag": "#2U08QGR9U"
  },
  "end": "20261129T185150.000Z",
  "opponent": {
-  "destruction": 70.1,
+  "destruction": 70.575,
   "members": [
    {
     "name": "ABU_KARAM",
@@ -1310,7 +1464,7 @@
    }
   ],
   "name": "SHIE LD . EGYPT",
-  "stars": 77,
+  "stars": 78,
   "tag": "#202UQPR28"
  },
  "start": "20261128T185150.000Z",
