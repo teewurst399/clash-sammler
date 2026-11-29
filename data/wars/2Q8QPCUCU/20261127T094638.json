@@ -1407,6 +1407,39 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#PR9U2JJGP",
+   "ath": 19,
+   "d": "#2U80UVQPR",
+   "dth": 19,
+   "dur": 180,
+   "o": 129,
+   "p": 93,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#LCVP2VULU",
+   "ath": 19,
+   "d": "#QYQ8RCQQV",
+   "dth": 19,
+   "dur": 128,
+   "o": 130,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LCVP2VULU",
+   "ath": 19,
+   "d": "#99U0RLY9",
+   "dth": 19,
+   "dur": 128,
+   "o": 131,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
@@ -1660,7 +1693,7 @@
  },
  "end": "20261129T084638.000Z",
  "opponent": {
-  "destruction": 92.625,
+  "destruction": 94.95,
   "members": [
    {
     "name": "Albert",
@@ -1904,11 +1937,11 @@
    }
   ],
   "name": "CLAN OF MON",
-  "stars": 102,
+  "stars": 104,
   "tag": "#2YQ2V92YC"
  },
  "start": "20261128T084638.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 40,
  "type": "krieg"
 }

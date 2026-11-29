@@ -307,11 +307,33 @@
    "p": 78,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#CYQC0GJC",
+   "ath": 19,
+   "d": "#LRULLGP9L",
+   "dth": 19,
+   "dur": 147,
+   "o": 29,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#CYQC0GJC",
+   "ath": 19,
+   "d": "#LQGGV0UQ",
+   "dth": 19,
+   "dur": 90,
+   "o": 30,
+   "p": 73,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 55.0,
+  "destruction": 63.65,
   "members": [
    {
     "name": "Rediza2",
@@ -435,7 +457,7 @@
    }
   ],
   "name": "Beta-Beeren",
-  "stars": 33,
+  "stars": 38,
   "tag": "#2LQJP2L0P"
  },
  "end": "20261129T200502.000Z",

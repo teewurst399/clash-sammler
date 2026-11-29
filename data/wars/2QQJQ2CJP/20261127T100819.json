@@ -659,11 +659,33 @@
    "p": 69,
    "s": 2,
    "side": "clan"
+  },
+  {
+   "a": "#88RJJLG9J",
+   "ath": 19,
+   "d": "#PUJRJPC22",
+   "dth": 19,
+   "dur": 125,
+   "o": 61,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#88RJJLG9J",
+   "ath": 19,
+   "d": "#CCRP2QUL",
+   "dth": 19,
+   "dur": 180,
+   "o": 62,
+   "p": 87,
+   "s": 1,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 88.7,
+  "destruction": 89.3,
   "members": [
    {
     "name": "Bozz⚡️Bandit",
@@ -787,7 +809,7 @@
    }
   ],
   "name": "Infructus",
-  "stars": 50,
+  "stars": 51,
   "tag": "#2QQJQ2CJP"
  },
  "end": "20261129T090819.000Z",
@@ -920,7 +942,7 @@
   "tag": "#2QGUUQ0PU"
  },
  "start": "20261128T090819.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 20,
  "type": "krieg"
 }

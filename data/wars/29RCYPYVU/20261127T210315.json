@@ -351,6 +351,39 @@
    "p": 74,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#L0URPCYG2",
+   "ath": 19,
+   "d": "#QVRV8J9R9",
+   "dth": 19,
+   "dur": 130,
+   "o": 33,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#G08JLVC9",
+   "ath": 19,
+   "d": "#RUYUU9G",
+   "dth": 19,
+   "dur": 180,
+   "o": 34,
+   "p": 93,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#G08JLVC9",
+   "ath": 19,
+   "d": "#YQC2RYJ9C",
+   "dth": 19,
+   "dur": 168,
+   "o": 35,
+   "p": 98,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -514,7 +547,7 @@
  },
  "end": "20261129T200315.000Z",
  "opponent": {
-  "destruction": 41.0,
+  "destruction": 52.64,
   "members": [
    {
     "name": "Soli",
@@ -668,7 +701,7 @@
    }
   ],
   "name": "TT Flingueurs V",
-  "stars": 28,
+  "stars": 34,
   "tag": "#2LU29U92V"
  },
  "start": "20261128T200315.000Z",
