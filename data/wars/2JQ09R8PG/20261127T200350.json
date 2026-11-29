@@ -1539,11 +1539,176 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#8U008CQCJ",
+   "ath": 19,
+   "d": "#9G80YL8GV",
+   "dth": 19,
+   "dur": 170,
+   "o": 141,
+   "p": 83,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#8U008CQCJ",
+   "ath": 19,
+   "d": "#JGG8GLC0",
+   "dth": 19,
+   "dur": 119,
+   "o": 142,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LQU0UJGG8",
+   "ath": 19,
+   "d": "#9G80YL8GV",
+   "dth": 19,
+   "dur": 144,
+   "o": 143,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QCGGUJP2",
+   "ath": 19,
+   "d": "#JY88JQLU",
+   "dth": 19,
+   "dur": 148,
+   "o": 144,
+   "p": 93,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#8CVQ22GJR",
+   "ath": 19,
+   "d": "#JY88JQLU",
+   "dth": 19,
+   "dur": 17,
+   "o": 145,
+   "p": 6,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#8CVQ22GJR",
+   "ath": 19,
+   "d": "#GQ9CGCUVV",
+   "dth": 19,
+   "dur": 24,
+   "o": 146,
+   "p": 9,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#29U2PGPV0",
+   "ath": 19,
+   "d": "#JY88JQLU",
+   "dth": 19,
+   "dur": 6,
+   "o": 147,
+   "p": 3,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#29U2PGPV0",
+   "ath": 19,
+   "d": "#YRPL0RJ2",
+   "dth": 19,
+   "dur": 32,
+   "o": 148,
+   "p": 22,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#99GYRUJ",
+   "ath": 19,
+   "d": "#8UQQCL89",
+   "dth": 19,
+   "dur": 83,
+   "o": 149,
+   "p": 51,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#99GYRUJ",
+   "ath": 19,
+   "d": "#8U008CQCJ",
+   "dth": 19,
+   "dur": 104,
+   "o": 150,
+   "p": 65,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#8GJLG82VY",
+   "ath": 19,
+   "d": "#98Y22UUL",
+   "dth": 19,
+   "dur": 118,
+   "o": 151,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QQLVVJL9R",
+   "ath": 19,
+   "d": "#820PLRYL",
+   "dth": 19,
+   "dur": 88,
+   "o": 152,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#JYCRJC0P",
+   "ath": 19,
+   "d": "#JY88JQLU",
+   "dth": 19,
+   "dur": 5,
+   "o": 153,
+   "p": 3,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#QQLVVJL9R",
+   "ath": 19,
+   "d": "#8YCJLRG9",
+   "dth": 19,
+   "dur": 134,
+   "o": 154,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#JYCRJC0P",
+   "ath": 19,
+   "d": "#YRPL0RJ2",
+   "dth": 19,
+   "dur": 40,
+   "o": 155,
+   "p": 31,
+   "s": 1,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 99.8,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Hunga Munga",
@@ -1847,7 +2012,7 @@
    }
   ],
   "name": "Get Dazed!",
-  "stars": 147,
+  "stars": 150,
   "tag": "#2JQ09R8PG"
  },
  "end": "20261129T190350.000Z",

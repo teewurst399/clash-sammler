@@ -1209,6 +1209,94 @@
    "p": 85,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#Q2QJGUJV",
+   "ath": 19,
+   "d": "#QRJ89Y9P8",
+   "dth": 19,
+   "dur": 145,
+   "o": 111,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Y9GGUQYJ",
+   "ath": 19,
+   "d": "#GY0RPCPC2",
+   "dth": 19,
+   "dur": 180,
+   "o": 112,
+   "p": 98,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#Q2QJGUJV",
+   "ath": 19,
+   "d": "#YCYQYL9GQ",
+   "dth": 19,
+   "dur": 135,
+   "o": 113,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Y9GGUQYJ",
+   "ath": 19,
+   "d": "#PPLLCQPC",
+   "dth": 19,
+   "dur": 158,
+   "o": 114,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8GGJ88R2",
+   "ath": 19,
+   "d": "#GP9CLQ98L",
+   "dth": 19,
+   "dur": 139,
+   "o": 115,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2UPU9LJ8",
+   "ath": 19,
+   "d": "#J0Q2YUP",
+   "dth": 19,
+   "dur": 138,
+   "o": 116,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2UPU9LJ8",
+   "ath": 19,
+   "d": "#QJYCYYVJV",
+   "dth": 19,
+   "dur": 122,
+   "o": 117,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PPLLCQPC",
+   "ath": 19,
+   "d": "#UJVRRV99",
+   "dth": 19,
+   "dur": 123,
+   "o": 118,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1432,7 +1520,7 @@
  },
  "end": "20261129T183627.000Z",
  "opponent": {
-  "destruction": 95.942856,
+  "destruction": 98.34286,
   "members": [
    {
     "name": "clashing Torre",
@@ -1646,7 +1734,7 @@
    }
   ],
   "name": "BabarienRage",
-  "stars": 95,
+  "stars": 100,
   "tag": "#809LJ9C8"
  },
  "start": "20261128T183627.000Z",

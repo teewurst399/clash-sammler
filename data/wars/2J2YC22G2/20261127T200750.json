@@ -1110,6 +1110,105 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#LUR09GCGR",
+   "ath": 19,
+   "d": "#QQJUGG0YP",
+   "dth": 18,
+   "dur": 110,
+   "o": 102,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PP0GPRVG",
+   "ath": 19,
+   "d": "#2L82RQV8V",
+   "dth": 19,
+   "dur": 58,
+   "o": 103,
+   "p": 51,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#PP0GPRVG",
+   "ath": 19,
+   "d": "#2RRR0LV8C",
+   "dth": 19,
+   "dur": 21,
+   "o": 104,
+   "p": 11,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#G9Y8V0Y02",
+   "ath": 18,
+   "d": "#90RUU9VJ0",
+   "dth": 18,
+   "dur": 105,
+   "o": 105,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#G9Y8V0Y02",
+   "ath": 18,
+   "d": "#QQJUGG0YP",
+   "dth": 18,
+   "dur": 92,
+   "o": 106,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YCVU9999",
+   "ath": 18,
+   "d": "#8UYRVJ88",
+   "dth": 19,
+   "dur": 35,
+   "o": 107,
+   "p": 18,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#YCVU9999",
+   "ath": 18,
+   "d": "#2L82RQV8V",
+   "dth": 19,
+   "dur": 51,
+   "o": 108,
+   "p": 29,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#LGR2QCCC",
+   "ath": 19,
+   "d": "#8UYRVJ88",
+   "dth": 19,
+   "dur": 112,
+   "o": 109,
+   "p": 82,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#LGR2QCCC",
+   "ath": 19,
+   "d": "#2L82RQV8V",
+   "dth": 19,
+   "dur": 144,
+   "o": 110,
+   "p": 80,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1363,7 +1462,7 @@
  },
  "end": "20261129T190750.000Z",
  "opponent": {
-  "destruction": 99.975,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Gl atorix",
@@ -1607,7 +1706,7 @@
    }
   ],
   "name": "BB-SecondOne",
-  "stars": 119,
+  "stars": 120,
   "tag": "#2J0RR8G9Q"
  },
  "start": "20261128T190750.000Z",

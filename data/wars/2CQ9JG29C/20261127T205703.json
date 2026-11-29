@@ -703,6 +703,83 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#GP9U09PUQ",
+   "ath": 19,
+   "d": "#L8V2L92UG",
+   "dth": 19,
+   "dur": 123,
+   "o": 65,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#G229JCVLU",
+   "ath": 19,
+   "d": "#2Y022PJG",
+   "dth": 19,
+   "dur": 180,
+   "o": 66,
+   "p": 87,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#G229JCVLU",
+   "ath": 19,
+   "d": "#Q299LJVU",
+   "dth": 19,
+   "dur": 180,
+   "o": 67,
+   "p": 96,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#GJYPY80U0",
+   "ath": 19,
+   "d": "#2Y022PJG",
+   "dth": 19,
+   "dur": 20,
+   "o": 68,
+   "p": 47,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#GJYPY80U0",
+   "ath": 19,
+   "d": "#Q299LJVU",
+   "dth": 19,
+   "dur": 21,
+   "o": 69,
+   "p": 54,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#2GCCYLR9P",
+   "ath": 19,
+   "d": "#2Y022PJG",
+   "dth": 19,
+   "dur": 21,
+   "o": 70,
+   "p": 52,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#2GCCYLR9P",
+   "ath": 19,
+   "d": "#Q299LJVU",
+   "dth": 19,
+   "dur": 16,
+   "o": 71,
+   "p": 50,
+   "s": 1,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
@@ -896,7 +973,7 @@
  },
  "end": "20261129T195703.000Z",
  "opponent": {
-  "destruction": 49.066666,
+  "destruction": 52.4,
   "members": [
    {
     "name": "NicXyz",
@@ -1080,7 +1157,7 @@
    }
   ],
   "name": "#1 Merano",
-  "stars": 41,
+  "stars": 44,
   "tag": "#92P89GGJ"
  },
  "start": "20261128T195703.000Z",
