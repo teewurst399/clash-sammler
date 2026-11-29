@@ -362,6 +362,61 @@
    "p": 91,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#22QR9Y2GC",
+   "ath": 19,
+   "d": "#CVQG88VJ",
+   "dth": 19,
+   "dur": 150,
+   "o": 34,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#22QR9Y2GC",
+   "ath": 19,
+   "d": "#QC0RCJU8",
+   "dth": 19,
+   "dur": 149,
+   "o": 35,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#P9G2GPGP",
+   "ath": 19,
+   "d": "#2P9QJRRC",
+   "dth": 19,
+   "dur": 148,
+   "o": 36,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8YU92G08V",
+   "ath": 19,
+   "d": "#20RUYG99",
+   "dth": 19,
+   "dur": 130,
+   "o": 37,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8YU92G08V",
+   "ath": 19,
+   "d": "#RY9Q8L8V",
+   "dth": 19,
+   "dur": 163,
+   "o": 38,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -615,7 +670,7 @@
  },
  "end": "20261129T223211.000Z",
  "opponent": {
-  "destruction": 64.275,
+  "destruction": 72.1,
   "members": [
    {
     "name": "remy",
@@ -859,7 +914,7 @@
    }
   ],
   "name": "TwentyWarSeven",
-  "stars": 72,
+  "stars": 84,
   "tag": "#2RV8CCQJP"
  },
  "start": "20261128T223211.000Z",

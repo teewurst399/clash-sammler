@@ -802,11 +802,66 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#YRCR8QQLJ",
+   "ath": 19,
+   "d": "#9QRCJP29",
+   "dth": 19,
+   "dur": 120,
+   "o": 74,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8RY0U8PQ",
+   "ath": 19,
+   "d": "#82RJ282C",
+   "dth": 19,
+   "dur": 150,
+   "o": 75,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8RY0U8PQ",
+   "ath": 19,
+   "d": "#GYQLRQ2GY",
+   "dth": 19,
+   "dur": 179,
+   "o": 76,
+   "p": 96,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#8L228J20L",
+   "ath": 19,
+   "d": "#QU0Q2GP9R",
+   "dth": 19,
+   "dur": 130,
+   "o": 77,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8L228J20L",
+   "ath": 19,
+   "d": "#Q2UUQJUPP",
+   "dth": 19,
+   "dur": 132,
+   "o": 78,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 48.88889,
+  "destruction": 53.244446,
   "members": [
    {
     "name": "PaPaPatrick",
@@ -1080,12 +1135,12 @@
    }
   ],
   "name": "Confusion II",
-  "stars": 66,
+  "stars": 71,
   "tag": "#2J2RY0GRL"
  },
  "end": "20261129T184524.000Z",
  "opponent": {
-  "destruction": 95.422226,
+  "destruction": 100.0,
   "members": [
    {
     "name": "kaancskn",
@@ -1359,7 +1414,7 @@
    }
   ],
   "name": "TurkisH ArmY",
-  "stars": 128,
+  "stars": 135,
   "tag": "#PG9QRVUL"
  },
  "start": "20261128T184524.000Z",

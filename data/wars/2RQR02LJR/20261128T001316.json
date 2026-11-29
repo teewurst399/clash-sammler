@@ -230,6 +230,28 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#YUV909Y9V",
+   "ath": 19,
+   "d": "#Q2GYVL00",
+   "dth": 19,
+   "dur": 140,
+   "o": 22,
+   "p": 84,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#YUV909Y9V",
+   "ath": 19,
+   "d": "#G029U88V2",
+   "dth": 19,
+   "dur": 92,
+   "o": 23,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -513,7 +535,7 @@
  },
  "end": "20261129T231316.000Z",
  "opponent": {
-  "destruction": 26.177778,
+  "destruction": 30.266666,
   "members": [
    {
     "name": "knight",
@@ -787,7 +809,7 @@
    }
   ],
   "name": "PsyQo_DRiFT",
-  "stars": 34,
+  "stars": 39,
   "tag": "#8CCP02VL"
  },
  "start": "20261128T231316.000Z",
