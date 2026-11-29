@@ -219,11 +219,55 @@
    "p": 81,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#LGJ0LCJU",
+   "ath": 19,
+   "d": "#LLQQRJ9L2",
+   "dth": 19,
+   "dur": 128,
+   "o": 21,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#92QCQ0UC8",
+   "ath": 19,
+   "d": "#C92CGVCQ",
+   "dth": 19,
+   "dur": 128,
+   "o": 22,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9PR2VRLC",
+   "ath": 19,
+   "d": "#92QCQ0UC8",
+   "dth": 19,
+   "dur": 139,
+   "o": 23,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9PR2VRLC",
+   "ath": 19,
+   "d": "#98PYU8YVR",
+   "dth": 19,
+   "dur": 151,
+   "o": 24,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 16.25,
+  "destruction": 19.05,
   "members": [
    {
     "name": "Nils^_^",
@@ -467,12 +511,12 @@
    }
   ],
   "name": "Northfront",
-  "stars": 16,
+  "stars": 21,
   "tag": "#2GLJCLYPU"
  },
  "end": "20261129T205720.000Z",
  "opponent": {
-  "destruction": 30.525,
+  "destruction": 35.525,
   "members": [
    {
     "name": "Luigi〽️",
@@ -716,7 +760,7 @@
    }
   ],
   "name": "MEGA ITALY",
-  "stars": 32,
+  "stars": 38,
   "tag": "#8GLCP2CU"
  },
  "start": "20261128T205720.000Z",

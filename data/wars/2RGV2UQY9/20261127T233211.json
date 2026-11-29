@@ -131,11 +131,44 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#PLJ2R0PJ",
+   "ath": 19,
+   "d": "#22QR9Y2GC",
+   "dth": 19,
+   "dur": 136,
+   "o": 13,
+   "p": 84,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#PLJ2R0PJ",
+   "ath": 19,
+   "d": "#VLQVY0J9",
+   "dth": 19,
+   "dur": 126,
+   "o": 14,
+   "p": 78,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#YCPCQ2CU0",
+   "ath": 19,
+   "d": "#GV9922J0",
+   "dth": 19,
+   "dur": 178,
+   "o": 15,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 4.05,
   "members": [
    {
     "name": "pAx",
@@ -379,12 +412,12 @@
    }
   ],
   "name": "FruchtLabor III",
-  "stars": 0,
+  "stars": 3,
   "tag": "#2RGV2UQY9"
  },
  "end": "20261129T223211.000Z",
  "opponent": {
-  "destruction": 24.775,
+  "destruction": 27.275,
   "members": [
    {
     "name": "remy",
@@ -628,7 +661,7 @@
    }
   ],
   "name": "TwentyWarSeven",
-  "stars": 28,
+  "stars": 31,
   "tag": "#2RV8CCQJP"
  },
  "start": "20261128T223211.000Z",
