@@ -934,11 +934,77 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#GL9CP9U9C",
+   "ath": 16,
+   "d": "#RR8U80YC",
+   "dth": 19,
+   "dur": 21,
+   "o": 86,
+   "p": 11,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#GL9CP9U9C",
+   "ath": 16,
+   "d": "#8RQUG2GU",
+   "dth": 19,
+   "dur": 32,
+   "o": 87,
+   "p": 30,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#P0L8VL8Q2",
+   "ath": 19,
+   "d": "#LRJU9YJY9",
+   "dth": 19,
+   "dur": 104,
+   "o": 88,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#P0L8VL8Q2",
+   "ath": 19,
+   "d": "#8VV8JYVJP",
+   "dth": 19,
+   "dur": 168,
+   "o": 89,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#JVCRQ200",
+   "ath": 19,
+   "d": "#9RQLJVY20",
+   "dth": 17,
+   "dur": 86,
+   "o": 90,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#JVCRQ200",
+   "ath": 19,
+   "d": "#YQ0QPGC8G",
+   "dth": 11,
+   "dur": 53,
+   "o": 91,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 99.37143,
+  "destruction": 100.0,
   "members": [
    {
     "name": "JonyNation",
@@ -1152,12 +1218,12 @@
    }
   ],
   "name": "#Black Stone# 5",
-  "stars": 104,
+  "stars": 105,
   "tag": "#2GLY98C9U"
  },
  "end": "20261129T181917.000Z",
  "opponent": {
-  "destruction": 87.42857,
+  "destruction": 90.942856,
   "members": [
    {
     "name": "NanoMech",
@@ -1371,7 +1437,7 @@
    }
   ],
   "name": "Mughal Empire",
-  "stars": 91,
+  "stars": 95,
   "tag": "#PLPLRRY"
  },
  "start": "20261128T181917.000Z",

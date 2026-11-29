@@ -1319,11 +1319,77 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#LCYLR980G",
+   "ath": 19,
+   "d": "#9VG9PL0LQ",
+   "dth": 18,
+   "dur": 125,
+   "o": 121,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#U00VQ98Y",
+   "ath": 19,
+   "d": "#9JVPVCJ0J",
+   "dth": 19,
+   "dur": 117,
+   "o": 122,
+   "p": 80,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#Y9C9JJ89",
+   "ath": 19,
+   "d": "#8VY0CJC0V",
+   "dth": 19,
+   "dur": 44,
+   "o": 123,
+   "p": 37,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#Y9C9JJ89",
+   "ath": 19,
+   "d": "#9JVPVCJ0J",
+   "dth": 19,
+   "dur": 28,
+   "o": 124,
+   "p": 19,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#L20YLRQV",
+   "ath": 19,
+   "d": "#209JPGGV9",
+   "dth": 19,
+   "dur": 102,
+   "o": 125,
+   "p": 84,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#CC222QVG",
+   "ath": 19,
+   "d": "#9JVPVCJ0J",
+   "dth": 19,
+   "dur": 143,
+   "o": 126,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 97.77778,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Marius",
@@ -1597,12 +1663,12 @@
    }
   ],
   "name": "Get Buttered!",
-  "stars": 132,
+  "stars": 135,
   "tag": "#2R98Y8YUJ"
  },
  "end": "20261129T192105.000Z",
  "opponent": {
-  "destruction": 97.44444,
+  "destruction": 97.71111,
   "members": [
    {
     "name": "John",
