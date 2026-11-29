@@ -296,11 +296,33 @@
    "p": 68,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#GV9LV9QQL",
+   "ath": 16,
+   "d": "#QG20LLU98",
+   "dth": 18,
+   "dur": 75,
+   "o": 28,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GV9LV9QQL",
+   "ath": 16,
+   "d": "#L2LLVUU8Q",
+   "dth": 16,
+   "dur": 76,
+   "o": 29,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 36.0,
+  "destruction": 44.0,
   "members": [
    {
     "name": "G!B Badoomi",
@@ -454,7 +476,7 @@
    }
   ],
   "name": "Get Smurfed!",
-  "stars": 27,
+  "stars": 33,
   "tag": "#2J0JLGRRR"
  },
  "end": "20261129T193835.000Z",
