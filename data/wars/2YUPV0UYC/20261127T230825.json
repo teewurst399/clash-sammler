@@ -373,6 +373,28 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#9GJUUGGCJ",
+   "ath": 19,
+   "d": "#RLLUCYC0",
+   "dth": 19,
+   "dur": 147,
+   "o": 35,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9GJUUGGCJ",
+   "ath": 19,
+   "d": "#8VP9YV8VC",
+   "dth": 19,
+   "dur": 130,
+   "o": 36,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -656,7 +678,7 @@
  },
  "end": "20261129T220825.000Z",
  "opponent": {
-  "destruction": 31.311111,
+  "destruction": 35.755554,
   "members": [
    {
     "name": "TW Licher",
@@ -930,7 +952,7 @@
    }
   ],
   "name": "Team Winter",
-  "stars": 39,
+  "stars": 45,
   "tag": "#2LU2U00QJ"
  },
  "start": "20261128T220825.000Z",

@@ -1484,11 +1484,121 @@
    "p": 99,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#98G0GQL0V",
+   "ath": 19,
+   "d": "#2RP8CGQ0C",
+   "dth": 19,
+   "dur": 133,
+   "o": 136,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#98G0GQL0V",
+   "ath": 19,
+   "d": "#9LCC99GC",
+   "dth": 19,
+   "dur": 7,
+   "o": 137,
+   "p": 2,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#9UC0Y0V2R",
+   "ath": 19,
+   "d": "#VVQU92J9",
+   "dth": 19,
+   "dur": 131,
+   "o": 138,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9UC0Y0V2R",
+   "ath": 19,
+   "d": "#9LCC99GC",
+   "dth": 19,
+   "dur": 6,
+   "o": 139,
+   "p": 2,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#9QYPJ8J9V",
+   "ath": 19,
+   "d": "#9LCC99GC",
+   "dth": 19,
+   "dur": 7,
+   "o": 140,
+   "p": 2,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#9QYPJ8J9V",
+   "ath": 19,
+   "d": "#2YPJ8YCCP",
+   "dth": 19,
+   "dur": 9,
+   "o": 141,
+   "p": 2,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#P2P0QR89P",
+   "ath": 19,
+   "d": "#9LCC99GC",
+   "dth": 19,
+   "dur": 36,
+   "o": 142,
+   "p": 3,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#P2P0QR89P",
+   "ath": 19,
+   "d": "#2YPJ8YCCP",
+   "dth": 19,
+   "dur": 5,
+   "o": 143,
+   "p": 2,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#PQRUULJC",
+   "ath": 19,
+   "d": "#VR8UJRUP",
+   "dth": 19,
+   "dur": 21,
+   "o": 144,
+   "p": 16,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#PQRUULJC",
+   "ath": 19,
+   "d": "#22YR00GU",
+   "dth": 19,
+   "dur": 21,
+   "o": 145,
+   "p": 15,
+   "s": 1,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 99.666664,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Ben",
@@ -1762,7 +1872,7 @@
    }
   ],
   "name": "Confusion",
-  "stars": 133,
+  "stars": 135,
   "tag": "#2QU9JJYP"
  },
  "end": "20261129T083802.000Z",

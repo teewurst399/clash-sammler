@@ -21,6 +21,61 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#LGUJ9J2YJ",
+   "ath": 17,
+   "d": "#RJLCQY9U",
+   "dth": 13,
+   "dur": 67,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LGUJ9J2YJ",
+   "ath": 17,
+   "d": "#GV2GJLRVG",
+   "dth": 19,
+   "dur": 97,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8GJ2VJVVC",
+   "ath": 18,
+   "d": "#GP9R0PUQ8",
+   "dth": 18,
+   "dur": 180,
+   "o": 5,
+   "p": 96,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#8GJ2VJVVC",
+   "ath": 18,
+   "d": "#GPCQPUQ0Q",
+   "dth": 19,
+   "dur": 139,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QG2RUYCR",
+   "ath": 19,
+   "d": "#GP9R0PUQ8",
+   "dth": 18,
+   "dur": 141,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -64,7 +119,7 @@
  },
  "end": "20261129T183253.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 80.0,
   "members": [
    {
     "name": "KURD POWER",
@@ -98,7 +153,7 @@
    }
   ],
   "name": "OSCAR",
-  "stars": 0,
+  "stars": 12,
   "tag": "#9VCJ0YP"
  },
  "start": "20261128T183253.000Z",
