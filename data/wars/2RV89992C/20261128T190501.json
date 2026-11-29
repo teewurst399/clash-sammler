@@ -131,11 +131,132 @@
    "p": 90,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#CY082UQ0",
+   "ath": 19,
+   "d": "#L28UUPU2",
+   "dth": 19,
+   "dur": 105,
+   "o": 13,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#208LURYQ9",
+   "ath": 19,
+   "d": "#2RJCYGRVQ",
+   "dth": 19,
+   "dur": 112,
+   "o": 14,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#CY082UQ0",
+   "ath": 19,
+   "d": "#89L2VGJY",
+   "dth": 19,
+   "dur": 137,
+   "o": 15,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YV8P0R09U",
+   "ath": 18,
+   "d": "#2RVCQRY80",
+   "dth": 18,
+   "dur": 152,
+   "o": 16,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YV8P0R09U",
+   "ath": 18,
+   "d": "#88GG9Y98",
+   "dth": 18,
+   "dur": 144,
+   "o": 17,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GVJLJJYQ0",
+   "ath": 16,
+   "d": "#YPPPQ9YY8",
+   "dth": 16,
+   "dur": 143,
+   "o": 18,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Y0CV22VY2",
+   "ath": 18,
+   "d": "#LQVQVR8QR",
+   "dth": 17,
+   "dur": 85,
+   "o": 19,
+   "p": 58,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#GVJLJJYQ0",
+   "ath": 16,
+   "d": "#QGGCJRUYC",
+   "dth": 17,
+   "dur": 138,
+   "o": 20,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Y0CV22VY2",
+   "ath": 18,
+   "d": "#YRYQ2V8R8",
+   "dth": 17,
+   "dur": 124,
+   "o": 21,
+   "p": 79,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#PJPRJPQQ",
+   "ath": 18,
+   "d": "#YV8P0R09U",
+   "dth": 18,
+   "dur": 144,
+   "o": 22,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PJPRJPQQ",
+   "ath": 18,
+   "d": "#GPQCJQLQ2",
+   "dth": 18,
+   "dur": 144,
+   "o": 23,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 16.0,
+  "destruction": 44.0,
   "members": [
    {
     "name": "Dschini -L-",
@@ -289,12 +410,12 @@
    }
   ],
   "name": "FruchtLabor V",
-  "stars": 12,
+  "stars": 33,
   "tag": "#2RV89992C"
  },
  "end": "20261130T180501.000Z",
  "opponent": {
-  "destruction": 30.0,
+  "destruction": 43.48,
   "members": [
    {
     "name": "ZERO_NULL",
@@ -448,7 +569,7 @@
    }
   ],
   "name": "Latvija uzvar!",
-  "stars": 21,
+  "stars": 29,
   "tag": "#2VUGPC0P"
  },
  "start": "20261129T180501.000Z",
