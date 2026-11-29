@@ -98,11 +98,99 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#2J9QVYV0C",
+   "ath": 19,
+   "d": "#82L9RVGJ9",
+   "dth": 19,
+   "dur": 163,
+   "o": 10,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#202RCYPU0",
+   "ath": 19,
+   "d": "#8C8R8JJPJ",
+   "dth": 19,
+   "dur": 148,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#88CVYYU0C",
+   "ath": 19,
+   "d": "#22CU08RL",
+   "dth": 19,
+   "dur": 143,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2J9QVYV0C",
+   "ath": 19,
+   "d": "#QGVLVLVVG",
+   "dth": 19,
+   "dur": 180,
+   "o": 13,
+   "p": 72,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#202RCYPU0",
+   "ath": 19,
+   "d": "#8CQYYL8J0",
+   "dth": 19,
+   "dur": 139,
+   "o": 14,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GYRU88PV",
+   "ath": 19,
+   "d": "#29RQ98VJY",
+   "dth": 19,
+   "dur": 180,
+   "o": 15,
+   "p": 92,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#9PVC8UVVP",
+   "ath": 19,
+   "d": "#PGJ20QCLR",
+   "dth": 19,
+   "dur": 157,
+   "o": 16,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9PVC8UVVP",
+   "ath": 19,
+   "d": "#2U9PU0U0Q",
+   "dth": 19,
+   "dur": 139,
+   "o": 17,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 5.0,
+  "destruction": 12.3,
   "members": [
    {
     "name": "THRON",
@@ -346,12 +434,12 @@
    }
   ],
   "name": "SteinFrucht",
-  "stars": 6,
+  "stars": 14,
   "tag": "#2JU9URU2L"
  },
  "end": "20261130T215506.000Z",
  "opponent": {
-  "destruction": 14.8,
+  "destruction": 26.6,
   "members": [
    {
     "name": "BoBader",
@@ -595,7 +683,7 @@
    }
   ],
   "name": "Al forsan",
-  "stars": 16,
+  "stars": 29,
   "tag": "#9UJ2VGGV"
  },
  "start": "20261129T215506.000Z",

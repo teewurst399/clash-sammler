@@ -571,11 +571,66 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#GCGQYU0VU",
+   "ath": 19,
+   "d": "#GG9QC8LCJ",
+   "dth": 19,
+   "dur": 131,
+   "o": 53,
+   "p": 87,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2JQCQJLC2",
+   "ath": 19,
+   "d": "#9CVCRLV8",
+   "dth": 19,
+   "dur": 143,
+   "o": 54,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2JQCQJLC2",
+   "ath": 19,
+   "d": "#RPPLJPQ8",
+   "dth": 19,
+   "dur": 131,
+   "o": 55,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GCGQYU0VU",
+   "ath": 19,
+   "d": "#2YGPC8QVY",
+   "dth": 19,
+   "dur": 104,
+   "o": 56,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2UJLCGR2Q",
+   "ath": 19,
+   "d": "#90C8L808",
+   "dth": 19,
+   "dur": 82,
+   "o": 57,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 67.5,
+  "destruction": 75.0,
   "members": [
    {
     "name": "Salih",
@@ -819,12 +874,12 @@
    }
   ],
   "name": "Hoher Geheimrat",
-  "stars": 81,
+  "stars": 90,
   "tag": "#2PP2GYRGL"
  },
  "end": "20261130T190725.000Z",
  "opponent": {
-  "destruction": 45.6,
+  "destruction": 48.35,
   "members": [
    {
     "name": "juancho",
@@ -1068,7 +1123,7 @@
    }
   ],
   "name": "colombia",
-  "stars": 49,
+  "stars": 52,
   "tag": "#29G2LRR9"
  },
  "start": "20261129T190725.000Z",

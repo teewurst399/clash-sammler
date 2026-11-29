@@ -340,11 +340,33 @@
    "p": 81,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#LYLL0J9G8",
+   "ath": 19,
+   "d": "#8CU8Q9P8Q",
+   "dth": 19,
+   "dur": 180,
+   "o": 32,
+   "p": 87,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#LYLL0J9G8",
+   "ath": 19,
+   "d": "#9YQPLVCY",
+   "dth": 19,
+   "dur": 121,
+   "o": 33,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 36.42857,
+  "destruction": 41.771427,
   "members": [
    {
     "name": "Huligan",
@@ -558,7 +580,7 @@
    }
   ],
   "name": "Pokerzone",
-  "stars": 37,
+  "stars": 42,
   "tag": "#2JPJ8J8CQ"
  },
  "end": "20261130T200543.000Z",
