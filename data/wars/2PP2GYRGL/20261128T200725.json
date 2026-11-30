@@ -923,11 +923,44 @@
    "p": 92,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#9JU2JVG9",
+   "ath": 19,
+   "d": "#J9LG0892",
+   "dth": 19,
+   "dur": 160,
+   "o": 85,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9JU2JVG9",
+   "ath": 19,
+   "d": "#20LPJJC2J",
+   "dth": 19,
+   "dur": 143,
+   "o": 86,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#J2U0QU0U",
+   "ath": 19,
+   "d": "#RQLL8QV",
+   "dth": 19,
+   "dur": 75,
+   "o": 87,
+   "p": 70,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 80.0,
+  "destruction": 85.0,
   "members": [
    {
     "name": "Salih",
@@ -1171,7 +1204,7 @@
    }
   ],
   "name": "Hoher Geheimrat",
-  "stars": 96,
+  "stars": 102,
   "tag": "#2PP2GYRGL"
  },
  "end": "20261130T190725.000Z",
