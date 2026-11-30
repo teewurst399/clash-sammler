@@ -296,6 +296,50 @@
    "p": 83,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#PU2Q8LLCL",
+   "ath": 19,
+   "d": "#2P9Q2UPG0",
+   "dth": 19,
+   "dur": 150,
+   "o": 28,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PU2Q8LLCL",
+   "ath": 19,
+   "d": "#8R2GU0892",
+   "dth": 19,
+   "dur": 130,
+   "o": 29,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Y90YU00CV",
+   "ath": 19,
+   "d": "#JJG02CG9",
+   "dth": 19,
+   "dur": 140,
+   "o": 30,
+   "p": 86,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#Y90YU00CV",
+   "ath": 19,
+   "d": "#QJVVJCPR",
+   "dth": 19,
+   "dur": 143,
+   "o": 31,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -549,7 +593,7 @@
  },
  "end": "20261130T215506.000Z",
  "opponent": {
-  "destruction": 36.175,
+  "destruction": 41.25,
   "members": [
    {
     "name": "BoBader",
@@ -793,7 +837,7 @@
    }
   ],
   "name": "Al forsan",
-  "stars": 40,
+  "stars": 47,
   "tag": "#9UJ2VGGV"
  },
  "start": "20261129T215506.000Z",
