@@ -439,6 +439,39 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#2Q9RR8JG",
+   "ath": 19,
+   "d": "#PCY8U98LR",
+   "dth": 19,
+   "dur": 131,
+   "o": 41,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#29PVUJYG",
+   "ath": 19,
+   "d": "#LC82P9PU",
+   "dth": 18,
+   "dur": 143,
+   "o": 42,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#CCPLPV90",
+   "ath": 18,
+   "d": "#LLG9QG2CV",
+   "dth": 19,
+   "dur": 153,
+   "o": 43,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -572,7 +605,7 @@
  },
  "end": "20261201T085333.000Z",
  "opponent": {
-  "destruction": 99.35,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Achilles",
@@ -696,7 +729,7 @@
    }
   ],
   "name": "BUHAY OFW",
-  "stars": 58,
+  "stars": 60,
   "tag": "#V0V9L0UP"
  },
  "start": "20261130T085333.000Z",

@@ -142,6 +142,116 @@
    "p": 85,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#R2Q2YUYL",
+   "ath": 19,
+   "d": "#P0L8LC828",
+   "dth": 19,
+   "dur": 163,
+   "o": 14,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8JPV2GLC",
+   "ath": 19,
+   "d": "#Y02PQCJPV",
+   "dth": 19,
+   "dur": 115,
+   "o": 15,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#P8L0LG00",
+   "ath": 19,
+   "d": "#8PL9LVJR8",
+   "dth": 19,
+   "dur": 117,
+   "o": 16,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8JPV2GLC",
+   "ath": 19,
+   "d": "#YUPG8PVYJ",
+   "dth": 19,
+   "dur": 120,
+   "o": 17,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#R2Q2YUYL",
+   "ath": 19,
+   "d": "#LGQ9P8R9C",
+   "dth": 19,
+   "dur": 130,
+   "o": 18,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#R9RCVLPG",
+   "ath": 19,
+   "d": "#PVLYGYC8Y",
+   "dth": 18,
+   "dur": 106,
+   "o": 19,
+   "p": 71,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#2QG9JGRUG",
+   "ath": 18,
+   "d": "#YJPUQVUJL",
+   "dth": 19,
+   "dur": 163,
+   "o": 20,
+   "p": 83,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2QG9JGRUG",
+   "ath": 18,
+   "d": "#PVLYGYC8Y",
+   "dth": 18,
+   "dur": 176,
+   "o": 21,
+   "p": 86,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#QV8LRURP",
+   "ath": 19,
+   "d": "#G20V0YGU8",
+   "dth": 19,
+   "dur": 177,
+   "o": 22,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8UL92QJYV",
+   "ath": 19,
+   "d": "#GPLYGPVR",
+   "dth": 19,
+   "dur": 124,
+   "o": 23,
+   "p": 75,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -305,7 +415,7 @@
  },
  "end": "20261201T190928.000Z",
  "opponent": {
-  "destruction": 26.4,
+  "destruction": 49.76,
   "members": [
    {
     "name": "Ragnarök",
@@ -459,7 +569,7 @@
    }
   ],
   "name": "WAR IMPERIUM",
-  "stars": 18,
+  "stars": 36,
   "tag": "#2GR920V9"
  },
  "start": "20261130T190928.000Z",
