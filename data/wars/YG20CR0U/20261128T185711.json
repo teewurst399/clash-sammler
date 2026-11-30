@@ -538,6 +538,28 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#P0L2RRVUR",
+   "ath": 15,
+   "d": "#QQ9UPPYC2",
+   "dth": 17,
+   "dur": 180,
+   "o": 50,
+   "p": 85,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#P0L2RRVUR",
+   "ath": 15,
+   "d": "#PVL8PGQC",
+   "dth": 17,
+   "dur": 150,
+   "o": 51,
+   "p": 66,
+   "s": 1,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -701,7 +723,7 @@
  },
  "end": "20261130T175711.000Z",
  "opponent": {
-  "destruction": 75.08,
+  "destruction": 81.12,
   "members": [
    {
     "name": "⚡SADDAM⚡",
@@ -855,7 +877,7 @@
    }
   ],
   "name": "bd",
-  "stars": 54,
+  "stars": 57,
   "tag": "#8GJ0GUJG"
  },
  "start": "20261129T175711.000Z",

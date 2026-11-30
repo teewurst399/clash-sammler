@@ -1,0 +1,797 @@
+{
+ "attacks": [
+  {
+   "a": "#9R90JQU8R",
+   "ath": 19,
+   "d": "#92GJJ99L",
+   "dth": 19,
+   "dur": 124,
+   "o": 1,
+   "p": 99,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#QUC0VL8P",
+   "ath": 19,
+   "d": "#92GJJ99L",
+   "dth": 19,
+   "dur": 105,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9RYY8P2Q",
+   "ath": 19,
+   "d": "#JVUUCRV",
+   "dth": 19,
+   "dur": 137,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2ULVLJ9RY",
+   "ath": 19,
+   "d": "#UQJLU0RL",
+   "dth": 19,
+   "dur": 172,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9RYY8P2Q",
+   "ath": 19,
+   "d": "#LJVV0PJ80",
+   "dth": 19,
+   "dur": 138,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9R90JQU8R",
+   "ath": 19,
+   "d": "#PQ2YUVCG",
+   "dth": 19,
+   "dur": 180,
+   "o": 6,
+   "p": 99,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#QUC0VL8P",
+   "ath": 19,
+   "d": "#PQ2YUVCG",
+   "dth": 19,
+   "dur": 134,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#RJJ9RGRU",
+   "ath": 19,
+   "d": "#LC2VLRCCG",
+   "dth": 19,
+   "dur": 121,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9GYU9L9V2",
+   "ath": 19,
+   "d": "#L8Q2QUPPG",
+   "dth": 19,
+   "dur": 110,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2ULVLJ9RY",
+   "ath": 19,
+   "d": "#9RYY8P2Q",
+   "dth": 19,
+   "dur": 125,
+   "o": 10,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#G2CL82JG",
+   "ath": 19,
+   "d": "#2C00LVP2Q",
+   "dth": 19,
+   "dur": 159,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9GYU9L9V2",
+   "ath": 19,
+   "d": "#89VQLGLQJ",
+   "dth": 19,
+   "dur": 116,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#G2CL82JG",
+   "ath": 19,
+   "d": "#G0CQJJ8R",
+   "dth": 19,
+   "dur": 102,
+   "o": 13,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YCLGPG2V",
+   "ath": 19,
+   "d": "#8RRCGLP0R",
+   "dth": 19,
+   "dur": 102,
+   "o": 14,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2R9CY09CV",
+   "ath": 19,
+   "d": "#22LPGY0QU",
+   "dth": 19,
+   "dur": 146,
+   "o": 15,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#89VQLGLQJ",
+   "ath": 19,
+   "d": "#YJ9J0UQCG",
+   "dth": 19,
+   "dur": 119,
+   "o": 16,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LJVV0PJ80",
+   "ath": 19,
+   "d": "#QJR9L9GCJ",
+   "dth": 19,
+   "dur": 129,
+   "o": 17,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YCLGPG2V",
+   "ath": 19,
+   "d": "#YYG98J8LP",
+   "dth": 19,
+   "dur": 90,
+   "o": 18,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2R9CY09CV",
+   "ath": 19,
+   "d": "#VPCL2PVQ",
+   "dth": 19,
+   "dur": 151,
+   "o": 19,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#89VQLGLQJ",
+   "ath": 19,
+   "d": "#LGCURJJ0",
+   "dth": 19,
+   "dur": 139,
+   "o": 20,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LJVV0PJ80",
+   "ath": 19,
+   "d": "#Q9Q2YJR2",
+   "dth": 19,
+   "dur": 148,
+   "o": 21,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  }
+ ],
+ "attacksPerMember": 2,
+ "clan": {
+  "destruction": 13.333333,
+  "members": [
+   {
+    "name": "Erlöser",
+    "pos": 28,
+    "tag": "#LQYRPRJP",
+    "th": 19
+   },
+   {
+    "name": "Lattenschuss",
+    "pos": 2,
+    "tag": "#UQJLU0RL",
+    "th": 19
+   },
+   {
+    "name": "-Luisa-",
+    "pos": 4,
+    "tag": "#9RYY8P2Q",
+    "th": 19
+   },
+   {
+    "name": "Julian ❤️ Wolfi",
+    "pos": 41,
+    "tag": "#YJLGG9P2",
+    "th": 19
+   },
+   {
+    "name": "Muffin",
+    "pos": 15,
+    "tag": "#YCV2R8L2",
+    "th": 19
+   },
+   {
+    "name": "CNF Sandro",
+    "pos": 10,
+    "tag": "#VPCL2PVQ",
+    "th": 19
+   },
+   {
+    "name": "jojo",
+    "pos": 39,
+    "tag": "#8829Y22U",
+    "th": 19
+   },
+   {
+    "name": "Moscht✧",
+    "pos": 7,
+    "tag": "#22LPGY0QU",
+    "th": 19
+   },
+   {
+    "name": "Witzz",
+    "pos": 42,
+    "tag": "#LC2VLRCCG",
+    "th": 19
+   },
+   {
+    "name": "bankzy",
+    "pos": 38,
+    "tag": "#9VP8UCC9",
+    "th": 19
+   },
+   {
+    "name": "Johan",
+    "pos": 21,
+    "tag": "#2828UJQVQ",
+    "th": 19
+   },
+   {
+    "name": "DeModification",
+    "pos": 24,
+    "tag": "#2L0LYU22Q",
+    "th": 19
+   },
+   {
+    "name": "iTzu",
+    "pos": 1,
+    "tag": "#92GJJ99L",
+    "th": 19
+   },
+   {
+    "name": "LUX ZEUS",
+    "pos": 11,
+    "tag": "#LGCURJJ0",
+    "th": 19
+   },
+   {
+    "name": "DO • (=^ェ^=)",
+    "pos": 6,
+    "tag": "#G0CQJJ8R",
+    "th": 19
+   },
+   {
+    "name": "Umut亗",
+    "pos": 29,
+    "tag": "#PVVYJLL9",
+    "th": 19
+   },
+   {
+    "name": "Warlord",
+    "pos": 32,
+    "tag": "#28JPJCYUV",
+    "th": 19
+   },
+   {
+    "name": "⛈️Dr.LeX⛈️",
+    "pos": 18,
+    "tag": "#28UVJJY0V",
+    "th": 19
+   },
+   {
+    "name": "barbara~067~",
+    "pos": 27,
+    "tag": "#Y0RRYULL",
+    "th": 19
+   },
+   {
+    "name": "thomas2",
+    "pos": 30,
+    "tag": "#YCLGPG2V",
+    "th": 19
+   },
+   {
+    "name": "VicToriouX",
+    "pos": 37,
+    "tag": "#9UC0Y0V2R",
+    "th": 19
+   },
+   {
+    "name": "CNF Niclas",
+    "pos": 14,
+    "tag": "#22LC2CVJP",
+    "th": 19
+   },
+   {
+    "name": "VicToRiouX",
+    "pos": 36,
+    "tag": "#P2P0QR89P",
+    "th": 19
+   },
+   {
+    "name": "VV NobaEnergy",
+    "pos": 8,
+    "tag": "#YJ9J0UQCG",
+    "th": 19
+   },
+   {
+    "name": "Marius",
+    "pos": 20,
+    "tag": "#PYJJLUYRV",
+    "th": 19
+   },
+   {
+    "name": "Julian ❤️ Wolfi",
+    "pos": 33,
+    "tag": "#8V2929802",
+    "th": 19
+   },
+   {
+    "name": "Lattenschusss",
+    "pos": 3,
+    "tag": "#PQ2YUVCG",
+    "th": 19
+   },
+   {
+    "name": "Hephaistos",
+    "pos": 22,
+    "tag": "#QQUVV0PQP",
+    "th": 19
+   },
+   {
+    "name": "Kaito",
+    "pos": 16,
+    "tag": "#8RV20PQQ",
+    "th": 19
+   },
+   {
+    "name": "Moscht✦",
+    "pos": 9,
+    "tag": "#QJR9L9GCJ",
+    "th": 19
+   },
+   {
+    "name": "VictoriouX",
+    "pos": 31,
+    "tag": "#98G0GQL0V",
+    "th": 19
+   },
+   {
+    "name": "GR⚡️Beast⚡️",
+    "pos": 44,
+    "tag": "#282Y20PQU",
+    "th": 19
+   },
+   {
+    "name": "Ninja-Master",
+    "pos": 40,
+    "tag": "#PQRUULJC",
+    "th": 19
+   },
+   {
+    "name": "Alpha",
+    "pos": 13,
+    "tag": "#Q9Q2YJR2",
+    "th": 19
+   },
+   {
+    "name": "✨龙魂❤️龙骑✨",
+    "pos": 45,
+    "tag": "#8L2RVPU9Y",
+    "th": 19
+   },
+   {
+    "name": "Victorioux",
+    "pos": 17,
+    "tag": "#9QYPJ8J9V",
+    "th": 19
+   },
+   {
+    "name": "幸Relaxo走",
+    "pos": 23,
+    "tag": "#CQQJUUQY",
+    "th": 19
+   },
+   {
+    "name": "Ben",
+    "pos": 26,
+    "tag": "#9GYU9L9V2",
+    "th": 19
+   },
+   {
+    "name": "Jack",
+    "pos": 34,
+    "tag": "#8GU8JVQ9R",
+    "th": 19
+   },
+   {
+    "name": "Jumbo4gz",
+    "pos": 35,
+    "tag": "#LQVGRULVU",
+    "th": 19
+   },
+   {
+    "name": "●●●●●",
+    "pos": 12,
+    "tag": "#QRQVJ8L09",
+    "th": 19
+   },
+   {
+    "name": "Jiyu",
+    "pos": 43,
+    "tag": "#Q9LCPJ0PR",
+    "th": 19
+   },
+   {
+    "name": "Mr.WhoisR7♣️",
+    "pos": 25,
+    "tag": "#Y0YC8G822",
+    "th": 19
+   },
+   {
+    "name": "♛Nσ☆ɱҽɾƈყ™Ⅱ★",
+    "pos": 5,
+    "tag": "#2C00LVP2Q",
+    "th": 19
+   },
+   {
+    "name": "STRN Witz",
+    "pos": 19,
+    "tag": "#YGC2P8QUR",
+    "th": 19
+   }
+  ],
+  "name": "Confusion",
+  "stars": 18,
+  "tag": "#2QU9JJYP"
+ },
+ "end": "20261201T120912.000Z",
+ "opponent": {
+  "destruction": 28.88889,
+  "members": [
+   {
+    "name": "本土❤️Jelly",
+    "pos": 5,
+    "tag": "#L8Q2QUPPG",
+    "th": 19
+   },
+   {
+    "name": "王二少",
+    "pos": 38,
+    "tag": "#82YVR828P",
+    "th": 19
+   },
+   {
+    "name": "本土❤️༺ཌༀཉི超級丹༃ༀད",
+    "pos": 8,
+    "tag": "#89VQLGLQJ",
+    "th": 19
+   },
+   {
+    "name": "本土❤️thechang",
+    "pos": 32,
+    "tag": "#9JCVCQYU",
+    "th": 19
+   },
+   {
+    "name": "本土❤️DanieL",
+    "pos": 6,
+    "tag": "#G2CL82JG",
+    "th": 19
+   },
+   {
+    "name": "本土❤️Eleven",
+    "pos": 21,
+    "tag": "#QL9Y2L9PP",
+    "th": 19
+   },
+   {
+    "name": "本土❤️奶嘴金貝貝",
+    "pos": 17,
+    "tag": "#QJJYUQYJ8",
+    "th": 19
+   },
+   {
+    "name": "yjz",
+    "pos": 45,
+    "tag": "#GVJ8PGPP8",
+    "th": 6
+   },
+   {
+    "name": "本土❤️娃娃金貝貝",
+    "pos": 19,
+    "tag": "#LQP8V20PC",
+    "th": 19
+   },
+   {
+    "name": "da ka r",
+    "pos": 35,
+    "tag": "#RJJ9RGRU",
+    "th": 19
+   },
+   {
+    "name": "kEitHcHaN",
+    "pos": 25,
+    "tag": "#20RPCGQC",
+    "th": 19
+   },
+   {
+    "name": "本土❤️神之左右手",
+    "pos": 26,
+    "tag": "#8UVY0CPR8",
+    "th": 19
+   },
+   {
+    "name": "本土❤️小小",
+    "pos": 12,
+    "tag": "#8RCY8Y9GU",
+    "th": 19
+   },
+   {
+    "name": "Xoooi.M",
+    "pos": 34,
+    "tag": "#2R9CY09CV",
+    "th": 19
+   },
+   {
+    "name": "我家有隻吹狗螺",
+    "pos": 44,
+    "tag": "#2PG9U0J80",
+    "th": 19
+   },
+   {
+    "name": "本土❤️MaxXyz",
+    "pos": 20,
+    "tag": "#PRRLU0RR9",
+    "th": 19
+   },
+   {
+    "name": "本土❤️❄️黑狼❄️",
+    "pos": 22,
+    "tag": "#809CV9PVJ",
+    "th": 19
+   },
+   {
+    "name": "本土❤️保齡球",
+    "pos": 43,
+    "tag": "#8YY9UR80R",
+    "th": 19
+   },
+   {
+    "name": "本土❤️Dolanming",
+    "pos": 33,
+    "tag": "#LC2LRL2U",
+    "th": 19
+   },
+   {
+    "name": "本土❤️羅傑",
+    "pos": 15,
+    "tag": "#YQRLJPGRU",
+    "th": 19
+   },
+   {
+    "name": "本土❤️斯巴達",
+    "pos": 23,
+    "tag": "#2PP888Y0Q",
+    "th": 19
+   },
+   {
+    "name": "本土❤️星期一的blue",
+    "pos": 14,
+    "tag": "#9PLYRJ80Y",
+    "th": 19
+   },
+   {
+    "name": "葛伯",
+    "pos": 42,
+    "tag": "#9VQGCRCLL",
+    "th": 19
+   },
+   {
+    "name": "無名的小鎮",
+    "pos": 31,
+    "tag": "#8UJ9CCPQY",
+    "th": 19
+   },
+   {
+    "name": "本土❤️JΛΞGΞR",
+    "pos": 36,
+    "tag": "#QUC0VL8P",
+    "th": 19
+   },
+   {
+    "name": "本土❤️皮卡啾",
+    "pos": 37,
+    "tag": "#9LJJJ0PPR",
+    "th": 19
+   },
+   {
+    "name": "本土❤️༺ཌༀཉི蘭蘭༃ༀད༻",
+    "pos": 1,
+    "tag": "#JVUUCRV",
+    "th": 19
+   },
+   {
+    "name": "神屌金貝貝",
+    "pos": 18,
+    "tag": "#8G9JLJ8CL",
+    "th": 19
+   },
+   {
+    "name": "本土❤️海賊王",
+    "pos": 11,
+    "tag": "#98RLJ0JG8",
+    "th": 19
+   },
+   {
+    "name": "啦啦啦~",
+    "pos": 40,
+    "tag": "#Y9CGCP988",
+    "th": 19
+   },
+   {
+    "name": "本土♥️猛攻",
+    "pos": 24,
+    "tag": "#90CU00V0Q",
+    "th": 19
+   },
+   {
+    "name": "本土❤️ZΞUS",
+    "pos": 27,
+    "tag": "#9R90JQU8R",
+    "th": 19
+   },
+   {
+    "name": "玥玥",
+    "pos": 41,
+    "tag": "#YUR2UUGCP",
+    "th": 19
+   },
+   {
+    "name": "本土❤️MΛVΞRICK",
+    "pos": 28,
+    "tag": "#2ULVLJ9RY",
+    "th": 19
+   },
+   {
+    "name": "本土❤️金貝貝",
+    "pos": 16,
+    "tag": "#88CLYJQQP",
+    "th": 19
+   },
+   {
+    "name": "筑筑的世界",
+    "pos": 2,
+    "tag": "#LJVV0PJ80",
+    "th": 19
+   },
+   {
+    "name": "本土❤️Obasun",
+    "pos": 13,
+    "tag": "#82YYUVV2U",
+    "th": 19
+   },
+   {
+    "name": "本土❤️mengmeng",
+    "pos": 3,
+    "tag": "#8RRCGLP0R",
+    "th": 19
+   },
+   {
+    "name": "本土❤️大聖",
+    "pos": 10,
+    "tag": "#22C9RJPC2",
+    "th": 19
+   },
+   {
+    "name": "本土❤️熊爸與狗熊窩❤️",
+    "pos": 7,
+    "tag": "#YRQUY2YV",
+    "th": 19
+   },
+   {
+    "name": "本土❤️一顆球",
+    "pos": 29,
+    "tag": "#8RPLG2LVR",
+    "th": 19
+   },
+   {
+    "name": "本土❤️魔法",
+    "pos": 9,
+    "tag": "#2PYYYGVUP",
+    "th": 19
+   },
+   {
+    "name": "本土❤️Long",
+    "pos": 4,
+    "tag": "#YYG98J8LP",
+    "th": 19
+   },
+   {
+    "name": "我最近都喝研磨美式",
+    "pos": 39,
+    "tag": "#PR2VQY8CJ",
+    "th": 19
+   },
+   {
+    "name": "本土❤️圓仔",
+    "pos": 30,
+    "tag": "#8VJGGLRP",
+    "th": 19
+   }
+  ],
+  "name": "光頭寶寶",
+  "stars": 39,
+  "tag": "#2LU8VG20C"
+ },
+ "start": "20261130T120912.000Z",
+ "state": "inWar",
+ "teamSize": 45,
+ "type": "krieg"
+}
