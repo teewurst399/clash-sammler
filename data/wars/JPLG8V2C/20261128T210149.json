@@ -725,6 +725,28 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#8VLG2PLL",
+   "ath": 19,
+   "d": "#8R0G9RY2",
+   "dth": 19,
+   "dur": 161,
+   "o": 67,
+   "p": 91,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#8VLG2PLL",
+   "ath": 19,
+   "d": "#PLU0RJ0G2",
+   "dth": 19,
+   "dur": 96,
+   "o": 68,
+   "p": 64,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -918,7 +940,7 @@
  },
  "end": "20261130T200149.000Z",
  "opponent": {
-  "destruction": 89.76667,
+  "destruction": 89.8,
   "members": [
    {
     "name": "Excaliber",
