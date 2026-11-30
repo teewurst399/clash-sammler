@@ -1099,6 +1099,61 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#LQVYGYY0J",
+   "ath": 19,
+   "d": "#88CVYYU0C",
+   "dth": 19,
+   "dur": 149,
+   "o": 101,
+   "p": 91,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#LQVYGYY0J",
+   "ath": 19,
+   "d": "#809RJJGV8",
+   "dth": 19,
+   "dur": 12,
+   "o": 102,
+   "p": 11,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#JJG02CG9",
+   "ath": 19,
+   "d": "#J8GQJQCJ",
+   "dth": 19,
+   "dur": 9,
+   "o": 103,
+   "p": 3,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#JJG02CG9",
+   "ath": 19,
+   "d": "#2CQLLUQR8",
+   "dth": 19,
+   "dur": 10,
+   "o": 104,
+   "p": 4,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#829U99LC0",
+   "ath": 19,
+   "d": "#PC0Y2VGVJ",
+   "dth": 19,
+   "dur": 135,
+   "o": 105,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1352,7 +1407,7 @@
  },
  "end": "20261130T215506.000Z",
  "opponent": {
-  "destruction": 78.2,
+  "destruction": 80.7,
   "members": [
    {
     "name": "BoBader",
@@ -1596,7 +1651,7 @@
    }
   ],
   "name": "Al forsan",
-  "stars": 90,
+  "stars": 93,
   "tag": "#9UJ2VGGV"
  },
  "start": "20261129T215506.000Z",

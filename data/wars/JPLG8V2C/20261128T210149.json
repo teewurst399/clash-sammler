@@ -1022,6 +1022,160 @@
    "p": 73,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#2UVGVRQP",
+   "ath": 19,
+   "d": "#8JJ8GVJGP",
+   "dth": 19,
+   "dur": 3,
+   "o": 94,
+   "p": 18,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#2UVGVRQP",
+   "ath": 19,
+   "d": "#90U8VL02",
+   "dth": 19,
+   "dur": 3,
+   "o": 95,
+   "p": 11,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#2YRYUVR99",
+   "ath": 19,
+   "d": "#8JJ8GVJGP",
+   "dth": 19,
+   "dur": 8,
+   "o": 96,
+   "p": 11,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#2YRYUVR99",
+   "ath": 19,
+   "d": "#90U8VL02",
+   "dth": 19,
+   "dur": 11,
+   "o": 97,
+   "p": 8,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#YRCGQ9GLG",
+   "ath": 19,
+   "d": "#8JJ8GVJGP",
+   "dth": 19,
+   "dur": 25,
+   "o": 98,
+   "p": 69,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#QV2UUR82",
+   "ath": 19,
+   "d": "#2PGPUGJG9",
+   "dth": 19,
+   "dur": 108,
+   "o": 99,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QV2UUR82",
+   "ath": 19,
+   "d": "#YPVGJ8QQ0",
+   "dth": 19,
+   "dur": 88,
+   "o": 100,
+   "p": 74,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q9CPYRC2C",
+   "ath": 19,
+   "d": "#8JJ8GVJGP",
+   "dth": 19,
+   "dur": 149,
+   "o": 101,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YJGPCUPPP",
+   "ath": 19,
+   "d": "#8R0G9RY2",
+   "dth": 19,
+   "dur": 105,
+   "o": 102,
+   "p": 65,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q9CPYRC2C",
+   "ath": 19,
+   "d": "#L0VRYP20U",
+   "dth": 19,
+   "dur": 133,
+   "o": 103,
+   "p": 92,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#YJGPCUPPP",
+   "ath": 19,
+   "d": "#PLU0RJ0G2",
+   "dth": 19,
+   "dur": 95,
+   "o": 104,
+   "p": 62,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#9Y0YJ9C9",
+   "ath": 19,
+   "d": "#PVQUQ29L",
+   "dth": 19,
+   "dur": 101,
+   "o": 105,
+   "p": 78,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#YYQ2LPPVR",
+   "ath": 19,
+   "d": "#22YVUY8P2",
+   "dth": 19,
+   "dur": 101,
+   "o": 106,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9Y0YJ9C9",
+   "ath": 19,
+   "d": "#2829Q8G8J",
+   "dth": 19,
+   "dur": 142,
+   "o": 107,
+   "p": 82,
+   "s": 1,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1215,7 +1369,7 @@
  },
  "end": "20261130T200149.000Z",
  "opponent": {
-  "destruction": 93.833336,
+  "destruction": 95.03333,
   "members": [
    {
     "name": "Excaliber",
@@ -1399,7 +1553,7 @@
    }
   ],
   "name": "UK REVOLUTION",
-  "stars": 78,
+  "stars": 80,
   "tag": "#P9GQY89"
  },
  "start": "20261129T200149.000Z",
