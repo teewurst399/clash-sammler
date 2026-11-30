@@ -1352,6 +1352,105 @@
    "p": 61,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#2Y2UQQL8",
+   "ath": 19,
+   "d": "#8VUU9CP9G",
+   "dth": 19,
+   "dur": 136,
+   "o": 124,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2CQLLUQR8",
+   "ath": 19,
+   "d": "#QGVLVLVVG",
+   "dth": 19,
+   "dur": 176,
+   "o": 125,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8Q9Y0QJ0L",
+   "ath": 19,
+   "d": "#GYRU88PV",
+   "dth": 19,
+   "dur": 180,
+   "o": 126,
+   "p": 90,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#8Q9Y0QJ0L",
+   "ath": 19,
+   "d": "#L8YQ8CQQU",
+   "dth": 19,
+   "dur": 180,
+   "o": 127,
+   "p": 77,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#2CQLLUQR8",
+   "ath": 19,
+   "d": "#UJUC20CP",
+   "dth": 19,
+   "dur": 180,
+   "o": 128,
+   "p": 93,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#9LPV8Q0L",
+   "ath": 19,
+   "d": "#88CVYYU0C",
+   "dth": 19,
+   "dur": 102,
+   "o": 129,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9LPV8Q0L",
+   "ath": 19,
+   "d": "#809RJJGV8",
+   "dth": 19,
+   "dur": 97,
+   "o": 130,
+   "p": 88,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#UJUC20CP",
+   "ath": 19,
+   "d": "#88CVYYU0C",
+   "dth": 19,
+   "dur": 30,
+   "o": 131,
+   "p": 12,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#UJUC20CP",
+   "ath": 19,
+   "d": "#809RJJGV8",
+   "dth": 19,
+   "dur": 21,
+   "o": 132,
+   "p": 6,
+   "s": 1,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
@@ -1605,7 +1704,7 @@
  },
  "end": "20261130T215506.000Z",
  "opponent": {
-  "destruction": 93.0,
+  "destruction": 98.25,
   "members": [
    {
     "name": "BoBader",
@@ -1849,7 +1948,7 @@
    }
   ],
   "name": "Al forsan",
-  "stars": 110,
+  "stars": 116,
   "tag": "#9UJ2VGGV"
  },
  "start": "20261129T215506.000Z",
