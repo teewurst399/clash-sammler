@@ -593,11 +593,77 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#QCLC80RQQ",
+   "ath": 15,
+   "d": "#R0Y28GU8Q",
+   "dth": 18,
+   "dur": 144,
+   "o": 55,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QCLC80RQQ",
+   "ath": 15,
+   "d": "#G9PP89L8R",
+   "dth": 16,
+   "dur": 118,
+   "o": 56,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QVV9VPQC2",
+   "ath": 19,
+   "d": "#8UYULGLCG",
+   "dth": 18,
+   "dur": 100,
+   "o": 57,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QCPVYY0LL",
+   "ath": 17,
+   "d": "#GRR88YQUQ",
+   "dth": 12,
+   "dur": 143,
+   "o": 58,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QCPVYY0LL",
+   "ath": 17,
+   "d": "#RPRPCJVUL",
+   "dth": 11,
+   "dur": 120,
+   "o": 59,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QVV9VPQC2",
+   "ath": 19,
+   "d": "#28YVRPV9U",
+   "dth": 18,
+   "dur": 114,
+   "o": 60,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 60.033333,
+  "destruction": 64.23333,
   "members": [
    {
     "name": "28",
@@ -781,12 +847,12 @@
    }
   ],
   "name": "Sigmazone",
-  "stars": 48,
+  "stars": 52,
   "tag": "#2Q0UQQRUJ"
  },
  "end": "20261130T190539.000Z",
  "opponent": {
-  "destruction": 83.333336,
+  "destruction": 96.666664,
   "members": [
    {
     "name": "_MaStEr_",
@@ -970,7 +1036,7 @@
    }
   ],
   "name": "Отстранённые",
-  "stars": 75,
+  "stars": 87,
   "tag": "#2QCRVUC99"
  },
  "start": "20261129T190539.000Z",

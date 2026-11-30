@@ -1165,6 +1165,50 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#20LPJJC2J",
+   "ath": 19,
+   "d": "#9GCG8QYJJ",
+   "dth": 19,
+   "dur": 180,
+   "o": 107,
+   "p": 94,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#JCQRYJYJ",
+   "ath": 19,
+   "d": "#QYUGG9U08",
+   "dth": 19,
+   "dur": 107,
+   "o": 108,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#JCQRYJYJ",
+   "ath": 19,
+   "d": "#PL9Y82U2C",
+   "dth": 19,
+   "dur": 120,
+   "o": 109,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#20LPJJC2J",
+   "ath": 19,
+   "d": "#GG9QC8LCJ",
+   "dth": 19,
+   "dur": 113,
+   "o": 110,
+   "p": 78,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1418,7 +1462,7 @@
  },
  "end": "20261130T190725.000Z",
  "opponent": {
-  "destruction": 93.1,
+  "destruction": 93.925,
   "members": [
    {
     "name": "juancho",

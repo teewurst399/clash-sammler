@@ -615,11 +615,66 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#YRYQ2V8R8",
+   "ath": 17,
+   "d": "#8VJJCQYVV",
+   "dth": 16,
+   "dur": 103,
+   "o": 57,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2P0YCJJ8P",
+   "ath": 19,
+   "d": "#LY2PCYUCP",
+   "dth": 19,
+   "dur": 127,
+   "o": 58,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#208LURYQ9",
+   "ath": 19,
+   "d": "#9VQQUC02Y",
+   "dth": 19,
+   "dur": 132,
+   "o": 59,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#P0GUC880G",
+   "ath": 16,
+   "d": "#99URUVQLG",
+   "dth": 16,
+   "dur": 134,
+   "o": 60,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#P0GUC880G",
+   "ath": 16,
+   "d": "#Q22PPUQJ2",
+   "dth": 16,
+   "dur": 142,
+   "o": 61,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 95.6,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Dschini -L-",
@@ -773,12 +828,12 @@
    }
   ],
   "name": "FruchtLabor V",
-  "stars": 71,
+  "stars": 75,
   "tag": "#2RV89992C"
  },
  "end": "20261130T180501.000Z",
  "opponent": {
-  "destruction": 81.12,
+  "destruction": 85.12,
   "members": [
    {
     "name": "ZERO_NULL",
@@ -932,7 +987,7 @@
    }
   ],
   "name": "Latvija uzvar!",
-  "stars": 56,
+  "stars": 59,
   "tag": "#2VUGPC0P"
  },
  "start": "20261129T180501.000Z",
