@@ -1396,11 +1396,77 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#2YG8ULCC2",
+   "ath": 19,
+   "d": "#29CQGV22C",
+   "dth": 19,
+   "dur": 130,
+   "o": 128,
+   "p": 82,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#Q2V9LQPQ8",
+   "ath": 19,
+   "d": "#2UY09P00J",
+   "dth": 19,
+   "dur": 114,
+   "o": 129,
+   "p": 65,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#Q2V9LQPQ8",
+   "ath": 19,
+   "d": "#9CCVRGP28",
+   "dth": 18,
+   "dur": 169,
+   "o": 130,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2YG8ULCC2",
+   "ath": 19,
+   "d": "#LLQJG9LJ9",
+   "dth": 19,
+   "dur": 180,
+   "o": 131,
+   "p": 72,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#9LJUU02U2",
+   "ath": 19,
+   "d": "#GGV0VVL0C",
+   "dth": 19,
+   "dur": 20,
+   "o": 132,
+   "p": 18,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#9LJUU02U2",
+   "ath": 19,
+   "d": "#9PYJ0PJUY",
+   "dth": 19,
+   "dur": 60,
+   "o": 133,
+   "p": 66,
+   "s": 1,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 99.5,
+  "destruction": 99.9,
   "members": [
    {
     "name": "Travel327",
@@ -1644,7 +1710,7 @@
    }
   ],
   "name": "Der Obstorden",
-  "stars": 116,
+  "stars": 118,
   "tag": "#2Q8QPCUCU"
  },
  "end": "20261201T105019.000Z",
