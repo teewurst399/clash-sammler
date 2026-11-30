@@ -1176,6 +1176,127 @@
    "p": 82,
    "s": 1,
    "side": "gegner"
+  },
+  {
+   "a": "#YYQ2LPPVR",
+   "ath": 19,
+   "d": "#PVQUQ29L",
+   "dth": 19,
+   "dur": 118,
+   "o": 108,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GQQ8QVQ",
+   "ath": 19,
+   "d": "#8JJ8GVJGP",
+   "dth": 19,
+   "dur": 11,
+   "o": 109,
+   "p": 13,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#GQQ8QVQ",
+   "ath": 19,
+   "d": "#90U8VL02",
+   "dth": 19,
+   "dur": 17,
+   "o": 110,
+   "p": 11,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#PRPJV2RQ",
+   "ath": 19,
+   "d": "#2CRVJQJY",
+   "dth": 19,
+   "dur": 180,
+   "o": 111,
+   "p": 91,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#PRPJV2RQ",
+   "ath": 19,
+   "d": "#2YRYUVR99",
+   "dth": 19,
+   "dur": 117,
+   "o": 112,
+   "p": 84,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#V29090R0",
+   "ath": 19,
+   "d": "#8JJ8GVJGP",
+   "dth": 19,
+   "dur": 180,
+   "o": 113,
+   "p": 80,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#YRCGQ9GLG",
+   "ath": 19,
+   "d": "#LRC2GGP8",
+   "dth": 19,
+   "dur": 33,
+   "o": 114,
+   "p": 54,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#V29090R0",
+   "ath": 19,
+   "d": "#LRC2GGP8",
+   "dth": 19,
+   "dur": 180,
+   "o": 115,
+   "p": 66,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#2PPJR8QV",
+   "ath": 19,
+   "d": "#8JJ8GVJGP",
+   "dth": 19,
+   "dur": 180,
+   "o": 116,
+   "p": 85,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#2PPJR8QV",
+   "ath": 19,
+   "d": "#LRC2GGP8",
+   "dth": 19,
+   "dur": 180,
+   "o": 117,
+   "p": 58,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#8R0G9RY2",
+   "ath": 19,
+   "d": "#8JJ8GVJGP",
+   "dth": 19,
+   "dur": 77,
+   "o": 118,
+   "p": 69,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
@@ -1369,7 +1490,7 @@
  },
  "end": "20261130T200149.000Z",
  "opponent": {
-  "destruction": 95.03333,
+  "destruction": 95.6,
   "members": [
    {
     "name": "Excaliber",
@@ -1553,11 +1674,11 @@
    }
   ],
   "name": "UK REVOLUTION",
-  "stars": 80,
+  "stars": 81,
   "tag": "#P9GQY89"
  },
  "start": "20261129T200149.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 30,
  "type": "krieg"
 }

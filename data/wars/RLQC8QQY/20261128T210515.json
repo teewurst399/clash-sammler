@@ -1330,6 +1330,182 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#JJ9QP9LP",
+   "ath": 19,
+   "d": "#PL8J9R2L",
+   "dth": 19,
+   "dur": 8,
+   "o": 122,
+   "p": 11,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#JJ9QP9LP",
+   "ath": 19,
+   "d": "#9PGYRRUJV",
+   "dth": 19,
+   "dur": 10,
+   "o": 123,
+   "p": 29,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#G0CG8GRL",
+   "ath": 19,
+   "d": "#PL8J9R2L",
+   "dth": 19,
+   "dur": 15,
+   "o": 124,
+   "p": 9,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#G0CG8GRL",
+   "ath": 19,
+   "d": "#9PGYRRUJV",
+   "dth": 19,
+   "dur": 11,
+   "o": 125,
+   "p": 12,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#2U2QQUURP",
+   "ath": 19,
+   "d": "#PL8J9R2L",
+   "dth": 19,
+   "dur": 13,
+   "o": 126,
+   "p": 9,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#2U2QQUURP",
+   "ath": 19,
+   "d": "#9PGYRRUJV",
+   "dth": 19,
+   "dur": 7,
+   "o": 127,
+   "p": 12,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#Y98P2020",
+   "ath": 19,
+   "d": "#PL8J9R2L",
+   "dth": 19,
+   "dur": 6,
+   "o": 128,
+   "p": 9,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#Y98P2020",
+   "ath": 19,
+   "d": "#9PGYRRUJV",
+   "dth": 19,
+   "dur": 5,
+   "o": 129,
+   "p": 21,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#QQCRLCQ",
+   "ath": 19,
+   "d": "#PL8J9R2L",
+   "dth": 19,
+   "dur": 10,
+   "o": 130,
+   "p": 7,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#QQCRLCQ",
+   "ath": 19,
+   "d": "#9PGYRRUJV",
+   "dth": 19,
+   "dur": 8,
+   "o": 131,
+   "p": 12,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#CJVYQ0LG",
+   "ath": 19,
+   "d": "#PLC9GRCQL",
+   "dth": 19,
+   "dur": 173,
+   "o": 132,
+   "p": 83,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#P8200VVQ",
+   "ath": 19,
+   "d": "#9J8LYLP",
+   "dth": 19,
+   "dur": 158,
+   "o": 133,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#CJVYQ0LG",
+   "ath": 19,
+   "d": "#20QCQGRJ",
+   "dth": 19,
+   "dur": 162,
+   "o": 134,
+   "p": 81,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#PVVQ0QJV",
+   "ath": 19,
+   "d": "#PLC9GRCQL",
+   "dth": 19,
+   "dur": 180,
+   "o": 135,
+   "p": 83,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#G89GLQR90",
+   "ath": 12,
+   "d": "#PC9LLLC2",
+   "dth": 19,
+   "dur": 6,
+   "o": 136,
+   "p": 2,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#G89GLQR90",
+   "ath": 12,
+   "d": "#J0CLRPVR",
+   "dth": 19,
+   "dur": 6,
+   "o": 137,
+   "p": 2,
+   "s": 1,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
@@ -1583,7 +1759,7 @@
  },
  "end": "20261130T200515.000Z",
  "opponent": {
-  "destruction": 98.025,
+  "destruction": 98.575,
   "members": [
    {
     "name": "original",
@@ -1827,11 +2003,11 @@
    }
   ],
   "name": "CY REBELLION",
-  "stars": 114,
+  "stars": 115,
   "tag": "#2PVGVY0LC"
  },
  "start": "20261129T200515.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 40,
  "type": "krieg"
 }
