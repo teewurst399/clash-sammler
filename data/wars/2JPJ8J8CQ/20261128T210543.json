@@ -1000,11 +1000,99 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#8LG98GVJ",
+   "ath": 19,
+   "d": "#LJCGJVL2",
+   "dth": 19,
+   "dur": 102,
+   "o": 92,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#802Q9VG0P",
+   "ath": 19,
+   "d": "#PJYQGV00",
+   "dth": 19,
+   "dur": 171,
+   "o": 93,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8PRV0Q0RU",
+   "ath": 19,
+   "d": "#VQU8RJU",
+   "dth": 19,
+   "dur": 158,
+   "o": 94,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2JLG98YLP",
+   "ath": 19,
+   "d": "#8GVLGCQ2C",
+   "dth": 19,
+   "dur": 105,
+   "o": 95,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2JLG98YLP",
+   "ath": 19,
+   "d": "#YLQJVYJV0",
+   "dth": 19,
+   "dur": 125,
+   "o": 96,
+   "p": 97,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q20YRVJU0",
+   "ath": 19,
+   "d": "#YLQJVYJV0",
+   "dth": 19,
+   "dur": 108,
+   "o": 97,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q20YRVJU0",
+   "ath": 19,
+   "d": "#PC98J0RVV",
+   "dth": 19,
+   "dur": 118,
+   "o": 98,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#802Q9VG0P",
+   "ath": 19,
+   "d": "#9UC9GL8Q8",
+   "dth": 19,
+   "dur": 144,
+   "o": 99,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 98.48572,
+  "destruction": 98.85714,
   "members": [
    {
     "name": "Huligan",
@@ -1218,12 +1306,12 @@
    }
   ],
   "name": "Pokerzone",
-  "stars": 101,
+  "stars": 102,
   "tag": "#2JPJ8J8CQ"
  },
  "end": "20261130T200543.000Z",
  "opponent": {
-  "destruction": 96.171425,
+  "destruction": 100.0,
   "members": [
    {
     "name": "ThePunisher",
@@ -1437,7 +1525,7 @@
    }
   ],
   "name": "Walhalla",
-  "stars": 97,
+  "stars": 105,
   "tag": "#98YYC9LR"
  },
  "start": "20261129T200543.000Z",

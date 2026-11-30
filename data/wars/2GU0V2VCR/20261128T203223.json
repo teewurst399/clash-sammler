@@ -824,11 +824,77 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#G098J99GJ",
+   "ath": 19,
+   "d": "#90VJ2LUVY",
+   "dth": 17,
+   "dur": 99,
+   "o": 76,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#G098J99GJ",
+   "ath": 19,
+   "d": "#228P9G0UJ",
+   "dth": 19,
+   "dur": 94,
+   "o": 77,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QJVCJY9UV",
+   "ath": 19,
+   "d": "#2JPJCYG92",
+   "dth": 19,
+   "dur": 5,
+   "o": 78,
+   "p": 17,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#QJVCJY9UV",
+   "ath": 19,
+   "d": "#Y8Y0GG00",
+   "dth": 19,
+   "dur": 5,
+   "o": 79,
+   "p": 18,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#20PYPY9U0",
+   "ath": 19,
+   "d": "#L8ULPU9JV",
+   "dth": 19,
+   "dur": 123,
+   "o": 80,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#20PYPY9U0",
+   "ath": 19,
+   "d": "#PUYLLGQYP",
+   "dth": 18,
+   "dur": 132,
+   "o": 81,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 96.51428,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Monkey D. Luffy",
@@ -1042,12 +1108,12 @@
    }
   ],
   "name": "Fourthzone",
-  "stars": 101,
+  "stars": 105,
   "tag": "#2GU0V2VCR"
  },
  "end": "20261130T193223.000Z",
  "opponent": {
-  "destruction": 75.74286,
+  "destruction": 81.457146,
   "members": [
    {
     "name": "⭐⭐H.A.D.I⭐⭐",
@@ -1261,7 +1327,7 @@
    }
   ],
   "name": "قلعه تنگ",
-  "stars": 76,
+  "stars": 82,
   "tag": "#LGPVGJRY"
  },
  "start": "20261129T193223.000Z",

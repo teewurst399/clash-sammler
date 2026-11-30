@@ -725,11 +725,66 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#CVC00QYR",
+   "ath": 19,
+   "d": "#P2LYVR0QY",
+   "dth": 19,
+   "dur": 139,
+   "o": 67,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#CVC00QYR",
+   "ath": 19,
+   "d": "#88RCGJVU8",
+   "dth": 19,
+   "dur": 128,
+   "o": 68,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LGUQPURY2",
+   "ath": 19,
+   "d": "#202GL9VQ8",
+   "dth": 19,
+   "dur": 123,
+   "o": 69,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LGUQPURY2",
+   "ath": 19,
+   "d": "#8J08VJVLQ",
+   "dth": 19,
+   "dur": 99,
+   "o": 70,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QYURUC9Q",
+   "ath": 19,
+   "d": "#2Y8CCJQ0",
+   "dth": 19,
+   "dur": 126,
+   "o": 71,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 97.14286,
+  "destruction": 100.0,
   "members": [
    {
     "name": "xXStelioXx",
@@ -943,12 +998,12 @@
    }
   ],
   "name": "Endzone",
-  "stars": 102,
+  "stars": 105,
   "tag": "#2YPY9PLUU"
  },
  "end": "20261130T215214.000Z",
  "opponent": {
-  "destruction": 72.828575,
+  "destruction": 76.57143,
   "members": [
    {
     "name": "Kagu",
@@ -1162,7 +1217,7 @@
    }
   ],
   "name": "Arcline",
-  "stars": 74,
+  "stars": 79,
   "tag": "#90Q8RY9R"
  },
  "start": "20261129T215214.000Z",

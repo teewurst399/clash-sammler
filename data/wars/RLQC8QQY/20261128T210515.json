@@ -857,6 +857,28 @@
    "p": 74,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#Q20CLGCC9",
+   "ath": 19,
+   "d": "#UCRCCCGU",
+   "dth": 18,
+   "dur": 180,
+   "o": 79,
+   "p": 98,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#QVQ8GU89",
+   "ath": 19,
+   "d": "#Y9V0GLRV2",
+   "dth": 19,
+   "dur": 102,
+   "o": 80,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1110,7 +1132,7 @@
  },
  "end": "20261130T200515.000Z",
  "opponent": {
-  "destruction": 95.5,
+  "destruction": 96.45,
   "members": [
    {
     "name": "original",
@@ -1354,7 +1376,7 @@
    }
   ],
   "name": "CY REBELLION",
-  "stars": 107,
+  "stars": 108,
   "tag": "#2PVGVY0LC"
  },
  "start": "20261129T200515.000Z",

@@ -1198,11 +1198,44 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#8YPGU90R",
+   "ath": 19,
+   "d": "#U20RR9JG",
+   "dth": 19,
+   "dur": 101,
+   "o": 110,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LP9YL8V9G",
+   "ath": 19,
+   "d": "#2C8VL2R",
+   "dth": 19,
+   "dur": 159,
+   "o": 111,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#88CU9G2Q",
+   "ath": 19,
+   "d": "#8RUU0QLJU",
+   "dth": 19,
+   "dur": 167,
+   "o": 112,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 99.88571,
+  "destruction": 100.0,
   "members": [
    {
     "name": "MOZ.ART",
@@ -1416,12 +1449,12 @@
    }
   ],
   "name": "Firstzone",
-  "stars": 104,
+  "stars": 105,
   "tag": "#2YQQ80QGL"
  },
  "end": "20261130T185943.000Z",
  "opponent": {
-  "destruction": 99.685715,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Francky_Style91",
@@ -1635,7 +1668,7 @@
    }
   ],
   "name": "Les YannSoiz",
-  "stars": 103,
+  "stars": 105,
   "tag": "#Y2P00V02"
  },
  "start": "20261129T185943.000Z",
