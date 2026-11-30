@@ -263,11 +263,66 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#9JLGQG2C",
+   "ath": 19,
+   "d": "#JLRQ8P",
+   "dth": 19,
+   "dur": 99,
+   "o": 25,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9JLGQG2C",
+   "ath": 19,
+   "d": "#8G0P2R02V",
+   "dth": 19,
+   "dur": 101,
+   "o": 26,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2P2V02GC9",
+   "ath": 19,
+   "d": "#8J0UVVRY",
+   "dth": 19,
+   "dur": 142,
+   "o": 27,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#G2GP92V0",
+   "ath": 19,
+   "d": "#2UCVU9YY9",
+   "dth": 19,
+   "dur": 180,
+   "o": 28,
+   "p": 94,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2P2V02GC9",
+   "ath": 19,
+   "d": "#2RJ90VGC",
+   "dth": 19,
+   "dur": 132,
+   "o": 29,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 22.857143,
+  "destruction": 34.285713,
   "members": [
    {
     "name": "vllo",
@@ -481,12 +536,12 @@
    }
   ],
   "name": "Rising Phoenix",
-  "stars": 24,
+  "stars": 36,
   "tag": "#Y9VU09JL"
  },
  "end": "20261201T122707.000Z",
  "opponent": {
-  "destruction": 32.74286,
+  "destruction": 35.42857,
   "members": [
    {
     "name": "MasterDio",
@@ -700,7 +755,7 @@
    }
   ],
   "name": "PALEMBANG STAR",
-  "stars": 31,
+  "stars": 33,
   "tag": "#889R88GY"
  },
  "start": "20261130T122707.000Z",
