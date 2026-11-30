@@ -1000,11 +1000,77 @@
    "p": 51,
    "s": 1,
    "side": "gegner"
+  },
+  {
+   "a": "#Y0YC8G822",
+   "ath": 19,
+   "d": "#GVJ8PGPP8",
+   "dth": 6,
+   "dur": 22,
+   "o": 92,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Y0YC8G822",
+   "ath": 19,
+   "d": "#2PG9U0J80",
+   "dth": 19,
+   "dur": 120,
+   "o": 93,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9VP8UCC9",
+   "ath": 19,
+   "d": "#82YVR828P",
+   "dth": 19,
+   "dur": 103,
+   "o": 94,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9VP8UCC9",
+   "ath": 19,
+   "d": "#2ULVLJ9RY",
+   "dth": 19,
+   "dur": 134,
+   "o": 95,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Y0RRYULL",
+   "ath": 19,
+   "d": "#8RPLG2LVR",
+   "dth": 19,
+   "dur": 176,
+   "o": 96,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Y0RRYULL",
+   "ath": 19,
+   "d": "#8VJGGLRP",
+   "dth": 19,
+   "dur": 157,
+   "o": 97,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 60.0,
+  "destruction": 73.333336,
   "members": [
    {
     "name": "Erlöser",
@@ -1278,7 +1344,7 @@
    }
   ],
   "name": "Confusion",
-  "stars": 81,
+  "stars": 99,
   "tag": "#2QU9JJYP"
  },
  "end": "20261201T120912.000Z",

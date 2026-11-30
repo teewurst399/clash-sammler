@@ -857,6 +857,72 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#LQL2RLRGP",
+   "ath": 19,
+   "d": "#2PVG9YG02",
+   "dth": 19,
+   "dur": 103,
+   "o": 79,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q8RPYQ9VC",
+   "ath": 19,
+   "d": "#88RCGJVU8",
+   "dth": 19,
+   "dur": 8,
+   "o": 80,
+   "p": 8,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#Q8RPYQ9VC",
+   "ath": 19,
+   "d": "#LPC282282",
+   "dth": 19,
+   "dur": 84,
+   "o": 81,
+   "p": 69,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#LQL2RLRGP",
+   "ath": 19,
+   "d": "#YRRYV0VP",
+   "dth": 19,
+   "dur": 180,
+   "o": 82,
+   "p": 93,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#9QR9VR92P",
+   "ath": 19,
+   "d": "#2YGV29JGR",
+   "dth": 19,
+   "dur": 165,
+   "o": 83,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9QR9VR92P",
+   "ath": 19,
+   "d": "#YRRYV0VP",
+   "dth": 19,
+   "dur": 172,
+   "o": 84,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1080,7 +1146,7 @@
  },
  "end": "20261130T215214.000Z",
  "opponent": {
-  "destruction": 91.22857,
+  "destruction": 97.14286,
   "members": [
    {
     "name": "Kagu",
@@ -1294,7 +1360,7 @@
    }
   ],
   "name": "Arcline",
-  "stars": 95,
+  "stars": 102,
   "tag": "#90Q8RY9R"
  },
  "start": "20261129T215214.000Z",

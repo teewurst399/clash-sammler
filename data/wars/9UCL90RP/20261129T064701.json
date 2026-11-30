@@ -1297,11 +1297,77 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#2QYJRRQLL",
+   "ath": 19,
+   "d": "#9LUYCCLJY",
+   "dth": 19,
+   "dur": 129,
+   "o": 119,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#C9YPYYVQ",
+   "ath": 19,
+   "d": "#GRJYGR8Q",
+   "dth": 19,
+   "dur": 144,
+   "o": 120,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#C9YPYYVQ",
+   "ath": 19,
+   "d": "#YY0LV8JC0",
+   "dth": 19,
+   "dur": 141,
+   "o": 121,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#80PLG2VG",
+   "ath": 19,
+   "d": "#R08Q0G9R",
+   "dth": 19,
+   "dur": 137,
+   "o": 122,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#80PLG2VG",
+   "ath": 19,
+   "d": "#G90GVPQJR",
+   "dth": 19,
+   "dur": 149,
+   "o": 123,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8LCG9CPQJ",
+   "ath": 19,
+   "d": "#L2PRPUYY2",
+   "dth": 19,
+   "dur": 180,
+   "o": 124,
+   "p": 93,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 97.0,
+  "destruction": 100.0,
   "members": [
    {
     "name": "ROBINJO*ALIHAN",
@@ -1575,12 +1641,12 @@
    }
   ],
   "name": "Eiskalte Engel",
-  "stars": 130,
+  "stars": 135,
   "tag": "#9UCL90RP"
  },
  "end": "20261201T054701.000Z",
  "opponent": {
-  "destruction": 99.64445,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Kopfnicker",
@@ -1854,7 +1920,7 @@
    }
   ],
   "name": "Throne_of_Gods",
-  "stars": 134,
+  "stars": 135,
   "tag": "#2JQQ8QJGP"
  },
  "start": "20261130T054701.000Z",

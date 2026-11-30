@@ -1011,11 +1011,88 @@
    "p": 93,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#QVPYY08LV",
+   "ath": 19,
+   "d": "#LJULJ2UJ",
+   "dth": 19,
+   "dur": 146,
+   "o": 93,
+   "p": 84,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#20QCQGRJ",
+   "ath": 19,
+   "d": "#GQGUGJ0CR",
+   "dth": 19,
+   "dur": 170,
+   "o": 94,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Q20CLGCC9",
+   "ath": 19,
+   "d": "#LJULJ2UJ",
+   "dth": 19,
+   "dur": 131,
+   "o": 95,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#20QCQGRJ",
+   "ath": 19,
+   "d": "#8J8JC8QLJ",
+   "dth": 19,
+   "dur": 176,
+   "o": 96,
+   "p": 91,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#2YPPPG2L0",
+   "ath": 19,
+   "d": "#P22UYUQP",
+   "dth": 19,
+   "dur": 123,
+   "o": 97,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2YPPPG2L0",
+   "ath": 19,
+   "d": "#LV9CLV9C",
+   "dth": 19,
+   "dur": 147,
+   "o": 98,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8UPR9JCQV",
+   "ath": 19,
+   "d": "#8J8JC8QLJ",
+   "dth": 19,
+   "dur": 138,
+   "o": 99,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 77.35,
+  "destruction": 87.35,
   "members": [
    {
     "name": "Gsälzbrot",
@@ -1259,12 +1336,12 @@
    }
   ],
   "name": "headstart",
-  "stars": 92,
+  "stars": 104,
   "tag": "#RLQC8QQY"
  },
  "end": "20261130T200515.000Z",
  "opponent": {
-  "destruction": 97.075,
+  "destruction": 97.125,
   "members": [
    {
     "name": "original",
@@ -1508,7 +1585,7 @@
    }
   ],
   "name": "CY REBELLION",
-  "stars": 109,
+  "stars": 110,
   "tag": "#2PVGVY0LC"
  },
  "start": "20261129T200515.000Z",

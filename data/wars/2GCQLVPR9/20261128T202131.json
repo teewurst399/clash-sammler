@@ -670,11 +670,132 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#8YY0Y8L92",
+   "ath": 19,
+   "d": "#2V88C9PQ9",
+   "dth": 19,
+   "dur": 112,
+   "o": 62,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2CQQ8R2GQ",
+   "ath": 19,
+   "d": "#R98Q9VGV",
+   "dth": 19,
+   "dur": 120,
+   "o": 63,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YJ2U9CG2C",
+   "ath": 19,
+   "d": "#J2YQRQQ",
+   "dth": 19,
+   "dur": 74,
+   "o": 64,
+   "p": 70,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#YJ2U9CG2C",
+   "ath": 19,
+   "d": "#8RVYPQCRG",
+   "dth": 19,
+   "dur": 79,
+   "o": 65,
+   "p": 65,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#J2YQRQQ",
+   "ath": 19,
+   "d": "#U9V8G2GP",
+   "dth": 19,
+   "dur": 153,
+   "o": 66,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Q29288RV9",
+   "ath": 19,
+   "d": "#2CQQ8R2GQ",
+   "dth": 19,
+   "dur": 154,
+   "o": 67,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#J2YQRQQ",
+   "ath": 19,
+   "d": "#C0UVJJC8",
+   "dth": 19,
+   "dur": 153,
+   "o": 68,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GCRGG08L",
+   "ath": 19,
+   "d": "#89YY0RQPG",
+   "dth": 19,
+   "dur": 138,
+   "o": 69,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#L2UUC9G82",
+   "ath": 19,
+   "d": "#8JL2GJV9C",
+   "dth": 19,
+   "dur": 120,
+   "o": 70,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GCRGG08L",
+   "ath": 19,
+   "d": "#8YY0Y8L92",
+   "dth": 19,
+   "dur": 180,
+   "o": 71,
+   "p": 98,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#L2UUC9G82",
+   "ath": 19,
+   "d": "#8YY0Y8L92",
+   "dth": 19,
+   "dur": 115,
+   "o": 72,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 98.8,
+  "destruction": 100.0,
   "members": [
    {
     "name": "×ºkͥyuͣuͫº×",
@@ -828,12 +949,12 @@
    }
   ],
   "name": "Thirdzone",
-  "stars": 72,
+  "stars": 75,
   "tag": "#2GCQLVPR9"
  },
  "end": "20261130T192131.000Z",
  "opponent": {
-  "destruction": 93.64,
+  "destruction": 95.44,
   "members": [
    {
     "name": "garixalfa",
@@ -987,7 +1108,7 @@
    }
   ],
   "name": "ghale Hasan Kan",
-  "stars": 66,
+  "stars": 68,
   "tag": "#2QG8RLLGQ"
  },
  "start": "20261129T192131.000Z",
