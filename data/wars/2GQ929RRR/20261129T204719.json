@@ -1176,6 +1176,116 @@
    "p": 14,
    "s": 1,
    "side": "clan"
+  },
+  {
+   "a": "#20PLCYYCJ",
+   "ath": 19,
+   "d": "#2YJQL2LLQ",
+   "dth": 19,
+   "dur": 107,
+   "o": 108,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#20PLCYYCJ",
+   "ath": 19,
+   "d": "#909JUURLR",
+   "dth": 19,
+   "dur": 75,
+   "o": 109,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#CJ9YJLYY",
+   "ath": 19,
+   "d": "#R2LLJQLP",
+   "dth": 19,
+   "dur": 125,
+   "o": 110,
+   "p": 75,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#CJ9YJLYY",
+   "ath": 19,
+   "d": "#GQJRVV2GR",
+   "dth": 19,
+   "dur": 140,
+   "o": 111,
+   "p": 82,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#2Q229098L",
+   "ath": 19,
+   "d": "#88YJQU0Y8",
+   "dth": 19,
+   "dur": 166,
+   "o": 112,
+   "p": 89,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2Q229098L",
+   "ath": 19,
+   "d": "#2CVUVJGU8",
+   "dth": 19,
+   "dur": 100,
+   "o": 113,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#R22PCYRU",
+   "ath": 19,
+   "d": "#2GL2GJ8RU",
+   "dth": 19,
+   "dur": 180,
+   "o": 114,
+   "p": 97,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#JJ900YL0",
+   "ath": 19,
+   "d": "#JY28C8QL",
+   "dth": 19,
+   "dur": 174,
+   "o": 115,
+   "p": 88,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#JJ900YL0",
+   "ath": 19,
+   "d": "#G92RVCQL",
+   "dth": 19,
+   "dur": 180,
+   "o": 116,
+   "p": 81,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2V0V0P9P0",
+   "ath": 19,
+   "d": "#9C990JRG",
+   "dth": 19,
+   "dur": 110,
+   "o": 117,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1399,7 +1509,7 @@
  },
  "end": "20261201T194719.000Z",
  "opponent": {
-  "destruction": 92.057144,
+  "destruction": 95.85714,
   "members": [
    {
     "name": "Jane ⭐️FL⭐️",
@@ -1613,7 +1723,7 @@
    }
   ],
   "name": "Fun Lounge",
-  "stars": 88,
+  "stars": 92,
   "tag": "#2CQ98VYV"
  },
  "start": "20261130T194719.000Z",
