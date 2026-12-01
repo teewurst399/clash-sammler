@@ -1077,6 +1077,138 @@
    "p": 92,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#U9PGQ92R",
+   "ath": 18,
+   "d": "#P8URCGU9",
+   "dth": 19,
+   "dur": 116,
+   "o": 99,
+   "p": 89,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2R898CYJG",
+   "ath": 19,
+   "d": "#9UGGUQ0C",
+   "dth": 19,
+   "dur": 180,
+   "o": 100,
+   "p": 99,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2R898CYJG",
+   "ath": 19,
+   "d": "#YLQJJ9UU8",
+   "dth": 19,
+   "dur": 180,
+   "o": 101,
+   "p": 86,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#8J0UVVRY",
+   "ath": 19,
+   "d": "#2UCVU9YY9",
+   "dth": 19,
+   "dur": 156,
+   "o": 102,
+   "p": 90,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#G2GP92V0",
+   "ath": 19,
+   "d": "#9VRQ9L9J",
+   "dth": 19,
+   "dur": 180,
+   "o": 103,
+   "p": 99,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2YL0JQRJV",
+   "ath": 19,
+   "d": "#P8URCGU9",
+   "dth": 19,
+   "dur": 114,
+   "o": 104,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2YL0JQRJV",
+   "ath": 19,
+   "d": "#2088C2JVG",
+   "dth": 19,
+   "dur": 180,
+   "o": 105,
+   "p": 98,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2J8LLGPQJ",
+   "ath": 19,
+   "d": "#UVYLQ8JP",
+   "dth": 19,
+   "dur": 10,
+   "o": 106,
+   "p": 26,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#PQRRP08C9",
+   "ath": 19,
+   "d": "#UVYLQ8JP",
+   "dth": 19,
+   "dur": 11,
+   "o": 107,
+   "p": 35,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#PQRRP08C9",
+   "ath": 19,
+   "d": "#992822L2",
+   "dth": 19,
+   "dur": 9,
+   "o": 108,
+   "p": 50,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#2GCUCVPVP",
+   "ath": 19,
+   "d": "#2UCVU9YY9",
+   "dth": 19,
+   "dur": 166,
+   "o": 109,
+   "p": 83,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#2GCUCVPVP",
+   "ath": 19,
+   "d": "#QCCVUPR22",
+   "dth": 18,
+   "dur": 143,
+   "o": 110,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1300,7 +1432,7 @@
  },
  "end": "20261201T122707.000Z",
  "opponent": {
-  "destruction": 91.77143,
+  "destruction": 95.4,
   "members": [
    {
     "name": "MasterDio",
@@ -1514,11 +1646,11 @@
    }
   ],
   "name": "PALEMBANG STAR",
-  "stars": 93,
+  "stars": 95,
   "tag": "#889R88GY"
  },
  "start": "20261130T122707.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 35,
  "type": "krieg"
 }
