@@ -923,11 +923,55 @@
    "p": 72,
    "s": 1,
    "side": "gegner"
+  },
+  {
+   "a": "#RQYGYC0P",
+   "ath": 19,
+   "d": "#2CUGL0YRV",
+   "dth": 15,
+   "dur": 72,
+   "o": 85,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#RQYGYC0P",
+   "ath": 19,
+   "d": "#PY8JRCV99",
+   "dth": 16,
+   "dur": 37,
+   "o": 86,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2CRP0P2Q8",
+   "ath": 19,
+   "d": "#992822L2",
+   "dth": 19,
+   "dur": 10,
+   "o": 87,
+   "p": 52,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#2CRP0P2Q8",
+   "ath": 19,
+   "d": "#2R898CYJG",
+   "dth": 19,
+   "dur": 11,
+   "o": 88,
+   "p": 52,
+   "s": 1,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 94.28571,
+  "destruction": 100.0,
   "members": [
    {
     "name": "vllo",
@@ -1141,7 +1185,7 @@
    }
   ],
   "name": "Rising Phoenix",
-  "stars": 99,
+  "stars": 105,
   "tag": "#Y9VU09JL"
  },
  "end": "20261201T122707.000Z",
