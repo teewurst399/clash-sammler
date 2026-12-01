@@ -967,6 +967,116 @@
    "p": 52,
    "s": 1,
    "side": "clan"
+  },
+  {
+   "a": "#PY8JRCV99",
+   "ath": 16,
+   "d": "#QQVL9QQG0",
+   "dth": 18,
+   "dur": 171,
+   "o": 89,
+   "p": 83,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#LJP8JL880",
+   "ath": 19,
+   "d": "#2YL0JQRJV",
+   "dth": 19,
+   "dur": 180,
+   "o": 90,
+   "p": 98,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#LJP8JL880",
+   "ath": 19,
+   "d": "#992822L2",
+   "dth": 19,
+   "dur": 154,
+   "o": 91,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#R2LQLJ0LR",
+   "ath": 19,
+   "d": "#UVYLQ8JP",
+   "dth": 19,
+   "dur": 19,
+   "o": 92,
+   "p": 54,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#R2LQLJ0LR",
+   "ath": 19,
+   "d": "#992822L2",
+   "dth": 19,
+   "dur": 20,
+   "o": 93,
+   "p": 55,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#RCYC9UJY",
+   "ath": 19,
+   "d": "#QQVL9QQG0",
+   "dth": 18,
+   "dur": 93,
+   "o": 94,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#82UGL822",
+   "ath": 19,
+   "d": "#P8URCGU9",
+   "dth": 19,
+   "dur": 139,
+   "o": 95,
+   "p": 64,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#82UGL822",
+   "ath": 19,
+   "d": "#9VRQ9L9J",
+   "dth": 19,
+   "dur": 146,
+   "o": 96,
+   "p": 63,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#RCYC9UJY",
+   "ath": 19,
+   "d": "#QCCVUPR22",
+   "dth": 18,
+   "dur": 98,
+   "o": 97,
+   "p": 87,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#U9PGQ92R",
+   "ath": 18,
+   "d": "#QCCVUPR22",
+   "dth": 18,
+   "dur": 100,
+   "o": 98,
+   "p": 92,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1190,7 +1300,7 @@
  },
  "end": "20261201T122707.000Z",
  "opponent": {
-  "destruction": 91.2,
+  "destruction": 91.77143,
   "members": [
    {
     "name": "MasterDio",
@@ -1404,7 +1514,7 @@
    }
   ],
   "name": "PALEMBANG STAR",
-  "stars": 91,
+  "stars": 93,
   "tag": "#889R88GY"
  },
  "start": "20261130T122707.000Z",
