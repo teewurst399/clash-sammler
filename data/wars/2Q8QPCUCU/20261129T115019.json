@@ -1484,11 +1484,44 @@
    "p": 86,
    "s": 2,
    "side": "clan"
+  },
+  {
+   "a": "#JVCR9GG0",
+   "ath": 19,
+   "d": "#29CQGV22C",
+   "dth": 19,
+   "dur": 155,
+   "o": 136,
+   "p": 92,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#PJJP8U0Q0",
+   "ath": 19,
+   "d": "#29CQGV22C",
+   "dth": 19,
+   "dur": 109,
+   "o": 137,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#JVCR9GG0",
+   "ath": 19,
+   "d": "#90JU2R9Q8",
+   "dth": 19,
+   "dur": 174,
+   "o": 138,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 99.95,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Travel327",
@@ -1732,7 +1765,7 @@
    }
   ],
   "name": "Der Obstorden",
-  "stars": 119,
+  "stars": 120,
   "tag": "#2Q8QPCUCU"
  },
  "end": "20261201T105019.000Z",
