@@ -780,11 +780,77 @@
    "p": 91,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#JV00PJPU",
+   "ath": 17,
+   "d": "#P9YLLC0R",
+   "dth": 18,
+   "dur": 158,
+   "o": 72,
+   "p": 97,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#JV00PJPU",
+   "ath": 17,
+   "d": "#2CPC2P2R9",
+   "dth": 19,
+   "dur": 122,
+   "o": 73,
+   "p": 59,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#LG9GGUYRR",
+   "ath": 19,
+   "d": "#2LQ9VGG8Q",
+   "dth": 19,
+   "dur": 180,
+   "o": 74,
+   "p": 92,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#LG9GGUYRR",
+   "ath": 19,
+   "d": "#2U089YLP0",
+   "dth": 19,
+   "dur": 173,
+   "o": 75,
+   "p": 93,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#20VGGCGG9",
+   "ath": 19,
+   "d": "#2U089YLP0",
+   "dth": 19,
+   "dur": 176,
+   "o": 76,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#80C9980YP",
+   "ath": 19,
+   "d": "#8CUUVR8P8",
+   "dth": 18,
+   "dur": 169,
+   "o": 77,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 99.24,
+  "destruction": 99.72,
   "members": [
    {
     "name": "Rediza2",
@@ -938,12 +1004,12 @@
    }
   ],
   "name": "Beta-Beeren",
-  "stars": 72,
+  "stars": 73,
   "tag": "#2LQJP2L0P"
  },
  "end": "20261201T211738.000Z",
  "opponent": {
-  "destruction": 98.96,
+  "destruction": 99.28,
   "members": [
    {
     "name": "【﻿ＥＭＰＲＡＴＯＲ】",
@@ -1097,11 +1163,11 @@
    }
   ],
   "name": "dark warriors",
-  "stars": 71,
+  "stars": 72,
   "tag": "#2PRLQY9GL"
  },
  "start": "20261130T211738.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 25,
  "type": "krieg"
 }
