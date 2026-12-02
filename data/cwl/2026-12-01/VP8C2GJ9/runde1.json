@@ -1,8 +1,86 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#JQVUGYJ9",
+   "ath": 19,
+   "d": "#92JGJ8YG",
+   "dth": 19,
+   "dur": 117,
+   "o": 1,
+   "p": 83,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#YJJ0CRJ0V",
+   "ath": 19,
+   "d": "#YPGR8L0C",
+   "dth": 19,
+   "dur": 135,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2PLQCJ0UG",
+   "ath": 19,
+   "d": "#9YCV8LG",
+   "dth": 19,
+   "dur": 134,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#209UCJY2C",
+   "ath": 19,
+   "d": "#Y2Q0GC08",
+   "dth": 19,
+   "dur": 178,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#U2RR89CC",
+   "ath": 19,
+   "d": "#229PLCU0L",
+   "dth": 19,
+   "dur": 123,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2CLVUUUL2",
+   "ath": 19,
+   "d": "#G89U8JGYJ",
+   "dth": 19,
+   "dur": 132,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#229PLCU0L",
+   "ath": 19,
+   "d": "#U2RR89CC",
+   "dth": 19,
+   "dur": 161,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 32.2,
   "members": [
    {
     "name": "♤♧Steve◇♡",
@@ -96,12 +174,12 @@
    }
   ],
   "name": "RoCk NaTiOn",
-  "stars": 0,
+  "stars": 14,
   "tag": "#VP8C2GJ9"
  },
  "end": "20261203T161232.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 13.333333333333334,
   "members": [
    {
     "name": "Tùng 3 Stars",
@@ -195,13 +273,13 @@
    }
   ],
   "name": "AE❤BẮC❤GIANG",
-  "stars": 0,
+  "stars": 6,
   "tag": "#2LR008888"
  },
  "round": 1,
  "season": "2026-12-01",
  "start": "20261202T161232.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8LC9JV0UG"

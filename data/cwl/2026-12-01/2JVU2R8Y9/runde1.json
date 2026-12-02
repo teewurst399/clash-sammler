@@ -1,8 +1,207 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#J0P2J0Q9",
+   "ath": 19,
+   "d": "#8JJYL2JRP",
+   "dth": 18,
+   "dur": 147,
+   "o": 1,
+   "p": 76,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2PGV9JG8V",
+   "ath": 19,
+   "d": "#829C99Y09",
+   "dth": 19,
+   "dur": 94,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#JCY0VULR",
+   "ath": 18,
+   "d": "#88UPJ89Q8",
+   "dth": 18,
+   "dur": 144,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YL9V2029U",
+   "ath": 19,
+   "d": "#2CQCUYGU",
+   "dth": 19,
+   "dur": 105,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#908L8CJP",
+   "ath": 19,
+   "d": "#2RCUVVJGQ",
+   "dth": 19,
+   "dur": 123,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2CYCQG0CC",
+   "ath": 19,
+   "d": "#22QG2YLUR",
+   "dth": 19,
+   "dur": 180,
+   "o": 6,
+   "p": 99,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#998CUYJQ9",
+   "ath": 19,
+   "d": "#8JJ20YJCY",
+   "dth": 19,
+   "dur": 144,
+   "o": 7,
+   "p": 95,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#J8J99VL",
+   "ath": 19,
+   "d": "#809PQG229",
+   "dth": 19,
+   "dur": 139,
+   "o": 8,
+   "p": 78,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#809PQG229",
+   "ath": 19,
+   "d": "#Q9QGUVGVR",
+   "dth": 19,
+   "dur": 156,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2U20C2VQU",
+   "ath": 19,
+   "d": "#GRGPVQVLL",
+   "dth": 19,
+   "dur": 180,
+   "o": 10,
+   "p": 79,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#2CQVPV9R2",
+   "ath": 19,
+   "d": "#80Q9UP2QP",
+   "dth": 19,
+   "dur": 134,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2RCUVVJGQ",
+   "ath": 19,
+   "d": "#J8J99VL",
+   "dth": 19,
+   "dur": 157,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2G0G22RLG",
+   "ath": 19,
+   "d": "#P8P8GPQCJ",
+   "dth": 19,
+   "dur": 133,
+   "o": 13,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LQQV8Y8PQ",
+   "ath": 19,
+   "d": "#PPVQVRPQY",
+   "dth": 19,
+   "dur": 146,
+   "o": 14,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LJPRV0PJR",
+   "ath": 18,
+   "d": "#88YYGLC9R",
+   "dth": 18,
+   "dur": 164,
+   "o": 15,
+   "p": 83,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#9JCUVQ08",
+   "ath": 19,
+   "d": "#QJQPQRV9R",
+   "dth": 19,
+   "dur": 137,
+   "o": 16,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2JYGJPYC0",
+   "ath": 18,
+   "d": "#PYQLVV02",
+   "dth": 18,
+   "dur": 149,
+   "o": 17,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8229000UU",
+   "ath": 19,
+   "d": "#2CYCQG0CC",
+   "dth": 19,
+   "dur": 138,
+   "o": 18,
+   "p": 65,
+   "s": 2,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 25.033333333333335,
   "members": [
    {
     "name": "FL • SKINNYJIMM",
@@ -186,12 +385,12 @@
    }
   ],
   "name": "HolzFrucht",
-  "stars": 0,
+  "stars": 20,
   "tag": "#2JVU2R8Y9"
  },
  "end": "20261203T163353.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 30.8,
   "members": [
    {
     "name": "Yel Man",
@@ -375,13 +574,13 @@
    }
   ],
   "name": "In Arr Thit",
-  "stars": 0,
+  "stars": 26,
   "tag": "#L88LUUCP"
  },
  "round": 1,
  "season": "2026-12-01",
  "start": "20261202T163353.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 30,
  "type": "cwl",
  "warTag": "#8J2Q2GYL0"
