@@ -1,5 +1,17 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#P029U989",
+   "ath": 19,
+   "d": "#RQJ2P2LV",
+   "dth": 19,
+   "dur": 180,
+   "o": 1,
+   "p": 88,
+   "s": 2,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
   "destruction": 0.0,
@@ -101,7 +113,7 @@
  },
  "end": "20261203T190820.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 5.866666666666666,
   "members": [
    {
     "name": "durkadurkadurka",
@@ -195,13 +207,13 @@
    }
   ],
   "name": "Legend",
-  "stars": 0,
+  "stars": 2,
   "tag": "#2RVC9YLQJ"
  },
  "round": 1,
  "season": "2026-12-01",
  "start": "20261202T190820.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8J20LCURP"

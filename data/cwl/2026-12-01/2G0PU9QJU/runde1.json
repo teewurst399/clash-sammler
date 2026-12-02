@@ -1,8 +1,97 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#8Q0YY99Q9",
+   "ath": 19,
+   "d": "#YCU0YJV9Y",
+   "dth": 19,
+   "dur": 165,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q2CUUGCR2",
+   "ath": 19,
+   "d": "#GR8UUQJ",
+   "dth": 19,
+   "dur": 171,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8GJLG82VY",
+   "ath": 19,
+   "d": "#8JLVGCCRU",
+   "dth": 19,
+   "dur": 160,
+   "o": 3,
+   "p": 95,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#GR8UUQJ",
+   "ath": 19,
+   "d": "#Q2CUUGCR2",
+   "dth": 19,
+   "dur": 164,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9QC2U8PUR",
+   "ath": 19,
+   "d": "#RP0UQYR",
+   "dth": 19,
+   "dur": 154,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PQQY80RLC",
+   "ath": 19,
+   "d": "#L20VLV9Y8",
+   "dth": 19,
+   "dur": 95,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#L20VLV9Y8",
+   "ath": 19,
+   "d": "#PQQY80RLC",
+   "dth": 19,
+   "dur": 168,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2VY8CUVJQ",
+   "ath": 19,
+   "d": "#8JRRJLV0U",
+   "dth": 19,
+   "dur": 143,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 19.666666666666668,
   "members": [
    {
     "name": "Ghostface",
@@ -96,12 +185,12 @@
    }
   ],
   "name": "Evolve❤️Gaming",
-  "stars": 0,
+  "stars": 8,
   "tag": "#2G0PU9QJU"
  },
  "end": "20261203T180632.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 33.333333333333336,
   "members": [
    {
     "name": "TeRapi⚡️K.BuLuT",
@@ -195,13 +284,13 @@
    }
   ],
   "name": "༺LEADER!༻",
-  "stars": 0,
+  "stars": 15,
   "tag": "#2RL2URG29"
  },
  "round": 1,
  "season": "2026-12-01",
  "start": "20261202T180632.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8RCG9P9C0"

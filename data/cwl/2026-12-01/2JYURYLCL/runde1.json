@@ -1,5 +1,17 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#GYGUYPJG8",
+   "ath": 18,
+   "d": "#GURVV2R9L",
+   "dth": 19,
+   "dur": 153,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
   "destruction": 0.0,
@@ -101,7 +113,7 @@
  },
  "end": "20261203T191323.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 6.666666666666667,
   "members": [
    {
     "name": "❤️الحمصية❤️",
@@ -179,7 +191,7 @@
     "name": "نشوان",
     "pos": 21,
     "tag": "#Q0LG2UP29",
-    "th": 18
+    "th": 19
    },
    {
     "name": "亗✧True★A★Man✧亗",
@@ -195,13 +207,13 @@
    }
   ],
   "name": "أساطير كلاش ✌️",
-  "stars": 0,
+  "stars": 3,
   "tag": "#2R8L8U0Y0"
  },
  "round": 1,
  "season": "2026-12-01",
  "start": "20261202T191323.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8JYLC0CV9"

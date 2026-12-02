@@ -1,8 +1,86 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#2RP8C9GC",
+   "ath": 19,
+   "d": "#LCYLR980G",
+   "dth": 19,
+   "dur": 163,
+   "o": 1,
+   "p": 86,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q9G2QVLJY",
+   "ath": 19,
+   "d": "#8VRPGQCL",
+   "dth": 19,
+   "dur": 114,
+   "o": 2,
+   "p": 81,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2GP2Q9VVL",
+   "ath": 19,
+   "d": "#GY2VQCU8",
+   "dth": 19,
+   "dur": 176,
+   "o": 3,
+   "p": 96,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2RRR0LV8C",
+   "ath": 19,
+   "d": "#LG899CRQ",
+   "dth": 19,
+   "dur": 127,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GR9Y2U2Q",
+   "ath": 19,
+   "d": "#80VJY0RQ",
+   "dth": 19,
+   "dur": 123,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2CP80RR0",
+   "ath": 19,
+   "d": "#LCL2YCV9R",
+   "dth": 19,
+   "dur": 175,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2R80CYY2G",
+   "ath": 19,
+   "d": "#2GP2Q9VVL",
+   "dth": 19,
+   "dur": 139,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 13.333333333333334,
   "members": [
    {
     "name": "G!B Zekrom",
@@ -96,12 +174,12 @@
    }
   ],
   "name": "Get Oiled!",
-  "stars": 0,
+  "stars": 6,
   "tag": "#2J2YC22G2"
  },
  "end": "20261203T183332.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 30.866666666666667,
   "members": [
    {
     "name": "BG",
@@ -195,13 +273,13 @@
    }
   ],
   "name": "DRACULA CLAN",
-  "stars": 0,
+  "stars": 12,
   "tag": "#PPC88LPP"
  },
  "round": 1,
  "season": "2026-12-01",
  "start": "20261202T183332.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8JRQCY892"

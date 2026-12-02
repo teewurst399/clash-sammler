@@ -1,8 +1,53 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#YC98822VC",
+   "ath": 19,
+   "d": "#GQ9CGCUVV",
+   "dth": 19,
+   "dur": 180,
+   "o": 1,
+   "p": 60,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#PLGLGY88V",
+   "ath": 19,
+   "d": "#2RUCJVR2G",
+   "dth": 19,
+   "dur": 141,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#L2UP2LVVQ",
+   "ath": 19,
+   "d": "#2QYUVJY2C",
+   "dth": 19,
+   "dur": 151,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#JYGL88G0",
+   "ath": 19,
+   "d": "#928YYJJU2",
+   "dth": 19,
+   "dur": 160,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 20.0,
   "members": [
    {
     "name": "EG⚡️KING",
@@ -96,12 +141,12 @@
    }
   ],
   "name": "Hokus-Pokus",
-  "stars": 0,
+  "stars": 9,
   "tag": "#2Q9QUPVYC"
  },
  "end": "20261203T185343.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 4.0,
   "members": [
    {
     "name": "✨Remontada RN✨",
@@ -195,13 +240,13 @@
    }
   ],
   "name": "ZTLA7",
-  "stars": 0,
+  "stars": 2,
   "tag": "#2G82Y2GJQ"
  },
  "round": 1,
  "season": "2026-12-01",
  "start": "20261202T185343.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8R99QC28C"

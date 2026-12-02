@@ -1,5 +1,17 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#L9UJ2C22G",
+   "ath": 19,
+   "d": "#92U2JGQ9",
+   "dth": 19,
+   "dur": 180,
+   "o": 1,
+   "p": 99,
+   "s": 2,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
   "destruction": 0.0,
@@ -101,7 +113,7 @@
  },
  "end": "20261203T190403.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 6.6,
   "members": [
    {
     "name": "Masmavi",
@@ -161,7 +173,7 @@
     "name": "Hamido",
     "pos": 20,
     "tag": "#GRVY8CQ2",
-    "th": 18
+    "th": 19
    },
    {
     "name": "KaPGaN",
@@ -191,17 +203,17 @@
     "name": "JK Stawen",
     "pos": 18,
     "tag": "#9P0GC2Y82",
-    "th": 18
+    "th": 19
    }
   ],
   "name": "Tellioğulları",
-  "stars": 0,
+  "stars": 2,
   "tag": "#2QQUGYU9L"
  },
  "round": 1,
  "season": "2026-12-01",
  "start": "20261202T190403.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8RLP2RV99"

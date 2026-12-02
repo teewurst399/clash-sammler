@@ -1,8 +1,53 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#VGC8GV9P",
+   "ath": 19,
+   "d": "#98G9RQLYG",
+   "dth": 19,
+   "dur": 120,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YULY0QYC2",
+   "ath": 19,
+   "d": "#R9JCLCVP",
+   "dth": 19,
+   "dur": 133,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GCQYC8QL",
+   "ath": 19,
+   "d": "#LY29V2JU0",
+   "dth": 19,
+   "dur": 146,
+   "o": 3,
+   "p": 86,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#G82G8J2V2",
+   "ath": 19,
+   "d": "#QYV9GQ2JR",
+   "dth": 19,
+   "dur": 103,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 12.4,
   "members": [
    {
     "name": "TryNot2Cry",
@@ -96,12 +141,12 @@
    }
   ],
   "name": "SteinFrucht",
-  "stars": 0,
+  "stars": 5,
   "tag": "#2JU9URU2L"
  },
  "end": "20261203T184840.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 13.333333333333334,
   "members": [
    {
     "name": "Billa",
@@ -195,13 +240,13 @@
    }
   ],
   "name": "WAR CONQUEROR",
-  "stars": 0,
+  "stars": 6,
   "tag": "#2RY9V8YCY"
  },
  "round": 1,
  "season": "2026-12-01",
  "start": "20261202T184840.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8JRQCJLRP"

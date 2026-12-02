@@ -1,8 +1,20 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#YRYQ2V8R8",
+   "ath": 17,
+   "d": "#GGQ0CJUPU",
+   "dth": 17,
+   "dur": 128,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 3.3333333333333335,
   "members": [
    {
     "name": "Dschini -L-",
@@ -20,7 +32,7 @@
     "name": "boombeacher",
     "pos": 46,
     "tag": "#UV2L88J0",
-    "th": 16
+    "th": 17
    },
    {
     "name": "FL • NoName",
@@ -186,7 +198,7 @@
    }
   ],
   "name": "FruchtLabor V",
-  "stars": 0,
+  "stars": 3,
   "tag": "#2RV89992C"
  },
  "end": "20261203T190313.000Z",
@@ -284,10 +296,10 @@
     "th": 17
    },
    {
-    "name": "Super Joakim",
-    "pos": 8,
-    "tag": "#JPV900RQ",
-    "th": 19
+    "name": "Orjan",
+    "pos": 31,
+    "tag": "#Y0JUQP8PY",
+    "th": 18
    },
    {
     "name": "Ereagan11",
@@ -371,7 +383,7 @@
     "name": "edno",
     "pos": 19,
     "tag": "#PYR8U2VG2",
-    "th": 18
+    "th": 19
    }
   ],
   "name": "Norske raidere",
@@ -381,7 +393,7 @@
  "round": 1,
  "season": "2026-12-01",
  "start": "20261202T190313.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 30,
  "type": "cwl",
  "warTag": "#8YVPGQVPV"
