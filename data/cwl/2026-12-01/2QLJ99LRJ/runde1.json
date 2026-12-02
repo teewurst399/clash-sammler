@@ -1,8 +1,108 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#JCCJLUUL",
+   "ath": 19,
+   "d": "#VQ0C9299",
+   "dth": 19,
+   "dur": 120,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Q2QCQ200",
+   "ath": 19,
+   "d": "#Y2PCYQCGR",
+   "dth": 19,
+   "dur": 170,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PVJR2UYVL",
+   "ath": 19,
+   "d": "#8V29L98Q",
+   "dth": 19,
+   "dur": 92,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8C8RP02U",
+   "ath": 19,
+   "d": "#G0RVG9LP",
+   "dth": 19,
+   "dur": 124,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2LQY2RQ0U",
+   "ath": 19,
+   "d": "#P02PC8UPU",
+   "dth": 19,
+   "dur": 131,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YYVL2L8L8",
+   "ath": 19,
+   "d": "#JVPR08LR",
+   "dth": 19,
+   "dur": 144,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LCC28G8V",
+   "ath": 19,
+   "d": "#QJLJU2UYY",
+   "dth": 19,
+   "dur": 166,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Y2PCYQCGR",
+   "ath": 19,
+   "d": "#Q2QCQ200",
+   "dth": 19,
+   "dur": 119,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8YQ0ULGQ",
+   "ath": 19,
+   "d": "#89J0JUL9",
+   "dth": 19,
+   "dur": 111,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 26.666666666666668,
   "members": [
    {
     "name": "28",
@@ -96,12 +196,12 @@
    }
   ],
   "name": "Betazone",
-  "stars": 0,
+  "stars": 12,
   "tag": "#2QLJ99LRJ"
  },
  "end": "20261203T193352.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 33.333333333333336,
   "members": [
    {
     "name": "岐阜の負け犬:small",
@@ -195,13 +295,13 @@
    }
   ],
   "name": "Pentagon",
-  "stars": 0,
+  "stars": 15,
   "tag": "#9QVLPPYU"
  },
  "round": 1,
  "season": "2026-12-01",
  "start": "20261202T193352.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8QRGCYR8J"

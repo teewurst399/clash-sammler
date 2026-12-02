@@ -1,8 +1,86 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#P0YYCYRG8",
+   "ath": 19,
+   "d": "#QGY8LLRVC",
+   "dth": 19,
+   "dur": 180,
+   "o": 1,
+   "p": 86,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#GRQ02PR",
+   "ath": 18,
+   "d": "#9VJCPRQQV",
+   "dth": 19,
+   "dur": 123,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YGYY2LU80",
+   "ath": 18,
+   "d": "#YVCRRQC8G",
+   "dth": 19,
+   "dur": 167,
+   "o": 3,
+   "p": 92,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#8YPG9UJ8G",
+   "ath": 19,
+   "d": "#VGJY082R",
+   "dth": 19,
+   "dur": 130,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QGQ0JCV0G",
+   "ath": 19,
+   "d": "#9JUGQQ8PV",
+   "dth": 19,
+   "dur": 83,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GY28YLCVP",
+   "ath": 19,
+   "d": "#QCYLPQQCQ",
+   "dth": 19,
+   "dur": 161,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#VGJY082R",
+   "ath": 19,
+   "d": "#8YPG9UJ8G",
+   "dth": 19,
+   "dur": 147,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 31.866666666666667,
   "members": [
    {
     "name": "JonyNation",
@@ -96,12 +174,12 @@
    }
   ],
   "name": "#Black Stone# 5",
-  "stars": 0,
+  "stars": 13,
   "tag": "#2GLY98C9U"
  },
  "end": "20261203T191520.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 13.333333333333334,
   "members": [
    {
     "name": "MD SHAKIB",
@@ -195,7 +273,7 @@
    }
   ],
   "name": "FRIENDS CLAN BD",
-  "stars": 0,
+  "stars": 6,
   "tag": "#20CQ8CG8G"
  },
  "round": 1,

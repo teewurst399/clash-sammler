@@ -1,8 +1,97 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#ULJY9LV9",
+   "ath": 19,
+   "d": "#8J0JYLCLV",
+   "dth": 19,
+   "dur": 153,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#RP92889J",
+   "ath": 19,
+   "d": "#PUGJV8R8",
+   "dth": 19,
+   "dur": 180,
+   "o": 2,
+   "p": 92,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#LQL02RGC8",
+   "ath": 19,
+   "d": "#Q20Q89JVP",
+   "dth": 18,
+   "dur": 103,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PQCJC9C2L",
+   "ath": 19,
+   "d": "#LGGJ29G98",
+   "dth": 18,
+   "dur": 57,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9209J8R9L",
+   "ath": 19,
+   "d": "#L08U0RRCU",
+   "dth": 18,
+   "dur": 99,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#CVC00QYR",
+   "ath": 19,
+   "d": "#LL2L8Q0QJ",
+   "dth": 18,
+   "dur": 91,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#RY02GQ92",
+   "ath": 19,
+   "d": "#LGGQ22JUV",
+   "dth": 18,
+   "dur": 98,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2V9L0G8J",
+   "ath": 19,
+   "d": "#LGPVRVR0G",
+   "dth": 18,
+   "dur": 116,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 40.0,
   "members": [
    {
     "name": "xXStelioXx",
@@ -96,12 +185,12 @@
    }
   ],
   "name": "Firstzone",
-  "stars": 0,
+  "stars": 18,
   "tag": "#2YQQ80QGL"
  },
  "end": "20261203T192300.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 12.8,
   "members": [
    {
     "name": "Kazuma☃️☃️",
@@ -195,13 +284,13 @@
    }
   ],
   "name": "#タラタラしてんじゃね～よ",
-  "stars": 0,
+  "stars": 5,
   "tag": "#2PGUPRQRP"
  },
  "round": 1,
  "season": "2026-12-01",
  "start": "20261202T192300.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8GYGGRJPL"

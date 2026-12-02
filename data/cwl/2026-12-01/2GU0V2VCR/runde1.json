@@ -1,8 +1,130 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#QL099JRLR",
+   "ath": 19,
+   "d": "#8PUJPRRU9",
+   "dth": 19,
+   "dur": 159,
+   "o": 1,
+   "p": 87,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#L8PLYYY8",
+   "ath": 19,
+   "d": "#20YYVGJQR",
+   "dth": 19,
+   "dur": 153,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GL8922Y9",
+   "ath": 19,
+   "d": "#LRYY8URQV",
+   "dth": 19,
+   "dur": 86,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#R8PP8UCR",
+   "ath": 19,
+   "d": "#2LPGR202",
+   "dth": 19,
+   "dur": 118,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#V29090R0",
+   "ath": 19,
+   "d": "#LYY2L298C",
+   "dth": 19,
+   "dur": 95,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#20YYVGJQR",
+   "ath": 19,
+   "d": "#LY0RGRUR8",
+   "dth": 19,
+   "dur": 92,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2LPGR202",
+   "ath": 19,
+   "d": "#Q2UUJLP9",
+   "dth": 19,
+   "dur": 146,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LY0RGRUR8",
+   "ath": 19,
+   "d": "#QL8YLPJYL",
+   "dth": 19,
+   "dur": 126,
+   "o": 8,
+   "p": 69,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#JYLY2PJ0",
+   "ath": 19,
+   "d": "#GYLR2R9R9",
+   "dth": 19,
+   "dur": 92,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q2UUJLP9",
+   "ath": 19,
+   "d": "#8020G0PYC",
+   "dth": 19,
+   "dur": 84,
+   "o": 10,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2VQ9LV80P",
+   "ath": 19,
+   "d": "#LGCPRQYJ",
+   "dth": 19,
+   "dur": 162,
+   "o": 11,
+   "p": 85,
+   "s": 1,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 25.8,
   "members": [
    {
     "name": "༺ཀ༼【 Mo 】༽ཫ༻",
@@ -96,12 +218,12 @@
    }
   ],
   "name": "Fourthzone",
-  "stars": 0,
+  "stars": 11,
   "tag": "#2GU0V2VCR"
  },
  "end": "20261203T200223.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 43.6,
   "members": [
    {
     "name": "dan.z.",
@@ -195,13 +317,13 @@
    }
   ],
   "name": "2024undAktiv",
-  "stars": 0,
+  "stars": 18,
   "tag": "#2RLRU90YJ"
  },
  "round": 1,
  "season": "2026-12-01",
  "start": "20261202T200223.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8J9QGQCQJ"

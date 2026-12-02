@@ -1,8 +1,218 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#2JV0URPG",
+   "ath": 19,
+   "d": "#QVY08PRC0",
+   "dth": 18,
+   "dur": 150,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#G2CVQU2U8",
+   "ath": 16,
+   "d": "#89299QPG0",
+   "dth": 15,
+   "dur": 155,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GCJVYRQC8",
+   "ath": 15,
+   "d": "#GV9LV9QQL",
+   "dth": 16,
+   "dur": 152,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#98VQ90GQJ",
+   "ath": 17,
+   "d": "#GP8GG9V9U",
+   "dth": 17,
+   "dur": 153,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QYPCJ00QP",
+   "ath": 16,
+   "d": "#QPGU2V0LV",
+   "dth": 18,
+   "dur": 91,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GUU98LU2V",
+   "ath": 14,
+   "d": "#R9CP02GCY",
+   "dth": 17,
+   "dur": 122,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GC9UYCQVY",
+   "ath": 17,
+   "d": "#QRQ9RL98",
+   "dth": 17,
+   "dur": 112,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GVQYG92YG",
+   "ath": 13,
+   "d": "#GUQJP2282",
+   "dth": 13,
+   "dur": 134,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YC0P89CGJ",
+   "ath": 17,
+   "d": "#8Y82LLGGC",
+   "dth": 18,
+   "dur": 163,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8UUR2URC0",
+   "ath": 18,
+   "d": "#QJYCY0CJC",
+   "dth": 17,
+   "dur": 126,
+   "o": 10,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GVPRY2CLC",
+   "ath": 15,
+   "d": "#GQQLC8RUV",
+   "dth": 17,
+   "dur": 118,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LRRRJ0QJG",
+   "ath": 16,
+   "d": "#PG8CC8V0J",
+   "dth": 17,
+   "dur": 174,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QJYCY0CJC",
+   "ath": 17,
+   "d": "#2YR8GUGL",
+   "dth": 19,
+   "dur": 110,
+   "o": 13,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GV9LV9QQL",
+   "ath": 16,
+   "d": "#Y8RJC9PGP",
+   "dth": 17,
+   "dur": 111,
+   "o": 14,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#R99VJYYL",
+   "ath": 17,
+   "d": "#GC9UYCQVY",
+   "dth": 17,
+   "dur": 151,
+   "o": 15,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GUQRRUVL2",
+   "ath": 15,
+   "d": "#LQ2LVCPP",
+   "dth": 15,
+   "dur": 152,
+   "o": 16,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8Y82LLGGC",
+   "ath": 18,
+   "d": "#2PYRULLQR",
+   "dth": 17,
+   "dur": 114,
+   "o": 17,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QY0CUGGYR",
+   "ath": 14,
+   "d": "#GRV099LQR",
+   "dth": 13,
+   "dur": 109,
+   "o": 18,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8VQYPY28Y",
+   "ath": 19,
+   "d": "#YYVULGY8C",
+   "dth": 18,
+   "dur": 99,
+   "o": 19,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 26.666666666666668,
   "members": [
    {
     "name": "「BTR」T.TV/MB",
@@ -81,12 +291,6 @@
     "pos": 8,
     "tag": "#9PJQP8U",
     "th": 17
-   },
-   {
-    "name": "M.S.M1",
-    "pos": 19,
-    "tag": "#GQLU99U2C",
-    "th": 18
    },
    {
     "name": "Vortie1.3",
@@ -173,6 +377,12 @@
     "th": 16
    },
    {
+    "name": "DiaVándy",
+    "pos": 35,
+    "tag": "#GUQJP2282",
+    "th": 13
+   },
+   {
     "name": "King of Clans",
     "pos": 2,
     "tag": "#YYVULGY8C",
@@ -186,12 +396,12 @@
    }
   ],
   "name": "Get Smurfed!",
-  "stars": 0,
+  "stars": 24,
   "tag": "#2J0JLGRRR"
  },
  "end": "20261203T195332.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 36.666666666666664,
   "members": [
    {
     "name": "Onacixem",
@@ -375,13 +585,13 @@
    }
   ],
   "name": "Dutch boys",
-  "stars": 0,
+  "stars": 33,
   "tag": "#2CPP9C8G8"
  },
  "round": 1,
  "season": "2026-12-01",
  "start": "20261202T195332.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 30,
  "type": "cwl",
  "warTag": "#8RCGPGV08"

@@ -1,8 +1,75 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#22C9LPJLC",
+   "ath": 19,
+   "d": "#2PG9C2P0Q",
+   "dth": 16,
+   "dur": 143,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2JCVRL2RU",
+   "ath": 19,
+   "d": "#20YYCG08",
+   "dth": 16,
+   "dur": 157,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PC0PPYL9",
+   "ath": 19,
+   "d": "#QYVPP28GY",
+   "dth": 17,
+   "dur": 118,
+   "o": 3,
+   "p": 71,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#2RP8GJLCY",
+   "ath": 19,
+   "d": "#QUQ0UVV9V",
+   "dth": 17,
+   "dur": 142,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#200GGYCRV",
+   "ath": 16,
+   "d": "#G0QLGCQP",
+   "dth": 19,
+   "dur": 180,
+   "o": 5,
+   "p": 94,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#2PG9C2P0Q",
+   "ath": 16,
+   "d": "#2RP8GJLCY",
+   "dth": 19,
+   "dur": 155,
+   "o": 6,
+   "p": 74,
+   "s": 2,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 11.2,
   "members": [
    {
     "name": "CrazySheep",
@@ -96,12 +163,12 @@
    }
   ],
   "name": "#BS# League",
-  "stars": 0,
+  "stars": 4,
   "tag": "#2RJLVJLG2"
  },
  "end": "20261203T191110.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 24.733333333333334,
   "members": [
    {
     "name": "Yuri the Best",
@@ -195,7 +262,7 @@
    }
   ],
   "name": "GLI INTOCCABILI",
-  "stars": 0,
+  "stars": 10,
   "tag": "#L280RQR8"
  },
  "round": 1,

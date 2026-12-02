@@ -21,11 +21,154 @@
    "p": 90,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#YJGUPLYGL",
+   "ath": 18,
+   "d": "#9PL2YQ2J2",
+   "dth": 18,
+   "dur": 120,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QV29Q0Q0V",
+   "ath": 19,
+   "d": "#Y28YGYPUQ",
+   "dth": 19,
+   "dur": 110,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2JV02RYJY",
+   "ath": 17,
+   "d": "#GV2GJLRVG",
+   "dth": 19,
+   "dur": 128,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QU028YRC",
+   "ath": 17,
+   "d": "#90RUU9VJ0",
+   "dth": 18,
+   "dur": 174,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QVJGLGV8U",
+   "ath": 18,
+   "d": "#22VYVQG0V",
+   "dth": 19,
+   "dur": 126,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QGJ0J8CYR",
+   "ath": 18,
+   "d": "#LQGU0QJGR",
+   "dth": 18,
+   "dur": 110,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#G8922GPVY",
+   "ath": 18,
+   "d": "#QVU9CQPLJ",
+   "dth": 18,
+   "dur": 128,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QCJRULJG9",
+   "ath": 19,
+   "d": "#9J00JJQ8G",
+   "dth": 18,
+   "dur": 132,
+   "o": 10,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GGPJPL9RG",
+   "ath": 18,
+   "d": "#8CV00VR0R",
+   "dth": 19,
+   "dur": 109,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LQGU0QJGR",
+   "ath": 18,
+   "d": "#QCJRULJG9",
+   "dth": 19,
+   "dur": 143,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GP9R0PUQ8",
+   "ath": 18,
+   "d": "#99LG0GVYQ",
+   "dth": 17,
+   "dur": 106,
+   "o": 13,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LGUPGVJ8R",
+   "ath": 18,
+   "d": "#P2PPRVVGY",
+   "dth": 18,
+   "dur": 118,
+   "o": 14,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YVYYRVJRJ",
+   "ath": 18,
+   "d": "#2YRYR8Y2R",
+   "dth": 18,
+   "dur": 80,
+   "o": 15,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 33.333333333333336,
   "members": [
    {
     "name": "Zerbrösler",
@@ -209,12 +352,12 @@
    }
   ],
   "name": "Get Clapped!",
-  "stars": 0,
+  "stars": 30,
   "tag": "#2GRY89U9U"
  },
  "end": "20261203T185201.000Z",
  "opponent": {
-  "destruction": 6.333333333333333,
+  "destruction": 16.333333333333332,
   "members": [
    {
     "name": "ATANKI",
@@ -398,7 +541,7 @@
    }
   ],
   "name": "BrOkEn WiNgS",
-  "stars": 5,
+  "stars": 14,
   "tag": "#JJ2UVGR8"
  },
  "round": 1,

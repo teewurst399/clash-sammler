@@ -1,8 +1,86 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#Q0PQQU8",
+   "ath": 19,
+   "d": "#L8VUURLJ2",
+   "dth": 19,
+   "dur": 151,
+   "o": 1,
+   "p": 81,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#PVV909GU2",
+   "ath": 18,
+   "d": "#LJR2JQ0V",
+   "dth": 19,
+   "dur": 152,
+   "o": 2,
+   "p": 82,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#LJR2JQ0V",
+   "ath": 19,
+   "d": "#GRYVVG8R",
+   "dth": 18,
+   "dur": 118,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8C8YVGJUU",
+   "ath": 19,
+   "d": "#Q0YRGVJUL",
+   "dth": 19,
+   "dur": 180,
+   "o": 4,
+   "p": 93,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#YCYJLUCYJ",
+   "ath": 19,
+   "d": "#LJLCPUCY",
+   "dth": 19,
+   "dur": 132,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GRYVVG8R",
+   "ath": 18,
+   "d": "#R2UQPUGL",
+   "dth": 19,
+   "dur": 142,
+   "o": 6,
+   "p": 83,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#J0VJLCC8",
+   "ath": 19,
+   "d": "#YCYJLUCYJ",
+   "dth": 19,
+   "dur": 124,
+   "o": 7,
+   "p": 77,
+   "s": 2,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 13.333333333333334,
   "members": [
    {
     "name": "Pascalle1985",
@@ -96,12 +174,12 @@
    }
   ],
   "name": "HIGH LEVEL ✩",
-  "stars": 0,
+  "stars": 6,
   "tag": "#2QYUUGRGV"
  },
  "end": "20261203T195330.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 27.733333333333334,
   "members": [
    {
     "name": "kiki",
@@ -195,13 +273,13 @@
    }
   ],
   "name": "Bombardement",
-  "stars": 0,
+  "stars": 10,
   "tag": "#2Y9UQ8QJ"
  },
  "round": 1,
  "season": "2026-12-01",
  "start": "20261202T195330.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8RCGLC0UY"

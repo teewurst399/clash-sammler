@@ -1,8 +1,108 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#9P9G20VJ",
+   "ath": 19,
+   "d": "#2GJYLLPCG",
+   "dth": 19,
+   "dur": 110,
+   "o": 1,
+   "p": 77,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#P9PRCC90C",
+   "ath": 19,
+   "d": "#P8GGG2R2",
+   "dth": 19,
+   "dur": 161,
+   "o": 2,
+   "p": 83,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#8QYCV8RP",
+   "ath": 19,
+   "d": "#99PUR0Q",
+   "dth": 19,
+   "dur": 124,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#20LL9QP0P",
+   "ath": 19,
+   "d": "#CJQU8GCL",
+   "dth": 19,
+   "dur": 150,
+   "o": 4,
+   "p": 85,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#8QVPY0PCQ",
+   "ath": 19,
+   "d": "#20LL9QP0P",
+   "dth": 19,
+   "dur": 116,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GLQRPYUCL",
+   "ath": 19,
+   "d": "#QGVJL8RQR",
+   "dth": 19,
+   "dur": 114,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#CJQU8GCL",
+   "ath": 19,
+   "d": "#QL8UYQ22V",
+   "dth": 19,
+   "dur": 95,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2LQVJLCJP",
+   "ath": 19,
+   "d": "#QJVULY92J",
+   "dth": 19,
+   "dur": 89,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GJGPLQJJ",
+   "ath": 19,
+   "d": "#9P9G20VJ",
+   "dth": 19,
+   "dur": 127,
+   "o": 9,
+   "p": 70,
+   "s": 2,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 29.2,
   "members": [
    {
     "name": "Daniel",
@@ -96,12 +196,12 @@
    }
   ],
   "name": "KiwiKartell",
-  "stars": 0,
+  "stars": 11,
   "tag": "#2CQ9JG29C"
  },
  "end": "20261203T190653.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 25.133333333333333,
   "members": [
    {
     "name": "Mc Neele",
@@ -195,7 +295,7 @@
    }
   ],
   "name": "Nomen Nescio",
-  "stars": 0,
+  "stars": 11,
   "tag": "#280GU8GU"
  },
  "round": 1,
