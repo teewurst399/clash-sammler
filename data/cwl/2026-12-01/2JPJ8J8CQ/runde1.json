@@ -1,8 +1,152 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#GJGGGC8P9",
+   "ath": 19,
+   "d": "#999UUPGC8",
+   "dth": 19,
+   "dur": 134,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Y9Y0RJJ20",
+   "ath": 19,
+   "d": "#UGUP0YG2",
+   "dth": 19,
+   "dur": 178,
+   "o": 2,
+   "p": 69,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#LYUVQG8JJ",
+   "ath": 19,
+   "d": "#2LYYCVC8R",
+   "dth": 19,
+   "dur": 144,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QCUGR2PL0",
+   "ath": 19,
+   "d": "#9QRV2GR",
+   "dth": 19,
+   "dur": 113,
+   "o": 4,
+   "p": 96,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#QPCU2VYU9",
+   "ath": 19,
+   "d": "#VVYJ9YLQ",
+   "dth": 19,
+   "dur": 180,
+   "o": 5,
+   "p": 96,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#9QRV2GR",
+   "ath": 19,
+   "d": "#LVC299VUU",
+   "dth": 19,
+   "dur": 156,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PJYQGV00",
+   "ath": 19,
+   "d": "#UU9CG2YL",
+   "dth": 19,
+   "dur": 125,
+   "o": 7,
+   "p": 86,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#99JJY9RP",
+   "ath": 19,
+   "d": "#20LVCQPQQ",
+   "dth": 19,
+   "dur": 145,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QG0UJ2RRV",
+   "ath": 19,
+   "d": "#2PGPUGJG9",
+   "dth": 19,
+   "dur": 156,
+   "o": 9,
+   "p": 69,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2UQCR89RV",
+   "ath": 19,
+   "d": "#8JRJP8JV",
+   "dth": 19,
+   "dur": 143,
+   "o": 10,
+   "p": 66,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#J00G9GC",
+   "ath": 19,
+   "d": "#Y9Y0RJJ20",
+   "dth": 19,
+   "dur": 180,
+   "o": 11,
+   "p": 71,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#8JYPLRQ20",
+   "ath": 19,
+   "d": "#RJU9G9YL",
+   "dth": 19,
+   "dur": 146,
+   "o": 12,
+   "p": 90,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#GGLCVPG8U",
+   "ath": 19,
+   "d": "#8QY08ULP",
+   "dth": 19,
+   "dur": 146,
+   "o": 13,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 23.8,
   "members": [
    {
     "name": "Phobos",
@@ -96,12 +240,12 @@
    }
   ],
   "name": "Pokerzone",
-  "stars": 0,
+  "stars": 10,
   "tag": "#2JPJ8J8CQ"
  },
  "end": "20261203T131901.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 52.4,
   "members": [
    {
     "name": "ツᴅᴇvιʟ๛тʀầɴ๛",
@@ -195,13 +339,13 @@
    }
   ],
   "name": "Anh em 3 Miền",
-  "stars": 0,
+  "stars": 21,
   "tag": "#2YQPU9UQL"
  },
  "round": 1,
  "season": "2026-12-01",
  "start": "20261202T131901.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8JYLRLY82"
