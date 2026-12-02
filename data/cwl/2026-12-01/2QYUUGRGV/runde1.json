@@ -76,6 +76,61 @@
    "p": 77,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#LYQUGGJJ2",
+   "ath": 19,
+   "d": "#URPQR9Q",
+   "dth": 19,
+   "dur": 180,
+   "o": 8,
+   "p": 74,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#L9GLRPG",
+   "ath": 18,
+   "d": "#28QGRV2JJ",
+   "dth": 19,
+   "dur": 180,
+   "o": 9,
+   "p": 94,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#YJQVGGR0Y",
+   "ath": 18,
+   "d": "#GCRRVQL2",
+   "dth": 19,
+   "dur": 129,
+   "o": 10,
+   "p": 92,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2RLR0VY2G",
+   "ath": 19,
+   "d": "#2YVRUYCU9",
+   "dth": 19,
+   "dur": 133,
+   "o": 11,
+   "p": 98,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#RJ2LC000",
+   "ath": 19,
+   "d": "#CRQRL0PV",
+   "dth": 19,
+   "dur": 131,
+   "o": 12,
+   "p": 79,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -179,7 +234,7 @@
  },
  "end": "20261203T195330.000Z",
  "opponent": {
-  "destruction": 27.733333333333334,
+  "destruction": 56.86666666666667,
   "members": [
    {
     "name": "kiki",
@@ -273,7 +328,7 @@
    }
   ],
   "name": "Bombardement",
-  "stars": 10,
+  "stars": 20,
   "tag": "#2Y9UQ8QJ"
  },
  "round": 1,
