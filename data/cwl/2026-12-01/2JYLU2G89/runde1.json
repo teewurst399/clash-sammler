@@ -87,6 +87,61 @@
    "p": 73,
    "s": 1,
    "side": "gegner"
+  },
+  {
+   "a": "#2L28G9RGU",
+   "ath": 19,
+   "d": "#L2C9GGJPJ",
+   "dth": 19,
+   "dur": 110,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#228PY92R9",
+   "ath": 19,
+   "d": "#QY00RQR9",
+   "dth": 19,
+   "dur": 177,
+   "o": 10,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#U9U0QR20",
+   "ath": 19,
+   "d": "#Y0C0PRRUU",
+   "dth": 19,
+   "dur": 111,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9VLJL0QU9",
+   "ath": 19,
+   "d": "#VPQ99RP2",
+   "dth": 19,
+   "dur": 180,
+   "o": 12,
+   "p": 99,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#UG90JU0Y",
+   "ath": 18,
+   "d": "#GRYRPV2Y8",
+   "dth": 19,
+   "dur": 136,
+   "o": 13,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -190,7 +245,7 @@
  },
  "end": "20261203T194210.000Z",
  "opponent": {
-  "destruction": 17.8,
+  "destruction": 51.06666666666667,
   "members": [
    {
     "name": "TaserFace",
@@ -284,7 +339,7 @@
    }
   ],
   "name": "TheNorth",
-  "stars": 6,
+  "stars": 20,
   "tag": "#2GQVYP9GV"
  },
  "round": 1,

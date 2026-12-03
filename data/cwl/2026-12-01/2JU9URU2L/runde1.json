@@ -142,6 +142,28 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#UPVG8J2R",
+   "ath": 19,
+   "d": "#22J8GYP8L",
+   "dth": 19,
+   "dur": 149,
+   "o": 14,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8Q8992RVY",
+   "ath": 19,
+   "d": "#GPY0LC9",
+   "dth": 19,
+   "dur": 149,
+   "o": 15,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -245,7 +267,7 @@
  },
  "end": "20261203T184840.000Z",
  "opponent": {
-  "destruction": 26.666666666666668,
+  "destruction": 40.0,
   "members": [
    {
     "name": "Billa",
@@ -339,7 +361,7 @@
    }
   ],
   "name": "WAR CONQUEROR",
-  "stars": 12,
+  "stars": 18,
   "tag": "#2RY9V8YCY"
  },
  "round": 1,

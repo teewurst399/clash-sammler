@@ -142,11 +142,77 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#2YLYJ9Y29",
+   "ath": 19,
+   "d": "#LQQJ9L9QY",
+   "dth": 19,
+   "dur": 172,
+   "o": 14,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QQ2UU92Y9",
+   "ath": 19,
+   "d": "#GPV9V8UJ",
+   "dth": 19,
+   "dur": 176,
+   "o": 15,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9LP2V8CJ",
+   "ath": 19,
+   "d": "#222982QQC",
+   "dth": 19,
+   "dur": 180,
+   "o": 16,
+   "p": 90,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#9RJQGG",
+   "ath": 19,
+   "d": "#LGVQ8YYPV",
+   "dth": 19,
+   "dur": 169,
+   "o": 17,
+   "p": 68,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#PJPCLJGVU",
+   "ath": 19,
+   "d": "#2PY0U8UVQ",
+   "dth": 19,
+   "dur": 180,
+   "o": 18,
+   "p": 94,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#YLCQQLVV8",
+   "ath": 19,
+   "d": "#JCCRVY0R",
+   "dth": 19,
+   "dur": 144,
+   "o": 19,
+   "p": 79,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 52.13333333333333,
+  "destruction": 64.8,
   "members": [
    {
     "name": "Lu",
@@ -240,12 +306,12 @@
    }
   ],
   "name": "Beerenbrüder",
-  "stars": 22,
+  "stars": 27,
   "tag": "#2YGLUYJPR"
  },
  "end": "20261203T155650.000Z",
  "opponent": {
-  "destruction": 32.2,
+  "destruction": 54.93333333333333,
   "members": [
    {
     "name": "Ares",
@@ -339,7 +405,7 @@
    }
   ],
   "name": "분노의 질주",
-  "stars": 14,
+  "stars": 23,
   "tag": "#2YY82PPRQ"
  },
  "round": 1,

@@ -21,6 +21,17 @@
    "p": 92,
    "s": 2,
    "side": "clan"
+  },
+  {
+   "a": "#YQYJGP2J",
+   "ath": 19,
+   "d": "#PCPJGJ2J2",
+   "dth": 19,
+   "dur": 107,
+   "o": 3,
+   "p": 82,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -124,7 +135,7 @@
  },
  "end": "20261203T201632.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 5.466666666666667,
   "members": [
    {
     "name": "Koba",
@@ -218,7 +229,7 @@
    }
   ],
   "name": "Boere Oorlog",
-  "stars": 0,
+  "stars": 2,
   "tag": "#80J2PYV0"
  },
  "round": 1,
