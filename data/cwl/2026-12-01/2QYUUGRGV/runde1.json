@@ -230,6 +230,17 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#QR2GV8P98",
+   "ath": 18,
+   "d": "#LJV8U02R2",
+   "dth": 19,
+   "dur": 111,
+   "o": 22,
+   "p": 82,
+   "s": 1,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -333,7 +344,7 @@
  },
  "end": "20261203T195330.000Z",
  "opponent": {
-  "destruction": 63.53333333333333,
+  "destruction": 69.0,
   "members": [
    {
     "name": "kiki",
@@ -427,7 +438,7 @@
    }
   ],
   "name": "Bombardement",
-  "stars": 23,
+  "stars": 24,
   "tag": "#2Y9UQ8QJ"
  },
  "round": 1,

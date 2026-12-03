@@ -1,5 +1,28 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#9PGL2C8YJ",
+   "ath": 19,
+   "d": "#8JRJP8JV",
+   "dth": 19,
+   "dur": 180,
+   "o": 1,
+   "p": 93,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#GJP82GPG",
+   "ath": 19,
+   "d": "#2CCYJQLYR",
+   "dth": 19,
+   "dur": 151,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
   "destruction": 0.0,
@@ -101,7 +124,7 @@
  },
  "end": "20261204T131909.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 12.866666666666667,
   "members": [
    {
     "name": "javichu",
@@ -195,13 +218,13 @@
    }
   ],
   "name": "GOD'S IMPERIUM",
-  "stars": 0,
+  "stars": 5,
   "tag": "#2R8R8RCQ8"
  },
  "round": 2,
  "season": "2026-12-01",
  "start": "20261203T131909.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8JYG8VL02"

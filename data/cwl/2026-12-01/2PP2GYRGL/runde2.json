@@ -1,8 +1,86 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#YJJC808P2",
+   "ath": 19,
+   "d": "#YU2P0GGG8",
+   "dth": 19,
+   "dur": 142,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GYGQRPRYQ",
+   "ath": 19,
+   "d": "#L9CCUV2C8",
+   "dth": 19,
+   "dur": 150,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#98PLQ88UG",
+   "ath": 19,
+   "d": "#29Q9Q00UR",
+   "dth": 19,
+   "dur": 141,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#88VYJ9L89",
+   "ath": 19,
+   "d": "#LJ8CJ8QJ",
+   "dth": 19,
+   "dur": 150,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8GL88V9YG",
+   "ath": 19,
+   "d": "#YJY9RU8",
+   "dth": 19,
+   "dur": 180,
+   "o": 5,
+   "p": 95,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#QQ8VCVQPJ",
+   "ath": 19,
+   "d": "#GGUJGRQQ",
+   "dth": 19,
+   "dur": 169,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8RQJL8YC0",
+   "ath": 19,
+   "d": "#2VJ29PPY",
+   "dth": 19,
+   "dur": 155,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 19.666666666666668,
   "members": [
    {
     "name": "{HG} Kratos",
@@ -96,12 +174,12 @@
    }
   ],
   "name": "Hoher Geheimrat",
-  "stars": 0,
+  "stars": 8,
   "tag": "#2PP2GYRGL"
  },
  "end": "20261204T123529.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 26.666666666666668,
   "members": [
    {
     "name": "令堂癖衍貝苟淦",
@@ -195,13 +273,13 @@
    }
   ],
   "name": "酒寺要對決",
-  "stars": 0,
+  "stars": 12,
   "tag": "#2C2QPCLGC"
  },
  "round": 2,
  "season": "2026-12-01",
  "start": "20261203T123529.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8QRGRYJR2"

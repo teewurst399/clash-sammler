@@ -252,11 +252,33 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#QGLPCL08Q",
+   "ath": 19,
+   "d": "#2GYGYQV0",
+   "dth": 19,
+   "dur": 180,
+   "o": 24,
+   "p": 71,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#GPQJC209Y",
+   "ath": 16,
+   "d": "#2RG0VLGP",
+   "dth": 18,
+   "dur": 132,
+   "o": 25,
+   "p": 88,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 55.86666666666667,
+  "destruction": 66.46666666666667,
   "members": [
    {
     "name": "CrazySheep",
@@ -350,7 +372,7 @@
    }
   ],
   "name": "#BS# League",
-  "stars": 22,
+  "stars": 25,
   "tag": "#2RJLVJLG2"
  },
  "end": "20261203T191110.000Z",

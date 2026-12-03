@@ -263,6 +263,28 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#22G08YQQU",
+   "ath": 19,
+   "d": "#9YUJY9YV",
+   "dth": 19,
+   "dur": 145,
+   "o": 25,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8PULQRQJP",
+   "ath": 19,
+   "d": "#9UJ2RPU0P",
+   "dth": 19,
+   "dur": 150,
+   "o": 26,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -366,7 +388,7 @@
  },
  "end": "20261203T192643.000Z",
  "opponent": {
-  "destruction": 57.4,
+  "destruction": 70.73333333333333,
   "members": [
    {
     "name": "tallo01",
@@ -460,7 +482,7 @@
    }
   ],
   "name": "L'ORDINE AUREO",
-  "stars": 23,
+  "stars": 29,
   "tag": "#2J00LRJRR"
  },
  "round": 1,

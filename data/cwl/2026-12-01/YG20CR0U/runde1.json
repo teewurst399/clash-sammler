@@ -109,11 +109,55 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#YYRCJ2GR8",
+   "ath": 19,
+   "d": "#99980LUUQ",
+   "dth": 19,
+   "dur": 137,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8V8RYRPL9",
+   "ath": 19,
+   "d": "#G0P0G8L9",
+   "dth": 19,
+   "dur": 144,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#U8C2JPUV",
+   "ath": 19,
+   "d": "#YQPG9CRRR",
+   "dth": 19,
+   "dur": 161,
+   "o": 13,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2PRQC98PU",
+   "ath": 19,
+   "d": "#LQ9YVU2PL",
+   "dth": 19,
+   "dur": 83,
+   "o": 14,
+   "p": 82,
+   "s": 1,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 33.333333333333336,
+  "destruction": 46.666666666666664,
   "members": [
    {
     "name": "shokzy",
@@ -207,12 +251,12 @@
    }
   ],
   "name": "Gammazone",
-  "stars": 15,
+  "stars": 21,
   "tag": "#YG20CR0U"
  },
  "end": "20261203T233224.000Z",
  "opponent": {
-  "destruction": 33.333333333333336,
+  "destruction": 45.46666666666667,
   "members": [
    {
     "name": "Vader",
@@ -306,7 +350,7 @@
    }
   ],
   "name": "BR ELITE",
-  "stars": 15,
+  "stars": 19,
   "tag": "#2P988YUL"
  },
  "round": 1,
