@@ -1,8 +1,64 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#QPVU09VYG",
+   "ath": 19,
+   "d": "#2RLL0202J",
+   "dth": 19,
+   "dur": 90,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8UQCP2LYP",
+   "ath": 19,
+   "d": "#PCY8U98LR",
+   "dth": 19,
+   "dur": 156,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PCY8U98LR",
+   "ath": 19,
+   "d": "#PC20YLGJ8",
+   "dth": 19,
+   "dur": 130,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2U9PPU2P9",
+   "ath": 19,
+   "d": "#PCU2U8QPP",
+   "dth": 19,
+   "dur": 136,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QQQPJJVGU",
+   "ath": 19,
+   "d": "#LVLULGQ88",
+   "dth": 18,
+   "dur": 111,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 26.666666666666668,
   "members": [
    {
     "name": "DTA Insomniac",
@@ -96,12 +152,12 @@
    }
   ],
   "name": "Infructus",
-  "stars": 0,
+  "stars": 12,
   "tag": "#2QQJQ2CJP"
  },
  "end": "20261204T203501.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 6.666666666666667,
   "members": [
    {
     "name": "alidanger",
@@ -195,13 +251,13 @@
    }
   ],
   "name": "!!MOLA!!",
-  "stars": 0,
+  "stars": 3,
   "tag": "#8J9L8VLJ"
  },
  "round": 2,
  "season": "2026-12-01",
  "start": "20261203T203501.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8RQP2UQQ8"

@@ -1,8 +1,42 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#J2YQRQQ",
+   "ath": 19,
+   "d": "#GQRJGR880",
+   "dth": 19,
+   "dur": 156,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9PJJ80JYQ",
+   "ath": 19,
+   "d": "#8LLCLP8P8",
+   "dth": 19,
+   "dur": 151,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#P9PJV8CQ2",
+   "ath": 19,
+   "d": "#YRUCPQ0U",
+   "dth": 19,
+   "dur": 169,
+   "o": 3,
+   "p": 89,
+   "s": 2,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 19.266666666666666,
   "members": [
    {
     "name": "×ºkͥyuͣuͫº×",
@@ -96,7 +130,7 @@
    }
   ],
   "name": "Thirdzone",
-  "stars": 0,
+  "stars": 8,
   "tag": "#2GCQLVPR9"
  },
  "end": "20261204T200848.000Z",

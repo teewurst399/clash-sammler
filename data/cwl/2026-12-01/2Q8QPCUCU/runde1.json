@@ -263,11 +263,77 @@
    "p": 86,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#JU2PP08Q",
+   "ath": 19,
+   "d": "#2QLQL9YC0",
+   "dth": 19,
+   "dur": 180,
+   "o": 25,
+   "p": 90,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#CU890",
+   "ath": 19,
+   "d": "#8R2P8CUUU",
+   "dth": 19,
+   "dur": 180,
+   "o": 26,
+   "p": 94,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2YU0U2VLP",
+   "ath": 19,
+   "d": "#L9JU28J8",
+   "dth": 19,
+   "dur": 147,
+   "o": 27,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q2V9LQPQ8",
+   "ath": 19,
+   "d": "#LQGLQ9QQ0",
+   "dth": 19,
+   "dur": 161,
+   "o": 28,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YU9JU8GY8",
+   "ath": 19,
+   "d": "#902C29LU9",
+   "dth": 19,
+   "dur": 159,
+   "o": 29,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PYCU0PQY0",
+   "ath": 18,
+   "d": "#QUL2VY20",
+   "dth": 19,
+   "dur": 180,
+   "o": 30,
+   "p": 99,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 92.06666666666666,
+  "destruction": 98.73333333333333,
   "members": [
    {
     "name": "FL • Kaiser",
@@ -361,12 +427,12 @@
    }
   ],
   "name": "Der Obstorden",
-  "stars": 39,
+  "stars": 42,
   "tag": "#2Q8QPCUCU"
  },
  "end": "20261203T212650.000Z",
  "opponent": {
-  "destruction": 60.46666666666667,
+  "destruction": 92.66666666666667,
   "members": [
    {
     "name": "GTAgatg",
@@ -460,13 +526,13 @@
    }
   ],
   "name": "RomaniaFTW",
-  "stars": 24,
+  "stars": 36,
   "tag": "#P2R90R0R"
  },
  "round": 1,
  "season": "2026-12-01",
  "start": "20261202T212650.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8QRU2QJ0U"

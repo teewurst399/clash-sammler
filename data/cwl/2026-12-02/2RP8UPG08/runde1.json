@@ -142,11 +142,77 @@
    "p": 82,
    "s": 1,
    "side": "clan"
+  },
+  {
+   "a": "#89L8LCV8Y",
+   "ath": 19,
+   "d": "#L0L892LY0",
+   "dth": 19,
+   "dur": 167,
+   "o": 14,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#L8G8GR0C9",
+   "ath": 19,
+   "d": "#90RRGGVUJ",
+   "dth": 19,
+   "dur": 150,
+   "o": 15,
+   "p": 80,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#P22RQPPL",
+   "ath": 19,
+   "d": "#U80R2VLL",
+   "dth": 19,
+   "dur": 119,
+   "o": 16,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Y2GGYPC8J",
+   "ath": 19,
+   "d": "#P8JQRJY00",
+   "dth": 19,
+   "dur": 124,
+   "o": 17,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#90RRGGVUJ",
+   "ath": 19,
+   "d": "#9JPGGJC0Y",
+   "dth": 19,
+   "dur": 163,
+   "o": 18,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#U80R2VLL",
+   "ath": 19,
+   "d": "#9RLUPVCVL",
+   "dth": 19,
+   "dur": 102,
+   "o": 19,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 50.266666666666666,
+  "destruction": 75.6,
   "members": [
    {
     "name": "G!B Betzzz",
@@ -240,12 +306,12 @@
    }
   ],
   "name": "Get Defeated!",
-  "stars": 19,
+  "stars": 30,
   "tag": "#2RP8UPG08"
  },
  "end": "20261204T160653.000Z",
  "opponent": {
-  "destruction": 31.066666666666666,
+  "destruction": 44.4,
   "members": [
    {
     "name": "MadsU",
@@ -339,7 +405,7 @@
    }
   ],
   "name": "DK 2nd Brigade",
-  "stars": 11,
+  "stars": 17,
   "tag": "#RGV2JCG"
  },
  "round": 1,

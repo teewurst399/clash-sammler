@@ -21,11 +21,77 @@
    "p": 95,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#2YV9VC022",
+   "ath": 19,
+   "d": "#GCJ2GQ",
+   "dth": 19,
+   "dur": 147,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#28220L22C",
+   "ath": 19,
+   "d": "#8PY8Y9CJ",
+   "dth": 19,
+   "dur": 143,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GY09JUL98",
+   "ath": 19,
+   "d": "#J9JJUUPY",
+   "dth": 19,
+   "dur": 146,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PR8R0L29U",
+   "ath": 19,
+   "d": "#Q9CG2CLQR",
+   "dth": 19,
+   "dur": 133,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9QG8UPPP2",
+   "ath": 19,
+   "d": "#9QLYQPP2",
+   "dth": 19,
+   "dur": 117,
+   "o": 7,
+   "p": 79,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#LVLRC02UY",
+   "ath": 19,
+   "d": "#YVRV088G",
+   "dth": 19,
+   "dur": 150,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 6.666666666666667,
+  "destruction": 40.0,
   "members": [
    {
     "name": "Epictetus III",
@@ -119,12 +185,12 @@
    }
   ],
   "name": "Secondzone",
-  "stars": 3,
+  "stars": 18,
   "tag": "#2QQPYRRCU"
  },
  "end": "20261204T201538.000Z",
  "opponent": {
-  "destruction": 6.333333333333333,
+  "destruction": 11.6,
   "members": [
    {
     "name": "кайзер",
@@ -218,7 +284,7 @@
    }
   ],
   "name": "ВРЕМЕ РАЗДЕЛНО",
-  "stars": 2,
+  "stars": 4,
   "tag": "#8C2YC0P2"
  },
  "round": 2,

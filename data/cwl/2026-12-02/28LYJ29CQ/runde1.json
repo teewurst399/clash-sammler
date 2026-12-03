@@ -1,8 +1,75 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#YU0CJ82U",
+   "ath": 19,
+   "d": "#889J008P0",
+   "dth": 19,
+   "dur": 180,
+   "o": 1,
+   "p": 81,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#8QU2V2Y",
+   "ath": 19,
+   "d": "#8L9RP2UPG",
+   "dth": 19,
+   "dur": 163,
+   "o": 2,
+   "p": 91,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#2GUGV2RCQ",
+   "ath": 19,
+   "d": "#2RRV98GYC",
+   "dth": 19,
+   "dur": 163,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#L92U2GG8C",
+   "ath": 19,
+   "d": "#98PGC8V9",
+   "dth": 19,
+   "dur": 157,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LVL8LYUQU",
+   "ath": 19,
+   "d": "#PYC0RC2V0",
+   "dth": 19,
+   "dur": 179,
+   "o": 5,
+   "p": 99,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#L8CL88VVL",
+   "ath": 19,
+   "d": "#2YVQ90GL",
+   "dth": 19,
+   "dur": 180,
+   "o": 6,
+   "p": 96,
+   "s": 2,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 19.333333333333332,
   "members": [
    {
     "name": " Sindaetwa",
@@ -96,12 +163,12 @@
    }
   ],
   "name": "FruchtLabor",
-  "stars": 0,
+  "stars": 7,
   "tag": "#28LYJ29CQ"
  },
  "end": "20261204T210035.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 18.466666666666665,
   "members": [
    {
     "name": "༒๕ۣۜZΞUS™༒",
@@ -195,13 +262,13 @@
    }
   ],
   "name": "Легенда",
-  "stars": 0,
+  "stars": 7,
   "tag": "#JP9CLQ2Q"
  },
  "round": 1,
  "season": "2026-12-02",
  "start": "20261203T210035.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8L89QLG09"

@@ -1,8 +1,53 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#YUGQJ0LUV",
+   "ath": 19,
+   "d": "#288PP0GUU",
+   "dth": 19,
+   "dur": 142,
+   "o": 1,
+   "p": 87,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#CPQ2J2GV",
+   "ath": 19,
+   "d": "#Q0JQ9U9JR",
+   "dth": 19,
+   "dur": 162,
+   "o": 2,
+   "p": 88,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#LGYUYVG0",
+   "ath": 19,
+   "d": "#J288R0CJ",
+   "dth": 19,
+   "dur": 114,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GJ88QJG8V",
+   "ath": 19,
+   "d": "#V0GQ9G8Q",
+   "dth": 19,
+   "dur": 120,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 13.333333333333334,
   "members": [
    {
     "name": "[GGL] Trixon",
@@ -96,12 +141,12 @@
    }
   ],
   "name": "GermanGladiator",
-  "stars": 0,
+  "stars": 6,
   "tag": "#2Y2L0J20V"
  },
  "end": "20261204T214729.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 11.666666666666666,
   "members": [
    {
     "name": "✴️爪|匚卄卂乇ㄥ✴️",
@@ -195,13 +240,13 @@
    }
   ],
   "name": "Stänkerbude",
-  "stars": 0,
+  "stars": 4,
   "tag": "#2RY20QQPV"
  },
  "round": 2,
  "season": "2026-12-01",
  "start": "20261203T214729.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8RQP98LP0"

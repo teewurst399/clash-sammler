@@ -208,11 +208,44 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#999UUPGC8",
+   "ath": 19,
+   "d": "#8GVGLJPP",
+   "dth": 19,
+   "dur": 111,
+   "o": 20,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#UGUP0YG2",
+   "ath": 19,
+   "d": "#9PGRVGR2",
+   "dth": 19,
+   "dur": 124,
+   "o": 21,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#L8RLYLP8",
+   "ath": 19,
+   "d": "#P0CP8QLR",
+   "dth": 19,
+   "dur": 153,
+   "o": 22,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 51.266666666666666,
+  "destruction": 71.26666666666667,
   "members": [
    {
     "name": "Phobos",
@@ -306,7 +339,7 @@
    }
   ],
   "name": "Pokerzone",
-  "stars": 21,
+  "stars": 30,
   "tag": "#2JPJ8J8CQ"
  },
  "end": "20261204T131909.000Z",
