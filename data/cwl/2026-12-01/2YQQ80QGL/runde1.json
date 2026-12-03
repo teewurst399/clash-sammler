@@ -285,11 +285,55 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#9JPLVQ8RJ",
+   "ath": 19,
+   "d": "#RP92889J",
+   "dth": 19,
+   "dur": 147,
+   "o": 27,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Q8RPYQ9VC",
+   "ath": 19,
+   "d": "#LY8UL0C0Y",
+   "dth": 18,
+   "dur": 146,
+   "o": 28,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8J0JYLCLV",
+   "ath": 19,
+   "d": "#LJVU20YUL",
+   "dth": 18,
+   "dur": 63,
+   "o": 29,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YJV9VC9PY",
+   "ath": 19,
+   "d": "#LLJPRGPCR",
+   "dth": 18,
+   "dur": 112,
+   "o": 30,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 73.33333333333333,
+  "destruction": 100.0,
   "members": [
    {
     "name": "xXStelioXx",
@@ -383,7 +427,7 @@
    }
   ],
   "name": "Firstzone",
-  "stars": 33,
+  "stars": 45,
   "tag": "#2YQQ80QGL"
  },
  "end": "20261203T192300.000Z",

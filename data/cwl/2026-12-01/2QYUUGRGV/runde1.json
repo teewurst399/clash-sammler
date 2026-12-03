@@ -285,6 +285,28 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#Y8QCJPJUL",
+   "ath": 19,
+   "d": "#Y8V8VYRL",
+   "dth": 19,
+   "dur": 139,
+   "o": 27,
+   "p": 75,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#LJLCPUCY",
+   "ath": 19,
+   "d": "#PGP8J8U9",
+   "dth": 19,
+   "dur": 148,
+   "o": 28,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -388,7 +410,7 @@
  },
  "end": "20261203T195330.000Z",
  "opponent": {
-  "destruction": 75.66666666666667,
+  "destruction": 87.33333333333333,
   "members": [
    {
     "name": "kiki",
@@ -482,7 +504,7 @@
    }
   ],
   "name": "Bombardement",
-  "stars": 27,
+  "stars": 32,
   "tag": "#2Y9UQ8QJ"
  },
  "round": 1,

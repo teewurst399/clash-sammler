@@ -1,8 +1,64 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#GGQQJVLG",
+   "ath": 19,
+   "d": "#RQ2CGRVY",
+   "dth": 19,
+   "dur": 180,
+   "o": 1,
+   "p": 98,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#20L8GGQ9",
+   "ath": 19,
+   "d": "#L8G8GR0C9",
+   "dth": 19,
+   "dur": 110,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QVJUPV8JQ",
+   "ath": 19,
+   "d": "#PPLYUJLR",
+   "dth": 19,
+   "dur": 180,
+   "o": 3,
+   "p": 97,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#P9CV98Y8P",
+   "ath": 19,
+   "d": "#29JR8LQC",
+   "dth": 19,
+   "dur": 122,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8V9P9JJQL",
+   "ath": 19,
+   "d": "#G9JV0URG",
+   "dth": 19,
+   "dur": 111,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 13.333333333333334,
   "members": [
    {
     "name": "G!B Betzzz",
@@ -96,12 +152,12 @@
    }
   ],
   "name": "Get Defeated!",
-  "stars": 0,
+  "stars": 6,
   "tag": "#2RP8UPG08"
  },
  "end": "20261204T160653.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 19.666666666666668,
   "members": [
    {
     "name": "MadsU",
@@ -195,7 +251,7 @@
    }
   ],
   "name": "DK 2nd Brigade",
-  "stars": 0,
+  "stars": 7,
   "tag": "#RGV2JCG"
  },
  "round": 1,

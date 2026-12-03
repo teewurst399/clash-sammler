@@ -1,8 +1,64 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#290QVQ88U",
+   "ath": 19,
+   "d": "#P2CCY9QGP",
+   "dth": 19,
+   "dur": 180,
+   "o": 1,
+   "p": 93,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#28UGG2RY",
+   "ath": 19,
+   "d": "#99VCYVQUL",
+   "dth": 19,
+   "dur": 94,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GUJ0LP",
+   "ath": 19,
+   "d": "#PJLLVRVPL",
+   "dth": 19,
+   "dur": 133,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#UQ298J9R",
+   "ath": 19,
+   "d": "#YQ8QQVCUC",
+   "dth": 19,
+   "dur": 180,
+   "o": 4,
+   "p": 99,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#QG8CP09L",
+   "ath": 19,
+   "d": "#9VGLJ0VUL",
+   "dth": 19,
+   "dur": 162,
+   "o": 5,
+   "p": 97,
+   "s": 2,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 32.6,
   "members": [
    {
     "name": "Predator",
@@ -96,7 +152,7 @@
    }
   ],
   "name": "swiss evil",
-  "stars": 0,
+  "stars": 11,
   "tag": "#29C99G8VC"
  },
  "end": "20261204T155627.000Z",

@@ -43,11 +43,121 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#LY2PCYUCP",
+   "ath": 19,
+   "d": "#QPQLRPLL2",
+   "dth": 19,
+   "dur": 111,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2YRYCRQR0",
+   "ath": 19,
+   "d": "#PGL8RJ00V",
+   "dth": 19,
+   "dur": 157,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2PY0U8UVQ",
+   "ath": 19,
+   "d": "#2QYGP0U0R",
+   "dth": 19,
+   "dur": 126,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QPQLRPLL2",
+   "ath": 19,
+   "d": "#LY2PCYUCP",
+   "dth": 19,
+   "dur": 180,
+   "o": 8,
+   "p": 86,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#LCP9RVPP",
+   "ath": 19,
+   "d": "#2PY0U8UVQ",
+   "dth": 19,
+   "dur": 106,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#88C82JRJC",
+   "ath": 19,
+   "d": "#2YRYCRQR0",
+   "dth": 19,
+   "dur": 136,
+   "o": 10,
+   "p": 89,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#PGQGJ0QGP",
+   "ath": 19,
+   "d": "#LGVQ8YYPV",
+   "dth": 19,
+   "dur": 156,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LQQJ9L9QY",
+   "ath": 19,
+   "d": "#QVR2JGCUR",
+   "dth": 19,
+   "dur": 163,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QPQ9CRPUC",
+   "ath": 19,
+   "d": "#88C82JRJC",
+   "dth": 19,
+   "dur": 180,
+   "o": 13,
+   "p": 94,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#PQUPQYJLU",
+   "ath": 19,
+   "d": "#8LYJLUP8",
+   "dth": 19,
+   "dur": 118,
+   "o": 14,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 5.733333333333333,
+  "destruction": 31.666666666666668,
   "members": [
    {
     "name": "M A X",
@@ -141,12 +251,12 @@
    }
   ],
   "name": "Beerenbrüder",
-  "stars": 2,
+  "stars": 13,
   "tag": "#2YGLUYJPR"
  },
  "end": "20261204T155659.000Z",
  "opponent": {
-  "destruction": 20.0,
+  "destruction": 58.666666666666664,
   "members": [
    {
     "name": "♠️Bяo✨BigFeng",
@@ -240,7 +350,7 @@
    }
   ],
   "name": "顺其自然",
-  "stars": 9,
+  "stars": 25,
   "tag": "#2L2JV9LV0"
  },
  "round": 2,
