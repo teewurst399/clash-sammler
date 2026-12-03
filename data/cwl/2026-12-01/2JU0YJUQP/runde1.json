@@ -219,11 +219,44 @@
    "p": 55,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#289L8V82C",
+   "ath": 19,
+   "d": "#G9RUYYP2",
+   "dth": 19,
+   "dur": 149,
+   "o": 21,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QPVJG99PC",
+   "ath": 19,
+   "d": "#QPP9CCRL",
+   "dth": 19,
+   "dur": 133,
+   "o": 22,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#L8C0VJU82",
+   "ath": 19,
+   "d": "#G80QY9JVV",
+   "dth": 19,
+   "dur": 95,
+   "o": 23,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 47.666666666666664,
+  "destruction": 54.333333333333336,
   "members": [
    {
     "name": "kdg007",
@@ -317,12 +350,12 @@
    }
   ],
   "name": "RAMMBOCK",
-  "stars": 19,
+  "stars": 22,
   "tag": "#2JU0YJUQP"
  },
  "end": "20261203T214354.000Z",
  "opponent": {
-  "destruction": 73.66666666666667,
+  "destruction": 87.0,
   "members": [
    {
     "name": "Danisgrafe",
@@ -416,7 +449,7 @@
    }
   ],
   "name": "this is Sparta!",
-  "stars": 31,
+  "stars": 37,
   "tag": "#R808PUY"
  },
  "round": 1,

@@ -197,11 +197,44 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#Y982G9Q",
+   "ath": 19,
+   "d": "#980YPJPLG",
+   "dth": 19,
+   "dur": 180,
+   "o": 19,
+   "p": 95,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#9JYPV2QCJ",
+   "ath": 19,
+   "d": "#98CP8L2U2",
+   "dth": 19,
+   "dur": 130,
+   "o": 20,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GGQL29CGY",
+   "ath": 19,
+   "d": "#9JYPV2QCJ",
+   "dth": 19,
+   "dur": 173,
+   "o": 21,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 59.06666666666667,
+  "destruction": 72.06666666666666,
   "members": [
    {
     "name": "Mo3Jo3",
@@ -295,12 +328,12 @@
    }
   ],
   "name": "Thirdzone",
-  "stars": 24,
+  "stars": 29,
   "tag": "#2GCQLVPR9"
  },
  "end": "20261203T200843.000Z",
  "opponent": {
-  "destruction": 59.8,
+  "destruction": 66.46666666666667,
   "members": [
    {
     "name": "AFG♠️SHAHAB",
@@ -394,7 +427,7 @@
    }
   ],
   "name": "Afghan Clan",
-  "stars": 25,
+  "stars": 28,
   "tag": "#200Y8PCJ0"
  },
  "round": 1,

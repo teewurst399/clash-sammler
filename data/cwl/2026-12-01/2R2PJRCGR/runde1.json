@@ -120,11 +120,77 @@
    "p": 99,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#LGJYJQ0CR",
+   "ath": 19,
+   "d": "#PG020R8R",
+   "dth": 19,
+   "dur": 113,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LL0Q8GP2C",
+   "ath": 19,
+   "d": "#2GR20RYJJ",
+   "dth": 19,
+   "dur": 168,
+   "o": 13,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2220RR",
+   "ath": 19,
+   "d": "#QYJ0QQLL",
+   "dth": 19,
+   "dur": 104,
+   "o": 14,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2L2UJQCYY",
+   "ath": 18,
+   "d": "#82PGLY9YV",
+   "dth": 18,
+   "dur": 122,
+   "o": 15,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GQ2UL88V9",
+   "ath": 18,
+   "d": "#2L2UJQCYY",
+   "dth": 18,
+   "dur": 98,
+   "o": 16,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PCPJGJ2J2",
+   "ath": 19,
+   "d": "#YV2G8L0Y",
+   "dth": 19,
+   "dur": 95,
+   "o": 17,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 26.133333333333333,
+  "destruction": 52.8,
   "members": [
    {
     "name": "leo\"::",
@@ -218,12 +284,12 @@
    }
   ],
   "name": "the forgotten",
-  "stars": 11,
+  "stars": 23,
   "tag": "#2R2PJRCGR"
  },
  "end": "20261203T201632.000Z",
  "opponent": {
-  "destruction": 45.4,
+  "destruction": 58.733333333333334,
   "members": [
    {
     "name": "Koba",
@@ -317,7 +383,7 @@
    }
   ],
   "name": "Boere Oorlog",
-  "stars": 19,
+  "stars": 25,
   "tag": "#80J2PYV0"
  },
  "round": 1,

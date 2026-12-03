@@ -252,11 +252,33 @@
    "p": 95,
    "s": 2,
    "side": "clan"
+  },
+  {
+   "a": "#9JUJU8VV",
+   "ath": 18,
+   "d": "#L8CVRL8C",
+   "dth": 19,
+   "dur": 180,
+   "o": 24,
+   "p": 79,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#R8RC0Q2C",
+   "ath": 19,
+   "d": "#8YQ0ULGQ",
+   "dth": 19,
+   "dur": 147,
+   "o": 25,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 58.46666666666667,
+  "destruction": 65.13333333333334,
   "members": [
    {
     "name": "28",
@@ -350,12 +372,12 @@
    }
   ],
   "name": "Betazone",
-  "stars": 25,
+  "stars": 28,
   "tag": "#2QLJ99LRJ"
  },
  "end": "20261203T193352.000Z",
  "opponent": {
-  "destruction": 90.6,
+  "destruction": 95.86666666666666,
   "members": [
    {
     "name": "岐阜の負け犬:small",
@@ -449,7 +471,7 @@
    }
   ],
   "name": "Pentagon",
-  "stars": 40,
+  "stars": 42,
   "tag": "#9QVLPPYU"
  },
  "round": 1,

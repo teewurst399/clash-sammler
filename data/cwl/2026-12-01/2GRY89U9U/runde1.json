@@ -384,11 +384,110 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#GV2GJLRVG",
+   "ath": 19,
+   "d": "#GVGCJP08",
+   "dth": 19,
+   "dur": 151,
+   "o": 36,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LC98P20YY",
+   "ath": 19,
+   "d": "#YY0888Q2Q",
+   "dth": 18,
+   "dur": 150,
+   "o": 37,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#29PPYVGQP",
+   "ath": 19,
+   "d": "#PLPY0VL0V",
+   "dth": 19,
+   "dur": 143,
+   "o": 38,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Y922CJ8YV",
+   "ath": 18,
+   "d": "#QVYJ9C0U9",
+   "dth": 19,
+   "dur": 155,
+   "o": 39,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9J00JJQ8G",
+   "ath": 18,
+   "d": "#9JGLJRY09",
+   "dth": 19,
+   "dur": 130,
+   "o": 40,
+   "p": 81,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#8CV00VR0R",
+   "ath": 19,
+   "d": "#QV29Q0Q0V",
+   "dth": 19,
+   "dur": 160,
+   "o": 41,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9VVPVLVL",
+   "ath": 19,
+   "d": "#QCLLVCQUR",
+   "dth": 18,
+   "dur": 158,
+   "o": 42,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9V92QYLJR",
+   "ath": 19,
+   "d": "#29PPYVGQP",
+   "dth": 19,
+   "dur": 146,
+   "o": 43,
+   "p": 74,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#CUC9JYU",
+   "ath": 19,
+   "d": "#8Y8JCJRUU",
+   "dth": 18,
+   "dur": 99,
+   "o": 44,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 72.86666666666666,
+  "destruction": 89.53333333333333,
   "members": [
    {
     "name": "Zerbrösler",
@@ -572,12 +671,12 @@
    }
   ],
   "name": "Get Clapped!",
-  "stars": 64,
+  "stars": 79,
   "tag": "#2GRY89U9U"
  },
  "end": "20261203T185201.000Z",
  "opponent": {
-  "destruction": 40.8,
+  "destruction": 52.63333333333333,
   "members": [
    {
     "name": "ATANKI",
@@ -761,7 +860,7 @@
    }
   ],
   "name": "BrOkEn WiNgS",
-  "stars": 36,
+  "stars": 46,
   "tag": "#JJ2UVGR8"
  },
  "round": 1,
