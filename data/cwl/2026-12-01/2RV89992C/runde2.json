@@ -1,8 +1,152 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#YRYQ2V8R8",
+   "ath": 17,
+   "d": "#GVPL0YQRY",
+   "dth": 18,
+   "dur": 94,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#JR0R0LC9",
+   "ath": 16,
+   "d": "#RPQRVURYJ",
+   "dth": 16,
+   "dur": 75,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LYL89Q090",
+   "ath": 18,
+   "d": "#2G2G02LG",
+   "dth": 19,
+   "dur": 117,
+   "o": 3,
+   "p": 63,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#L9URVCQUV",
+   "ath": 19,
+   "d": "#PR9CPRPCP",
+   "dth": 19,
+   "dur": 157,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LQ8Y9CQLL",
+   "ath": 18,
+   "d": "#CUCCQJRC",
+   "dth": 19,
+   "dur": 90,
+   "o": 5,
+   "p": 56,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2G02080V2",
+   "ath": 19,
+   "d": "#PLJRPCQLU",
+   "dth": 19,
+   "dur": 143,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2GY0QC80R",
+   "ath": 18,
+   "d": "#LJCYYY8JP",
+   "dth": 18,
+   "dur": 86,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YYV9Q8CCG",
+   "ath": 18,
+   "d": "#8QVUJQ900",
+   "dth": 16,
+   "dur": 60,
+   "o": 8,
+   "p": 67,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#CUCCQJRC",
+   "ath": 19,
+   "d": "#LQ8Y9CQLL",
+   "dth": 18,
+   "dur": 86,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GQQ2Q2V2Y",
+   "ath": 19,
+   "d": "#R8CQ80LC8",
+   "dth": 18,
+   "dur": 80,
+   "o": 10,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8QVUJQ900",
+   "ath": 16,
+   "d": "#GUUVYRCVR",
+   "dth": 18,
+   "dur": 119,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Q2GUJ2Y88",
+   "ath": 17,
+   "d": "#YYV9Q8CCG",
+   "dth": 18,
+   "dur": 75,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#CY082UQ0",
+   "ath": 19,
+   "d": "#8YQC0PUPV",
+   "dth": 19,
+   "dur": 106,
+   "o": 13,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 33.333333333333336,
   "members": [
    {
     "name": "Dschini -L-",
@@ -186,12 +330,12 @@
    }
   ],
   "name": "FruchtLabor V",
-  "stars": 0,
+  "stars": 30,
   "tag": "#2RV89992C"
  },
  "end": "20261204T190844.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 6.2,
   "members": [
    {
     "name": "Scorpio",
@@ -293,7 +437,7 @@
     "name": "Vegeta",
     "pos": 5,
     "tag": "#8YQC0PUPV",
-    "th": 18
+    "th": 19
    },
    {
     "name": "Mephan 5",
@@ -375,13 +519,13 @@
    }
   ],
   "name": "Die Gewinner",
-  "stars": 0,
+  "stars": 6,
   "tag": "#2RLJRRPGQ"
  },
  "round": 2,
  "season": "2026-12-01",
  "start": "20261203T190844.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 30,
  "type": "cwl",
  "warTag": "#8YVLY9802"

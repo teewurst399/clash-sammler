@@ -615,11 +615,44 @@
    "p": 77,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#LUGJ88VC",
+   "ath": 16,
+   "d": "#GPRRQLRLJ",
+   "dth": 17,
+   "dur": 121,
+   "o": 57,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#89299QPG0",
+   "ath": 15,
+   "d": "#GUU98LU2V",
+   "dth": 14,
+   "dur": 125,
+   "o": 58,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#L02RYJULQ",
+   "ath": 18,
+   "d": "#22YLY2QU0",
+   "dth": 19,
+   "dur": 128,
+   "o": 59,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 92.66666666666667,
+  "destruction": 99.33333333333333,
   "members": [
    {
     "name": "「BTR」T.TV/MB",
@@ -803,12 +836,12 @@
    }
   ],
   "name": "Get Smurfed!",
-  "stars": 80,
+  "stars": 86,
   "tag": "#2J0JLGRRR"
  },
  "end": "20261203T195332.000Z",
  "opponent": {
-  "destruction": 87.33333333333333,
+  "destruction": 90.66666666666667,
   "members": [
    {
     "name": "Onacixem",
@@ -992,13 +1025,13 @@
    }
   ],
   "name": "Dutch boys",
-  "stars": 75,
+  "stars": 78,
   "tag": "#2CPP9C8G8"
  },
  "round": 1,
  "season": "2026-12-01",
  "start": "20261202T195332.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 30,
  "type": "cwl",
  "warTag": "#8RCGPGV08"

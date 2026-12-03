@@ -1,8 +1,31 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#QL099JRLR",
+   "ath": 19,
+   "d": "#2LLJYGCGP",
+   "dth": 19,
+   "dur": 113,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#89U0UJJQ",
+   "ath": 19,
+   "d": "#R9LRP8J2",
+   "dth": 19,
+   "dur": 152,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 6.666666666666667,
   "members": [
    {
     "name": "Fįkį♚",
@@ -96,12 +119,12 @@
    }
   ],
   "name": "Fourthzone",
-  "stars": 0,
+  "stars": 3,
   "tag": "#2GU0V2VCR"
  },
  "end": "20261204T200230.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 6.666666666666667,
   "members": [
    {
     "name": "Rafson Zafiiqa",
@@ -195,13 +218,13 @@
    }
   ],
   "name": "Midday Legion",
-  "stars": 0,
+  "stars": 3,
   "tag": "#2GLJCGU90"
  },
  "round": 2,
  "season": "2026-12-01",
  "start": "20261203T200230.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8J9RYRCQJ"

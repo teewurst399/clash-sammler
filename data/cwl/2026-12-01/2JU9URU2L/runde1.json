@@ -318,6 +318,17 @@
    "p": 92,
    "s": 2,
    "side": "clan"
+  },
+  {
+   "a": "#8YRC82CG2",
+   "ath": 19,
+   "d": "#2GGV0VJCG",
+   "dth": 19,
+   "dur": 156,
+   "o": 30,
+   "p": 99,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -421,7 +432,7 @@
  },
  "end": "20261203T184840.000Z",
  "opponent": {
-  "destruction": 91.0,
+  "destruction": 97.6,
   "members": [
    {
     "name": "Billa",
@@ -515,13 +526,13 @@
    }
   ],
   "name": "WAR CONQUEROR",
-  "stars": 39,
+  "stars": 41,
   "tag": "#2RY9V8YCY"
  },
  "round": 1,
  "season": "2026-12-01",
  "start": "20261202T184840.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8JRQCJLRP"

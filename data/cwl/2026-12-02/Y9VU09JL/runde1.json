@@ -120,11 +120,88 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#YLQJJ9UU8",
+   "ath": 19,
+   "d": "#LYP2Q9VL2",
+   "dth": 19,
+   "dur": 129,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9VRQ9L9J",
+   "ath": 19,
+   "d": "#8Q8L2V880",
+   "dth": 19,
+   "dur": 174,
+   "o": 13,
+   "p": 97,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#PQRRP08C9",
+   "ath": 19,
+   "d": "#9UL2CC2V",
+   "dth": 19,
+   "dur": 160,
+   "o": 14,
+   "p": 96,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#LJP8JL880",
+   "ath": 19,
+   "d": "#LLG2YQCCV",
+   "dth": 19,
+   "dur": 180,
+   "o": 15,
+   "p": 93,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#2GLQ2GLY9",
+   "ath": 19,
+   "d": "#J8PY0JPY",
+   "dth": 19,
+   "dur": 149,
+   "o": 16,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2UCVU9YY9",
+   "ath": 19,
+   "d": "#2UC28LLQ9",
+   "dth": 19,
+   "dur": 180,
+   "o": 17,
+   "p": 99,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#QYJC0CGLG",
+   "ath": 19,
+   "d": "#9VRQ9L9J",
+   "dth": 19,
+   "dur": 131,
+   "o": 18,
+   "p": 83,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 6.0,
+  "destruction": 45.0,
   "members": [
    {
     "name": "Rising⚡️Mika",
@@ -218,12 +295,12 @@
    }
   ],
   "name": "Rising Phoenix",
-  "stars": 2,
+  "stars": 15,
   "tag": "#Y9VU09JL"
  },
  "end": "20261204T140412.000Z",
  "opponent": {
-  "destruction": 61.86666666666667,
+  "destruction": 67.4,
   "members": [
    {
     "name": "Zaraki",
@@ -317,7 +394,7 @@
    }
   ],
   "name": "WestLife",
-  "stars": 26,
+  "stars": 28,
   "tag": "#QR8RQJGV"
  },
  "round": 1,

@@ -648,6 +648,17 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#2PLL2LJQ",
+   "ath": 19,
+   "d": "#2G02080V2",
+   "dth": 19,
+   "dur": 119,
+   "o": 60,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -841,7 +852,7 @@
  },
  "end": "20261203T190313.000Z",
  "opponent": {
-  "destruction": 83.93333333333334,
+  "destruction": 87.26666666666667,
   "members": [
    {
     "name": "Kasper",
@@ -1025,13 +1036,13 @@
    }
   ],
   "name": "Norske raidere",
-  "stars": 65,
+  "stars": 68,
   "tag": "#2JVQYVU0"
  },
  "round": 1,
  "season": "2026-12-01",
  "start": "20261202T190313.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 30,
  "type": "cwl",
  "warTag": "#8YVPGQVPV"

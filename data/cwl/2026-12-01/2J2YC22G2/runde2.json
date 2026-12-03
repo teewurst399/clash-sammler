@@ -1,8 +1,108 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#2RRR0LV8C",
+   "ath": 19,
+   "d": "#YRP0PPC2V",
+   "dth": 18,
+   "dur": 108,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#G80CV9CPU",
+   "ath": 19,
+   "d": "#9C80UJ8UC",
+   "dth": 19,
+   "dur": 151,
+   "o": 2,
+   "p": 79,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#P9LP9QYGJ",
+   "ath": 19,
+   "d": "#8VC2CCPYL",
+   "dth": 19,
+   "dur": 143,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9JP2LJR9",
+   "ath": 19,
+   "d": "#2J9VJP89Y",
+   "dth": 19,
+   "dur": 130,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2QRYPCV8P",
+   "ath": 19,
+   "d": "#8GQQJYJJR",
+   "dth": 19,
+   "dur": 137,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QG2L0JC8",
+   "ath": 19,
+   "d": "#LVGV8CRJ2",
+   "dth": 19,
+   "dur": 113,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LLLCPPUY",
+   "ath": 19,
+   "d": "#8J8LCJUR9",
+   "dth": 19,
+   "dur": 180,
+   "o": 7,
+   "p": 97,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#L22PJP8VQ",
+   "ath": 19,
+   "d": "#2L2V0JGL2",
+   "dth": 19,
+   "dur": 130,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Q9JRU8G2",
+   "ath": 19,
+   "d": "#8JVVJGRQL",
+   "dth": 19,
+   "dur": 149,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 58.4,
   "members": [
    {
     "name": "G!B Zekrom",
@@ -96,7 +196,7 @@
    }
   ],
   "name": "Get Oiled!",
-  "stars": 0,
+  "stars": 24,
   "tag": "#2J2YC22G2"
  },
  "end": "20261204T183338.000Z",
@@ -113,7 +213,7 @@
     "name": "TANSIR",
     "pos": 13,
     "tag": "#8VC2CCPYL",
-    "th": 18
+    "th": 19
    },
    {
     "name": "〇RムFÏ々$HĪ乇KH〇",
@@ -143,7 +243,7 @@
     "name": "emon",
     "pos": 16,
     "tag": "#8UU8CJ9LY",
-    "th": 18
+    "th": 19
    },
    {
     "name": "SHAHADAT LEGEND",
@@ -179,7 +279,7 @@
     "name": "♥shuvo♥",
     "pos": 15,
     "tag": "#2J9VJP89Y",
-    "th": 18
+    "th": 19
    },
    {
     "name": "SHAHADAT",
@@ -201,7 +301,7 @@
  "round": 2,
  "season": "2026-12-01",
  "start": "20261203T183338.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8JRRQQCL9"

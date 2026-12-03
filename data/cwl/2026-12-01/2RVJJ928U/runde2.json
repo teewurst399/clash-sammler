@@ -1,8 +1,20 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#8PVLGRYVY",
+   "ath": 19,
+   "d": "#YVLUCQ9J",
+   "dth": 19,
+   "dur": 146,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 6.666666666666667,
   "members": [
    {
     "name": "⚡⚡MathiaS⚡⚡",
@@ -96,7 +108,7 @@
    }
   ],
   "name": "Get Toasted!",
-  "stars": 0,
+  "stars": 3,
   "tag": "#2RVJJ928U"
  },
  "end": "20261204T194133.000Z",
@@ -201,7 +213,7 @@
  "round": 2,
  "season": "2026-12-01",
  "start": "20261203T194133.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8RUVPU82L"

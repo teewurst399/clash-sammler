@@ -637,11 +637,33 @@
    "p": 95,
    "s": 1,
    "side": "gegner"
+  },
+  {
+   "a": "#QLPULQRQ8",
+   "ath": 19,
+   "d": "#PCJG2VURY",
+   "dth": 18,
+   "dur": 79,
+   "o": 59,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9PL2YQ2J2",
+   "ath": 18,
+   "d": "#CUC9JYU",
+   "dth": 19,
+   "dur": 166,
+   "o": 60,
+   "p": 98,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 96.2,
+  "destruction": 99.53333333333333,
   "members": [
    {
     "name": "Zerbrösler",
@@ -825,12 +847,12 @@
    }
   ],
   "name": "Get Clapped!",
-  "stars": 85,
+  "stars": 88,
   "tag": "#2GRY89U9U"
  },
  "end": "20261203T185201.000Z",
  "opponent": {
-  "destruction": 89.26666666666667,
+  "destruction": 92.53333333333333,
   "members": [
    {
     "name": "ATANKI",
@@ -1014,13 +1036,13 @@
    }
   ],
   "name": "BrOkEn WiNgS",
-  "stars": 72,
+  "stars": 74,
   "tag": "#JJ2UVGR8"
  },
  "round": 1,
  "season": "2026-12-01",
  "start": "20261202T185201.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 30,
  "type": "cwl",
  "warTag": "#8RCQV2JU0"

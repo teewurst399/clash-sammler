@@ -1,13 +1,75 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#G0G00Q9VL",
+   "ath": 19,
+   "d": "#VR0QVGJV",
+   "dth": 19,
+   "dur": 152,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8RCLJQV0Y",
+   "ath": 19,
+   "d": "#PRUPJL0Q9",
+   "dth": 19,
+   "dur": 149,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QGR8JVQUJ",
+   "ath": 19,
+   "d": "#Q9G2JL0U",
+   "dth": 19,
+   "dur": 105,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QJV8UUGRJ",
+   "ath": 19,
+   "d": "#2P8CYJPQQ",
+   "dth": 18,
+   "dur": 126,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#G9YGCC228",
+   "ath": 19,
+   "d": "#2UCU009CR",
+   "dth": 19,
+   "dur": 141,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 20.0,
   "members": [
    {
     "name": "WB Lukas",
     "pos": 2,
     "tag": "#J90CCPC0",
+    "th": 19
+   },
+   {
+    "name": "WB Teewurst₃",
+    "pos": 15,
+    "tag": "#28CVLRLU",
     "th": 19
    },
    {
@@ -20,12 +82,6 @@
     "name": "aaadd",
     "pos": 13,
     "tag": "#QJV8UUGRJ",
-    "th": 19
-   },
-   {
-    "name": "Markus ;)",
-    "pos": 6,
-    "tag": "#20YVJUG0J",
     "th": 19
    },
    {
@@ -96,12 +152,12 @@
    }
   ],
   "name": "Würstchenbude",
-  "stars": 0,
+  "stars": 9,
   "tag": "#2JYURYLCL"
  },
  "end": "20261204T191333.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 13.333333333333334,
   "members": [
    {
     "name": "Pt™ Dr.Oktopus",
@@ -195,13 +251,13 @@
    }
   ],
   "name": "Pokerzimmer™",
-  "stars": 0,
+  "stars": 6,
   "tag": "#2G89V8CRV"
  },
  "round": 2,
  "season": "2026-12-01",
  "start": "20261203T191333.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8JYGQGUUV"

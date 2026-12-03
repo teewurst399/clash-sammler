@@ -1,8 +1,207 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#LCG2QJG99",
+   "ath": 19,
+   "d": "#GRVJGRQG8",
+   "dth": 19,
+   "dur": 88,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8R08C2GGU",
+   "ath": 19,
+   "d": "#22VL22U80",
+   "dth": 19,
+   "dur": 137,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Y9GUQ8P8U",
+   "ath": 19,
+   "d": "#QVYJ9C0U9",
+   "dth": 19,
+   "dur": 180,
+   "o": 3,
+   "p": 78,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2UUL9CGJP",
+   "ath": 19,
+   "d": "#Y9UQCC9VQ",
+   "dth": 19,
+   "dur": 169,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GGPJPL9RG",
+   "ath": 18,
+   "d": "#8Q8UCPRYL",
+   "dth": 19,
+   "dur": 95,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YVYYRVJRJ",
+   "ath": 18,
+   "d": "#Q0VQ89YJP",
+   "dth": 19,
+   "dur": 111,
+   "o": 6,
+   "p": 69,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#2V8JP9LGG",
+   "ath": 19,
+   "d": "#YVUUVCVG8",
+   "dth": 19,
+   "dur": 163,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Y9UQCC9VQ",
+   "ath": 19,
+   "d": "#LLV8YCR9C",
+   "dth": 19,
+   "dur": 95,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#29RVLJPRY",
+   "ath": 19,
+   "d": "#UUV2R80",
+   "dth": 19,
+   "dur": 110,
+   "o": 9,
+   "p": 72,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#GRVJGRQG8",
+   "ath": 19,
+   "d": "#29PPYVGQP",
+   "dth": 19,
+   "dur": 180,
+   "o": 10,
+   "p": 96,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#QVJGLGV8U",
+   "ath": 19,
+   "d": "#PR9LVULQ",
+   "dth": 19,
+   "dur": 99,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#G8922GPVY",
+   "ath": 18,
+   "d": "#2C8YUPY2",
+   "dth": 19,
+   "dur": 126,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QGJ0J8CYR",
+   "ath": 18,
+   "d": "#2UUL9CGJP",
+   "dth": 19,
+   "dur": 129,
+   "o": 13,
+   "p": 96,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#UUV2R80",
+   "ath": 19,
+   "d": "#GYQVCRVRY",
+   "dth": 19,
+   "dur": 180,
+   "o": 14,
+   "p": 97,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#QV29Q0Q0V",
+   "ath": 19,
+   "d": "#2V8JP9LGG",
+   "dth": 19,
+   "dur": 113,
+   "o": 15,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QLRJYPLPL",
+   "ath": 19,
+   "d": "#90RUU9VJ0",
+   "dth": 18,
+   "dur": 157,
+   "o": 16,
+   "p": 83,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2C9RRQPR0",
+   "ath": 19,
+   "d": "#PG0JJ9U",
+   "dth": 19,
+   "dur": 180,
+   "o": 17,
+   "p": 80,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#82VGUC280",
+   "ath": 19,
+   "d": "#9UYYYJU09",
+   "dth": 19,
+   "dur": 136,
+   "o": 18,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 32.06666666666667,
   "members": [
    {
     "name": "Zerbrösler",
@@ -134,7 +333,7 @@
     "name": "G!B Roelli",
     "pos": 24,
     "tag": "#QVJGLGV8U",
-    "th": 18
+    "th": 19
    },
    {
     "name": "GetOnMy23kGGbag",
@@ -186,12 +385,12 @@
    }
   ],
   "name": "Get Clapped!",
-  "stars": 0,
+  "stars": 27,
   "tag": "#2GRY89U9U"
  },
  "end": "20261204T185208.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 23.633333333333333,
   "members": [
    {
     "name": "TAVEN",
@@ -375,13 +574,13 @@
    }
   ],
   "name": "ستارگان",
-  "stars": 0,
+  "stars": 17,
   "tag": "#2LCLLGR8G"
  },
  "round": 2,
  "season": "2026-12-01",
  "start": "20261203T185208.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 30,
  "type": "cwl",
  "warTag": "#8RCRRQQ8G"

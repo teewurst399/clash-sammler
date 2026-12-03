@@ -1,8 +1,108 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#9VGQGL20Y",
+   "ath": 19,
+   "d": "#QGVJL8RQR",
+   "dth": 19,
+   "dur": 149,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Y9YVYLRRR",
+   "ath": 19,
+   "d": "#20LL9QP0P",
+   "dth": 19,
+   "dur": 146,
+   "o": 2,
+   "p": 83,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#9PQJ0L2JG",
+   "ath": 19,
+   "d": "#99YYRJ0Y8",
+   "dth": 19,
+   "dur": 151,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2RYQ9908P",
+   "ath": 19,
+   "d": "#GJGPLQJJ",
+   "dth": 19,
+   "dur": 126,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9UCY2CP8Y",
+   "ath": 19,
+   "d": "#8QYCV8RP",
+   "dth": 19,
+   "dur": 163,
+   "o": 5,
+   "p": 91,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#2LQVJLCJP",
+   "ath": 19,
+   "d": "#9VGQGL20Y",
+   "dth": 19,
+   "dur": 93,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2GCCYLR9P",
+   "ath": 19,
+   "d": "#PPGV8LQ88",
+   "dth": 19,
+   "dur": 147,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QGVJL8RQR",
+   "ath": 19,
+   "d": "#98Q9J0LJ0",
+   "dth": 19,
+   "dur": 134,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LG0Y82QC9",
+   "ath": 19,
+   "d": "#2RYQ9908P",
+   "dth": 19,
+   "dur": 136,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 26.666666666666668,
   "members": [
    {
     "name": "Daniel",
@@ -96,12 +196,12 @@
    }
   ],
   "name": "KiwiKartell",
-  "stars": 0,
+  "stars": 12,
   "tag": "#2CQ9JG29C"
  },
  "end": "20261204T190700.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 31.6,
   "members": [
    {
     "name": "king shoyeb m",
@@ -131,7 +231,7 @@
     "name": "SaZZaD HoSSaiN",
     "pos": 15,
     "tag": "#9PQJ0L2JG",
-    "th": 18
+    "th": 19
    },
    {
     "name": "❤❤BS BAPPY❤❤",
@@ -195,13 +295,13 @@
    }
   ],
   "name": "MASKANDA__ClaN",
-  "stars": 0,
+  "stars": 12,
   "tag": "#QGRVRCPC"
  },
  "round": 2,
  "season": "2026-12-01",
  "start": "20261203T190700.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8RCU0PCPJ"

@@ -1,8 +1,64 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#PU9JJ9UVP",
+   "ath": 19,
+   "d": "#8LPQGGUU",
+   "dth": 19,
+   "dur": 155,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PV2P9RCP",
+   "ath": 19,
+   "d": "#QY00RQR9",
+   "dth": 19,
+   "dur": 180,
+   "o": 2,
+   "p": 95,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#GJGLUJLG9",
+   "ath": 19,
+   "d": "#90R9QUPYU",
+   "dth": 19,
+   "dur": 158,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#RCRUV2YR",
+   "ath": 19,
+   "d": "#9YU0J82V",
+   "dth": 19,
+   "dur": 163,
+   "o": 4,
+   "p": 88,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#LCJG98VRJ",
+   "ath": 19,
+   "d": "#GR0JVJCJ9",
+   "dth": 19,
+   "dur": 156,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 12.533333333333333,
   "members": [
    {
     "name": "JUBA",
@@ -53,9 +109,9 @@
     "th": 19
    },
    {
-    "name": "૮₍ ˃ ⤙ ˂ ₎ა",
-    "pos": 14,
-    "tag": "#GRYRPV2Y8",
+    "name": "G!B Mafu",
+    "pos": 3,
+    "tag": "#2G0J8VU2",
     "th": 19
    },
    {
@@ -96,12 +152,12 @@
    }
   ],
   "name": "Get Roasted!",
-  "stars": 0,
+  "stars": 5,
   "tag": "#2JYLU2G89"
  },
  "end": "20261204T194218.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 19.666666666666668,
   "members": [
    {
     "name": "tpwc",
@@ -195,13 +251,13 @@
    }
   ],
   "name": "Snuivedruivers",
-  "stars": 0,
+  "stars": 7,
   "tag": "#2LUPL90YV"
  },
  "round": 2,
  "season": "2026-12-01",
  "start": "20261203T194218.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8JRG0RC8R"

@@ -318,11 +318,22 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#GRYRPV2Y8",
+   "ath": 19,
+   "d": "#228PY92R9",
+   "dth": 19,
+   "dur": 113,
+   "o": 30,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 89.6,
+  "destruction": 96.26666666666667,
   "members": [
    {
     "name": "JUBA",
@@ -416,7 +427,7 @@
    }
   ],
   "name": "Get Roasted!",
-  "stars": 35,
+  "stars": 38,
   "tag": "#2JYLU2G89"
  },
  "end": "20261203T194210.000Z",
@@ -521,7 +532,7 @@
  "round": 1,
  "season": "2026-12-01",
  "start": "20261202T194210.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8JRL9UV0Y"

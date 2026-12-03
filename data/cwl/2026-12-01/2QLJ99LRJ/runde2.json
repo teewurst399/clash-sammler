@@ -1,8 +1,53 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#20Y9C2CYL",
+   "ath": 19,
+   "d": "#92G80202Q",
+   "dth": 18,
+   "dur": 75,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#R000L9J20",
+   "ath": 19,
+   "d": "#JVPR08LR",
+   "dth": 19,
+   "dur": 180,
+   "o": 2,
+   "p": 96,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#G8VL9V8R0",
+   "ath": 19,
+   "d": "#YYYLYVL80",
+   "dth": 19,
+   "dur": 135,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#L2PCQ8908",
+   "ath": 19,
+   "d": "#2CQCLYVR8",
+   "dth": 19,
+   "dur": 145,
+   "o": 4,
+   "p": 98,
+   "s": 2,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 13.2,
   "members": [
    {
     "name": "28",
@@ -96,12 +141,12 @@
    }
   ],
   "name": "Betazone",
-  "stars": 0,
+  "stars": 5,
   "tag": "#2QLJ99LRJ"
  },
  "end": "20261204T193402.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 13.066666666666666,
   "members": [
    {
     "name": "Moise",
@@ -195,13 +240,13 @@
    }
   ],
   "name": "GOD'S 3",
-  "stars": 0,
+  "stars": 5,
   "tag": "#2GL9C2J99"
  },
  "round": 2,
  "season": "2026-12-01",
  "start": "20261203T193402.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8QRJG22JJ"

@@ -1,8 +1,75 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#L02RYJULQ",
+   "ath": 18,
+   "d": "#LRJ9LRVV",
+   "dth": 19,
+   "dur": 109,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Y0C0V88V9",
+   "ath": 13,
+   "d": "#GUQJP2282",
+   "dth": 13,
+   "dur": 95,
+   "o": 2,
+   "p": 58,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#98VQ90GQJ",
+   "ath": 17,
+   "d": "#YY0QJ8VG2",
+   "dth": 17,
+   "dur": 105,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YC0P89CGJ",
+   "ath": 17,
+   "d": "#QCCG9VG89",
+   "dth": 18,
+   "dur": 91,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#L2LQU00PJ",
+   "ath": 17,
+   "d": "#LGPQVL2L2",
+   "dth": 16,
+   "dur": 50,
+   "o": 5,
+   "p": 70,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#GC9UYCQVY",
+   "ath": 17,
+   "d": "#8YQU9Q0Y9",
+   "dth": 18,
+   "dur": 121,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 13.333333333333334,
   "members": [
    {
     "name": "「BTR」T.TV/MB",
@@ -186,12 +253,12 @@
    }
   ],
   "name": "Get Smurfed!",
-  "stars": 0,
+  "stars": 12,
   "tag": "#2J0JLGRRR"
  },
  "end": "20261204T195340.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 4.266666666666667,
   "members": [
    {
     "name": "mk ahir",
@@ -210,12 +277,6 @@
     "pos": 8,
     "tag": "#QCCG9VG89",
     "th": 18
-   },
-   {
-    "name": "Tony_B",
-    "pos": 40,
-    "tag": "#R22YPPPVL",
-    "th": 11
    },
    {
     "name": "hasan",
@@ -240,6 +301,12 @@
     "pos": 10,
     "tag": "#YY0QJ8VG2",
     "th": 17
+   },
+   {
+    "name": "warlord",
+    "pos": 7,
+    "tag": "#22Q92V9RL",
+    "th": 18
    },
    {
     "name": "Snehasis(Somu)",
@@ -375,13 +442,13 @@
    }
   ],
   "name": "Dawn wolves",
-  "stars": 0,
+  "stars": 2,
   "tag": "#PYPU00CY"
  },
  "round": 2,
  "season": "2026-12-01",
  "start": "20261203T195340.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 30,
  "type": "cwl",
  "warTag": "#8RCJ2QYYP"

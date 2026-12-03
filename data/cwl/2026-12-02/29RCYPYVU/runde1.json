@@ -1,8 +1,31 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#8CUYY0V2U",
+   "ath": 19,
+   "d": "#2QJGU00GG",
+   "dth": 19,
+   "dur": 180,
+   "o": 1,
+   "p": 96,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#8GVC80QV9",
+   "ath": 19,
+   "d": "#LCQJUVRPL",
+   "dth": 19,
+   "dur": 159,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 13.066666666666666,
   "members": [
    {
     "name": "G⚡️E꧁☞︎ㄥ乇ㄖ几☜︎꧂",
@@ -96,7 +119,7 @@
    }
   ],
   "name": "German⚡️Elite™️",
-  "stars": 0,
+  "stars": 5,
   "tag": "#29RCYPYVU"
  },
  "end": "20261204T200233.000Z",
@@ -201,7 +224,7 @@
  "round": 1,
  "season": "2026-12-02",
  "start": "20261203T200233.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8RCJ8CRY8"

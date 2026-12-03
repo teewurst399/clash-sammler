@@ -1,8 +1,75 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#PUGJV8R8",
+   "ath": 19,
+   "d": "#8QJGG8RQ0",
+   "dth": 19,
+   "dur": 140,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2VRV2URGP",
+   "ath": 19,
+   "d": "#8RJU2RVY8",
+   "dth": 19,
+   "dur": 156,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8JRVR90VQ",
+   "ath": 19,
+   "d": "#8J0JYLCLV",
+   "dth": 19,
+   "dur": 100,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#98899CP2P",
+   "ath": 19,
+   "d": "#YYCGCRPVR",
+   "dth": 19,
+   "dur": 127,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#CVC00QYR",
+   "ath": 19,
+   "d": "#PPYYYJY28",
+   "dth": 19,
+   "dur": 173,
+   "o": 5,
+   "p": 89,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#8RJU2RVY8",
+   "ath": 19,
+   "d": "#YJV9VC9PY",
+   "dth": 19,
+   "dur": 180,
+   "o": 6,
+   "p": 92,
+   "s": 2,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 25.933333333333334,
   "members": [
    {
     "name": "xXStelioXx",
@@ -96,12 +163,12 @@
    }
   ],
   "name": "Firstzone",
-  "stars": 0,
+  "stars": 11,
   "tag": "#2YQQ80QGL"
  },
  "end": "20261204T192309.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 12.8,
   "members": [
    {
     "name": "大甲鎮瀾居",
@@ -195,13 +262,13 @@
    }
   ],
   "name": "酒甘倘賣無",
-  "stars": 0,
+  "stars": 5,
   "tag": "#2GCVULGVP"
  },
  "round": 2,
  "season": "2026-12-01",
  "start": "20261203T192309.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8GYJY9CP8"

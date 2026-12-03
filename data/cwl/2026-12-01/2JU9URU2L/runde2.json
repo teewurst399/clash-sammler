@@ -1,8 +1,42 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#Y0PV8CGV",
+   "ath": 19,
+   "d": "#LUC0RRG9L",
+   "dth": 19,
+   "dur": 134,
+   "o": 1,
+   "p": 76,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#889LVG2G",
+   "ath": 19,
+   "d": "#G82G8J2V2",
+   "dth": 19,
+   "dur": 124,
+   "o": 2,
+   "p": 81,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#22V0Q9GJC",
+   "ath": 19,
+   "d": "#Y0PV8CGV",
+   "dth": 19,
+   "dur": 148,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 6.666666666666667,
   "members": [
    {
     "name": "FL • Milkatrix",
@@ -96,12 +130,12 @@
    }
   ],
   "name": "SteinFrucht",
-  "stars": 0,
+  "stars": 3,
   "tag": "#2JU9URU2L"
  },
  "end": "20261204T190207.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 10.466666666666667,
   "members": [
    {
     "name": "tupizal",
@@ -195,13 +229,13 @@
    }
   ],
   "name": "DARKNESS",
-  "stars": 0,
+  "stars": 4,
   "tag": "#2QJQUJP8C"
  },
  "round": 2,
  "season": "2026-12-01",
  "start": "20261203T190207.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8JRRG9GG8"
