@@ -219,11 +219,55 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#PRR2YUJ20",
+   "ath": 19,
+   "d": "#2YVG080R",
+   "dth": 19,
+   "dur": 180,
+   "o": 21,
+   "p": 84,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#LC8QQ8P98",
+   "ath": 19,
+   "d": "#298VRR8LR",
+   "dth": 19,
+   "dur": 129,
+   "o": 22,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2UR9PQ8GP",
+   "ath": 19,
+   "d": "#20QCY98U2",
+   "dth": 19,
+   "dur": 140,
+   "o": 23,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2UVVYG0GJ",
+   "ath": 19,
+   "d": "#2G0J8VU2",
+   "dth": 19,
+   "dur": 150,
+   "o": 24,
+   "p": 94,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 51.46666666666667,
+  "destruction": 57.06666666666667,
   "members": [
    {
     "name": "JUBA",
@@ -317,12 +361,12 @@
    }
   ],
   "name": "Get Roasted!",
-  "stars": 19,
+  "stars": 21,
   "tag": "#2JYLU2G89"
  },
  "end": "20261203T194210.000Z",
  "opponent": {
-  "destruction": 77.6,
+  "destruction": 97.2,
   "members": [
    {
     "name": "TaserFace",
@@ -416,7 +460,7 @@
    }
   ],
   "name": "TheNorth",
-  "stars": 31,
+  "stars": 39,
   "tag": "#2GQVYP9GV"
  },
  "round": 1,

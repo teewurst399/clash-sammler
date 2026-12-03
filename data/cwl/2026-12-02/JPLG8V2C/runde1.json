@@ -1,8 +1,53 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#YCV2R8L2",
+   "ath": 19,
+   "d": "#L0GC22JPY",
+   "dth": 19,
+   "dur": 160,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8UG2R0R0",
+   "ath": 19,
+   "d": "#L0VUJG9U2",
+   "dth": 19,
+   "dur": 180,
+   "o": 2,
+   "p": 97,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#YRCGQ9GLG",
+   "ath": 19,
+   "d": "#2LPYVG2GJ",
+   "dth": 19,
+   "dur": 114,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QPC8RUP0",
+   "ath": 19,
+   "d": "#GLCYPV0QU",
+   "dth": 19,
+   "dur": 180,
+   "o": 4,
+   "p": 99,
+   "s": 2,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 26.4,
   "members": [
    {
     "name": "Brotbert",
@@ -96,7 +141,7 @@
    }
   ],
   "name": "GhostZone",
-  "stars": 0,
+  "stars": 10,
   "tag": "#JPLG8V2C"
  },
  "end": "20261204T140414.000Z",
@@ -201,7 +246,7 @@
  "round": 1,
  "season": "2026-12-02",
  "start": "20261203T140414.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8GYRCGRU8"

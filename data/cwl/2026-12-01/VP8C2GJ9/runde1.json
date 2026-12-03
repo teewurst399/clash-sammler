@@ -318,11 +318,22 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#29GVCULQR",
+   "ath": 19,
+   "d": "#2JLGQ02GU",
+   "dth": 19,
+   "dur": 123,
+   "o": 30,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 91.53333333333333,
+  "destruction": 98.2,
   "members": [
    {
     "name": "♤♧Steve◇♡",
@@ -416,7 +427,7 @@
    }
   ],
   "name": "RoCk NaTiOn",
-  "stars": 40,
+  "stars": 43,
   "tag": "#VP8C2GJ9"
  },
  "end": "20261203T161232.000Z",
@@ -521,7 +532,7 @@
  "round": 1,
  "season": "2026-12-01",
  "start": "20261202T161232.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8LC9JV0UG"

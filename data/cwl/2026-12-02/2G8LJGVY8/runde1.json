@@ -1,8 +1,42 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#P2UGGUU9L",
+   "ath": 19,
+   "d": "#9U0C9J8U",
+   "dth": 19,
+   "dur": 123,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#22J8YYC2C",
+   "ath": 19,
+   "d": "#299JY8GP",
+   "dth": 19,
+   "dur": 129,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PQ2CLJVQC",
+   "ath": 19,
+   "d": "#8CUYPQLJL",
+   "dth": 19,
+   "dur": 147,
+   "o": 3,
+   "p": 84,
+   "s": 2,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 18.933333333333334,
   "members": [
    {
     "name": "Hunga Munga",
@@ -96,7 +130,7 @@
    }
   ],
   "name": "Clan #2G8LJGVY8",
-  "stars": 0,
+  "stars": 8,
   "tag": "#2G8LJGVY8"
  },
  "end": "20261204T134213.000Z",

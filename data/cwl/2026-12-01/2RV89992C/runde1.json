@@ -538,11 +538,77 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#PYR8U2VG2",
+   "ath": 19,
+   "d": "#Y2GGRCLVJ",
+   "dth": 19,
+   "dur": 114,
+   "o": 50,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QUGPJQ2PL",
+   "ath": 17,
+   "d": "#LV0Y9RRG",
+   "dth": 16,
+   "dur": 117,
+   "o": 51,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GRLYPCCLR",
+   "ath": 14,
+   "d": "#909C9UUCR",
+   "dth": 16,
+   "dur": 180,
+   "o": 52,
+   "p": 78,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#2RR292C9",
+   "ath": 18,
+   "d": "#GC2CURPRP",
+   "dth": 18,
+   "dur": 126,
+   "o": 53,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GC9VGU0LL",
+   "ath": 18,
+   "d": "#LU9CLJGP8",
+   "dth": 18,
+   "dur": 114,
+   "o": 54,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PU0VL2QQ9",
+   "ath": 18,
+   "d": "#2PPVGC0P",
+   "dth": 18,
+   "dur": 168,
+   "o": 55,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 78.03333333333333,
+  "destruction": 87.3,
   "members": [
    {
     "name": "Dschini -L-",
@@ -726,12 +792,12 @@
    }
   ],
   "name": "FruchtLabor V",
-  "stars": 65,
+  "stars": 73,
   "tag": "#2RV89992C"
  },
  "end": "20261203T190313.000Z",
  "opponent": {
-  "destruction": 71.16666666666667,
+  "destruction": 81.16666666666667,
   "members": [
    {
     "name": "Kasper",
@@ -915,7 +981,7 @@
    }
   ],
   "name": "Norske raidere",
-  "stars": 54,
+  "stars": 63,
   "tag": "#2JVQYVU0"
  },
  "round": 1,

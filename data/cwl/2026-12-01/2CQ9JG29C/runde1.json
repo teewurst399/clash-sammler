@@ -285,11 +285,44 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#QL8UYQ22V",
+   "ath": 19,
+   "d": "#2LJ8RUL8Y",
+   "dth": 19,
+   "dur": 138,
+   "o": 27,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#P8GGG2R2",
+   "ath": 19,
+   "d": "#99YYRJ0Y8",
+   "dth": 19,
+   "dur": 146,
+   "o": 28,
+   "p": 71,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#29V0LYGQR",
+   "ath": 19,
+   "d": "#2PCV8Q8PP",
+   "dth": 19,
+   "dur": 180,
+   "o": 29,
+   "p": 77,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 80.93333333333334,
+  "destruction": 87.6,
   "members": [
    {
     "name": "Daniel",
@@ -383,12 +416,12 @@
    }
   ],
   "name": "KiwiKartell",
-  "stars": 34,
+  "stars": 37,
   "tag": "#2CQ9JG29C"
  },
  "end": "20261203T190653.000Z",
  "opponent": {
-  "destruction": 83.2,
+  "destruction": 93.06666666666666,
   "members": [
    {
     "name": "Mc Neele",
@@ -482,7 +515,7 @@
    }
   ],
   "name": "Nomen Nescio",
-  "stars": 36,
+  "stars": 40,
   "tag": "#280GU8GU"
  },
  "round": 1,

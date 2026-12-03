@@ -329,11 +329,66 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#8J8U09LJ8",
+   "ath": 16,
+   "d": "#9CCGCV282",
+   "dth": 16,
+   "dur": 141,
+   "o": 31,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GGPG9JY2C",
+   "ath": 19,
+   "d": "#PGL9LLRRU",
+   "dth": 18,
+   "dur": 139,
+   "o": 32,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#JY2PGUUR",
+   "ath": 18,
+   "d": "#LG9GGUYRR",
+   "dth": 19,
+   "dur": 180,
+   "o": 33,
+   "p": 94,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2929CQ00Y",
+   "ath": 18,
+   "d": "#PJ89JCQ0Q",
+   "dth": 19,
+   "dur": 111,
+   "o": 34,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PCUQJRGC",
+   "ath": 18,
+   "d": "#JVVLQ9V0",
+   "dth": 19,
+   "dur": 180,
+   "o": 35,
+   "p": 89,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 41.766666666666666,
+  "destruction": 45.1,
   "members": [
    {
     "name": "Zantarx",
@@ -517,12 +572,12 @@
    }
   ],
   "name": "Beta-Beeren",
-  "stars": 35,
+  "stars": 38,
   "tag": "#2LQJP2L0P"
  },
  "end": "20261204T002152.000Z",
  "opponent": {
-  "destruction": 52.1,
+  "destruction": 64.86666666666666,
   "members": [
    {
     "name": "long-live-ali",
@@ -706,7 +761,7 @@
    }
   ],
   "name": "Nature's Thorn",
-  "stars": 45,
+  "stars": 55,
   "tag": "#2RQ90J09U"
  },
  "round": 1,

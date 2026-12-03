@@ -285,11 +285,44 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#P0C2L9VR",
+   "ath": 19,
+   "d": "#98P0CR8JJ",
+   "dth": 19,
+   "dur": 180,
+   "o": 27,
+   "p": 99,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#YU8VRCCQP",
+   "ath": 19,
+   "d": "#P0C2L9VR",
+   "dth": 19,
+   "dur": 102,
+   "o": 28,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#CY80CRUU",
+   "ath": 19,
+   "d": "#28220L22C",
+   "dth": 19,
+   "dur": 161,
+   "o": 29,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 84.6,
+  "destruction": 91.26666666666667,
   "members": [
    {
     "name": "Epictetus III",
@@ -383,12 +416,12 @@
    }
   ],
   "name": "Secondzone",
-  "stars": 32,
+  "stars": 35,
   "tag": "#2QQPYRRCU"
  },
  "end": "20261203T201330.000Z",
  "opponent": {
-  "destruction": 70.66666666666667,
+  "destruction": 83.93333333333334,
   "members": [
    {
     "name": "KR ✠ elcuevasJR",
@@ -482,7 +515,7 @@
    }
   ],
   "name": "KRYON ✠ CREW",
-  "stars": 27,
+  "stars": 32,
   "tag": "#2CPCQ0L28"
  },
  "round": 1,

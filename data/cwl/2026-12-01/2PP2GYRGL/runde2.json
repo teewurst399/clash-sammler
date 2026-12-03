@@ -76,11 +76,88 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#LJJV8PQ2P",
+   "ath": 19,
+   "d": "#Y898YJY",
+   "dth": 19,
+   "dur": 165,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#L99R8PG08",
+   "ath": 19,
+   "d": "#RR0989RL",
+   "dth": 19,
+   "dur": 149,
+   "o": 9,
+   "p": 88,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#LU2YQ8R",
+   "ath": 19,
+   "d": "#9RRQ8P08J",
+   "dth": 19,
+   "dur": 172,
+   "o": 10,
+   "p": 96,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2VGUP9PC9",
+   "ath": 19,
+   "d": "#QRU22CLYU",
+   "dth": 19,
+   "dur": 180,
+   "o": 11,
+   "p": 99,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#QRU22CLYU",
+   "ath": 19,
+   "d": "#LUVC2LLQ2",
+   "dth": 19,
+   "dur": 138,
+   "o": 12,
+   "p": 97,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#YJY9RU8",
+   "ath": 19,
+   "d": "#92JVL0C2",
+   "dth": 19,
+   "dur": 157,
+   "o": 13,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GGUJGRQQ",
+   "ath": 19,
+   "d": "#YJJC808P2",
+   "dth": 19,
+   "dur": 146,
+   "o": 14,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 19.666666666666668,
+  "destruction": 26.133333333333333,
   "members": [
    {
     "name": "{HG} Kratos",
@@ -174,12 +251,12 @@
    }
   ],
   "name": "Hoher Geheimrat",
-  "stars": 8,
+  "stars": 10,
   "tag": "#2PP2GYRGL"
  },
  "end": "20261204T123529.000Z",
  "opponent": {
-  "destruction": 26.666666666666668,
+  "destruction": 65.53333333333333,
   "members": [
    {
     "name": "令堂癖衍貝苟淦",
@@ -273,7 +350,7 @@
    }
   ],
   "name": "酒寺要對決",
-  "stars": 12,
+  "stars": 27,
   "tag": "#2C2QPCLGC"
  },
  "round": 2,
