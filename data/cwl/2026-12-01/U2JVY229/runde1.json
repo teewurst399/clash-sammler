@@ -197,11 +197,33 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#PL9Q9Y8",
+   "ath": 19,
+   "d": "#2C02PYQCP",
+   "dth": 19,
+   "dur": 138,
+   "o": 19,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2JCGC8GLQ",
+   "ath": 19,
+   "d": "#JPJUPGRL",
+   "dth": 19,
+   "dur": 180,
+   "o": 20,
+   "p": 99,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 84.86666666666666,
+  "destruction": 91.46666666666667,
   "members": [
    {
     "name": "GL™ ReViX",
@@ -295,12 +317,12 @@
    }
   ],
   "name": "GNADENLOS™",
-  "stars": 32,
+  "stars": 34,
   "tag": "#U2JVY229"
  },
  "end": "20261203T192643.000Z",
  "opponent": {
-  "destruction": 25.333333333333332,
+  "destruction": 32.0,
   "members": [
    {
     "name": "tallo01",
@@ -394,7 +416,7 @@
    }
   ],
   "name": "L'ORDINE AUREO",
-  "stars": 9,
+  "stars": 12,
   "tag": "#2J00LRJRR"
  },
  "round": 1,

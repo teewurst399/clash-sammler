@@ -131,11 +131,187 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#GP2CLPG2C",
+   "ath": 19,
+   "d": "#QJLL9JLYU",
+   "dth": 19,
+   "dur": 168,
+   "o": 13,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LPYC8VUY",
+   "ath": 19,
+   "d": "#89JRPJGC2",
+   "dth": 19,
+   "dur": 140,
+   "o": 14,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LYLLJP2JY",
+   "ath": 18,
+   "d": "#28UGG2RY",
+   "dth": 19,
+   "dur": 180,
+   "o": 15,
+   "p": 92,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#LRLQ2CR9Y",
+   "ath": 19,
+   "d": "#G0V9PL2P",
+   "dth": 19,
+   "dur": 167,
+   "o": 16,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QJLL9JLYU",
+   "ath": 19,
+   "d": "#LPYC8VUY",
+   "dth": 19,
+   "dur": 132,
+   "o": 17,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#C02VLJ00",
+   "ath": 19,
+   "d": "#QG8CP09L",
+   "dth": 19,
+   "dur": 180,
+   "o": 18,
+   "p": 73,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#GPY9CL2G2",
+   "ath": 18,
+   "d": "#V2CCP08P",
+   "dth": 19,
+   "dur": 159,
+   "o": 19,
+   "p": 95,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#P2Y9GC0G9",
+   "ath": 18,
+   "d": "#G8LG8V08V",
+   "dth": 19,
+   "dur": 155,
+   "o": 20,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YPCQYGRYV",
+   "ath": 18,
+   "d": "#GUJ0LP",
+   "dth": 19,
+   "dur": 165,
+   "o": 21,
+   "p": 77,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#YJVCCRJYU",
+   "ath": 18,
+   "d": "#290QVQ88U",
+   "dth": 19,
+   "dur": 161,
+   "o": 22,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#89LRQY2G8",
+   "ath": 18,
+   "d": "#CU9LQL9J",
+   "dth": 19,
+   "dur": 157,
+   "o": 23,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YL802Y9V0",
+   "ath": 18,
+   "d": "#LP29Y0CL",
+   "dth": 19,
+   "dur": 164,
+   "o": 24,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Y08JGV9CJ",
+   "ath": 18,
+   "d": "#28JJ809J",
+   "dth": 19,
+   "dur": 177,
+   "o": 25,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QY2VRU898",
+   "ath": 18,
+   "d": "#YGYLRVRL",
+   "dth": 19,
+   "dur": 180,
+   "o": 26,
+   "p": 97,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#QYYVP2RP2",
+   "ath": 18,
+   "d": "#Q8J9U8UUC",
+   "dth": 19,
+   "dur": 154,
+   "o": 27,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#V2CCP08P",
+   "ath": 19,
+   "d": "#QY2VRU898",
+   "dth": 18,
+   "dur": 148,
+   "o": 28,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 79.66666666666667,
+  "destruction": 93.0,
   "members": [
    {
     "name": "Predator",
@@ -229,12 +405,12 @@
    }
   ],
   "name": "swiss evil",
-  "stars": 35,
+  "stars": 41,
   "tag": "#29C99G8VC"
  },
  "end": "20261203T155623.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 88.93333333333334,
   "members": [
    {
     "name": "canchito",
@@ -328,7 +504,7 @@
    }
   ],
   "name": "los chapines",
-  "stars": 0,
+  "stars": 35,
   "tag": "#2R9CYLJ92"
  },
  "round": 1,

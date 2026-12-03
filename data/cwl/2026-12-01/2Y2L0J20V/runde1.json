@@ -1,8 +1,75 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#LGYUYVG0",
+   "ath": 19,
+   "d": "#VYY88Q8C",
+   "dth": 19,
+   "dur": 165,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GR9U2PCU",
+   "ath": 19,
+   "d": "#YUUR89GVG",
+   "dth": 19,
+   "dur": 100,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GJ88QJG8V",
+   "ath": 19,
+   "d": "#2VU2GGPJ9",
+   "dth": 19,
+   "dur": 161,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2V20UYQCG",
+   "ath": 19,
+   "d": "#L8Q2QPJVL",
+   "dth": 19,
+   "dur": 180,
+   "o": 4,
+   "p": 98,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q0JQ9U9JR",
+   "ath": 19,
+   "d": "#2V20UYQCG",
+   "dth": 19,
+   "dur": 168,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LPCCL9YQG",
+   "ath": 19,
+   "d": "#288PP0GUU",
+   "dth": 19,
+   "dur": 170,
+   "o": 6,
+   "p": 97,
+   "s": 2,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 26.666666666666668,
   "members": [
    {
     "name": "[GGL] Trixon",
@@ -96,12 +163,12 @@
    }
   ],
   "name": "GermanGladiator",
-  "stars": 0,
+  "stars": 12,
   "tag": "#2Y2L0J20V"
  },
  "end": "20261203T214722.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 13.0,
   "members": [
    {
     "name": "無敵のスネ夫",
@@ -195,7 +262,7 @@
    }
   ],
   "name": "七夜枫雪（戰）",
-  "stars": 0,
+  "stars": 3,
   "tag": "#9VLYYYRC"
  },
  "round": 1,

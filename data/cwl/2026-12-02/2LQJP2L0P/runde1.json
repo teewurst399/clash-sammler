@@ -1,5 +1,28 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#PPV9QPLR",
+   "ath": 18,
+   "d": "#9V0PR8JUG",
+   "dth": 19,
+   "dur": 114,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#V8RR8JCJ",
+   "ath": 19,
+   "d": "#L8QPY9QPV",
+   "dth": 19,
+   "dur": 97,
+   "o": 2,
+   "p": 62,
+   "s": 2,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
   "destruction": 0.0,
@@ -191,7 +214,7 @@
  },
  "end": "20261204T002152.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 5.4,
   "members": [
    {
     "name": "long-live-ali",
@@ -375,13 +398,13 @@
    }
   ],
   "name": "Nature's Thorn",
-  "stars": 0,
+  "stars": 5,
   "tag": "#2RQ90J09U"
  },
  "round": 1,
  "season": "2026-12-02",
  "start": "20261203T002152.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 30,
  "type": "cwl",
  "warTag": "#8QRU8VJUP"
