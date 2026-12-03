@@ -1,8 +1,75 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#2QPV99JLQ",
+   "ath": 19,
+   "d": "#220YGP9CC",
+   "dth": 19,
+   "dur": 171,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#CC222QVG",
+   "ath": 19,
+   "d": "#JCRVP22L",
+   "dth": 19,
+   "dur": 180,
+   "o": 2,
+   "p": 94,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#QL08QYVR0",
+   "ath": 19,
+   "d": "#2LL2PC0JG",
+   "dth": 19,
+   "dur": 112,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#890YPUQ82",
+   "ath": 19,
+   "d": "#9GUJG9QR",
+   "dth": 19,
+   "dur": 180,
+   "o": 4,
+   "p": 82,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#8JVY8G9GV",
+   "ath": 19,
+   "d": "#UQ0G82JP",
+   "dth": 19,
+   "dur": 139,
+   "o": 5,
+   "p": 70,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#J8G2YLGP",
+   "ath": 19,
+   "d": "#L08CGQPQC",
+   "dth": 19,
+   "dur": 180,
+   "o": 6,
+   "p": 98,
+   "s": 2,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 12.933333333333334,
   "members": [
    {
     "name": "-VeniVidiVici-",
@@ -96,12 +163,12 @@
    }
   ],
   "name": "ButteredRecruit",
-  "stars": 0,
+  "stars": 5,
   "tag": "#2RCQG0RQV"
  },
  "end": "20261204T053213.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 23.333333333333332,
   "members": [
    {
     "name": "❤Gấu_Cô_Đơn❤",
@@ -195,7 +262,7 @@
    }
   ],
   "name": "❣️Mr. Lôg❣️❣️❣️",
-  "stars": 0,
+  "stars": 8,
   "tag": "#2J80CGYYY"
  },
  "round": 1,

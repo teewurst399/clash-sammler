@@ -109,11 +109,66 @@
    "p": 99,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#Y2RRG2RLR",
+   "ath": 18,
+   "d": "#G8YYG2RYV",
+   "dth": 19,
+   "dur": 133,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GU9CJ9Y9",
+   "ath": 19,
+   "d": "#9PP8CPCYP",
+   "dth": 19,
+   "dur": 128,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8YJQ0L9CP",
+   "ath": 19,
+   "d": "#20YCUUVJ",
+   "dth": 19,
+   "dur": 159,
+   "o": 13,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2000992L",
+   "ath": 19,
+   "d": "#9RVLP8YJP",
+   "dth": 19,
+   "dur": 163,
+   "o": 14,
+   "p": 83,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#QU8G8C0C8",
+   "ath": 18,
+   "d": "#QPVU09VYG",
+   "dth": 19,
+   "dur": 115,
+   "o": 15,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 60.0,
+  "destruction": 72.2,
   "members": [
    {
     "name": "DTA Insomniac",
@@ -207,12 +262,12 @@
    }
   ],
   "name": "Infructus",
-  "stars": 27,
+  "stars": 32,
   "tag": "#2QQJQ2CJP"
  },
  "end": "20261203T203453.000Z",
  "opponent": {
-  "destruction": 6.6,
+  "destruction": 26.6,
   "members": [
    {
     "name": "Nofil",
@@ -306,7 +361,7 @@
    }
   ],
   "name": "Clash heros",
-  "stars": 2,
+  "stars": 11,
   "tag": "#8RU0Q0JG"
  },
  "round": 1,

@@ -549,6 +549,28 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#8JJ20YJCY",
+   "ath": 19,
+   "d": "#998CUYJQ9",
+   "dth": 19,
+   "dur": 98,
+   "o": 51,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QJQPQRV9R",
+   "ath": 19,
+   "d": "#908L8CJP",
+   "dth": 19,
+   "dur": 130,
+   "o": 52,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -742,7 +764,7 @@
  },
  "end": "20261203T163353.000Z",
  "opponent": {
-  "destruction": 75.33333333333333,
+  "destruction": 82.0,
   "members": [
    {
     "name": "Yel Man",
@@ -926,7 +948,7 @@
    }
   ],
   "name": "In Arr Thit",
-  "stars": 63,
+  "stars": 69,
   "tag": "#L88LUUCP"
  },
  "round": 1,

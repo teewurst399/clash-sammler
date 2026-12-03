@@ -87,11 +87,44 @@
    "p": 89,
    "s": 2,
    "side": "clan"
+  },
+  {
+   "a": "#L8VYGYLY",
+   "ath": 19,
+   "d": "#CU890",
+   "dth": 19,
+   "dur": 91,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LCJV0Q9YC",
+   "ath": 19,
+   "d": "#LCVP2VULU",
+   "dth": 19,
+   "dur": 157,
+   "o": 10,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#U0PPLJL8",
+   "ath": 18,
+   "d": "#L8VYGYLY",
+   "dth": 19,
+   "dur": 140,
+   "o": 11,
+   "p": 89,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 52.333333333333336,
+  "destruction": 59.0,
   "members": [
    {
     "name": "FL • Kaiser",
@@ -185,12 +218,12 @@
    }
   ],
   "name": "Der Obstorden",
-  "stars": 22,
+  "stars": 25,
   "tag": "#2Q8QPCUCU"
  },
  "end": "20261203T212650.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 12.6,
   "members": [
    {
     "name": "GTAgatg",
@@ -284,7 +317,7 @@
    }
   ],
   "name": "RomaniaFTW",
-  "stars": 0,
+  "stars": 5,
   "tag": "#P2R90R0R"
  },
  "round": 1,

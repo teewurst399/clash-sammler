@@ -153,6 +153,17 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#QVUR2L2J",
+   "ath": 19,
+   "d": "#PRR2YUJ20",
+   "dth": 19,
+   "dur": 180,
+   "o": 15,
+   "p": 98,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -256,7 +267,7 @@
  },
  "end": "20261203T194210.000Z",
  "opponent": {
-  "destruction": 57.733333333333334,
+  "destruction": 64.26666666666667,
   "members": [
    {
     "name": "TaserFace",
@@ -350,7 +361,7 @@
    }
   ],
   "name": "TheNorth",
-  "stars": 23,
+  "stars": 25,
   "tag": "#2GQVYP9GV"
  },
  "round": 1,
