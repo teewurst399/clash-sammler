@@ -98,6 +98,17 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#9PGLYPQJP",
+   "ath": 19,
+   "d": "#GU9CJ9Y9",
+   "dth": 19,
+   "dur": 180,
+   "o": 10,
+   "p": 99,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -201,7 +212,7 @@
  },
  "end": "20261203T203453.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 6.6,
   "members": [
    {
     "name": "Nofil",
@@ -295,7 +306,7 @@
    }
   ],
   "name": "Clash heros",
-  "stars": 0,
+  "stars": 2,
   "tag": "#8RU0Q0JG"
  },
  "round": 1,

@@ -285,11 +285,44 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#YPJ0C2G8Q",
+   "ath": 18,
+   "d": "#LGUPGVJ8R",
+   "dth": 18,
+   "dur": 169,
+   "o": 27,
+   "p": 75,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2UJ8RRGUP",
+   "ath": 19,
+   "d": "#YPJ0C2G8Q",
+   "dth": 18,
+   "dur": 99,
+   "o": 28,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#UUV2R80",
+   "ath": 19,
+   "d": "#PQJP8PQLV",
+   "dth": 19,
+   "dur": 113,
+   "o": 29,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 56.2,
+  "destruction": 62.86666666666667,
   "members": [
    {
     "name": "Zerbrösler",
@@ -473,12 +506,12 @@
    }
   ],
   "name": "Get Clapped!",
-  "stars": 49,
+  "stars": 55,
   "tag": "#2GRY89U9U"
  },
  "end": "20261203T185201.000Z",
  "opponent": {
-  "destruction": 29.666666666666668,
+  "destruction": 32.166666666666664,
   "members": [
    {
     "name": "ATANKI",
@@ -662,7 +695,7 @@
    }
   ],
   "name": "BrOkEn WiNgS",
-  "stars": 26,
+  "stars": 28,
   "tag": "#JJ2UVGR8"
  },
  "round": 1,
