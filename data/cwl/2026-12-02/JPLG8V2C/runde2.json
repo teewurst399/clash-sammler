@@ -1,8 +1,86 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#QQJYRLJG2",
+   "ath": 19,
+   "d": "#200CGQ8Q2",
+   "dth": 19,
+   "dur": 101,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#JLC2VQPU",
+   "ath": 19,
+   "d": "#2UC28LLQ9",
+   "dth": 19,
+   "dur": 113,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QPC8RUP0",
+   "ath": 19,
+   "d": "#9QCY9GC9Q",
+   "dth": 19,
+   "dur": 122,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2UVGVRQP",
+   "ath": 19,
+   "d": "#LYP2Q9VL2",
+   "dth": 19,
+   "dur": 164,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2YRYUVR99",
+   "ath": 19,
+   "d": "#9UL2CC2V",
+   "dth": 19,
+   "dur": 153,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8Q8L2V880",
+   "ath": 19,
+   "d": "#PLU0RJ0G2",
+   "dth": 19,
+   "dur": 180,
+   "o": 6,
+   "p": 91,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#LYP2Q9VL2",
+   "ath": 19,
+   "d": "#9PU8LQYQ",
+   "dth": 19,
+   "dur": 145,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 33.333333333333336,
   "members": [
    {
     "name": "Brotbert",
@@ -96,12 +174,12 @@
    }
   ],
   "name": "GhostZone",
-  "stars": 0,
+  "stars": 15,
   "tag": "#JPLG8V2C"
  },
  "end": "20261205T140416.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 12.733333333333333,
   "members": [
    {
     "name": "Fabien",
@@ -195,13 +273,13 @@
    }
   ],
   "name": "WestLife",
-  "stars": 0,
+  "stars": 5,
   "tag": "#QR8RQJGV"
  },
  "round": 2,
  "season": "2026-12-02",
  "start": "20261204T140416.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8GYU0QU8J"

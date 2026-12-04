@@ -483,6 +483,39 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#PVPRGJG2C",
+   "ath": 19,
+   "d": "#QPGU2V0LV",
+   "dth": 18,
+   "dur": 107,
+   "o": 45,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#JLVPGU2",
+   "ath": 19,
+   "d": "#GV9LV9QQL",
+   "dth": 16,
+   "dur": 81,
+   "o": 46,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8VRRPQYJ",
+   "ath": 15,
+   "d": "#CRG2JP0Y",
+   "dth": 16,
+   "dur": 76,
+   "o": 47,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -676,7 +709,7 @@
  },
  "end": "20261204T195340.000Z",
  "opponent": {
-  "destruction": 60.266666666666666,
+  "destruction": 70.26666666666667,
   "members": [
    {
     "name": "mk ahir",
@@ -860,7 +893,7 @@
    }
   ],
   "name": "Dawn wolves",
-  "stars": 48,
+  "stars": 57,
   "tag": "#PYPU00CY"
  },
  "round": 2,

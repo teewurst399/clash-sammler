@@ -1,5 +1,138 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#QRG92CV80",
+   "ath": 19,
+   "d": "#2UCVU9YY9",
+   "dth": 19,
+   "dur": 174,
+   "o": 1,
+   "p": 93,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#G9CCV9YQ2",
+   "ath": 19,
+   "d": "#2GLQ2GLY9",
+   "dth": 19,
+   "dur": 173,
+   "o": 2,
+   "p": 97,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#QY92LRJQP",
+   "ath": 19,
+   "d": "#2J8LLGPQJ",
+   "dth": 19,
+   "dur": 155,
+   "o": 3,
+   "p": 83,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#P0RQ2GGUC",
+   "ath": 19,
+   "d": "#YU92LVVC",
+   "dth": 19,
+   "dur": 168,
+   "o": 4,
+   "p": 87,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#G9G9YJUL0",
+   "ath": 19,
+   "d": "#8PLVR82QC",
+   "dth": 19,
+   "dur": 145,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#L88GP9LRU",
+   "ath": 19,
+   "d": "#PQRRP08C9",
+   "dth": 19,
+   "dur": 164,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QCLP0VVR2",
+   "ath": 19,
+   "d": "#9VRQ9L9J",
+   "dth": 19,
+   "dur": 135,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GJL00PLL",
+   "ath": 19,
+   "d": "#VYV8CU02",
+   "dth": 19,
+   "dur": 164,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8URPVPUVL",
+   "ath": 19,
+   "d": "#PCGUG9RRP",
+   "dth": 19,
+   "dur": 151,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#L80VLPC80",
+   "ath": 19,
+   "d": "#9UGGUQ0C",
+   "dth": 19,
+   "dur": 156,
+   "o": 10,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PC2P0Y8V2",
+   "ath": 19,
+   "d": "#2CRP0P2Q8",
+   "dth": 19,
+   "dur": 180,
+   "o": 11,
+   "p": 99,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#8YLUUYYRJ",
+   "ath": 19,
+   "d": "#YLQJJ9UU8",
+   "dth": 19,
+   "dur": 180,
+   "o": 12,
+   "p": 98,
+   "s": 2,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
   "destruction": 0.0,
@@ -101,7 +234,7 @@
  },
  "end": "20261205T140417.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 77.13333333333334,
   "members": [
    {
     "name": "S⚡Y - Esmagül",
@@ -195,13 +328,13 @@
    }
   ],
   "name": "SIKINTI YOK",
-  "stars": 0,
+  "stars": 29,
   "tag": "#YCGCCVR8"
  },
  "round": 2,
  "season": "2026-12-02",
  "start": "20261204T140417.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8GYU0QVQ0"
