@@ -230,11 +230,44 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#GCQJCPPGJ",
+   "ath": 18,
+   "d": "#GURVV2R9L",
+   "dth": 19,
+   "dur": 82,
+   "o": 22,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#G00RYCJG",
+   "ath": 19,
+   "d": "#LJCGJVL2",
+   "dth": 19,
+   "dur": 180,
+   "o": 23,
+   "p": 87,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#R2Q8UU9U",
+   "ath": 19,
+   "d": "#Q0P8VL0YP",
+   "dth": 19,
+   "dur": 141,
+   "o": 24,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 65.93333333333334,
+  "destruction": 78.4,
   "members": [
    {
     "name": "WB Lukas",
@@ -328,12 +361,12 @@
    }
   ],
   "name": "Würstchenbude",
-  "stars": 29,
+  "stars": 33,
   "tag": "#2JYURYLCL"
  },
  "end": "20261204T191333.000Z",
  "opponent": {
-  "destruction": 73.2,
+  "destruction": 79.86666666666666,
   "members": [
    {
     "name": "Pt™ Dr.Oktopus",
@@ -427,7 +460,7 @@
    }
   ],
   "name": "Pokerzimmer™",
-  "stars": 32,
+  "stars": 35,
   "tag": "#2G89V8CRV"
  },
  "round": 2,

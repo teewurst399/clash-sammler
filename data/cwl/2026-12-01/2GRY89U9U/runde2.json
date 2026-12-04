@@ -461,11 +461,44 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#LC98P20YY",
+   "ath": 19,
+   "d": "#PVULYQ98",
+   "dth": 19,
+   "dur": 180,
+   "o": 43,
+   "p": 99,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#29PPYVGQP",
+   "ath": 19,
+   "d": "#8YLYQ9YPJ",
+   "dth": 19,
+   "dur": 147,
+   "o": 44,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9YU2QR9GV",
+   "ath": 19,
+   "d": "#C8URG0YU",
+   "dth": 19,
+   "dur": 98,
+   "o": 45,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 68.73333333333333,
+  "destruction": 78.7,
   "members": [
    {
     "name": "Zerbrösler",
@@ -649,7 +682,7 @@
    }
   ],
   "name": "Get Clapped!",
-  "stars": 60,
+  "stars": 68,
   "tag": "#2GRY89U9U"
  },
  "end": "20261204T185208.000Z",

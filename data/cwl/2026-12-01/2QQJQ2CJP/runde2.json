@@ -142,11 +142,44 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#20YCUUVJ",
+   "ath": 19,
+   "d": "#JURP0R89",
+   "dth": 19,
+   "dur": 91,
+   "o": 14,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#JCYR0UPL",
+   "ath": 19,
+   "d": "#8RUJ9809C",
+   "dth": 19,
+   "dur": 180,
+   "o": 15,
+   "p": 84,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#9902CQR0",
+   "ath": 19,
+   "d": "#2VYCYPGRJ",
+   "dth": 18,
+   "dur": 90,
+   "o": 16,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 60.0,
+  "destruction": 73.33333333333333,
   "members": [
    {
     "name": "DTA Insomniac",
@@ -240,12 +273,12 @@
    }
   ],
   "name": "Infructus",
-  "stars": 27,
+  "stars": 33,
   "tag": "#2QQJQ2CJP"
  },
  "end": "20261204T203501.000Z",
  "opponent": {
-  "destruction": 22.933333333333334,
+  "destruction": 28.533333333333335,
   "members": [
    {
     "name": "alidanger",
@@ -339,7 +372,7 @@
    }
   ],
   "name": "!!MOLA!!",
-  "stars": 9,
+  "stars": 11,
   "tag": "#8J9L8VLJ"
  },
  "round": 2,
