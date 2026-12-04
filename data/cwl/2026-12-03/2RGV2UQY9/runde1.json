@@ -109,11 +109,55 @@
    "p": 91,
    "s": 2,
    "side": "clan"
+  },
+  {
+   "a": "#80G990GYG",
+   "ath": 19,
+   "d": "#292PCPYQU",
+   "dth": 19,
+   "dur": 180,
+   "o": 11,
+   "p": 99,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2CL2LCUV",
+   "ath": 19,
+   "d": "#L82GGU0U0",
+   "dth": 19,
+   "dur": 110,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#P2R8VJURL",
+   "ath": 19,
+   "d": "#V89VGLV",
+   "dth": 19,
+   "dur": 132,
+   "o": 13,
+   "p": 74,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#8VCJRY9J",
+   "ath": 19,
+   "d": "#20CJ98V2V",
+   "dth": 19,
+   "dur": 121,
+   "o": 14,
+   "p": 79,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 44.13333333333333,
+  "destruction": 61.0,
   "members": [
    {
     "name": "pAx",
@@ -207,12 +251,12 @@
    }
   ],
   "name": "FruchtLabor III",
-  "stars": 17,
+  "stars": 24,
   "tag": "#2RGV2UQY9"
  },
  "end": "20261205T080101.000Z",
  "opponent": {
-  "destruction": 19.2,
+  "destruction": 25.8,
   "members": [
    {
     "name": "悠 ✦ Bondi",
@@ -306,7 +350,7 @@
    }
   ],
   "name": "HitForHire",
-  "stars": 8,
+  "stars": 10,
   "tag": "#C2RGRQ0"
  },
  "round": 1,

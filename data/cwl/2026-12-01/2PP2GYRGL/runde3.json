@@ -1,8 +1,31 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#P0UQR9YU",
+   "ath": 19,
+   "d": "#LRLLGUPUY",
+   "dth": 19,
+   "dur": 115,
+   "o": 1,
+   "p": 69,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#29Q9Q00UR",
+   "ath": 19,
+   "d": "#2VRYQ0UQV",
+   "dth": 19,
+   "dur": 163,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 11.266666666666667,
   "members": [
    {
     "name": "{HG} Kratos",
@@ -96,7 +119,7 @@
    }
   ],
   "name": "Hoher Geheimrat",
-  "stars": 0,
+  "stars": 4,
   "tag": "#2PP2GYRGL"
  },
  "end": "20261205T123756.000Z",

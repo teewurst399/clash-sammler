@@ -76,11 +76,33 @@
    "p": 96,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#LQ2CLJVP",
+   "ath": 19,
+   "d": "#G98LQU2R",
+   "dth": 19,
+   "dur": 118,
+   "o": 8,
+   "p": 62,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#90PUQL00J",
+   "ath": 19,
+   "d": "#LY9LRGP8",
+   "dth": 19,
+   "dur": 96,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 17.333333333333332,
+  "destruction": 28.133333333333333,
   "members": [
    {
     "name": "Wolfsflow",
@@ -174,7 +196,7 @@
    }
   ],
   "name": "Get Cooked!",
-  "stars": 6,
+  "stars": 11,
   "tag": "#2J922VYQ0"
  },
  "end": "20261205T080104.000Z",
