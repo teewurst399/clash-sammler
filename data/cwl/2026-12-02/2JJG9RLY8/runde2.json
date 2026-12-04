@@ -54,11 +54,77 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#99RPV9GVV",
+   "ath": 19,
+   "d": "#98PGC8V9",
+   "dth": 19,
+   "dur": 80,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8L9RP2UPG",
+   "ath": 19,
+   "d": "#22Y2ULG9U",
+   "dth": 19,
+   "dur": 165,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PYC0RC2V0",
+   "ath": 19,
+   "d": "#QCL0GJVV0",
+   "dth": 19,
+   "dur": 162,
+   "o": 8,
+   "p": 98,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#YJC99UCVR",
+   "ath": 19,
+   "d": "#PYC0RC2V0",
+   "dth": 19,
+   "dur": 108,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PURQQVV8P",
+   "ath": 19,
+   "d": "#L8CL88VVL",
+   "dth": 19,
+   "dur": 145,
+   "o": 10,
+   "p": 68,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#8U80UUVRR",
+   "ath": 19,
+   "d": "#YU0CJ82U",
+   "dth": 19,
+   "dur": 163,
+   "o": 11,
+   "p": 76,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 22.933333333333334,
   "members": [
    {
     "name": "DΔツLion",
@@ -152,12 +218,12 @@
    }
   ],
   "name": "Dark Angel",
-  "stars": 0,
+  "stars": 10,
   "tag": "#2JJG9RLY8"
  },
  "end": "20261205T210042.000Z",
  "opponent": {
-  "destruction": 30.0,
+  "destruction": 43.2,
   "members": [
    {
     "name": "༒๕ۣۜZΞUS™༒",
@@ -251,7 +317,7 @@
    }
   ],
   "name": "Легенда",
-  "stars": 11,
+  "stars": 16,
   "tag": "#JP9CLQ2Q"
  },
  "round": 2,

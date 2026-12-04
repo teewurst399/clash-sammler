@@ -252,11 +252,33 @@
    "p": 81,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#9QCY9GC9Q",
+   "ath": 19,
+   "d": "#8VL0C0YRQ",
+   "dth": 19,
+   "dur": 160,
+   "o": 24,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8VL0C0YRQ",
+   "ath": 19,
+   "d": "#QYJC0CGLG",
+   "dth": 19,
+   "dur": 124,
+   "o": 25,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 70.53333333333333,
+  "destruction": 77.2,
   "members": [
    {
     "name": "Brotbert",
@@ -350,12 +372,12 @@
    }
   ],
   "name": "GhostZone",
-  "stars": 30,
+  "stars": 33,
   "tag": "#JPLG8V2C"
  },
  "end": "20261205T140416.000Z",
  "opponent": {
-  "destruction": 74.73333333333333,
+  "destruction": 81.4,
   "members": [
    {
     "name": "Fabien",
@@ -449,7 +471,7 @@
    }
   ],
   "name": "WestLife",
-  "stars": 29,
+  "stars": 32,
   "tag": "#QR8RQJGV"
  },
  "round": 2,

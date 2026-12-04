@@ -142,11 +142,44 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#2P9PPGUU0",
+   "ath": 19,
+   "d": "#92YRGJ8",
+   "dth": 19,
+   "dur": 148,
+   "o": 14,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#29QR02VPR",
+   "ath": 19,
+   "d": "#2P9PPGUU0",
+   "dth": 19,
+   "dur": 138,
+   "o": 15,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YRV80Y0C",
+   "ath": 19,
+   "d": "#L2C2Y8G8U",
+   "dth": 19,
+   "dur": 102,
+   "o": 16,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 13.333333333333334,
+  "destruction": 26.666666666666668,
   "members": [
    {
     "name": "Sinan |",
@@ -240,12 +273,12 @@
    }
   ],
   "name": "#Black Stone# 3",
-  "stars": 6,
+  "stars": 12,
   "tag": "#2LQYPR2GQ"
  },
  "end": "20261205T191540.000Z",
  "opponent": {
-  "destruction": 73.2,
+  "destruction": 79.86666666666666,
   "members": [
    {
     "name": "я Русский(макс)",
@@ -339,7 +372,7 @@
    }
   ],
   "name": "ZΞUS",
-  "stars": 32,
+  "stars": 35,
   "tag": "#29VG998JP"
  },
  "round": 3,

@@ -10,11 +10,44 @@
    "p": 95,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#2UL8UQYR9",
+   "ath": 19,
+   "d": "#CLUYR89L",
+   "dth": 19,
+   "dur": 148,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#J98VJQPL",
+   "ath": 19,
+   "d": "#PY0L0VV08",
+   "dth": 19,
+   "dur": 121,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PVU8UC0Q9",
+   "ath": 19,
+   "d": "#2UQ8VJYQ",
+   "dth": 19,
+   "dur": 94,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 6.666666666666667,
   "members": [
    {
     "name": "FL • Kaiser",
@@ -108,12 +141,12 @@
    }
   ],
   "name": "Der Obstorden",
-  "stars": 0,
+  "stars": 3,
   "tag": "#2Q8QPCUCU"
  },
  "end": "20261205T212745.000Z",
  "opponent": {
-  "destruction": 6.333333333333333,
+  "destruction": 19.666666666666668,
   "members": [
    {
     "name": "CeramiCool",
@@ -207,7 +240,7 @@
    }
   ],
   "name": "Erzincan",
-  "stars": 2,
+  "stars": 8,
   "tag": "#2RRLJC0CV"
  },
  "round": 3,

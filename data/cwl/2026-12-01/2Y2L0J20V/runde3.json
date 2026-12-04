@@ -1,8 +1,152 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#9RPQ2GU9",
+   "ath": 19,
+   "d": "#C8PQ888U",
+   "dth": 19,
+   "dur": 180,
+   "o": 1,
+   "p": 93,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#282892JJP",
+   "ath": 19,
+   "d": "#288PP0GUU",
+   "dth": 19,
+   "dur": 150,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8L9U980Q9",
+   "ath": 19,
+   "d": "#Q0JQ9U9JR",
+   "dth": 19,
+   "dur": 136,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PVV0P2PPQ",
+   "ath": 19,
+   "d": "#P0P8CGGJ",
+   "dth": 19,
+   "dur": 171,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2L8YJJGLG",
+   "ath": 19,
+   "d": "#L8Q2QPJVL",
+   "dth": 19,
+   "dur": 161,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QP2JQ80PY",
+   "ath": 19,
+   "d": "#YJVU9QUY",
+   "dth": 19,
+   "dur": 153,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q0JQ9U9JR",
+   "ath": 19,
+   "d": "#9YR8C2CVV",
+   "dth": 19,
+   "dur": 156,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#C8PQ888U",
+   "ath": 19,
+   "d": "#YPYG8GLRG",
+   "dth": 19,
+   "dur": 180,
+   "o": 8,
+   "p": 97,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#Y22YJ0802",
+   "ath": 19,
+   "d": "#L8LG22J80",
+   "dth": 19,
+   "dur": 142,
+   "o": 9,
+   "p": 89,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#288PP0GUU",
+   "ath": 19,
+   "d": "#PJVU8G98R",
+   "dth": 19,
+   "dur": 145,
+   "o": 10,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PJVU8G98R",
+   "ath": 19,
+   "d": "#LLRUPPGYP",
+   "dth": 19,
+   "dur": 158,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2Y9YU0CQR",
+   "ath": 19,
+   "d": "#QP2JQ80PY",
+   "dth": 19,
+   "dur": 178,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LGYUYVG0",
+   "ath": 19,
+   "d": "#20JGYGL28",
+   "dth": 19,
+   "dur": 131,
+   "o": 13,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 33.13333333333333,
   "members": [
    {
     "name": "[GGL] Trixon",
@@ -96,12 +240,12 @@
    }
   ],
   "name": "GermanGladiator",
-  "stars": 0,
+  "stars": 14,
   "tag": "#2Y2L0J20V"
  },
  "end": "20261205T215644.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 52.13333333333333,
   "members": [
    {
     "name": "ᴶᴿ Sin Merzosty",
@@ -195,13 +339,13 @@
    }
   ],
   "name": "еХ Бавовнятко",
-  "stars": 0,
+  "stars": 22,
   "tag": "#2Q2JL8JL8"
  },
  "round": 3,
  "season": "2026-12-01",
  "start": "20261204T215644.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8RQLQCJUG"

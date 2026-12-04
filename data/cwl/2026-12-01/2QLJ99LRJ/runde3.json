@@ -65,11 +65,22 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#20Y9C2CYL",
+   "ath": 19,
+   "d": "#Y802882R",
+   "dth": 19,
+   "dur": 180,
+   "o": 7,
+   "p": 96,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 20.0,
+  "destruction": 26.4,
   "members": [
    {
     "name": "28",
@@ -163,7 +174,7 @@
    }
   ],
   "name": "Betazone",
-  "stars": 9,
+  "stars": 11,
   "tag": "#2QLJ99LRJ"
  },
  "end": "20261205T193439.000Z",
