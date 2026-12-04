@@ -65,11 +65,55 @@
    "p": 96,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#2P9Q2UPG0",
+   "ath": 19,
+   "d": "#92YL00V9L",
+   "dth": 19,
+   "dur": 153,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8L9RP2UPG",
+   "ath": 19,
+   "d": "#QGPLG8QR",
+   "dth": 19,
+   "dur": 104,
+   "o": 8,
+   "p": 59,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2YVQ90GL",
+   "ath": 19,
+   "d": "#2GUGV2RCQ",
+   "dth": 19,
+   "dur": 149,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2L0LYU22Q",
+   "ath": 19,
+   "d": "#L8CL88VVL",
+   "dth": 19,
+   "dur": 166,
+   "o": 10,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 19.333333333333332,
+  "destruction": 39.333333333333336,
   "members": [
    {
     "name": " Sindaetwa",
@@ -163,12 +207,12 @@
    }
   ],
   "name": "FruchtLabor",
-  "stars": 7,
+  "stars": 16,
   "tag": "#28LYJ29CQ"
  },
  "end": "20261204T210035.000Z",
  "opponent": {
-  "destruction": 18.466666666666665,
+  "destruction": 22.4,
   "members": [
    {
     "name": "༒๕ۣۜZΞUS™༒",
@@ -262,7 +306,7 @@
    }
   ],
   "name": "Легенда",
-  "stars": 7,
+  "stars": 9,
   "tag": "#JP9CLQ2Q"
  },
  "round": 1,

@@ -43,6 +43,28 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#PYR8CUPP9",
+   "ath": 19,
+   "d": "#Y2C08P8P",
+   "dth": 19,
+   "dur": 175,
+   "o": 5,
+   "p": 93,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#2GUQ2CG0R",
+   "ath": 19,
+   "d": "#8R2P8CUUU",
+   "dth": 19,
+   "dur": 92,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -146,7 +168,7 @@
  },
  "end": "20261204T212713.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 12.866666666666667,
   "members": [
    {
     "name": "Takku mama",
@@ -240,7 +262,7 @@
    }
   ],
   "name": "BD Friends Zone",
-  "stars": 0,
+  "stars": 4,
   "tag": "#YYP0JY2L"
  },
  "round": 2,

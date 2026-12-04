@@ -1,8 +1,75 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#YRRCCQLR8",
+   "ath": 19,
+   "d": "#GUY2RU90",
+   "dth": 19,
+   "dur": 125,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8YRCQLCG",
+   "ath": 19,
+   "d": "#L20PQULQ",
+   "dth": 19,
+   "dur": 115,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#29QJ08GJ",
+   "ath": 19,
+   "d": "#JJRLJCVL",
+   "dth": 19,
+   "dur": 180,
+   "o": 3,
+   "p": 98,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#90LRLUPJ",
+   "ath": 19,
+   "d": "#82C08RU82",
+   "dth": 19,
+   "dur": 144,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GUY2RU90",
+   "ath": 19,
+   "d": "#8YRCQLCG",
+   "dth": 19,
+   "dur": 180,
+   "o": 5,
+   "p": 88,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#LJ209PQQQ",
+   "ath": 18,
+   "d": "#8882J820C",
+   "dth": 19,
+   "dur": 145,
+   "o": 6,
+   "p": 93,
+   "s": 2,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 26.533333333333335,
   "members": [
    {
     "name": "kdg007",
@@ -96,12 +163,12 @@
    }
   ],
   "name": "RAMMBOCK",
-  "stars": 0,
+  "stars": 11,
   "tag": "#2JU0YJUQP"
  },
  "end": "20261204T214359.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 12.066666666666666,
   "members": [
    {
     "name": "Lacastagne",
@@ -195,7 +262,7 @@
    }
   ],
   "name": "UNITED DHAKA Ш",
-  "stars": 0,
+  "stars": 4,
   "tag": "#92P2RVR0"
  },
  "round": 2,

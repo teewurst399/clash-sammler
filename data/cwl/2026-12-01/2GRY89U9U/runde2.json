@@ -219,11 +219,55 @@
    "p": 69,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#GYQVCRVRY",
+   "ath": 19,
+   "d": "#LCG2QJG99",
+   "dth": 19,
+   "dur": 176,
+   "o": 21,
+   "p": 86,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#GV2GJLRVG",
+   "ath": 19,
+   "d": "#2C9RRQPR0",
+   "dth": 19,
+   "dur": 146,
+   "o": 22,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#C8URG0YU",
+   "ath": 19,
+   "d": "#9YU2QR9GV",
+   "dth": 19,
+   "dur": 151,
+   "o": 23,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9JGLJRY09",
+   "ath": 19,
+   "d": "#Y9GUQ8P8U",
+   "dth": 19,
+   "dur": 112,
+   "o": 24,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 35.4,
+  "destruction": 42.06666666666667,
   "members": [
    {
     "name": "Zerbrösler",
@@ -407,12 +451,12 @@
    }
   ],
   "name": "Get Clapped!",
-  "stars": 30,
+  "stars": 36,
   "tag": "#2GRY89U9U"
  },
  "end": "20261204T185208.000Z",
  "opponent": {
-  "destruction": 25.933333333333334,
+  "destruction": 32.13333333333333,
   "members": [
    {
     "name": "TAVEN",
@@ -596,7 +640,7 @@
    }
   ],
   "name": "ستارگان",
-  "stars": 19,
+  "stars": 23,
   "tag": "#2LCLLGR8G"
  },
  "round": 2,

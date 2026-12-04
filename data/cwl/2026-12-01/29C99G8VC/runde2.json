@@ -164,11 +164,44 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#LP29Y0CL",
+   "ath": 19,
+   "d": "#PG99Q02GL",
+   "dth": 18,
+   "dur": 120,
+   "o": 16,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#89JRPJGC2",
+   "ath": 19,
+   "d": "#29RYCJ8C2",
+   "dth": 19,
+   "dur": 153,
+   "o": 17,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#G0V9PL2P",
+   "ath": 19,
+   "d": "#292JRP0YV",
+   "dth": 19,
+   "dur": 97,
+   "o": 18,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 32.6,
+  "destruction": 52.6,
   "members": [
    {
     "name": "Predator",
@@ -262,7 +295,7 @@
    }
   ],
   "name": "swiss evil",
-  "stars": 11,
+  "stars": 20,
   "tag": "#29C99G8VC"
  },
  "end": "20261204T155627.000Z",
