@@ -43,11 +43,55 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#LUG8YQ8J2",
+   "ath": 19,
+   "d": "#YRVU280QU",
+   "dth": 19,
+   "dur": 114,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9CV9GGVR2",
+   "ath": 19,
+   "d": "#PL2GY9JCQ",
+   "dth": 19,
+   "dur": 97,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PL2GY9JCQ",
+   "ath": 19,
+   "d": "#9CV9GGVR2",
+   "dth": 19,
+   "dur": 114,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2CRJQVUVG",
+   "ath": 19,
+   "d": "#VR20PPCQ",
+   "dth": 19,
+   "dur": 144,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 20.0,
   "members": [
    {
     "name": "K.K⚡️HIDO",
@@ -141,12 +185,12 @@
    }
   ],
   "name": "kurdish king",
-  "stars": 0,
+  "stars": 9,
   "tag": "#208QGVVCC"
  },
  "end": "20261205T023904.000Z",
  "opponent": {
-  "destruction": 25.8,
+  "destruction": 32.46666666666667,
   "members": [
    {
     "name": "Suranjit",
@@ -240,7 +284,7 @@
    }
   ],
   "name": "The Crew",
-  "stars": 11,
+  "stars": 14,
   "tag": "#298P9UY92"
  },
  "round": 1,

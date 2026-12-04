@@ -1,5 +1,39 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#29QU2Q2",
+   "ath": 19,
+   "d": "#PCPLGURRQ",
+   "dth": 19,
+   "dur": 82,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#G80VJ22VV",
+   "ath": 19,
+   "d": "#U2VGY99G",
+   "dth": 19,
+   "dur": 112,
+   "o": 2,
+   "p": 93,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#R0L2JR90",
+   "ath": 19,
+   "d": "#YVYJRVPCG",
+   "dth": 19,
+   "dur": 162,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
   "destruction": 0.0,
@@ -101,7 +135,7 @@
  },
  "end": "20261205T080102.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 19.533333333333335,
   "members": [
    {
     "name": "Ƭ͢Ʀ✧Sακι̇",
@@ -195,13 +229,13 @@
    }
   ],
   "name": "TR TürkTim",
-  "stars": 0,
+  "stars": 8,
   "tag": "#QVJLRLQ2"
  },
  "round": 1,
  "season": "2026-12-03",
  "start": "20261204T080102.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8QJLY9YRL"

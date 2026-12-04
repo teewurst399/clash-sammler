@@ -76,11 +76,44 @@
    "p": 88,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#2PY92UPUJ",
+   "ath": 18,
+   "d": "#LJR2JQ0V",
+   "dth": 19,
+   "dur": 147,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PQ8QCGYV8",
+   "ath": 18,
+   "d": "#L9YJ8P9PC",
+   "dth": 18,
+   "dur": 128,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#L9YJ8P9PC",
+   "ath": 18,
+   "d": "#28J8CJJPL",
+   "dth": 18,
+   "dur": 180,
+   "o": 10,
+   "p": 90,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 32.8,
+  "destruction": 38.8,
   "members": [
    {
     "name": "paddy",
@@ -174,12 +207,12 @@
    }
   ],
   "name": "HIGH LEVEL ✩",
-  "stars": 14,
+  "stars": 16,
   "tag": "#2QYUUGRGV"
  },
  "end": "20261204T201722.000Z",
  "opponent": {
-  "destruction": 12.533333333333333,
+  "destruction": 25.866666666666667,
   "members": [
    {
     "name": "raj",
@@ -273,7 +306,7 @@
    }
   ],
   "name": "The Evolution",
-  "stars": 5,
+  "stars": 11,
   "tag": "#LRCCVRQ2"
  },
  "round": 2,

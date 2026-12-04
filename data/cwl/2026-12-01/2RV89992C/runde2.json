@@ -384,11 +384,33 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#8JYG0VC0P",
+   "ath": 17,
+   "d": "#R02Y09YCR",
+   "dth": 16,
+   "dur": 95,
+   "o": 36,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Q9J8QQV8Q",
+   "ath": 16,
+   "d": "#GG0QY2QRQ",
+   "dth": 18,
+   "dur": 159,
+   "o": 37,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 60.0,
+  "destruction": 63.333333333333336,
   "members": [
    {
     "name": "Dschini -L-",
@@ -572,12 +594,12 @@
    }
   ],
   "name": "FruchtLabor V",
-  "stars": 54,
+  "stars": 57,
   "tag": "#2RV89992C"
  },
  "end": "20261204T190844.000Z",
  "opponent": {
-  "destruction": 48.1,
+  "destruction": 51.43333333333333,
   "members": [
    {
     "name": "Scorpio",
@@ -761,7 +783,7 @@
    }
   ],
   "name": "Die Gewinner",
-  "stars": 40,
+  "stars": 43,
   "tag": "#2RLJRRPGQ"
  },
  "round": 2,
