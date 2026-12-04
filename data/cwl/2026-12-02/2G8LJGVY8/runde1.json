@@ -208,6 +208,28 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#299JY8GP",
+   "ath": 19,
+   "d": "#PQ2CLJVQC",
+   "dth": 19,
+   "dur": 166,
+   "o": 20,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8C0U29LJ2",
+   "ath": 19,
+   "d": "#LVPVQPY8G",
+   "dth": 19,
+   "dur": 146,
+   "o": 21,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -311,7 +333,7 @@
  },
  "end": "20261204T134213.000Z",
  "opponent": {
-  "destruction": 36.13333333333333,
+  "destruction": 49.46666666666667,
   "members": [
    {
     "name": "White Walker",
@@ -405,7 +427,7 @@
    }
   ],
   "name": "rushedBUSTERS",
-  "stars": 15,
+  "stars": 21,
   "tag": "#8V2CQPL9"
  },
  "round": 1,

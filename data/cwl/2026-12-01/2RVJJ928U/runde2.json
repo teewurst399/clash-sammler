@@ -98,6 +98,17 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#GPJQ8J2G8",
+   "ath": 19,
+   "d": "#U2QYL8GJ",
+   "dth": 19,
+   "dur": 115,
+   "o": 10,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -201,7 +212,7 @@
  },
  "end": "20261204T194133.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 6.666666666666667,
   "members": [
    {
     "name": "^ Parthu ^",
@@ -295,7 +306,7 @@
    }
   ],
   "name": "Maratha",
-  "stars": 0,
+  "stars": 3,
   "tag": "#8VLGRPJJ"
  },
  "round": 2,
