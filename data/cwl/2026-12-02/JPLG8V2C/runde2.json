@@ -153,6 +153,50 @@
    "p": 76,
    "s": 2,
    "side": "clan"
+  },
+  {
+   "a": "#2QJ8UG8RY",
+   "ath": 19,
+   "d": "#QPC8RUP0",
+   "dth": 19,
+   "dur": 110,
+   "o": 15,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8G820RYR",
+   "ath": 19,
+   "d": "#8UP0U0JC2",
+   "dth": 19,
+   "dur": 177,
+   "o": 16,
+   "p": 86,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#9UL2CC2V",
+   "ath": 19,
+   "d": "#JLC2VQPU",
+   "dth": 19,
+   "dur": 134,
+   "o": 17,
+   "p": 87,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#8G0URGQ89",
+   "ath": 19,
+   "d": "#YCV2R8L2",
+   "dth": 19,
+   "dur": 156,
+   "o": 18,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -256,7 +300,7 @@
  },
  "end": "20261205T140416.000Z",
  "opponent": {
-  "destruction": 31.2,
+  "destruction": 56.06666666666667,
   "members": [
    {
     "name": "Fabien",
@@ -350,7 +394,7 @@
    }
   ],
   "name": "WestLife",
-  "stars": 12,
+  "stars": 22,
   "tag": "#QR8RQJGV"
  },
  "round": 2,
