@@ -76,11 +76,55 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#2RPPL99L0",
+   "ath": 19,
+   "d": "#Q9GUQ0J2Q",
+   "dth": 19,
+   "dur": 141,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2UGL9RUP8",
+   "ath": 19,
+   "d": "#QL08QYVR0",
+   "dth": 19,
+   "dur": 118,
+   "o": 9,
+   "p": 66,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#9GVURJ0JL",
+   "ath": 19,
+   "d": "#LQ80U9LJY",
+   "dth": 19,
+   "dur": 180,
+   "o": 10,
+   "p": 94,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#CC222QVG",
+   "ath": 19,
+   "d": "#LJ0V8RG98",
+   "dth": 19,
+   "dur": 120,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 25.8,
+  "destruction": 32.46666666666667,
   "members": [
    {
     "name": "-VeniVidiVici-",
@@ -174,12 +218,12 @@
    }
   ],
   "name": "ButteredRecruit",
-  "stars": 11,
+  "stars": 14,
   "tag": "#2RCQG0RQV"
  },
  "end": "20261205T053609.000Z",
  "opponent": {
-  "destruction": 20.0,
+  "destruction": 37.333333333333336,
   "members": [
    {
     "name": "Rr",
@@ -273,7 +317,7 @@
    }
   ],
   "name": "LEGACY CWL",
-  "stars": 9,
+  "stars": 16,
   "tag": "#2RL2QJ0JJ"
  },
  "round": 2,

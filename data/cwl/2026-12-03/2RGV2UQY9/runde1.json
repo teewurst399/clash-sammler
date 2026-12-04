@@ -54,11 +54,22 @@
    "p": 88,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#20GCPRV0R",
+   "ath": 19,
+   "d": "#80G990GYG",
+   "dth": 19,
+   "dur": 153,
+   "o": 6,
+   "p": 89,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 19.666666666666668,
+  "destruction": 25.6,
   "members": [
    {
     "name": "pAx",
@@ -152,7 +163,7 @@
    }
   ],
   "name": "FruchtLabor III",
-  "stars": 8,
+  "stars": 10,
   "tag": "#2RGV2UQY9"
  },
  "end": "20261205T080101.000Z",
