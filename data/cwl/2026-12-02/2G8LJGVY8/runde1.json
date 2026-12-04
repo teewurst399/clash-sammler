@@ -230,11 +230,33 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#9CYJG2VRP",
+   "ath": 19,
+   "d": "#YGJ90UQ0",
+   "dth": 19,
+   "dur": 137,
+   "o": 22,
+   "p": 91,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#QVYGUV2Q",
+   "ath": 19,
+   "d": "#P2UGGUU9L",
+   "dth": 19,
+   "dur": 180,
+   "o": 23,
+   "p": 95,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 81.13333333333334,
+  "destruction": 87.2,
   "members": [
    {
     "name": "Hunga Munga",
@@ -328,12 +350,12 @@
    }
   ],
   "name": "Clan #2G8LJGVY8",
-  "stars": 31,
+  "stars": 33,
   "tag": "#2G8LJGVY8"
  },
  "end": "20261204T134213.000Z",
  "opponent": {
-  "destruction": 49.46666666666667,
+  "destruction": 55.8,
   "members": [
    {
     "name": "White Walker",
@@ -427,7 +449,7 @@
    }
   ],
   "name": "rushedBUSTERS",
-  "stars": 21,
+  "stars": 23,
   "tag": "#8V2CQPL9"
  },
  "round": 1,
