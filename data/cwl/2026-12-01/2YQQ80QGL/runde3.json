@@ -32,6 +32,39 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#PYQ2Y82Q8",
+   "ath": 19,
+   "d": "#PQCJC9C2L",
+   "dth": 19,
+   "dur": 152,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2CYRJGRG9",
+   "ath": 19,
+   "d": "#2V9L0G8J",
+   "dth": 19,
+   "dur": 158,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YGUUQVV2L",
+   "ath": 19,
+   "d": "#9R2GCULGP",
+   "dth": 19,
+   "dur": 136,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -135,7 +168,7 @@
  },
  "end": "20261205T192406.000Z",
  "opponent": {
-  "destruction": 20.0,
+  "destruction": 40.0,
   "members": [
    {
     "name": "STRN Choca",
@@ -229,7 +262,7 @@
    }
   ],
   "name": "Transcendence",
-  "stars": 9,
+  "stars": 18,
   "tag": "#2CRYY8900"
  },
  "round": 3,

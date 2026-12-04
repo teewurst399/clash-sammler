@@ -98,11 +98,55 @@
    "p": 63,
    "s": 1,
    "side": "gegner"
+  },
+  {
+   "a": "#LJ8LR2Y8",
+   "ath": 19,
+   "d": "#P9LP9QYGJ",
+   "dth": 19,
+   "dur": 150,
+   "o": 10,
+   "p": 78,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#LJGGJ28R",
+   "ath": 19,
+   "d": "#2R80CYY2G",
+   "dth": 19,
+   "dur": 123,
+   "o": 11,
+   "p": 97,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#QG2L0JC8",
+   "ath": 19,
+   "d": "#LJCJVUVY",
+   "dth": 19,
+   "dur": 95,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2RRR0LV8C",
+   "ath": 19,
+   "d": "#VYV2Y8V8",
+   "dth": 19,
+   "dur": 169,
+   "o": 13,
+   "p": 88,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 6.666666666666667,
+  "destruction": 19.2,
   "members": [
    {
     "name": "G!B Zekrom",
@@ -196,12 +240,12 @@
    }
   ],
   "name": "Get Oiled!",
-  "stars": 3,
+  "stars": 8,
   "tag": "#2J2YC22G2"
  },
  "end": "20261205T183856.000Z",
  "opponent": {
-  "destruction": 48.46666666666667,
+  "destruction": 60.13333333333333,
   "members": [
    {
     "name": "✨Щучье веление✨",
@@ -295,7 +339,7 @@
    }
   ],
   "name": "ЭДЕМ",
-  "stars": 19,
+  "stars": 23,
   "tag": "#2QCQQQYRG"
  },
  "round": 3,

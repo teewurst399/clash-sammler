@@ -1,8 +1,42 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#2PJLYJJPV",
+   "ath": 19,
+   "d": "#9PJJ80JYQ",
+   "dth": 19,
+   "dur": 106,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2UJ2JG9Y0",
+   "ath": 19,
+   "d": "#P00QPUVQ2",
+   "dth": 19,
+   "dur": 142,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#82VQGLC8",
+   "ath": 19,
+   "d": "#98LYJ8VGG",
+   "dth": 19,
+   "dur": 153,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 13.333333333333334,
   "members": [
    {
     "name": "×ºkͥyuͣuͫº×",
@@ -96,12 +130,12 @@
    }
   ],
   "name": "Thirdzone",
-  "stars": 0,
+  "stars": 6,
   "tag": "#2GCQLVPR9"
  },
  "end": "20261205T201336.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 6.666666666666667,
   "members": [
    {
     "name": "F..R..JONY",
@@ -195,13 +229,13 @@
    }
   ],
   "name": "CLASH OF BD",
-  "stars": 0,
+  "stars": 3,
   "tag": "#Q8PG98YU"
  },
  "round": 3,
  "season": "2026-12-01",
  "start": "20261204T201336.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8J2PYR88V"

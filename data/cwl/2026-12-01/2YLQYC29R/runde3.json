@@ -1,8 +1,42 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#L9JL2P8LL",
+   "ath": 19,
+   "d": "#9GULPR0YY",
+   "dth": 19,
+   "dur": 173,
+   "o": 1,
+   "p": 97,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#GRR08G99P",
+   "ath": 19,
+   "d": "#8UYQVU0PJ",
+   "dth": 19,
+   "dur": 174,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9RPJRR9G2",
+   "ath": 19,
+   "d": "#89JLCV8RR",
+   "dth": 19,
+   "dur": 100,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 13.133333333333333,
   "members": [
    {
     "name": "sava",
@@ -96,12 +130,12 @@
    }
   ],
   "name": "#Black Stone# 4",
-  "stars": 0,
+  "stars": 5,
   "tag": "#2YLQYC29R"
  },
  "end": "20261205T194747.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 6.666666666666667,
   "members": [
    {
     "name": "X5 l Eng.RODE",
@@ -195,7 +229,7 @@
    }
   ],
   "name": "¥أصدقاء العمر ¥",
-  "stars": 0,
+  "stars": 3,
   "tag": "#2G0U9R02U"
  },
  "round": 3,

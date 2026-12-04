@@ -54,11 +54,44 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#PJL2V290P",
+   "ath": 19,
+   "d": "#9LCPRGVUR",
+   "dth": 19,
+   "dur": 150,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2UQQCLR0",
+   "ath": 19,
+   "d": "#QRUU9QGU",
+   "dth": 19,
+   "dur": 155,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8VLQRJP9U",
+   "ath": 19,
+   "d": "#9P880J2P",
+   "dth": 19,
+   "dur": 115,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 6.666666666666667,
   "members": [
    {
     "name": "WB Teewurst",
@@ -152,12 +185,12 @@
    }
   ],
   "name": "Wurstbude",
-  "stars": 0,
+  "stars": 3,
   "tag": "#2LCGGC22L"
  },
  "end": "20261205T191047.000Z",
  "opponent": {
-  "destruction": 32.666666666666664,
+  "destruction": 46.0,
   "members": [
    {
     "name": "Pluisje",
@@ -251,7 +284,7 @@
    }
   ],
   "name": "Ultimate CwC 2",
-  "stars": 14,
+  "stars": 20,
   "tag": "#20R0RCVUY"
  },
  "round": 3,

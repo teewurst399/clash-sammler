@@ -1,8 +1,53 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#2YV9VC022",
+   "ath": 19,
+   "d": "#YRLRV9YJY",
+   "dth": 19,
+   "dur": 174,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9LJQ8PJVY",
+   "ath": 19,
+   "d": "#YU8VRCCQP",
+   "dth": 19,
+   "dur": 102,
+   "o": 2,
+   "p": 77,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#PR8R0L29U",
+   "ath": 19,
+   "d": "#8LRV99YLJ",
+   "dth": 19,
+   "dur": 129,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#UCLPY09L",
+   "ath": 19,
+   "d": "#2QVCY92V2",
+   "dth": 19,
+   "dur": 153,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 20.0,
   "members": [
    {
     "name": "Epictetus III",
@@ -96,12 +141,12 @@
    }
   ],
   "name": "Secondzone",
-  "stars": 0,
+  "stars": 9,
   "tag": "#2QQPYRRCU"
  },
  "end": "20261205T201549.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 5.133333333333334,
   "members": [
    {
     "name": "!!CR-7$$",
@@ -195,13 +240,13 @@
    }
   ],
   "name": "B.B.T.S CLUB",
-  "stars": 0,
+  "stars": 2,
   "tag": "#2GJPV0R0"
  },
  "round": 3,
  "season": "2026-12-01",
  "start": "20261204T201549.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8RRY2YYCL"

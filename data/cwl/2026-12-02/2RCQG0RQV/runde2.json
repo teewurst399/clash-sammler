@@ -252,6 +252,28 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#2PRUUPQR2",
+   "ath": 19,
+   "d": "#VCUGYU8Q",
+   "dth": 19,
+   "dur": 180,
+   "o": 24,
+   "p": 96,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#22JU20GJP",
+   "ath": 19,
+   "d": "#LU9C2LYCR",
+   "dth": 19,
+   "dur": 142,
+   "o": 25,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -355,7 +377,7 @@
  },
  "end": "20261205T053609.000Z",
  "opponent": {
-  "destruction": 47.53333333333333,
+  "destruction": 60.6,
   "members": [
    {
     "name": "Rr",
@@ -449,7 +471,7 @@
    }
   ],
   "name": "LEGACY CWL",
-  "stars": 20,
+  "stars": 25,
   "tag": "#2RL2QJ0JJ"
  },
  "round": 2,

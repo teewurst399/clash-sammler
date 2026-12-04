@@ -1,8 +1,141 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#98VQ90GQJ",
+   "ath": 17,
+   "d": "#R08VLGRYU",
+   "dth": 16,
+   "dur": 80,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#89299QPG0",
+   "ath": 15,
+   "d": "#GCQJ8V0CJ",
+   "dth": 15,
+   "dur": 156,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GQLU99U2C",
+   "ath": 18,
+   "d": "#QPVURG0Y2",
+   "dth": 14,
+   "dur": 88,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YC0P89CGJ",
+   "ath": 17,
+   "d": "#L80LUYVJY",
+   "dth": 16,
+   "dur": 160,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GC9UYCQVY",
+   "ath": 17,
+   "d": "#GJLQRUU2C",
+   "dth": 18,
+   "dur": 114,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GCP0YJYYR",
+   "ath": 15,
+   "d": "#QPGU2V0LV",
+   "dth": 18,
+   "dur": 99,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QJYCY0CJC",
+   "ath": 17,
+   "d": "#8GVL9J08R",
+   "dth": 15,
+   "dur": 124,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#G2CG8CLGG",
+   "ath": 14,
+   "d": "#LGPQVL2L2",
+   "dth": 16,
+   "dur": 102,
+   "o": 8,
+   "p": 93,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#GV9LV9QQL",
+   "ath": 16,
+   "d": "#G02R89QPP",
+   "dth": 15,
+   "dur": 73,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GUQRRUVL2",
+   "ath": 15,
+   "d": "#R0R9288LY",
+   "dth": 15,
+   "dur": 161,
+   "o": 10,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#L80LUYVJY",
+   "ath": 16,
+   "d": "#CG0Q8Y8V",
+   "dth": 17,
+   "dur": 128,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GU9Q0820J",
+   "ath": 14,
+   "d": "#R9CP02GCY",
+   "dth": 17,
+   "dur": 114,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 26.666666666666668,
   "members": [
    {
     "name": "「BTR」T.TV/MB",
@@ -68,7 +201,7 @@
     "name": "King Devil",
     "pos": 18,
     "tag": "#8JL0VV0GL",
-    "th": 15
+    "th": 16
    },
    {
     "name": "applepiefly",
@@ -186,12 +319,12 @@
    }
   ],
   "name": "Get Smurfed!",
-  "stars": 0,
+  "stars": 24,
   "tag": "#2J0JLGRRR"
  },
  "end": "20261205T195357.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 13.1,
   "members": [
    {
     "name": "tariq",
@@ -375,13 +508,13 @@
    }
   ],
   "name": "رومشکان کبیر...",
-  "stars": 0,
+  "stars": 11,
   "tag": "#2JQ09G800"
  },
  "round": 3,
  "season": "2026-12-01",
  "start": "20261204T195357.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 30,
  "type": "cwl",
  "warTag": "#8RCUYCP9P"

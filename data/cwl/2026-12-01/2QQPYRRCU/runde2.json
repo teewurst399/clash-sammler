@@ -318,6 +318,17 @@
    "p": 86,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#GQ89PC8Q",
+   "ath": 19,
+   "d": "#LVLRC02UY",
+   "dth": 19,
+   "dur": 172,
+   "o": 30,
+   "p": 81,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -421,7 +432,7 @@
  },
  "end": "20261204T201538.000Z",
  "opponent": {
-  "destruction": 87.06666666666666,
+  "destruction": 92.46666666666667,
   "members": [
    {
     "name": "кайзер",
@@ -515,13 +526,13 @@
    }
   ],
   "name": "ВРЕМЕ РАЗДЕЛНО",
-  "stars": 33,
+  "stars": 35,
   "tag": "#8C2YC0P2"
  },
  "round": 2,
  "season": "2026-12-01",
  "start": "20261203T201538.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8RR8JUVRJ"
