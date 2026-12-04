@@ -54,11 +54,44 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#PQ2YVUGU9",
+   "ath": 19,
+   "d": "#PGQUP9GGL",
+   "dth": 19,
+   "dur": 173,
+   "o": 6,
+   "p": 86,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#QGPLG8QR",
+   "ath": 19,
+   "d": "#QVYRGQYY2",
+   "dth": 19,
+   "dur": 102,
+   "o": 7,
+   "p": 76,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#2G0LRUCLC",
+   "ath": 19,
+   "d": "#PUVPC2V2C",
+   "dth": 19,
+   "dur": 156,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 11.8,
+  "destruction": 16.866666666666667,
   "members": [
    {
     "name": "DeModification",
@@ -152,12 +185,12 @@
    }
   ],
   "name": "FruchtLabor",
-  "stars": 5,
+  "stars": 7,
   "tag": "#28LYJ29CQ"
  },
  "end": "20261205T210044.000Z",
  "opponent": {
-  "destruction": 19.6,
+  "destruction": 32.0,
   "members": [
    {
     "name": "ˢᶜ×ᵃᵍDantès",
@@ -251,7 +284,7 @@
    }
   ],
   "name": "ВДВ",
-  "stars": 8,
+  "stars": 13,
   "tag": "#LRL8VRYJ"
  },
  "round": 2,
