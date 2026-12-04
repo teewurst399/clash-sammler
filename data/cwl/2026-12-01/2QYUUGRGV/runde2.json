@@ -54,6 +54,28 @@
    "p": 92,
    "s": 2,
    "side": "clan"
+  },
+  {
+   "a": "#PJJQ9JVP",
+   "ath": 18,
+   "d": "#PGP8J8U9",
+   "dth": 19,
+   "dur": 167,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#P290PCUG8",
+   "ath": 19,
+   "d": "#URPQR9Q",
+   "dth": 19,
+   "dur": 160,
+   "o": 7,
+   "p": 88,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -157,7 +179,7 @@
  },
  "end": "20261204T201722.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 12.533333333333333,
   "members": [
    {
     "name": "raj",
@@ -251,7 +273,7 @@
    }
   ],
   "name": "The Evolution",
-  "stars": 0,
+  "stars": 5,
   "tag": "#LRCCVRQ2"
  },
  "round": 2,
