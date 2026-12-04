@@ -1,15 +1,32 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#20GV90UYY",
+   "ath": 19,
+   "d": "#2L0LYU22Q",
+   "dth": 19,
+   "dur": 148,
+   "o": 1,
+   "p": 94,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#8G9RL0UP",
+   "ath": 19,
+   "d": "#889J008P0",
+   "dth": 19,
+   "dur": 162,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
   "destruction": 0.0,
   "members": [
-   {
-    "name": " Sindaetwa",
-    "pos": 18,
-    "tag": "#YCU0RGUL",
-    "th": 19
-   },
    {
     "name": "DeModification",
     "pos": 8,
@@ -38,6 +55,12 @@
     "name": "julian",
     "pos": 5,
     "tag": "#QGPLG8QR",
+    "th": 19
+   },
+   {
+    "name": "MiniObsi",
+    "pos": 23,
+    "tag": "#JUJ9QCUR",
     "th": 19
    },
    {
@@ -101,7 +124,7 @@
  },
  "end": "20261205T210044.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 12.933333333333334,
   "members": [
    {
     "name": "ˢᶜ×ᵃᵍDantès",
@@ -195,13 +218,13 @@
    }
   ],
   "name": "ВДВ",
-  "stars": 0,
+  "stars": 5,
   "tag": "#LRL8VRYJ"
  },
  "round": 2,
  "season": "2026-12-02",
  "start": "20261204T210044.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8L8YU829Y"

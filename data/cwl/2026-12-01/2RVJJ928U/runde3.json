@@ -54,11 +54,66 @@
    "p": 84,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#8LJ8L8RY8",
+   "ath": 19,
+   "d": "#QQVQJGUG",
+   "dth": 19,
+   "dur": 131,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#G2UQPCRJ",
+   "ath": 19,
+   "d": "#VYGQV9P8",
+   "dth": 19,
+   "dur": 138,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GVJCJVUGY",
+   "ath": 19,
+   "d": "#Q98809P2J",
+   "dth": 19,
+   "dur": 117,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PCQGQ9YJ",
+   "ath": 19,
+   "d": "#PLPGJ9PPR",
+   "dth": 19,
+   "dur": 134,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GGRQGLQJY",
+   "ath": 19,
+   "d": "#P000UUGUG",
+   "dth": 19,
+   "dur": 160,
+   "o": 10,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 12.8,
+  "destruction": 32.8,
   "members": [
    {
     "name": "BuLLetStOrM II",
@@ -152,12 +207,12 @@
    }
   ],
   "name": "Get Toasted!",
-  "stars": 5,
+  "stars": 14,
   "tag": "#2RVJJ928U"
  },
  "end": "20261205T194144.000Z",
  "opponent": {
-  "destruction": 18.933333333333334,
+  "destruction": 32.266666666666666,
   "members": [
    {
     "name": "Cedric",
@@ -251,7 +306,7 @@
    }
   ],
   "name": "!ClashForCash!",
-  "stars": 8,
+  "stars": 14,
   "tag": "#90QU8Q89"
  },
  "round": 3,

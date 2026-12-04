@@ -1,5 +1,17 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#LC02JG2VR",
+   "ath": 19,
+   "d": "#8CQLRCP2",
+   "dth": 19,
+   "dur": 174,
+   "o": 1,
+   "p": 95,
+   "s": 2,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
   "destruction": 0.0,
@@ -47,15 +59,15 @@
     "th": 19
    },
    {
-    "name": "El-Barto",
-    "pos": 16,
-    "tag": "#L8VYGYLY",
+    "name": "joker96",
+    "pos": 7,
+    "tag": "#J98VJQPL",
     "th": 19
    },
    {
-    "name": "Daniel 2.0",
-    "pos": 1,
-    "tag": "#8R2P8CUUU",
+    "name": "El-Barto",
+    "pos": 16,
+    "tag": "#L8VYGYLY",
     "th": 19
    },
    {
@@ -101,7 +113,7 @@
  },
  "end": "20261205T212745.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 6.333333333333333,
   "members": [
    {
     "name": "CeramiCool",
@@ -195,13 +207,13 @@
    }
   ],
   "name": "Erzincan",
-  "stars": 0,
+  "stars": 2,
   "tag": "#2RRLJC0CV"
  },
  "round": 3,
  "season": "2026-12-01",
  "start": "20261204T212745.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8QJ89PLCJ"

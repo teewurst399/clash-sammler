@@ -318,11 +318,22 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#8R2P8CUUU",
+   "ath": 19,
+   "d": "#PYR8CUPP9",
+   "dth": 19,
+   "dur": 137,
+   "o": 30,
+   "p": 92,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 93.33333333333333,
+  "destruction": 99.46666666666667,
   "members": [
    {
     "name": "FL • Kaiser",
@@ -416,7 +427,7 @@
    }
   ],
   "name": "Der Obstorden",
-  "stars": 42,
+  "stars": 44,
   "tag": "#2Q8QPCUCU"
  },
  "end": "20261204T212713.000Z",
@@ -521,7 +532,7 @@
  "round": 2,
  "season": "2026-12-01",
  "start": "20261203T212713.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8QRVV0P0U"

@@ -1,8 +1,97 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#QQQPJJVGU",
+   "ath": 19,
+   "d": "#2J88UQ2GV",
+   "dth": 18,
+   "dur": 140,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QJP2QL2CP",
+   "ath": 19,
+   "d": "#28GV02P8Y",
+   "dth": 19,
+   "dur": 165,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#G0Y88PR8U",
+   "ath": 19,
+   "d": "#PQQUCQQYR",
+   "dth": 18,
+   "dur": 120,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QPVU09VYG",
+   "ath": 19,
+   "d": "#9PLPQCCC",
+   "dth": 19,
+   "dur": 108,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2U9PPU2P9",
+   "ath": 19,
+   "d": "#VJLVJY9G",
+   "dth": 19,
+   "dur": 143,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2PRL828YC",
+   "ath": 19,
+   "d": "#P92VRLYRC",
+   "dth": 19,
+   "dur": 167,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GU9CJ9Y9",
+   "ath": 19,
+   "d": "#YU80RC8RG",
+   "dth": 19,
+   "dur": 104,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PCY8U98LR",
+   "ath": 19,
+   "d": "#PQ2YQQL80",
+   "dth": 19,
+   "dur": 130,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 46.666666666666664,
   "members": [
    {
     "name": "Bozz⚡️Bandit",
@@ -96,12 +185,12 @@
    }
   ],
   "name": "Infructus",
-  "stars": 0,
+  "stars": 21,
   "tag": "#2QQJQ2CJP"
  },
  "end": "20261205T203947.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 6.666666666666667,
   "members": [
    {
     "name": "Ramin",
@@ -195,13 +284,13 @@
    }
   ],
   "name": "Green Land",
-  "stars": 0,
+  "stars": 3,
   "tag": "#2Q0CGYVY"
  },
  "round": 3,
  "season": "2026-12-01",
  "start": "20261204T203947.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8RQLLPVGU"

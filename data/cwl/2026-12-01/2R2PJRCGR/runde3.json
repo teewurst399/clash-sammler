@@ -1,8 +1,86 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#8QUUPC282",
+   "ath": 19,
+   "d": "#LGJYJQ0CR",
+   "dth": 19,
+   "dur": 173,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PPLYJGGCU",
+   "ath": 19,
+   "d": "#Q289JGP90",
+   "dth": 19,
+   "dur": 142,
+   "o": 2,
+   "p": 78,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#YLLY9U2V8",
+   "ath": 19,
+   "d": "#QYJ0QQLL",
+   "dth": 19,
+   "dur": 123,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8PVRRGRVC",
+   "ath": 19,
+   "d": "#YUUUQLUY",
+   "dth": 19,
+   "dur": 109,
+   "o": 4,
+   "p": 89,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#RJJQJVVY",
+   "ath": 19,
+   "d": "#2GGPGLQJ2",
+   "dth": 19,
+   "dur": 136,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LL0Q8GP2C",
+   "ath": 19,
+   "d": "#9V8PQ20LY",
+   "dth": 19,
+   "dur": 154,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QVRLPU09",
+   "ath": 19,
+   "d": "#GL0U8UYL",
+   "dth": 19,
+   "dur": 161,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 19.266666666666666,
   "members": [
    {
     "name": "leo\"::",
@@ -96,12 +174,12 @@
    }
   ],
   "name": "the forgotten",
-  "stars": 0,
+  "stars": 7,
   "tag": "#2R2PJRCGR"
  },
  "end": "20261205T201724.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 25.2,
   "members": [
    {
     "name": "❤سمسم الروح❤",
@@ -195,7 +273,7 @@
    }
   ],
   "name": "❤️غزل الروح❤️",
-  "stars": 0,
+  "stars": 11,
   "tag": "#2QL200Q89"
  },
  "round": 3,

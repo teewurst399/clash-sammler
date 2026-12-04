@@ -120,11 +120,44 @@
    "p": 80,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#P8PR2292V",
+   "ath": 19,
+   "d": "#CQR0U8VV",
+   "dth": 19,
+   "dur": 126,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QYGYJ0UG2",
+   "ath": 19,
+   "d": "#2PY0U8UVQ",
+   "dth": 19,
+   "dur": 180,
+   "o": 13,
+   "p": 98,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#QLR08CLP",
+   "ath": 19,
+   "d": "#PUUGYGLQ",
+   "dth": 19,
+   "dur": 125,
+   "o": 14,
+   "p": 81,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 32.53333333333333,
+  "destruction": 37.93333333333333,
   "members": [
    {
     "name": "M A X",
@@ -218,12 +251,12 @@
    }
   ],
   "name": "Beerenbrüder",
-  "stars": 11,
+  "stars": 13,
   "tag": "#2YGLUYJPR"
  },
  "end": "20261205T155701.000Z",
  "opponent": {
-  "destruction": 37.06666666666667,
+  "destruction": 50.266666666666666,
   "members": [
    {
     "name": "TW YesilAyi",
@@ -317,7 +350,7 @@
    }
   ],
   "name": "Team Winter X",
-  "stars": 16,
+  "stars": 21,
   "tag": "#2JPVV99RP"
  },
  "round": 3,

@@ -1,8 +1,31 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#GRYP02CC",
+   "ath": 19,
+   "d": "#Y0C0PRRUU",
+   "dth": 19,
+   "dur": 164,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#298VRR8LR",
+   "ath": 19,
+   "d": "#G2L82JJRC",
+   "dth": 18,
+   "dur": 167,
+   "o": 2,
+   "p": 97,
+   "s": 2,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 6.466666666666667,
   "members": [
    {
     "name": "JUBA",
@@ -96,12 +119,12 @@
    }
   ],
   "name": "Get Roasted!",
-  "stars": 0,
+  "stars": 2,
   "tag": "#2JYLU2G89"
  },
  "end": "20261205T194443.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 6.666666666666667,
   "members": [
    {
     "name": "Akbar",
@@ -195,7 +218,7 @@
    }
   ],
   "name": "Pakistan Lovers",
-  "stars": 0,
+  "stars": 3,
   "tag": "#9YVL0QPC"
  },
  "round": 3,

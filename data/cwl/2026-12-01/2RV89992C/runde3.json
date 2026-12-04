@@ -109,11 +109,66 @@
    "p": 83,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#QV8V0YG08",
+   "ath": 19,
+   "d": "#Y2GGRCLVJ",
+   "dth": 19,
+   "dur": 124,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YGGPY0YRP",
+   "ath": 19,
+   "d": "#8QVUJQ900",
+   "dth": 16,
+   "dur": 86,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GC9VGU0LL",
+   "ath": 18,
+   "d": "#8GP0RYVPL",
+   "dth": 18,
+   "dur": 123,
+   "o": 13,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Q2GUJ2Y88",
+   "ath": 17,
+   "d": "#LC2PUJ08U",
+   "dth": 18,
+   "dur": 105,
+   "o": 14,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PU0VL2QQ9",
+   "ath": 18,
+   "d": "#YQUY9LVUC",
+   "dth": 18,
+   "dur": 180,
+   "o": 15,
+   "p": 95,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 23.333333333333332,
+  "destruction": 33.166666666666664,
   "members": [
    {
     "name": "Dschini -L-",
@@ -297,12 +352,12 @@
    }
   ],
   "name": "FruchtLabor V",
-  "stars": 21,
+  "stars": 29,
   "tag": "#2RV89992C"
  },
  "end": "20261205T190854.000Z",
  "opponent": {
-  "destruction": 9.433333333333334,
+  "destruction": 16.1,
   "members": [
    {
     "name": "D hans",
@@ -486,7 +541,7 @@
    }
   ],
   "name": "DABUDABU",
-  "stars": 8,
+  "stars": 14,
   "tag": "#2JVC0JJ9"
  },
  "round": 3,

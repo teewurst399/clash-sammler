@@ -186,11 +186,44 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#2PGVQV22U",
+   "ath": 19,
+   "d": "#G80VJ22VV",
+   "dth": 19,
+   "dur": 148,
+   "o": 18,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Y9V0GLRV2",
+   "ath": 19,
+   "d": "#P2RPUUGGL",
+   "dth": 19,
+   "dur": 170,
+   "o": 19,
+   "p": 79,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#G0CG8GRL",
+   "ath": 19,
+   "d": "#90YVJVQC",
+   "dth": 19,
+   "dur": 148,
+   "o": 20,
+   "p": 82,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 13.333333333333334,
+  "destruction": 30.733333333333334,
   "members": [
    {
     "name": "Tobias",
@@ -284,7 +317,7 @@
    }
   ],
   "name": "headstart",
-  "stars": 6,
+  "stars": 13,
   "tag": "#RLQC8QQY"
  },
  "end": "20261205T080102.000Z",
