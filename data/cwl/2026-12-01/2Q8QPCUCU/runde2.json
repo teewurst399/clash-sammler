@@ -241,11 +241,33 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#2UQQ8Y82U",
+   "ath": 19,
+   "d": "#QUL2VY20",
+   "dth": 19,
+   "dur": 136,
+   "o": 23,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#L8VYGYLY",
+   "ath": 19,
+   "d": "#2GUQ2CG0R",
+   "dth": 19,
+   "dur": 123,
+   "o": 24,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 53.333333333333336,
+  "destruction": 60.0,
   "members": [
    {
     "name": "FL • Kaiser",
@@ -339,12 +361,12 @@
    }
   ],
   "name": "Der Obstorden",
-  "stars": 24,
+  "stars": 27,
   "tag": "#2Q8QPCUCU"
  },
  "end": "20261204T212713.000Z",
  "opponent": {
-  "destruction": 90.06666666666666,
+  "destruction": 96.73333333333333,
   "members": [
    {
     "name": "Takku mama",
@@ -438,7 +460,7 @@
    }
   ],
   "name": "BD Friends Zone",
-  "stars": 38,
+  "stars": 41,
   "tag": "#YYP0JY2L"
  },
  "round": 2,

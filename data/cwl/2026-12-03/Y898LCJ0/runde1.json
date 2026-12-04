@@ -43,11 +43,33 @@
    "p": 90,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#80G2RCQ",
+   "ath": 19,
+   "d": "#GJR202Q0G",
+   "dth": 19,
+   "dur": 180,
+   "o": 5,
+   "p": 84,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#PQCYQVCP8",
+   "ath": 19,
+   "d": "#P00RLV9Q",
+   "dth": 19,
+   "dur": 100,
+   "o": 6,
+   "p": 81,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 5.6,
   "members": [
    {
     "name": "s3m",
@@ -141,12 +163,12 @@
    }
   ],
   "name": "#Black Stone#",
-  "stars": 0,
+  "stars": 2,
   "tag": "#Y898LCJ0"
  },
  "end": "20261205T080101.000Z",
  "opponent": {
-  "destruction": 23.733333333333334,
+  "destruction": 29.133333333333333,
   "members": [
    {
     "name": "TRR✨NORSEMAN™",
@@ -240,7 +262,7 @@
    }
   ],
   "name": "THE RED ROOM",
-  "stars": 8,
+  "stars": 10,
   "tag": "#PL9VPPYP"
  },
  "round": 1,

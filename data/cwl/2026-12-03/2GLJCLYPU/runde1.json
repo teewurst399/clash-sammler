@@ -1,8 +1,20 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#JR0CUYU9",
+   "ath": 19,
+   "d": "#LJ0CQV88P",
+   "dth": 19,
+   "dur": 180,
+   "o": 1,
+   "p": 98,
+   "s": 2,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 6.533333333333333,
   "members": [
    {
     "name": "༺LS༻",
@@ -96,7 +108,7 @@
    }
   ],
   "name": "Northfront",
-  "stars": 0,
+  "stars": 2,
   "tag": "#2GLJCLYPU"
  },
  "end": "20261205T080103.000Z",
