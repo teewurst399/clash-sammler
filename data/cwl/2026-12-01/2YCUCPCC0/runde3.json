@@ -1,8 +1,53 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#JJYULJY",
+   "ath": 19,
+   "d": "#92U2JGQ9",
+   "dth": 19,
+   "dur": 157,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#J0JJGP2V",
+   "ath": 19,
+   "d": "#2C0R2PLL8",
+   "dth": 19,
+   "dur": 125,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PU9VG808Q",
+   "ath": 19,
+   "d": "#JJYULJY",
+   "dth": 19,
+   "dur": 140,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LL0LJ2PV",
+   "ath": 19,
+   "d": "#P08LVGR0U",
+   "dth": 19,
+   "dur": 180,
+   "o": 4,
+   "p": 97,
+   "s": 2,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 6.666666666666667,
   "members": [
    {
     "name": "EZ⚡️Fabian⚡️",
@@ -96,12 +141,12 @@
    }
   ],
   "name": "Alphazone",
-  "stars": 0,
+  "stars": 3,
   "tag": "#2YCUCPCC0"
  },
  "end": "20261205T190446.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 19.8,
   "members": [
    {
     "name": "G《Almerbati7❌吉诶",
@@ -195,13 +240,13 @@
    }
   ],
   "name": "حياتنا عراقنا",
-  "stars": 0,
+  "stars": 8,
   "tag": "#9JYU2JU9"
  },
  "round": 3,
  "season": "2026-12-01",
  "start": "20261204T190446.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8RLG8P08V"

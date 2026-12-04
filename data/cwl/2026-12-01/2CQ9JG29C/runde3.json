@@ -1,8 +1,20 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#QGVJL8RQR",
+   "ath": 19,
+   "d": "#PJCJC0QL",
+   "dth": 19,
+   "dur": 131,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 6.666666666666667,
   "members": [
    {
     "name": "Daniel",
@@ -96,7 +108,7 @@
    }
   ],
   "name": "KiwiKartell",
-  "stars": 0,
+  "stars": 3,
   "tag": "#2CQ9JG29C"
  },
  "end": "20261205T190817.000Z",
@@ -201,7 +213,7 @@
  "round": 3,
  "season": "2026-12-01",
  "start": "20261204T190817.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8RU0PYV08"

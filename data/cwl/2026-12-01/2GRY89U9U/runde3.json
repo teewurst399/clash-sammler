@@ -1,8 +1,163 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#LJJ0L0UPV",
+   "ath": 18,
+   "d": "#GV2GJLRVG",
+   "dth": 19,
+   "dur": 138,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#82VGUC280",
+   "ath": 19,
+   "d": "#P889CJVYG",
+   "dth": 19,
+   "dur": 142,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2P92GCRQV",
+   "ath": 19,
+   "d": "#22VL22U80",
+   "dth": 19,
+   "dur": 166,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#82P2RPLU9",
+   "ath": 19,
+   "d": "#LC98P20YY",
+   "dth": 19,
+   "dur": 160,
+   "o": 4,
+   "p": 91,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#P8U0P2G20",
+   "ath": 19,
+   "d": "#Y9UQCC9VQ",
+   "dth": 19,
+   "dur": 180,
+   "o": 5,
+   "p": 81,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#LC8YV0G0Y",
+   "ath": 19,
+   "d": "#29PPYVGQP",
+   "dth": 19,
+   "dur": 167,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YPLPQGY2L",
+   "ath": 19,
+   "d": "#L9RGRGV90",
+   "dth": 19,
+   "dur": 115,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2L2VR9GJ2",
+   "ath": 19,
+   "d": "#9YU2QR9GV",
+   "dth": 19,
+   "dur": 131,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YJGUPLYGL",
+   "ath": 18,
+   "d": "#Q28J0RLRR",
+   "dth": 19,
+   "dur": 137,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QV29Q0Q0V",
+   "ath": 19,
+   "d": "#2L2VR9GJ2",
+   "dth": 19,
+   "dur": 110,
+   "o": 10,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LYP2RYC8P",
+   "ath": 19,
+   "d": "#9LYPPQP0U",
+   "dth": 19,
+   "dur": 104,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Y9UQCC9VQ",
+   "ath": 19,
+   "d": "#YR8VRRLYL",
+   "dth": 19,
+   "dur": 115,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9RGQC8UPR",
+   "ath": 19,
+   "d": "#LCG2QJG99",
+   "dth": 19,
+   "dur": 164,
+   "o": 13,
+   "p": 76,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#GGPJPL9RG",
+   "ath": 18,
+   "d": "#LC90QL9L",
+   "dth": 19,
+   "dur": 106,
+   "o": 14,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 20.0,
   "members": [
    {
     "name": "Zerbrösler",
@@ -186,12 +341,12 @@
    }
   ],
   "name": "Get Clapped!",
-  "stars": 0,
+  "stars": 18,
   "tag": "#2GRY89U9U"
  },
  "end": "20261205T185216.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 24.933333333333334,
   "members": [
    {
     "name": "✰爪ㄖ尺ㄒ卂ㄥ丂☠",
@@ -375,13 +530,13 @@
    }
   ],
   "name": "♥️AŞK♥️",
-  "stars": 0,
+  "stars": 21,
   "tag": "#2RYLJ0Q9R"
  },
  "round": 3,
  "season": "2026-12-01",
  "start": "20261204T185216.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 30,
  "type": "cwl",
  "warTag": "#8RCCV9GPG"

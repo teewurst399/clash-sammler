@@ -1,5 +1,17 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#89JR28UC0",
+   "ath": 19,
+   "d": "#2V2U22R2",
+   "dth": 19,
+   "dur": 180,
+   "o": 1,
+   "p": 79,
+   "s": 2,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
   "destruction": 0.0,
@@ -101,7 +113,7 @@
  },
  "end": "20261205T190859.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 5.266666666666667,
   "members": [
    {
     "name": "MasterMudbutt",
@@ -182,26 +194,26 @@
     "th": 19
    },
    {
+    "name": "Michu",
+    "pos": 12,
+    "tag": "#P9UQVUJJ0",
+    "th": 19
+   },
+   {
     "name": "停止DontJinxBUNNY",
     "pos": 11,
     "tag": "#YCLCR9LQ8",
     "th": 19
-   },
-   {
-    "name": "SÜPÉR⚓MÄN",
-    "pos": 15,
-    "tag": "#889RQJR9C",
-    "th": 19
    }
   ],
   "name": "Black and White",
-  "stars": 0,
+  "stars": 2,
   "tag": "#2GYCLYJRV"
  },
  "round": 3,
  "season": "2026-12-01",
  "start": "20261204T190859.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8RRPVUQ9L"

@@ -142,6 +142,28 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#9PRQ98R8R",
+   "ath": 19,
+   "d": "#YJJ0CRJ0V",
+   "dth": 19,
+   "dur": 151,
+   "o": 14,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#28V8QGUY",
+   "ath": 19,
+   "d": "#PY92JJYL8",
+   "dth": 19,
+   "dur": 124,
+   "o": 15,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -245,7 +267,7 @@
  },
  "end": "20261205T161354.000Z",
  "opponent": {
-  "destruction": 26.666666666666668,
+  "destruction": 40.0,
   "members": [
    {
     "name": "FRON",
@@ -339,7 +361,7 @@
    }
   ],
   "name": "WAR GODS",
-  "stars": 12,
+  "stars": 18,
   "tag": "#2QY8LC2V2"
  },
  "round": 3,

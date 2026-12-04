@@ -1,8 +1,119 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#VQU8RJU",
+   "ath": 19,
+   "d": "#2LGPJV0CQ",
+   "dth": 19,
+   "dur": 143,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2CYYGU9J",
+   "ath": 19,
+   "d": "#2JLG98YLP",
+   "dth": 19,
+   "dur": 180,
+   "o": 2,
+   "p": 88,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#L2UP2LVVQ",
+   "ath": 19,
+   "d": "#802Q9VG0P",
+   "dth": 19,
+   "dur": 132,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2P2CPGYL2",
+   "ath": 19,
+   "d": "#PLGLGY88V",
+   "dth": 19,
+   "dur": 107,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8GP9L8L2Q",
+   "ath": 19,
+   "d": "#PRRPP82GR",
+   "dth": 19,
+   "dur": 98,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#UVLCJ9RR",
+   "ath": 19,
+   "d": "#VQU8RJU",
+   "dth": 19,
+   "dur": 101,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#98922800P",
+   "ath": 19,
+   "d": "#GLG89YQP",
+   "dth": 19,
+   "dur": 162,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PLGLGY88V",
+   "ath": 19,
+   "d": "#LYLLV2PRP",
+   "dth": 19,
+   "dur": 128,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GQ9CGCUVV",
+   "ath": 19,
+   "d": "#9YQPLVCY",
+   "dth": 19,
+   "dur": 157,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8JC8CGV8",
+   "ath": 19,
+   "d": "#2YGR0QY09",
+   "dth": 19,
+   "dur": 139,
+   "o": 10,
+   "p": 75,
+   "s": 1,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 37.53333333333333,
   "members": [
    {
     "name": "EG⚡️KING",
@@ -96,12 +207,12 @@
    }
   ],
   "name": "Hokus-Pokus",
-  "stars": 0,
+  "stars": 15,
   "tag": "#2Q9QUPVYC"
  },
  "end": "20261205T185542.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 26.666666666666668,
   "members": [
    {
     "name": "[HH]✨Niklas₂",
@@ -195,13 +306,13 @@
    }
   ],
   "name": "BoR CWL",
-  "stars": 0,
+  "stars": 12,
   "tag": "#2LPQ9LGG8"
  },
  "round": 3,
  "season": "2026-12-01",
  "start": "20261204T185542.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8R9QG8PVV"
