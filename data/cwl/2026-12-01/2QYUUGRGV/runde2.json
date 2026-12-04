@@ -241,6 +241,72 @@
    "p": 89,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#2RV9GJP0L",
+   "ath": 19,
+   "d": "#L8VUURLJ2",
+   "dth": 19,
+   "dur": 130,
+   "o": 23,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8GP0Q0QYV",
+   "ath": 18,
+   "d": "#Q0YRGVJUL",
+   "dth": 19,
+   "dur": 180,
+   "o": 24,
+   "p": 93,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#PU9CCGRGU",
+   "ath": 19,
+   "d": "#CRQRL0PV",
+   "dth": 19,
+   "dur": 180,
+   "o": 25,
+   "p": 84,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#28J8CJJPL",
+   "ath": 18,
+   "d": "#LJV8U02R2",
+   "dth": 19,
+   "dur": 86,
+   "o": 26,
+   "p": 50,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#8YP2LJG2U",
+   "ath": 18,
+   "d": "#LR08G282",
+   "dth": 19,
+   "dur": 180,
+   "o": 27,
+   "p": 93,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#PVGLVCVJC",
+   "ath": 19,
+   "d": "#YCYJLUCYJ",
+   "dth": 19,
+   "dur": 105,
+   "o": 28,
+   "p": 62,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -344,7 +410,7 @@
  },
  "end": "20261204T201722.000Z",
  "opponent": {
-  "destruction": 48.0,
+  "destruction": 80.13333333333334,
   "members": [
    {
     "name": "raj",
@@ -438,7 +504,7 @@
    }
   ],
   "name": "The Evolution",
-  "stars": 20,
+  "stars": 32,
   "tag": "#LRCCVRQ2"
  },
  "round": 2,

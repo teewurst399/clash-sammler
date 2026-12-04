@@ -1,8 +1,273 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#9QJUQJU0G",
+   "ath": 19,
+   "d": "#2CQCUYGU",
+   "dth": 19,
+   "dur": 180,
+   "o": 1,
+   "p": 94,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#92UUJCUCR",
+   "ath": 19,
+   "d": "#PQC8CCP8",
+   "dth": 19,
+   "dur": 147,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YRU9P8VJY",
+   "ath": 18,
+   "d": "#28YR2LJ0Y",
+   "dth": 19,
+   "dur": 180,
+   "o": 3,
+   "p": 99,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#902PV9QY2",
+   "ath": 19,
+   "d": "#Q9QGUVGVR",
+   "dth": 19,
+   "dur": 154,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2CYCQG0CC",
+   "ath": 19,
+   "d": "#U9LJ9UPQ",
+   "dth": 18,
+   "dur": 145,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9LPGLJ9L9",
+   "ath": 19,
+   "d": "#202RU8GJG",
+   "dth": 19,
+   "dur": 153,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9LPQGY9RG",
+   "ath": 18,
+   "d": "#J8J99VL",
+   "dth": 19,
+   "dur": 152,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#G0PRGYG8J",
+   "ath": 18,
+   "d": "#2U20C2VQU",
+   "dth": 19,
+   "dur": 121,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#998CUYJQ9",
+   "ath": 19,
+   "d": "#809VQ0ULC",
+   "dth": 19,
+   "dur": 76,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#J8J99VL",
+   "ath": 19,
+   "d": "#9LPGLJ9L9",
+   "dth": 19,
+   "dur": 114,
+   "o": 10,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#L0QR08CVC",
+   "ath": 18,
+   "d": "#9JCUVQ08",
+   "dth": 19,
+   "dur": 163,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#908L8CJP",
+   "ath": 19,
+   "d": "#2UYGRPYJP",
+   "dth": 18,
+   "dur": 108,
+   "o": 12,
+   "p": 98,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#QU2Y0GL9P",
+   "ath": 18,
+   "d": "#908L8CJP",
+   "dth": 19,
+   "dur": 180,
+   "o": 13,
+   "p": 99,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#QVVRJRULQ",
+   "ath": 18,
+   "d": "#GQ92Y99YV",
+   "dth": 19,
+   "dur": 157,
+   "o": 14,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2PGV9JG8V",
+   "ath": 19,
+   "d": "#9LPQGY9RG",
+   "dth": 18,
+   "dur": 112,
+   "o": 15,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GQ92Y99YV",
+   "ath": 19,
+   "d": "#9QJUQJU0G",
+   "dth": 19,
+   "dur": 180,
+   "o": 16,
+   "p": 93,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#QJRJ2GVPR",
+   "ath": 18,
+   "d": "#9JG0L89R",
+   "dth": 19,
+   "dur": 120,
+   "o": 17,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#JCY0VULR",
+   "ath": 18,
+   "d": "#U29VY9V0",
+   "dth": 17,
+   "dur": 127,
+   "o": 18,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#202RU8GJG",
+   "ath": 19,
+   "d": "#GUCGCJRV",
+   "dth": 18,
+   "dur": 93,
+   "o": 19,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PGQGR2CJ8",
+   "ath": 18,
+   "d": "#2CYCQG0CC",
+   "dth": 19,
+   "dur": 164,
+   "o": 20,
+   "p": 85,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#PCVVJY9GQ",
+   "ath": 19,
+   "d": "#QJRJ2GVPR",
+   "dth": 18,
+   "dur": 113,
+   "o": 21,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8288LVRV8",
+   "ath": 19,
+   "d": "#UYVY92PG",
+   "dth": 19,
+   "dur": 180,
+   "o": 22,
+   "p": 92,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#88YYGLC9R",
+   "ath": 18,
+   "d": "#8288LVRV8",
+   "dth": 19,
+   "dur": 141,
+   "o": 23,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QVLY2Y8VU",
+   "ath": 18,
+   "d": "#902PV9QY2",
+   "dth": 19,
+   "dur": 123,
+   "o": 24,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 36.36666666666667,
   "members": [
    {
     "name": "FL • SKINNYJIMM",
@@ -186,12 +451,12 @@
    }
   ],
   "name": "HolzFrucht",
-  "stars": 0,
+  "stars": 31,
   "tag": "#2JVU2R8Y9"
  },
  "end": "20261205T163407.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 42.3,
   "members": [
    {
     "name": "♠♠_™_♠♠",
@@ -375,13 +640,13 @@
    }
   ],
   "name": "PRIA BERDASI",
-  "stars": 0,
+  "stars": 32,
   "tag": "#J98R2G9C"
  },
  "round": 3,
  "season": "2026-12-01",
  "start": "20261204T163407.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 30,
  "type": "cwl",
  "warTag": "#8J2C0P828"

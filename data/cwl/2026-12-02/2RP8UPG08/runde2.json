@@ -1,8 +1,86 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#Y9RJCRL82",
+   "ath": 19,
+   "d": "#Q0RUJC9J2",
+   "dth": 19,
+   "dur": 117,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QJUYR9VV",
+   "ath": 19,
+   "d": "#Y9RJCRL82",
+   "dth": 19,
+   "dur": 180,
+   "o": 2,
+   "p": 93,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#22U0Y92Q",
+   "ath": 19,
+   "d": "#RQ2CGRVY",
+   "dth": 19,
+   "dur": 180,
+   "o": 3,
+   "p": 87,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#8V9P9JJQL",
+   "ath": 19,
+   "d": "#9PGRVL8RG",
+   "dth": 19,
+   "dur": 108,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PPLYUJLR",
+   "ath": 19,
+   "d": "#22U0Y92Q",
+   "dth": 19,
+   "dur": 110,
+   "o": 5,
+   "p": 86,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#L0CUGYUCP",
+   "ath": 19,
+   "d": "#PPLYUJLR",
+   "dth": 19,
+   "dur": 133,
+   "o": 6,
+   "p": 90,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#PYCU9JP0J",
+   "ath": 19,
+   "d": "#QJUYR9VV",
+   "dth": 19,
+   "dur": 145,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 18.6,
   "members": [
    {
     "name": "G!B Betzzz",
@@ -96,12 +174,12 @@
    }
   ],
   "name": "Get Defeated!",
-  "stars": 0,
+  "stars": 7,
   "tag": "#2RP8UPG08"
  },
  "end": "20261205T160659.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 25.133333333333333,
   "members": [
    {
     "name": "Jess",
@@ -195,7 +273,7 @@
    }
   ],
   "name": "Abyss",
-  "stars": 0,
+  "stars": 10,
   "tag": "#2J0RGJ2V0"
  },
  "round": 2,
