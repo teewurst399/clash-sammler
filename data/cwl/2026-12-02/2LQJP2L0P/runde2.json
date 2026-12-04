@@ -1,8 +1,42 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#GGPG9JY2C",
+   "ath": 19,
+   "d": "#9C2RV2UVY",
+   "dth": 19,
+   "dur": 96,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8VPURQPQC",
+   "ath": 19,
+   "d": "#2G8PUL8JC",
+   "dth": 17,
+   "dur": 107,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8PCQPR9PV",
+   "ath": 19,
+   "d": "#QUJY9UQ8Y",
+   "dth": 19,
+   "dur": 165,
+   "o": 3,
+   "p": 83,
+   "s": 2,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 6.666666666666667,
   "members": [
    {
     "name": "Rediza2",
@@ -186,12 +220,12 @@
    }
   ],
   "name": "Beta-Beeren",
-  "stars": 0,
+  "stars": 6,
   "tag": "#2LQJP2L0P"
  },
  "end": "20261205T002159.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 2.7666666666666666,
   "members": [
    {
     "name": "black angel",
@@ -299,7 +333,7 @@
     "name": "RAMUAN KUAT",
     "pos": 12,
     "tag": "#899QLLLJG",
-    "th": 18
+    "th": 19
    },
    {
     "name": "Hari D Clasher",
@@ -375,13 +409,13 @@
    }
   ],
   "name": "Rodhotul jannah",
-  "stars": 0,
+  "stars": 2,
   "tag": "#Q8Q2CP0Y"
  },
  "round": 2,
  "season": "2026-12-02",
  "start": "20261204T002159.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 30,
  "type": "cwl",
  "warTag": "#8QJ02P080"

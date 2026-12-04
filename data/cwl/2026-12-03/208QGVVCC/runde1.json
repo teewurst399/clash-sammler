@@ -1,5 +1,28 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#PPJ8Q9VRL",
+   "ath": 19,
+   "d": "#8GGG2CVQ8",
+   "dth": 19,
+   "dur": 151,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#VR20PPCQ",
+   "ath": 19,
+   "d": "#QJQ08V290",
+   "dth": 19,
+   "dur": 180,
+   "o": 2,
+   "p": 87,
+   "s": 2,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
   "destruction": 0.0,
@@ -101,7 +124,7 @@
  },
  "end": "20261205T023904.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 12.466666666666667,
   "members": [
    {
     "name": "Suranjit",
@@ -195,13 +218,13 @@
    }
   ],
   "name": "The Crew",
-  "stars": 0,
+  "stars": 5,
   "tag": "#298P9UY92"
  },
  "round": 1,
  "season": "2026-12-03",
  "start": "20261204T023904.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8RVR09YUU"
