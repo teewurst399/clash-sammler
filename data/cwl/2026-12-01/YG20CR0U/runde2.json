@@ -98,11 +98,55 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#Y2RQL9GR",
+   "ath": 19,
+   "d": "#28PLCY9LV",
+   "dth": 19,
+   "dur": 119,
+   "o": 10,
+   "p": 93,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#2UPL8JPUL",
+   "ath": 19,
+   "d": "#GRVY0YC2R",
+   "dth": 19,
+   "dur": 119,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GRVY0YC2R",
+   "ath": 19,
+   "d": "#2UPL8JPUL",
+   "dth": 19,
+   "dur": 180,
+   "o": 12,
+   "p": 71,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#GCU2YPJ2U",
+   "ath": 19,
+   "d": "#LLC9GJJJQ",
+   "dth": 19,
+   "dur": 121,
+   "o": 13,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 20.0,
+  "destruction": 37.6,
   "members": [
    {
     "name": "shokzy",
@@ -196,12 +240,12 @@
    }
   ],
   "name": "Gammazone",
-  "stars": 9,
+  "stars": 16,
   "tag": "#YG20CR0U"
  },
  "end": "20261204T233228.000Z",
  "opponent": {
-  "destruction": 36.46666666666667,
+  "destruction": 43.13333333333333,
   "members": [
    {
     "name": "Emm",
@@ -295,7 +339,7 @@
    }
   ],
   "name": "OBLIVIOUS",
-  "stars": 14,
+  "stars": 17,
   "tag": "#2J8VYVUQJ"
  },
  "round": 2,

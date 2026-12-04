@@ -1,5 +1,28 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#8PY82298",
+   "ath": 19,
+   "d": "#YV8RR99U",
+   "dth": 19,
+   "dur": 152,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LGQYC2RUR",
+   "ath": 19,
+   "d": "#9YY9L0GL",
+   "dth": 19,
+   "dur": 180,
+   "o": 2,
+   "p": 96,
+   "s": 2,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
   "destruction": 0.0,
@@ -101,7 +124,7 @@
  },
  "end": "20261205T080103.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 13.066666666666666,
   "members": [
    {
     "name": "Jatin",
@@ -195,7 +218,7 @@
    }
   ],
   "name": "GreenEternity™️",
-  "stars": 0,
+  "stars": 5,
   "tag": "#2PP8RCGUG"
  },
  "round": 1,

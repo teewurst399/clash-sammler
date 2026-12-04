@@ -263,11 +263,22 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#9PU8LQYQ",
+   "ath": 19,
+   "d": "#2YG0CCJYY",
+   "dth": 19,
+   "dur": 180,
+   "o": 25,
+   "p": 99,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 65.13333333333334,
+  "destruction": 71.73333333333333,
   "members": [
    {
     "name": "Brotbert",
@@ -361,7 +372,7 @@
    }
   ],
   "name": "GhostZone",
-  "stars": 25,
+  "stars": 27,
   "tag": "#JPLG8V2C"
  },
  "end": "20261204T140414.000Z",

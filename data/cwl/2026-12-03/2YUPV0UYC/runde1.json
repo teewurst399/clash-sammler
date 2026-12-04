@@ -1,8 +1,20 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#28RC89JPV",
+   "ath": 19,
+   "d": "#PQG0QVC9",
+   "dth": 19,
+   "dur": 180,
+   "o": 1,
+   "p": 85,
+   "s": 2,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 5.666666666666667,
   "members": [
    {
     "name": "LOST☆stefan",
@@ -96,7 +108,7 @@
    }
   ],
   "name": "LOST 3",
-  "stars": 0,
+  "stars": 2,
   "tag": "#2YUPV0UYC"
  },
  "end": "20261205T080103.000Z",

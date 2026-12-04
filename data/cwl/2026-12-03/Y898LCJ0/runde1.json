@@ -1,5 +1,39 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#8LQJ80990",
+   "ath": 19,
+   "d": "#82JV0VPL",
+   "dth": 19,
+   "dur": 144,
+   "o": 1,
+   "p": 94,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2QUVCJYCC",
+   "ath": 19,
+   "d": "#YCU9JJ0Y2",
+   "dth": 19,
+   "dur": 172,
+   "o": 2,
+   "p": 86,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2U0PQLV0G",
+   "ath": 19,
+   "d": "#Q0PUJRQ9",
+   "dth": 19,
+   "dur": 180,
+   "o": 3,
+   "p": 86,
+   "s": 2,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
   "destruction": 0.0,
@@ -101,7 +135,7 @@
  },
  "end": "20261205T080101.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 17.733333333333334,
   "members": [
    {
     "name": "TRR✨NORSEMAN™",
@@ -195,7 +229,7 @@
    }
   ],
   "name": "THE RED ROOM",
-  "stars": 0,
+  "stars": 6,
   "tag": "#PL9VPPYP"
  },
  "round": 1,

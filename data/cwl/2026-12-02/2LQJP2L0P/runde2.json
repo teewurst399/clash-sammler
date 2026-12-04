@@ -98,11 +98,55 @@
    "p": 79,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#8CUUVR8P8",
+   "ath": 18,
+   "d": "#22C0L90GL",
+   "dth": 18,
+   "dur": 109,
+   "o": 10,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PJP9QY9L8",
+   "ath": 19,
+   "d": "#PJU2PL829",
+   "dth": 18,
+   "dur": 114,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#L8QPY9QPV",
+   "ath": 19,
+   "d": "#8PRR9JL8C",
+   "dth": 19,
+   "dur": 135,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8YC928RVR",
+   "ath": 18,
+   "d": "#QPJY29QC2",
+   "dth": 19,
+   "dur": 81,
+   "o": 13,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 20.0,
+  "destruction": 30.0,
   "members": [
    {
     "name": "Rediza2",
@@ -286,12 +330,12 @@
    }
   ],
   "name": "Beta-Beeren",
-  "stars": 18,
+  "stars": 27,
   "tag": "#2LQJP2L0P"
  },
  "end": "20261205T002159.000Z",
  "opponent": {
-  "destruction": 8.0,
+  "destruction": 11.333333333333334,
   "members": [
    {
     "name": "black angel",
@@ -475,7 +519,7 @@
    }
   ],
   "name": "Rodhotul jannah",
-  "stars": 5,
+  "stars": 8,
   "tag": "#Q8Q2CP0Y"
  },
  "round": 2,

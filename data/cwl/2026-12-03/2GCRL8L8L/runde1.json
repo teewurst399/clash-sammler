@@ -1,8 +1,86 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#QJYCYYVJV",
+   "ath": 19,
+   "d": "#QJPJPUUP2",
+   "dth": 19,
+   "dur": 114,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8VGPVP2V",
+   "ath": 19,
+   "d": "#VRRC9GCL",
+   "dth": 19,
+   "dur": 180,
+   "o": 2,
+   "p": 99,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#9GRUYJJ8P",
+   "ath": 19,
+   "d": "#PUCCY828L",
+   "dth": 19,
+   "dur": 180,
+   "o": 3,
+   "p": 97,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#LYJ00U0R9",
+   "ath": 19,
+   "d": "#YU80G8CC",
+   "dth": 19,
+   "dur": 87,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#VRRC9GCL",
+   "ath": 19,
+   "d": "#2LP088CJ",
+   "dth": 19,
+   "dur": 180,
+   "o": 5,
+   "p": 95,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#GPU2PJGVY",
+   "ath": 19,
+   "d": "#9GRUYJJ8P",
+   "dth": 19,
+   "dur": 101,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9QCUQ8VU0",
+   "ath": 19,
+   "d": "#9RPCJ2UR2",
+   "dth": 19,
+   "dur": 162,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 26.6,
   "members": [
    {
     "name": "BB •Nico•",
@@ -96,12 +174,12 @@
    }
   ],
   "name": "BrawlerBaller",
-  "stars": 0,
+  "stars": 11,
   "tag": "#2GCRL8L8L"
  },
  "end": "20261205T080101.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 19.466666666666665,
   "members": [
    {
     "name": "BambleBee⚡️",
@@ -195,7 +273,7 @@
    }
   ],
   "name": "KG FOREVER",
-  "stars": 0,
+  "stars": 7,
   "tag": "#P9LCQPYV"
  },
  "round": 1,

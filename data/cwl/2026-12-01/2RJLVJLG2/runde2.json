@@ -252,11 +252,33 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#G2JJLQQCG",
+   "ath": 17,
+   "d": "#GL20RC0RR",
+   "dth": 16,
+   "dur": 112,
+   "o": 24,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GL20RC0RR",
+   "ath": 16,
+   "d": "#9U2LYCYVQ",
+   "dth": 19,
+   "dur": 180,
+   "o": 25,
+   "p": 81,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 71.13333333333334,
+  "destruction": 76.53333333333333,
   "members": [
    {
     "name": "CrazySheep",
@@ -350,12 +372,12 @@
    }
   ],
   "name": "#BS# League",
-  "stars": 29,
+  "stars": 31,
   "tag": "#2RJLVJLG2"
  },
  "end": "20261204T191146.000Z",
  "opponent": {
-  "destruction": 80.0,
+  "destruction": 86.66666666666667,
   "members": [
    {
     "name": "ماكو وفه",
@@ -449,7 +471,7 @@
    }
   ],
   "name": "جدو",
-  "stars": 36,
+  "stars": 39,
   "tag": "#G98CLVJ8"
  },
  "round": 2,

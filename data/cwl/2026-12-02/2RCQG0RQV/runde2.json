@@ -65,6 +65,17 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#C08GLQVR",
+   "ath": 19,
+   "d": "#CC222QVG",
+   "dth": 19,
+   "dur": 99,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -168,7 +179,7 @@
  },
  "end": "20261205T053609.000Z",
  "opponent": {
-  "destruction": 13.333333333333334,
+  "destruction": 20.0,
   "members": [
    {
     "name": "Rr",
@@ -262,7 +273,7 @@
    }
   ],
   "name": "LEGACY CWL",
-  "stars": 6,
+  "stars": 9,
   "tag": "#2RL2QJ0JJ"
  },
  "round": 2,
