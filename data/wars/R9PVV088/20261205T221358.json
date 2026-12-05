@@ -1,0 +1,94 @@
+{
+ "attacks": [
+  {
+   "a": "#Q08QVYL9",
+   "ath": 19,
+   "d": "#2YQCYR0V",
+   "dth": 19,
+   "dur": 134,
+   "o": 1,
+   "p": 82,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#2YQCYR0V",
+   "ath": 19,
+   "d": "#Q0PUJRQ9",
+   "dth": 19,
+   "dur": 105,
+   "o": 2,
+   "p": 73,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q0PUJRQ9",
+   "ath": 19,
+   "d": "#QYULRCRV",
+   "dth": 19,
+   "dur": 180,
+   "o": 3,
+   "p": 91,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#QYULRCRV",
+   "ath": 19,
+   "d": "#Q08QVYL9",
+   "dth": 19,
+   "dur": 120,
+   "o": 4,
+   "p": 62,
+   "s": 1,
+   "side": "gegner"
+  }
+ ],
+ "attacksPerMember": 1,
+ "clan": {
+  "destruction": 86.5,
+  "members": [
+   {
+    "name": "LUX itzzzhenri",
+    "pos": 1,
+    "tag": "#Q08QVYL9",
+    "th": 19
+   },
+   {
+    "name": "Black Fire",
+    "pos": 2,
+    "tag": "#Q0PUJRQ9",
+    "th": 19
+   }
+  ],
+  "name": "PulseAcceptance",
+  "stars": 4,
+  "tag": "#R9PVV088"
+ },
+ "end": "20261205T223358.000Z",
+ "opponent": {
+  "destruction": 67.5,
+  "members": [
+   {
+    "name": "T-Dog",
+    "pos": 1,
+    "tag": "#QYULRCRV",
+    "th": 19
+   },
+   {
+    "name": "Predirect",
+    "pos": 2,
+    "tag": "#2YQCYR0V",
+    "th": 19
+   }
+  ],
+  "name": "CT Esports",
+  "stars": 3,
+  "tag": "#2JUGU0VQ9"
+ },
+ "start": "20261205T221858.000Z",
+ "state": "warEnded",
+ "teamSize": 2,
+ "type": "krieg"
+}

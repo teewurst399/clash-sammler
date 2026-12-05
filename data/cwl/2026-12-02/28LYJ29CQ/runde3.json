@@ -1,5 +1,83 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#2R0JCYL",
+   "ath": 19,
+   "d": "#YCQYCLVRL",
+   "dth": 19,
+   "dur": 163,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2C2Q9YJJ",
+   "ath": 19,
+   "d": "#8QU2V2Y",
+   "dth": 19,
+   "dur": 180,
+   "o": 2,
+   "p": 88,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2L2JJC2VG",
+   "ath": 19,
+   "d": "#L92U2GG8C",
+   "dth": 19,
+   "dur": 146,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q828J8P9C",
+   "ath": 19,
+   "d": "#PUVPC2V2C",
+   "dth": 19,
+   "dur": 163,
+   "o": 4,
+   "p": 88,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#902Y9U0Y",
+   "ath": 19,
+   "d": "#PGQUP9GGL",
+   "dth": 19,
+   "dur": 135,
+   "o": 5,
+   "p": 78,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#Y2J9LQ0Y9",
+   "ath": 19,
+   "d": "#PVVPQ8JR9",
+   "dth": 19,
+   "dur": 156,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LPYJUUUC9",
+   "ath": 19,
+   "d": "#2L0LYU22Q",
+   "dth": 19,
+   "dur": 180,
+   "o": 7,
+   "p": 91,
+   "s": 2,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
   "destruction": 0.0,
@@ -101,7 +179,7 @@
  },
  "end": "20261206T210418.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 43.0,
   "members": [
    {
     "name": "FedePede",
@@ -195,7 +273,7 @@
    }
   ],
   "name": "Danish Vikings",
-  "stars": 0,
+  "stars": 15,
   "tag": "#2JULQPPQ9"
  },
  "round": 3,

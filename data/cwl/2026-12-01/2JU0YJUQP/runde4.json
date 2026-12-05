@@ -1,5 +1,39 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#GPCGUJYUL",
+   "ath": 19,
+   "d": "#QPP9CCRL",
+   "dth": 19,
+   "dur": 175,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#80ULVJLPY",
+   "ath": 19,
+   "d": "#8YRCQLCG",
+   "dth": 19,
+   "dur": 180,
+   "o": 2,
+   "p": 90,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#QQC2RCGGV",
+   "ath": 19,
+   "d": "#L02YRC0Q",
+   "dth": 19,
+   "dur": 131,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
   "destruction": 0.0,
@@ -101,7 +135,7 @@
  },
  "end": "20261206T214748.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 19.333333333333332,
   "members": [
    {
     "name": "tyty",
@@ -195,13 +229,13 @@
    }
   ],
   "name": "Le Petit Clan",
-  "stars": 0,
+  "stars": 8,
   "tag": "#2PJUPYVJY"
  },
  "round": 4,
  "season": "2026-12-01",
  "start": "20261205T214748.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8RLJVCCPR"

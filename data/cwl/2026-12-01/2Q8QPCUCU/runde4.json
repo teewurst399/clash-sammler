@@ -1,8 +1,53 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#8CP2PJ99U",
+   "ath": 19,
+   "d": "#QUL2VY20",
+   "dth": 19,
+   "dur": 153,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#902C29LU9",
+   "ath": 19,
+   "d": "#22C2VUGQC",
+   "dth": 19,
+   "dur": 149,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Y8GCJV9L",
+   "ath": 19,
+   "d": "#902C29LU9",
+   "dth": 19,
+   "dur": 96,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PYCVCQ92",
+   "ath": 19,
+   "d": "#Q2V9LQPQ8",
+   "dth": 19,
+   "dur": 153,
+   "o": 4,
+   "p": 93,
+   "s": 2,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 6.666666666666667,
   "members": [
    {
     "name": "FL • Kaiser",
@@ -96,12 +141,12 @@
    }
   ],
   "name": "Der Obstorden",
-  "stars": 0,
+  "stars": 3,
   "tag": "#2Q8QPCUCU"
  },
  "end": "20261206T213256.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 19.533333333333335,
   "members": [
    {
     "name": "lben",
@@ -185,7 +230,7 @@
     "name": "zBlathox",
     "pos": 14,
     "tag": "#8CP2PJ99U",
-    "th": 18
+    "th": 19
    },
    {
     "name": "[SV] POLO 2",
@@ -195,13 +240,13 @@
    }
   ],
   "name": "SV e-Sport",
-  "stars": 0,
+  "stars": 8,
   "tag": "#2Y9JPPYPQ"
  },
  "round": 4,
  "season": "2026-12-01",
  "start": "20261205T213256.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8QJPL0RY8"

@@ -219,11 +219,55 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#QV829Q0P",
+   "ath": 19,
+   "d": "#LYY22YLYQ",
+   "dth": 19,
+   "dur": 166,
+   "o": 21,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#L9V88PL2J",
+   "ath": 19,
+   "d": "#YYJ2JCGV2",
+   "dth": 19,
+   "dur": 180,
+   "o": 22,
+   "p": 97,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#QJR9L9GCJ",
+   "ath": 19,
+   "d": "#9CYQUVUQ",
+   "dth": 19,
+   "dur": 176,
+   "o": 23,
+   "p": 96,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#G8Q0LVVVJ",
+   "ath": 19,
+   "d": "#RGPY2YQL",
+   "dth": 19,
+   "dur": 137,
+   "o": 24,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 50.266666666666666,
+  "destruction": 63.333333333333336,
   "members": [
    {
     "name": "Ben",
@@ -317,12 +361,12 @@
    }
   ],
   "name": "Confusion",
-  "stars": 21,
+  "stars": 26,
   "tag": "#2QU9JJYP"
  },
  "end": "20261206T080106.000Z",
  "opponent": {
-  "destruction": 73.2,
+  "destruction": 86.33333333333333,
   "members": [
    {
     "name": "nMe",
@@ -416,7 +460,7 @@
    }
   ],
   "name": "saturn",
-  "stars": 26,
+  "stars": 31,
   "tag": "#2RCLJ0CCR"
  },
  "round": 2,
