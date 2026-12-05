@@ -318,6 +318,17 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#9RJ0LYVQV",
+   "ath": 19,
+   "d": "#YCU0YJV9Y",
+   "dth": 19,
+   "dur": 141,
+   "o": 30,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -421,7 +432,7 @@
  },
  "end": "20261205T180646.000Z",
  "opponent": {
-  "destruction": 93.0,
+  "destruction": 99.66666666666667,
   "members": [
    {
     "name": "~apar",
@@ -515,13 +526,13 @@
    }
   ],
   "name": "MAHABHARAT",
-  "stars": 41,
+  "stars": 44,
   "tag": "#2CGJLCVCP"
  },
  "round": 3,
  "season": "2026-12-01",
  "start": "20261204T180646.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8RCU9L9U8"
