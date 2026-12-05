@@ -109,11 +109,22 @@
    "p": 89,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#889J008P0",
+   "ath": 19,
+   "d": "#G8J0Q2PGQ",
+   "dth": 19,
+   "dur": 163,
+   "o": 11,
+   "p": 80,
+   "s": 1,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 22.666666666666668,
+  "destruction": 28.0,
   "members": [
    {
     "name": "DeModification",
@@ -207,7 +218,7 @@
    }
   ],
   "name": "FruchtLabor",
-  "stars": 9,
+  "stars": 10,
   "tag": "#28LYJ29CQ"
  },
  "end": "20261205T210044.000Z",
