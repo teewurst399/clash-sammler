@@ -1,8 +1,53 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#YJJC808P2",
+   "ath": 19,
+   "d": "#9LQQQ8VCR",
+   "dth": 19,
+   "dur": 147,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#L9CCUV2C8",
+   "ath": 19,
+   "d": "#2QRRVG9CY",
+   "dth": 19,
+   "dur": 154,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PV90U8QYU",
+   "ath": 19,
+   "d": "#Y898YJY",
+   "dth": 19,
+   "dur": 102,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#L0C8CVGU8",
+   "ath": 19,
+   "d": "#908YLYQC",
+   "dth": 19,
+   "dur": 151,
+   "o": 4,
+   "p": 88,
+   "s": 2,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 13.333333333333334,
   "members": [
    {
     "name": "{HG} Kratos",
@@ -96,12 +141,12 @@
    }
   ],
   "name": "Hoher Geheimrat",
-  "stars": 0,
+  "stars": 6,
   "tag": "#2PP2GYRGL"
  },
  "end": "20261206T124440.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 12.533333333333333,
   "members": [
    {
     "name": "MAKHSUDOV144✓",
@@ -195,13 +240,13 @@
    }
   ],
   "name": "qariya",
-  "stars": 0,
+  "stars": 5,
   "tag": "#2QYJQVCJ0"
  },
  "round": 4,
  "season": "2026-12-01",
  "start": "20261205T124440.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8QRV2VUL9"
