@@ -76,11 +76,44 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#LULGR2G2V",
+   "ath": 17,
+   "d": "#QCJYLC2V2",
+   "dth": 17,
+   "dur": 114,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QUVUY9JL2",
+   "ath": 19,
+   "d": "#GVUPR0RV8",
+   "dth": 16,
+   "dur": 96,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#R8C90L9PL",
+   "ath": 18,
+   "d": "#R0C0L9QGP",
+   "dth": 19,
+   "dur": 137,
+   "o": 10,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 13.333333333333334,
+  "destruction": 16.666666666666668,
   "members": [
    {
     "name": "Rediza2",
@@ -264,12 +297,12 @@
    }
   ],
   "name": "Beta-Beeren",
-  "stars": 12,
+  "stars": 15,
   "tag": "#2LQJP2L0P"
  },
  "end": "20261206T002611.000Z",
  "opponent": {
-  "destruction": 10.0,
+  "destruction": 16.666666666666668,
   "members": [
    {
     "name": "Armando Baez⚡️",
@@ -453,7 +486,7 @@
    }
   ],
   "name": "NicaVengers",
-  "stars": 9,
+  "stars": 15,
   "tag": "#2J2JRLGY0"
  },
  "round": 3,

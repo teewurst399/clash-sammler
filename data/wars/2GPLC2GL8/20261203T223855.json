@@ -175,11 +175,33 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#LJ2PVY9VU",
+   "ath": 19,
+   "d": "#YVG2UC09Y",
+   "dth": 18,
+   "dur": 110,
+   "o": 17,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LJ2PVY9VU",
+   "ath": 19,
+   "d": "#9JQUYULRP",
+   "dth": 17,
+   "dur": 91,
+   "o": 18,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 80.0,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Arktos",
@@ -243,7 +265,7 @@
    }
   ],
   "name": "Anthrazit",
-  "stars": 24,
+  "stars": 30,
   "tag": "#2GPLC2GL8"
  },
  "end": "20261205T213855.000Z",
