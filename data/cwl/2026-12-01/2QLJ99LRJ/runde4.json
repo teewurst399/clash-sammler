@@ -65,6 +65,39 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#LQ9PQ9L2R",
+   "ath": 19,
+   "d": "#QY29929J9",
+   "dth": 19,
+   "dur": 178,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8LRYC2VR",
+   "ath": 19,
+   "d": "#PVJR2UYVL",
+   "dth": 19,
+   "dur": 96,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YV2V82LU2",
+   "ath": 19,
+   "d": "#P02PC8UPU",
+   "dth": 19,
+   "dur": 143,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -168,7 +201,7 @@
  },
  "end": "20261206T193641.000Z",
  "opponent": {
-  "destruction": 13.333333333333334,
+  "destruction": 33.333333333333336,
   "members": [
    {
     "name": "Niels",
@@ -262,7 +295,7 @@
    }
   ],
   "name": "TEAM NL",
-  "stars": 6,
+  "stars": 15,
   "tag": "#2QCCV0VUY"
  },
  "round": 4,

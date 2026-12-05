@@ -1,8 +1,53 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#YQQJJJRL2",
+   "ath": 19,
+   "d": "#QJP2QL2CP",
+   "dth": 19,
+   "dur": 94,
+   "o": 1,
+   "p": 61,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2000992L",
+   "ath": 19,
+   "d": "#YRJCVRJR",
+   "dth": 19,
+   "dur": 180,
+   "o": 2,
+   "p": 96,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#G0Y88PR8U",
+   "ath": 19,
+   "d": "#P29GUPJVQ",
+   "dth": 18,
+   "dur": 96,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QQQPJJVGU",
+   "ath": 19,
+   "d": "#YQQJJJRL2",
+   "dth": 19,
+   "dur": 116,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 19.733333333333334,
   "members": [
    {
     "name": "Bozz⚡️Bandit",
@@ -96,12 +141,12 @@
    }
   ],
   "name": "Infructus",
-  "stars": 0,
+  "stars": 8,
   "tag": "#2QQJQ2CJP"
  },
  "end": "20261206T204210.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 4.066666666666666,
   "members": [
    {
     "name": "* KUTALMIŞ *",
@@ -119,7 +164,7 @@
     "name": "poyraz80",
     "pos": 16,
     "tag": "#CLGLGUUU",
-    "th": 18
+    "th": 19
    },
    {
     "name": "IZeus",
@@ -195,13 +240,13 @@
    }
   ],
   "name": "SELENGE",
-  "stars": 0,
+  "stars": 2,
   "tag": "#8LRG8JPP"
  },
  "round": 4,
  "season": "2026-12-01",
  "start": "20261205T204210.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8RQGR0GPG"

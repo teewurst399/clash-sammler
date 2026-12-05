@@ -32,11 +32,55 @@
    "p": 87,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#Q0CQUV089",
+   "ath": 19,
+   "d": "#Y8V8VYRL",
+   "dth": 19,
+   "dur": 134,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8LVCV02UL",
+   "ath": 19,
+   "d": "#28QGRV2JJ",
+   "dth": 19,
+   "dur": 150,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9UCQLVLL",
+   "ath": 19,
+   "d": "#Q9YQYPVL8",
+   "dth": 19,
+   "dur": 174,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QRCU02PC",
+   "ath": 19,
+   "d": "#CRQRL0PV",
+   "dth": 19,
+   "dur": 172,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 6.666666666666667,
   "members": [
    {
     "name": "Pascalle1985",
@@ -130,12 +174,12 @@
    }
   ],
   "name": "HIGH LEVEL ✩",
-  "stars": 0,
+  "stars": 3,
   "tag": "#2QYUUGRGV"
  },
  "end": "20261206T202351.000Z",
  "opponent": {
-  "destruction": 18.933333333333334,
+  "destruction": 38.93333333333333,
   "members": [
    {
     "name": "youri^",
@@ -229,7 +273,7 @@
    }
   ],
   "name": "Warlords",
-  "stars": 7,
+  "stars": 16,
   "tag": "#20PUGR9GR"
  },
  "round": 4,
