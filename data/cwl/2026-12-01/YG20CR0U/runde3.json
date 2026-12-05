@@ -197,11 +197,55 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#YJRRGCG9",
+   "ath": 19,
+   "d": "#9CCJGGL9J",
+   "dth": 19,
+   "dur": 144,
+   "o": 19,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YYRCJ2GR8",
+   "ath": 19,
+   "d": "#YJRRGCG9",
+   "dth": 19,
+   "dur": 173,
+   "o": 20,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#UL92VVUC",
+   "ath": 19,
+   "d": "#98PC0JYY",
+   "dth": 19,
+   "dur": 180,
+   "o": 21,
+   "p": 58,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#LQ9YVU2PL",
+   "ath": 19,
+   "d": "#GU0G0YV9",
+   "dth": 19,
+   "dur": 151,
+   "o": 22,
+   "p": 94,
+   "s": 1,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 58.13333333333333,
+  "destruction": 71.06666666666666,
   "members": [
    {
     "name": "shokzy",
@@ -295,12 +339,12 @@
    }
   ],
   "name": "Gammazone",
-  "stars": 25,
+  "stars": 29,
   "tag": "#YG20CR0U"
  },
  "end": "20261205T234110.000Z",
  "opponent": {
-  "destruction": 59.8,
+  "destruction": 70.33333333333333,
   "members": [
    {
     "name": "UEvenMasterB887",
@@ -394,7 +438,7 @@
    }
   ],
   "name": "#Avengers#",
-  "stars": 26,
+  "stars": 30,
   "tag": "#YYUG829U"
  },
  "round": 3,

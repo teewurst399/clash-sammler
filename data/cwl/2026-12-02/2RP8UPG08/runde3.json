@@ -1,8 +1,53 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#Y2GGYPC8J",
+   "ath": 19,
+   "d": "#PPJPJQVRP",
+   "dth": 19,
+   "dur": 127,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#VU99L9QG",
+   "ath": 19,
+   "d": "#2RURUPCU",
+   "dth": 19,
+   "dur": 158,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q0RUJC9J2",
+   "ath": 19,
+   "d": "#Y8UJQR9PY",
+   "dth": 19,
+   "dur": 130,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2RURUPCU",
+   "ath": 19,
+   "d": "#8JGLVPJGC",
+   "dth": 19,
+   "dur": 135,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 20.0,
   "members": [
    {
     "name": "G!B Adriana",
@@ -96,12 +141,12 @@
    }
   ],
   "name": "Get Defeated!",
-  "stars": 0,
+  "stars": 9,
   "tag": "#2RP8UPG08"
  },
  "end": "20261206T160706.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 6.666666666666667,
   "members": [
    {
     "name": "فـــارس العنزي",
@@ -195,13 +240,13 @@
    }
   ],
   "name": "THE FREEDOM",
-  "stars": 0,
+  "stars": 3,
   "tag": "#LRPY29G"
  },
  "round": 3,
  "season": "2026-12-02",
  "start": "20261205T160706.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8JYUVRPP9"

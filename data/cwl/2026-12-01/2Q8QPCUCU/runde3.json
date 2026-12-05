@@ -230,6 +230,50 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#2CPRC28R",
+   "ath": 19,
+   "d": "#J98VJQPL",
+   "dth": 19,
+   "dur": 180,
+   "o": 22,
+   "p": 88,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#L9PCL8G0J",
+   "ath": 19,
+   "d": "#902C29LU9",
+   "dth": 19,
+   "dur": 83,
+   "o": 23,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LRC9Q22JY",
+   "ath": 19,
+   "d": "#2YG8ULCC2",
+   "dth": 19,
+   "dur": 114,
+   "o": 24,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GPJGCURGR",
+   "ath": 19,
+   "d": "#V8LR0LC8",
+   "dth": 19,
+   "dur": 101,
+   "o": 25,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -333,7 +377,7 @@
  },
  "end": "20261205T212745.000Z",
  "opponent": {
-  "destruction": 48.8,
+  "destruction": 74.66666666666667,
   "members": [
    {
     "name": "CeramiCool",
@@ -427,7 +471,7 @@
    }
   ],
   "name": "Erzincan",
-  "stars": 20,
+  "stars": 31,
   "tag": "#2RRLJC0CV"
  },
  "round": 3,

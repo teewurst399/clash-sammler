@@ -362,11 +362,88 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#LJ99C2UYY",
+   "ath": 19,
+   "d": "#LUPRGU9Y",
+   "dth": 19,
+   "dur": 132,
+   "o": 34,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LJ99C2UYY",
+   "ath": 19,
+   "d": "#2CQVPCUPR",
+   "dth": 19,
+   "dur": 147,
+   "o": 35,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9VUGLUGGJ",
+   "ath": 19,
+   "d": "#20LUGUV9",
+   "dth": 19,
+   "dur": 168,
+   "o": 36,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9VUGLUGGJ",
+   "ath": 19,
+   "d": "#PP9GLPLCL",
+   "dth": 19,
+   "dur": 134,
+   "o": 37,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QPVU09VYG",
+   "ath": 19,
+   "d": "#LV0U90QCQ",
+   "dth": 18,
+   "dur": 97,
+   "o": 38,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QPVU09VYG",
+   "ath": 19,
+   "d": "#LVY8JLJPG",
+   "dth": 13,
+   "dur": 67,
+   "o": 39,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#R89R0YY90",
+   "ath": 14,
+   "d": "#LUQ0CG00G",
+   "dth": 7,
+   "dur": 20,
+   "o": 40,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 65.4,
+  "destruction": 100.0,
   "members": [
    {
     "name": "FL • Frostpfote",
@@ -460,7 +537,7 @@
    }
   ],
   "name": "FruchtLabörchen",
-  "stars": 28,
+  "stars": 45,
   "tag": "#2RYP8PQRG"
  },
  "end": "20261205T203110.000Z",

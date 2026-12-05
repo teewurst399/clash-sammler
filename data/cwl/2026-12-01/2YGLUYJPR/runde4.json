@@ -1,8 +1,53 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#PJV2UY0C9",
+   "ath": 19,
+   "d": "#8029PCUP",
+   "dth": 19,
+   "dur": 180,
+   "o": 1,
+   "p": 96,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2PY0U8UVQ",
+   "ath": 19,
+   "d": "#8QJVRYGGU",
+   "dth": 19,
+   "dur": 166,
+   "o": 2,
+   "p": 87,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#P8GRGG8CL",
+   "ath": 19,
+   "d": "#QLR08CLP",
+   "dth": 19,
+   "dur": 151,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PP98PUQGC",
+   "ath": 19,
+   "d": "#8RVL2Q29",
+   "dth": 19,
+   "dur": 103,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 5.8,
   "members": [
    {
     "name": "M A X",
@@ -96,12 +141,12 @@
    }
   ],
   "name": "Beerenbrüder",
-  "stars": 0,
+  "stars": 2,
   "tag": "#2YGLUYJPR"
  },
  "end": "20261206T155906.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 19.733333333333334,
   "members": [
    {
     "name": "WNR♣️SANDIPspkt",
@@ -195,13 +240,13 @@
    }
   ],
   "name": "winner",
-  "stars": 0,
+  "stars": 8,
   "tag": "#2RQY2YGVU"
  },
  "round": 4,
  "season": "2026-12-01",
  "start": "20261205T155906.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8RYVLVJUL"

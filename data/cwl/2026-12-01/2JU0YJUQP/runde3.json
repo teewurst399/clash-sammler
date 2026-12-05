@@ -175,11 +175,55 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#8UQ8PUVG",
+   "ath": 19,
+   "d": "#2VUP9RU92",
+   "dth": 19,
+   "dur": 156,
+   "o": 17,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2VLJG0V89",
+   "ath": 18,
+   "d": "#L8C0VJU82",
+   "dth": 19,
+   "dur": 124,
+   "o": 18,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#G0GJ0",
+   "ath": 19,
+   "d": "#LCVPU80U9",
+   "dth": 18,
+   "dur": 175,
+   "o": 19,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PY8LRCPRV",
+   "ath": 19,
+   "d": "#29QJ08GJ",
+   "dth": 19,
+   "dur": 138,
+   "o": 20,
+   "p": 73,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 46.0,
+  "destruction": 59.333333333333336,
   "members": [
    {
     "name": "kdg007",
@@ -273,12 +317,12 @@
    }
   ],
   "name": "RAMMBOCK",
-  "stars": 16,
+  "stars": 22,
   "tag": "#2JU0YJUQP"
  },
  "end": "20261205T214741.000Z",
  "opponent": {
-  "destruction": 55.6,
+  "destruction": 67.13333333333334,
   "members": [
    {
     "name": "tuncay",
@@ -372,7 +416,7 @@
    }
   ],
   "name": "zaferin gücü",
-  "stars": 23,
+  "stars": 28,
   "tag": "#PV0J2CL8"
  },
  "round": 3,

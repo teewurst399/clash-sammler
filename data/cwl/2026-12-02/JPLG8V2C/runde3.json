@@ -87,11 +87,33 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#L90Q9GUQ8",
+   "ath": 19,
+   "d": "#PLU0RJ0G2",
+   "dth": 19,
+   "dur": 128,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2PPJR8QV",
+   "ath": 19,
+   "d": "#P9UQJU2CU",
+   "dth": 19,
+   "dur": 93,
+   "o": 10,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 13.266666666666667,
+  "destruction": 19.933333333333334,
   "members": [
    {
     "name": "Brotbert",
@@ -185,12 +207,12 @@
    }
   ],
   "name": "GhostZone",
-  "stars": 5,
+  "stars": 8,
   "tag": "#JPLG8V2C"
  },
  "end": "20261206T140537.000Z",
  "opponent": {
-  "destruction": 34.06666666666667,
+  "destruction": 40.733333333333334,
   "members": [
    {
     "name": "صرصور الليل",
@@ -284,7 +306,7 @@
    }
   ],
   "name": "#اليمن#",
-  "stars": 13,
+  "stars": 16,
   "tag": "#2PP92J2U9"
  },
  "round": 3,

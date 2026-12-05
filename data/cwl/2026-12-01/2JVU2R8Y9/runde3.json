@@ -626,6 +626,39 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#GUCGCJRV",
+   "ath": 18,
+   "d": "#PYQLVV02",
+   "dth": 18,
+   "dur": 163,
+   "o": 58,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#809VQ0ULC",
+   "ath": 19,
+   "d": "#JCY0VULR",
+   "dth": 18,
+   "dur": 169,
+   "o": 59,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8P2VVRG20",
+   "ath": 18,
+   "d": "#QVLY2Y8VU",
+   "dth": 18,
+   "dur": 180,
+   "o": 60,
+   "p": 67,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -819,7 +852,7 @@
  },
  "end": "20261205T163407.000Z",
  "opponent": {
-  "destruction": 86.0,
+  "destruction": 94.9,
   "members": [
    {
     "name": "♠♠_™_♠♠",
@@ -1003,13 +1036,13 @@
    }
   ],
   "name": "PRIA BERDASI",
-  "stars": 69,
+  "stars": 77,
   "tag": "#J98R2G9C"
  },
  "round": 3,
  "season": "2026-12-01",
  "start": "20261204T163407.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 30,
  "type": "cwl",
  "warTag": "#8J2C0P828"

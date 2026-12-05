@@ -219,11 +219,33 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#28CVLRLU",
+   "ath": 19,
+   "d": "#99LCUC22V",
+   "dth": 19,
+   "dur": 123,
+   "o": 21,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#L02YUGQL",
+   "ath": 19,
+   "d": "#LGYJ99L9R",
+   "dth": 19,
+   "dur": 127,
+   "o": 22,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 71.0,
+  "destruction": 84.33333333333333,
   "members": [
    {
     "name": "WB Lukas",
@@ -317,7 +339,7 @@
    }
   ],
   "name": "Würstchenbude",
-  "stars": 31,
+  "stars": 37,
   "tag": "#2JYURYLCL"
  },
  "end": "20261205T191349.000Z",
