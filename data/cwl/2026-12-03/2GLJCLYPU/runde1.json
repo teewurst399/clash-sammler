@@ -307,6 +307,28 @@
    "p": 94,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#8Q800UJ2L",
+   "ath": 19,
+   "d": "#QRR9PGPG",
+   "dth": 19,
+   "dur": 149,
+   "o": 29,
+   "p": 85,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#PJYGQJYGV",
+   "ath": 19,
+   "d": "#YPVUQYCG",
+   "dth": 19,
+   "dur": 166,
+   "o": 30,
+   "p": 93,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -410,7 +432,7 @@
  },
  "end": "20261205T080103.000Z",
  "opponent": {
-  "destruction": 76.0,
+  "destruction": 87.86666666666666,
   "members": [
    {
     "name": "LC BHOOT",
@@ -504,7 +526,7 @@
    }
   ],
   "name": "Life Companion",
-  "stars": 31,
+  "stars": 35,
   "tag": "#9PQYYPV8"
  },
  "round": 1,

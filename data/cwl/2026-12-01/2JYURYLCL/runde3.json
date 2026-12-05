@@ -120,6 +120,17 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#202RPVPRL",
+   "ath": 19,
+   "d": "#RJPGC2JV",
+   "dth": 19,
+   "dur": 106,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -223,7 +234,7 @@
  },
  "end": "20261205T191349.000Z",
  "opponent": {
-  "destruction": 13.333333333333334,
+  "destruction": 20.0,
   "members": [
    {
     "name": "VLDSLV",
@@ -317,7 +328,7 @@
    }
   ],
   "name": "Dark Questions",
-  "stars": 6,
+  "stars": 9,
   "tag": "#YR0C8VL"
  },
  "round": 3,
