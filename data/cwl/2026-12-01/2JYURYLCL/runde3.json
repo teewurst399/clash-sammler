@@ -131,6 +131,50 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#9YCV2CL29",
+   "ath": 19,
+   "d": "#R2Q8UU9U",
+   "dth": 19,
+   "dur": 147,
+   "o": 13,
+   "p": 94,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#QLV809RY",
+   "ath": 19,
+   "d": "#90U88CR",
+   "dth": 19,
+   "dur": 154,
+   "o": 14,
+   "p": 88,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#99LCUC22V",
+   "ath": 19,
+   "d": "#GURVV2R9L",
+   "dth": 19,
+   "dur": 121,
+   "o": 15,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GGY0Y2R9",
+   "ath": 19,
+   "d": "#L02YUGQL",
+   "dth": 19,
+   "dur": 98,
+   "o": 16,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -234,7 +278,7 @@
  },
  "end": "20261205T191349.000Z",
  "opponent": {
-  "destruction": 20.0,
+  "destruction": 45.46666666666667,
   "members": [
    {
     "name": "VLDSLV",
@@ -328,7 +372,7 @@
    }
   ],
   "name": "Dark Questions",
-  "stars": 9,
+  "stars": 19,
   "tag": "#YR0C8VL"
  },
  "round": 3,

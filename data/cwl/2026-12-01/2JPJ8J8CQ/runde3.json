@@ -263,11 +263,22 @@
    "p": 82,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#2PGPUGJG9",
+   "ath": 19,
+   "d": "#LLCJVPJ9L",
+   "dth": 19,
+   "dur": 111,
+   "o": 25,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 57.333333333333336,
+  "destruction": 64.0,
   "members": [
    {
     "name": "Phobos",
@@ -361,7 +372,7 @@
    }
   ],
   "name": "Pokerzone",
-  "stars": 23,
+  "stars": 26,
   "tag": "#2JPJ8J8CQ"
  },
  "end": "20261205T131917.000Z",

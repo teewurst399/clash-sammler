@@ -164,11 +164,33 @@
    "p": 80,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#PVVPQ8JR9",
+   "ath": 19,
+   "d": "#8G9RL0UP",
+   "dth": 19,
+   "dur": 177,
+   "o": 16,
+   "p": 89,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#8RV20PQQ",
+   "ath": 19,
+   "d": "#YCPYYRVQQ",
+   "dth": 19,
+   "dur": 155,
+   "o": 17,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 28.0,
+  "destruction": 40.6,
   "members": [
    {
     "name": "DeModification",
@@ -262,7 +284,7 @@
    }
   ],
   "name": "FruchtLabor",
-  "stars": 10,
+  "stars": 15,
   "tag": "#28LYJ29CQ"
  },
  "end": "20261205T210044.000Z",
