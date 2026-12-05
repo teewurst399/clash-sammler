@@ -21,11 +21,55 @@
    "p": 85,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#LYJ00U0R9",
+   "ath": 19,
+   "d": "#QP92YV28C",
+   "dth": 19,
+   "dur": 139,
+   "o": 3,
+   "p": 95,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#QJYCYYVJV",
+   "ath": 19,
+   "d": "#8YPQGQ28R",
+   "dth": 19,
+   "dur": 108,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2GJRYCL28",
+   "ath": 19,
+   "d": "#80VP0YY82",
+   "dth": 19,
+   "dur": 155,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LU89GQRVU",
+   "ath": 19,
+   "d": "#2VY8PV8G8",
+   "dth": 19,
+   "dur": 151,
+   "o": 6,
+   "p": 80,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 19.666666666666668,
   "members": [
    {
     "name": "BB •Nico•",
@@ -119,12 +163,12 @@
    }
   ],
   "name": "BrawlerBaller",
-  "stars": 0,
+  "stars": 8,
   "tag": "#2GCRL8L8L"
  },
  "end": "20261206T080108.000Z",
  "opponent": {
-  "destruction": 10.4,
+  "destruction": 15.733333333333333,
   "members": [
    {
     "name": "قوي",
@@ -218,7 +262,7 @@
    }
   ],
   "name": "100%",
-  "stars": 4,
+  "stars": 6,
   "tag": "#2RQQQQ090"
  },
  "round": 2,

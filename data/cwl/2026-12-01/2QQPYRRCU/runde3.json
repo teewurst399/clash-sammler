@@ -175,11 +175,44 @@
    "p": 90,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#9QLYQPP2",
+   "ath": 19,
+   "d": "#9L9RLRUGL",
+   "dth": 19,
+   "dur": 162,
+   "o": 17,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LC0GJL882",
+   "ath": 19,
+   "d": "#88PLGGPRU",
+   "dth": 19,
+   "dur": 168,
+   "o": 18,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YRLRV9YJY",
+   "ath": 19,
+   "d": "#LVLRC02UY",
+   "dth": 19,
+   "dur": 175,
+   "o": 19,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 65.0,
+  "destruction": 78.33333333333333,
   "members": [
    {
     "name": "Epictetus III",
@@ -273,12 +306,12 @@
    }
   ],
   "name": "Secondzone",
-  "stars": 28,
+  "stars": 34,
   "tag": "#2QQPYRRCU"
  },
  "end": "20261205T201549.000Z",
  "opponent": {
-  "destruction": 37.13333333333333,
+  "destruction": 43.8,
   "members": [
    {
     "name": "!!CR-7$$",
@@ -372,7 +405,7 @@
    }
   ],
   "name": "B.B.T.S CLUB",
-  "stars": 15,
+  "stars": 18,
   "tag": "#2GJPV0R0"
  },
  "round": 3,

@@ -10,11 +10,44 @@
    "p": 88,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#9Y9G8J9Q9",
+   "ath": 19,
+   "d": "#9QRYC8L9",
+   "dth": 19,
+   "dur": 131,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#P02UPCU2R",
+   "ath": 19,
+   "d": "#LJPCRGPPG",
+   "dth": 19,
+   "dur": 152,
+   "o": 3,
+   "p": 95,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2YGV29JGR",
+   "ath": 19,
+   "d": "#Y9299QQ22",
+   "dth": 19,
+   "dur": 143,
+   "o": 4,
+   "p": 80,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 12.0,
   "members": [
    {
     "name": "AnonymuZz",
@@ -108,12 +141,12 @@
    }
   ],
   "name": "Endzone CWL",
-  "stars": 0,
+  "stars": 5,
   "tag": "#2QYJV0CJ2"
  },
  "end": "20261206T080112.000Z",
  "opponent": {
-  "destruction": 5.866666666666666,
+  "destruction": 12.2,
   "members": [
    {
     "name": "Krax mini",
@@ -207,7 +240,7 @@
    }
   ],
   "name": "Sword Art",
-  "stars": 2,
+  "stars": 4,
   "tag": "#GP0VVRYG"
  },
  "round": 2,
