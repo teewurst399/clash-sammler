@@ -263,6 +263,50 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#2UVQ9Q2UL",
+   "ath": 19,
+   "d": "#R89R0YY90",
+   "dth": 14,
+   "dur": 89,
+   "o": 25,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2CQVPCUPR",
+   "ath": 19,
+   "d": "#2RQ2VYC2C",
+   "dth": 12,
+   "dur": 111,
+   "o": 26,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2UVQ9Q2UL",
+   "ath": 19,
+   "d": "#P29YRVGJ",
+   "dth": 19,
+   "dur": 140,
+   "o": 27,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2CQVPCUPR",
+   "ath": 19,
+   "d": "#YCQYCLVRL",
+   "dth": 19,
+   "dur": 180,
+   "o": 28,
+   "p": 99,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -366,7 +410,7 @@
  },
  "end": "20261205T203110.000Z",
  "opponent": {
-  "destruction": 86.666664,
+  "destruction": 100.0,
   "members": [
    {
     "name": "HG Cia§",
@@ -460,7 +504,7 @@
    }
   ],
   "name": "ala 12",
-  "stars": 39,
+  "stars": 45,
   "tag": "#2QVRJLRCU"
  },
  "start": "20261204T203110.000Z",

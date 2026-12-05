@@ -1,8 +1,119 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#LGPQVL2L2",
+   "ath": 16,
+   "d": "#QPRJVLV9Q",
+   "dth": 15,
+   "dur": 65,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LGPQVL2L2",
+   "ath": 16,
+   "d": "#R8RU9Q2RY",
+   "dth": 17,
+   "dur": 80,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#RU8QL8RG",
+   "ath": 16,
+   "d": "#8CQ8P2CG",
+   "dth": 15,
+   "dur": 90,
+   "o": 3,
+   "p": 63,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#RU8QL8RG",
+   "ath": 16,
+   "d": "#QPYL0UQRG",
+   "dth": 18,
+   "dur": 101,
+   "o": 4,
+   "p": 92,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#9JQUYULRP",
+   "ath": 17,
+   "d": "#LJ2PVY9VU",
+   "dth": 19,
+   "dur": 94,
+   "o": 5,
+   "p": 85,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#9JQUYULRP",
+   "ath": 17,
+   "d": "#Q8RC2J8Q8",
+   "dth": 16,
+   "dur": 91,
+   "o": 6,
+   "p": 63,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#GV089Y8V9",
+   "ath": 14,
+   "d": "#QRCUJG09J",
+   "dth": 16,
+   "dur": 82,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GV089Y8V9",
+   "ath": 14,
+   "d": "#QLJPQJC2G",
+   "dth": 14,
+   "dur": 108,
+   "o": 8,
+   "p": 84,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#QUJLC9CY9",
+   "ath": 12,
+   "d": "#R0CYLRJUL",
+   "dth": 4,
+   "dur": 16,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QUJLC9CY9",
+   "ath": 12,
+   "d": "#GCC2Q8908",
+   "dth": 12,
+   "dur": 77,
+   "o": 10,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 40.0,
   "members": [
    {
     "name": "Arktos",
@@ -66,12 +177,12 @@
    }
   ],
   "name": "Anthrazit",
-  "stars": 0,
+  "stars": 12,
   "tag": "#2GPLC2GL8"
  },
  "end": "20261205T213855.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 48.7,
   "members": [
    {
     "name": "QASIM KHAN",
@@ -135,7 +246,7 @@
    }
   ],
   "name": "warriorz",
-  "stars": 0,
+  "stars": 13,
   "tag": "#2J0JYVLYP"
  },
  "start": "20261204T213855.000Z",

@@ -197,11 +197,22 @@
    "p": 80,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#9229JGPG2",
+   "ath": 19,
+   "d": "#8L9U980Q9",
+   "dth": 19,
+   "dur": 180,
+   "o": 19,
+   "p": 79,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 45.4,
+  "destruction": 50.666666666666664,
   "members": [
    {
     "name": "[GGL] Trixon",
@@ -295,7 +306,7 @@
    }
   ],
   "name": "GermanGladiator",
-  "stars": 18,
+  "stars": 20,
   "tag": "#2Y2L0J20V"
  },
  "end": "20261205T215644.000Z",

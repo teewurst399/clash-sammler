@@ -1,8 +1,31 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#8VPURQPQC",
+   "ath": 19,
+   "d": "#R2QJYR99R",
+   "dth": 18,
+   "dur": 94,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LPJLQVVU8",
+   "ath": 16,
+   "d": "#PGC820VJ0",
+   "dth": 16,
+   "dur": 83,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 6.666666666666667,
   "members": [
    {
     "name": "Rediza2",
@@ -186,7 +209,7 @@
    }
   ],
   "name": "Beta-Beeren",
-  "stars": 0,
+  "stars": 6,
   "tag": "#2LQJP2L0P"
  },
  "end": "20261206T002611.000Z",
@@ -239,7 +262,7 @@
     "name": "Delta Force",
     "pos": 10,
     "tag": "#2JVQ2Y2Y0",
-    "th": 18
+    "th": 19
    },
    {
     "name": "slayer 64",
@@ -381,7 +404,7 @@
  "round": 3,
  "season": "2026-12-02",
  "start": "20261205T002611.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 30,
  "type": "cwl",
  "warTag": "#8QJ8YVGRL"

@@ -1,8 +1,64 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#U8C2JPUV",
+   "ath": 19,
+   "d": "#QVJQ0P0",
+   "dth": 19,
+   "dur": 122,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#829Q9228V",
+   "ath": 19,
+   "d": "#LQ9YVU2PL",
+   "dth": 19,
+   "dur": 109,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#JRVPR0VP",
+   "ath": 19,
+   "d": "#90UQLVYU",
+   "dth": 19,
+   "dur": 101,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#88LVQL0UU",
+   "ath": 19,
+   "d": "#JRVPR0VP",
+   "dth": 19,
+   "dur": 118,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#C0P99PC8",
+   "ath": 19,
+   "d": "#YYRCJ2GR8",
+   "dth": 19,
+   "dur": 120,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 13.333333333333334,
   "members": [
    {
     "name": "shokzy",
@@ -96,12 +152,12 @@
    }
   ],
   "name": "Gammazone",
-  "stars": 0,
+  "stars": 6,
   "tag": "#YG20CR0U"
  },
  "end": "20261205T234110.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 20.0,
   "members": [
    {
     "name": "UEvenMasterB887",
@@ -195,13 +251,13 @@
    }
   ],
   "name": "#Avengers#",
-  "stars": 0,
+  "stars": 9,
   "tag": "#YYUG829U"
  },
  "round": 3,
  "season": "2026-12-01",
  "start": "20261204T234110.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8RU0U2RG0"
