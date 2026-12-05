@@ -43,11 +43,44 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#8V9P9JJQL",
+   "ath": 19,
+   "d": "#CGJYLRYL",
+   "dth": 19,
+   "dur": 110,
+   "o": 5,
+   "p": 93,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#CGJYLRYL",
+   "ath": 19,
+   "d": "#PQ0LJ9UL9",
+   "dth": 19,
+   "dur": 180,
+   "o": 6,
+   "p": 94,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#QJUYR9VV",
+   "ath": 19,
+   "d": "#PRG8G8LL",
+   "dth": 19,
+   "dur": 94,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 20.0,
+  "destruction": 32.86666666666667,
   "members": [
    {
     "name": "G!B Adriana",
@@ -141,12 +174,12 @@
    }
   ],
   "name": "Get Defeated!",
-  "stars": 9,
+  "stars": 14,
   "tag": "#2RP8UPG08"
  },
  "end": "20261206T160706.000Z",
  "opponent": {
-  "destruction": 6.666666666666667,
+  "destruction": 12.933333333333334,
   "members": [
    {
     "name": "فـــارس العنزي",
@@ -240,7 +273,7 @@
    }
   ],
   "name": "THE FREEDOM",
-  "stars": 3,
+  "stars": 5,
   "tag": "#LRPY29G"
  },
  "round": 3,

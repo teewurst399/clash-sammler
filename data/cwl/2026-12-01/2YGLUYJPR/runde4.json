@@ -43,11 +43,99 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#2YJGU9G8R",
+   "ath": 19,
+   "d": "#2PY0U8UVQ",
+   "dth": 19,
+   "dur": 144,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9ULJJ2802",
+   "ath": 19,
+   "d": "#8V2JUQCJR",
+   "dth": 19,
+   "dur": 135,
+   "o": 6,
+   "p": 93,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#8080JVQLP",
+   "ath": 19,
+   "d": "#YP9PLLQVU",
+   "dth": 19,
+   "dur": 161,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2CLYJC09C",
+   "ath": 19,
+   "d": "#PGL8RJ00V",
+   "dth": 19,
+   "dur": 156,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8QJVRYGGU",
+   "ath": 19,
+   "d": "#LY2PCYUCP",
+   "dth": 19,
+   "dur": 141,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#88C82JRJC",
+   "ath": 19,
+   "d": "#2YJGU9G8R",
+   "dth": 19,
+   "dur": 90,
+   "o": 10,
+   "p": 75,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#LL2PQQ9JY",
+   "ath": 19,
+   "d": "#CQR0U8VV",
+   "dth": 19,
+   "dur": 170,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9QL090LYR",
+   "ath": 19,
+   "d": "#QQ2UU92Y9",
+   "dth": 19,
+   "dur": 180,
+   "o": 12,
+   "p": 96,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 5.8,
+  "destruction": 10.8,
   "members": [
    {
     "name": "M A X",
@@ -141,12 +229,12 @@
    }
   ],
   "name": "Beerenbrüder",
-  "stars": 2,
+  "stars": 4,
   "tag": "#2YGLUYJPR"
  },
  "end": "20261206T155906.000Z",
  "opponent": {
-  "destruction": 19.733333333333334,
+  "destruction": 65.66666666666667,
   "members": [
    {
     "name": "WNR♣️SANDIPspkt",
@@ -240,7 +328,7 @@
    }
   ],
   "name": "winner",
-  "stars": 8,
+  "stars": 26,
   "tag": "#2RQY2YGVU"
  },
  "round": 4,

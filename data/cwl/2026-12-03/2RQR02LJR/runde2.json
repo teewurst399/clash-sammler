@@ -109,11 +109,44 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#YLCJ8GUCG",
+   "ath": 19,
+   "d": "#L98PLPRRQ",
+   "dth": 19,
+   "dur": 180,
+   "o": 11,
+   "p": 92,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#20PJ02GC2",
+   "ath": 19,
+   "d": "#LL2GPGY8J",
+   "dth": 19,
+   "dur": 152,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LL2GPGY8J",
+   "ath": 19,
+   "d": "#8UQQLYYG9",
+   "dth": 19,
+   "dur": 139,
+   "o": 13,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 13.333333333333334,
+  "destruction": 26.133333333333333,
   "members": [
    {
     "name": "⇢♕☆下尺丹爪モ☆♕⇠",
@@ -207,12 +240,12 @@
    }
   ],
   "name": "Legacy",
-  "stars": 6,
+  "stars": 11,
   "tag": "#2RQR02LJR"
  },
  "end": "20261206T080110.000Z",
  "opponent": {
-  "destruction": 51.733333333333334,
+  "destruction": 58.4,
   "members": [
    {
     "name": "I Am™⚡️Igor",
@@ -306,7 +339,7 @@
    }
   ],
   "name": "Silent army",
-  "stars": 22,
+  "stars": 25,
   "tag": "#2LCLLP9UJ"
  },
  "round": 2,

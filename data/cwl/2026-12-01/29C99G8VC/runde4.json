@@ -1,8 +1,75 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#L2RR8R9UG",
+   "ath": 19,
+   "d": "#89JRPJGC2",
+   "dth": 19,
+   "dur": 132,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8CGPQ9VG",
+   "ath": 19,
+   "d": "#28JJ809J",
+   "dth": 19,
+   "dur": 139,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LJ9ULLQ0G",
+   "ath": 19,
+   "d": "#G0V9PL2P",
+   "dth": 19,
+   "dur": 166,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9JCVQ8YRY",
+   "ath": 19,
+   "d": "#QJLL9JLYU",
+   "dth": 19,
+   "dur": 166,
+   "o": 4,
+   "p": 92,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#2QPG0CCR8",
+   "ath": 19,
+   "d": "#UQ298J9R",
+   "dth": 19,
+   "dur": 160,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#290QVQ88U",
+   "ath": 19,
+   "d": "#2RCCCVYR",
+   "dth": 19,
+   "dur": 85,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 6.666666666666667,
   "members": [
    {
     "name": "Predator",
@@ -96,12 +163,12 @@
    }
   ],
   "name": "swiss evil",
-  "stars": 0,
+  "stars": 3,
   "tag": "#29C99G8VC"
  },
  "end": "20261206T162716.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 32.8,
   "members": [
    {
     "name": "9atE",
@@ -195,7 +262,7 @@
    }
   ],
   "name": "KEDIRI WAR",
-  "stars": 0,
+  "stars": 13,
   "tag": "#L8QYCPP9"
  },
  "round": 4,
