@@ -1,8 +1,42 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#L9LVPGLLC",
+   "ath": 19,
+   "d": "#Y00YPJUG",
+   "dth": 19,
+   "dur": 152,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9PQ8GCCUP",
+   "ath": 19,
+   "d": "#2GJV88L82",
+   "dth": 19,
+   "dur": 157,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#P8QPCJVJ",
+   "ath": 19,
+   "d": "#JUUUYYCG",
+   "dth": 19,
+   "dur": 176,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 6.666666666666667,
   "members": [
    {
     "name": "༺LS༻",
@@ -96,12 +130,12 @@
    }
   ],
   "name": "Northfront",
-  "stars": 0,
+  "stars": 3,
   "tag": "#2GLJCLYPU"
  },
  "end": "20261206T080109.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 13.333333333333334,
   "members": [
    {
     "name": "THE POWERHOUSE",
@@ -195,13 +229,13 @@
    }
   ],
   "name": "PineappleSxpres",
-  "stars": 0,
+  "stars": 6,
   "tag": "#2LQYLVQ82"
  },
  "round": 2,
  "season": "2026-12-03",
  "start": "20261205T080109.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8QJ2P0UVG"

@@ -1,5 +1,17 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#9RGLCULUG",
+   "ath": 19,
+   "d": "#QJR9L9GCJ",
+   "dth": 19,
+   "dur": 141,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
   "destruction": 0.0,
@@ -101,7 +113,7 @@
  },
  "end": "20261206T080106.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 6.666666666666667,
   "members": [
    {
     "name": "nMe",
@@ -195,7 +207,7 @@
    }
   ],
   "name": "saturn",
-  "stars": 0,
+  "stars": 3,
   "tag": "#2RCLJ0CCR"
  },
  "round": 2,

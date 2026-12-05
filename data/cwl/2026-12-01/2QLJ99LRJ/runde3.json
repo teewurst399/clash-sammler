@@ -109,11 +109,44 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#P02PC8UPU",
+   "ath": 19,
+   "d": "#GJ8VCGC",
+   "dth": 19,
+   "dur": 180,
+   "o": 11,
+   "p": 88,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#2G0LGVCJP",
+   "ath": 19,
+   "d": "#P02PC8UPU",
+   "dth": 19,
+   "dur": 180,
+   "o": 12,
+   "p": 98,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#8JRLUPCGC",
+   "ath": 18,
+   "d": "#R09YGQC0",
+   "dth": 19,
+   "dur": 139,
+   "o": 13,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 33.06666666666667,
+  "destruction": 45.6,
   "members": [
    {
     "name": "28",
@@ -207,12 +240,12 @@
    }
   ],
   "name": "Betazone",
-  "stars": 14,
+  "stars": 19,
   "tag": "#2QLJ99LRJ"
  },
  "end": "20261205T193439.000Z",
  "opponent": {
-  "destruction": 33.333333333333336,
+  "destruction": 39.86666666666667,
   "members": [
    {
     "name": "Eddy",
@@ -306,7 +339,7 @@
    }
   ],
   "name": "RageAgainst™️",
-  "stars": 15,
+  "stars": 17,
   "tag": "#22JY2GCQR"
  },
  "round": 3,

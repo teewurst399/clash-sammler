@@ -131,11 +131,44 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#9CCJGGL9J",
+   "ath": 19,
+   "d": "#88LVQL0UU",
+   "dth": 19,
+   "dur": 153,
+   "o": 13,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LRVYY0CG",
+   "ath": 19,
+   "d": "#2G02CRU2J",
+   "dth": 19,
+   "dur": 110,
+   "o": 14,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Y2RQL9GR",
+   "ath": 19,
+   "d": "#PQJQ0G0L",
+   "dth": 19,
+   "dur": 108,
+   "o": 15,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 26.666666666666668,
+  "destruction": 46.666666666666664,
   "members": [
    {
     "name": "shokzy",
@@ -229,7 +262,7 @@
    }
   ],
   "name": "Gammazone",
-  "stars": 12,
+  "stars": 21,
   "tag": "#YG20CR0U"
  },
  "end": "20261205T234110.000Z",

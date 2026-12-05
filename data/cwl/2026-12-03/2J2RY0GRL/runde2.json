@@ -1,8 +1,108 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#8Y9UGY0R",
+   "ath": 19,
+   "d": "#8PJ9J8PVJ",
+   "dth": 19,
+   "dur": 129,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#89LLJYY29",
+   "ath": 19,
+   "d": "#98LG28G8C",
+   "dth": 19,
+   "dur": 146,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#J0GULYG8",
+   "ath": 19,
+   "d": "#9LVP90GP9",
+   "dth": 19,
+   "dur": 117,
+   "o": 3,
+   "p": 89,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2C0G9VLC",
+   "ath": 19,
+   "d": "#LGY09QLY8",
+   "dth": 19,
+   "dur": 134,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q8UQQQYJV",
+   "ath": 19,
+   "d": "#QRQVJ8L09",
+   "dth": 19,
+   "dur": 180,
+   "o": 5,
+   "p": 97,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#9Y0Y29G0C",
+   "ath": 19,
+   "d": "#PR0RJQ2P2",
+   "dth": 19,
+   "dur": 180,
+   "o": 6,
+   "p": 92,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#90QPCRJ0L",
+   "ath": 19,
+   "d": "#QQUVV0PQP",
+   "dth": 19,
+   "dur": 180,
+   "o": 7,
+   "p": 98,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#JCR0L8U9",
+   "ath": 19,
+   "d": "#2989R0R82",
+   "dth": 19,
+   "dur": 138,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#22LC2CVJP",
+   "ath": 19,
+   "d": "#2C0G9VLC",
+   "dth": 19,
+   "dur": 180,
+   "o": 9,
+   "p": 96,
+   "s": 2,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 6.4,
   "members": [
    {
     "name": "Nikoツ",
@@ -96,12 +196,12 @@
    }
   ],
   "name": "Confusion II",
-  "stars": 0,
+  "stars": 2,
   "tag": "#2J2RY0GRL"
  },
  "end": "20261206T080111.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 51.733333333333334,
   "members": [
    {
     "name": "Dѕ★ MIYURU",
@@ -195,13 +295,13 @@
    }
   ],
   "name": "RuStEo",
-  "stars": 0,
+  "stars": 20,
   "tag": "#2PLR0QJ2G"
  },
  "round": 2,
  "season": "2026-12-03",
  "start": "20261205T080111.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8G99LU9QC"

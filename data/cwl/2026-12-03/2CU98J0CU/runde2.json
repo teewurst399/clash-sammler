@@ -1,8 +1,207 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#Y208CYVVG",
+   "ath": 19,
+   "d": "#R929CLCLP",
+   "dth": 19,
+   "dur": 77,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PGPPC0GJ",
+   "ath": 19,
+   "d": "#QQUGGVQYR",
+   "dth": 19,
+   "dur": 84,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#R2UR98G09",
+   "ath": 18,
+   "d": "#82QYRLUG9",
+   "dth": 19,
+   "dur": 133,
+   "o": 3,
+   "p": 66,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#R099UVUJU",
+   "ath": 19,
+   "d": "#QUJUGQYVQ",
+   "dth": 19,
+   "dur": 89,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#P8UYP809P",
+   "ath": 19,
+   "d": "#G9Y28RPVV",
+   "dth": 18,
+   "dur": 74,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Q8Y9UVJUQ",
+   "ath": 19,
+   "d": "#GC80LYPYR",
+   "dth": 16,
+   "dur": 63,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QUVJL8PYY",
+   "ath": 19,
+   "d": "#R8JJ8VRJR",
+   "dth": 16,
+   "dur": 45,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QV29PRCJ0",
+   "ath": 19,
+   "d": "#GJR98L8QP",
+   "dth": 19,
+   "dur": 106,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#R929CLCLP",
+   "ath": 19,
+   "d": "#L2RJCVUYJ",
+   "dth": 19,
+   "dur": 156,
+   "o": 9,
+   "p": 73,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#R2QRLQ0CR",
+   "ath": 18,
+   "d": "#LUYG9ULU2",
+   "dth": 19,
+   "dur": 12,
+   "o": 10,
+   "p": 6,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#2VR29CLUR",
+   "ath": 19,
+   "d": "#GU2CY28UY",
+   "dth": 18,
+   "dur": 83,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GJYQUQJPC",
+   "ath": 17,
+   "d": "#2UCQGJQYY",
+   "dth": 19,
+   "dur": 79,
+   "o": 12,
+   "p": 61,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#GVCCUP20Y",
+   "ath": 19,
+   "d": "#P2UQLGYG8",
+   "dth": 19,
+   "dur": 102,
+   "o": 13,
+   "p": 82,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#R8LV0RGC2",
+   "ath": 12,
+   "d": "#QYLLPUUR",
+   "dth": 19,
+   "dur": 43,
+   "o": 14,
+   "p": 18,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#82QYGQRPC",
+   "ath": 19,
+   "d": "#RR8U0LV",
+   "dth": 19,
+   "dur": 87,
+   "o": 15,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GJ9J9Q2U2",
+   "ath": 17,
+   "d": "#Q8Y9UVJUQ",
+   "dth": 19,
+   "dur": 114,
+   "o": 16,
+   "p": 77,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#GJPYL8CGC",
+   "ath": 19,
+   "d": "#2VR29CLUR",
+   "dth": 19,
+   "dur": 120,
+   "o": 17,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#G9Y28RPVV",
+   "ath": 18,
+   "d": "#QYLLPUUR",
+   "dth": 19,
+   "dur": 180,
+   "o": 18,
+   "p": 89,
+   "s": 2,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 30.0,
   "members": [
    {
     "name": "•KaAT Nait7•",
@@ -186,12 +385,12 @@
    }
   ],
   "name": "Throne_of_SRG",
-  "stars": 0,
+  "stars": 27,
   "tag": "#2CU98J0CU"
  },
  "end": "20261206T080229.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 18.466666666666665,
   "members": [
    {
     "name": "Hope",
@@ -375,13 +574,13 @@
    }
   ],
   "name": "REQ AND LEAVE",
-  "stars": 0,
+  "stars": 15,
   "tag": "#2GCCLRJYP"
  },
  "round": 2,
  "season": "2026-12-03",
  "start": "20261205T080229.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 30,
  "type": "cwl",
  "warTag": "#8J9ULRRPU"

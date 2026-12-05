@@ -1,5 +1,28 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#20PRQ2LGC",
+   "ath": 19,
+   "d": "#QJYCYYVJV",
+   "dth": 19,
+   "dur": 180,
+   "o": 1,
+   "p": 71,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#P2UYYYVQR",
+   "ath": 19,
+   "d": "#PUCCY828L",
+   "dth": 19,
+   "dur": 170,
+   "o": 2,
+   "p": 85,
+   "s": 2,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
   "destruction": 0.0,
@@ -101,7 +124,7 @@
  },
  "end": "20261206T080108.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 10.4,
   "members": [
    {
     "name": "قوي",
@@ -195,7 +218,7 @@
    }
   ],
   "name": "100%",
-  "stars": 0,
+  "stars": 4,
   "tag": "#2RQQQQ090"
  },
  "round": 2,

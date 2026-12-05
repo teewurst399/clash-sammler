@@ -120,11 +120,66 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#2LQVJLCJP",
+   "ath": 19,
+   "d": "#YURVJC2PG",
+   "dth": 19,
+   "dur": 119,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#22UJLV9VG",
+   "ath": 19,
+   "d": "#Q8YYPYPCL",
+   "dth": 19,
+   "dur": 101,
+   "o": 13,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LLUU8RYPQ",
+   "ath": 19,
+   "d": "#PJRYPRUU",
+   "dth": 19,
+   "dur": 115,
+   "o": 14,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2GCCYLR9P",
+   "ath": 19,
+   "d": "#Q9LRVVLG9",
+   "dth": 19,
+   "dur": 137,
+   "o": 15,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LC0P98PLY",
+   "ath": 19,
+   "d": "#2PCV8Q8PP",
+   "dth": 19,
+   "dur": 155,
+   "o": 16,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 40.0,
+  "destruction": 60.0,
   "members": [
    {
     "name": "Daniel",
@@ -218,12 +273,12 @@
    }
   ],
   "name": "KiwiKartell",
-  "stars": 18,
+  "stars": 27,
   "tag": "#2CQ9JG29C"
  },
  "end": "20261205T190817.000Z",
  "opponent": {
-  "destruction": 31.333333333333332,
+  "destruction": 44.666666666666664,
   "members": [
    {
     "name": "teras",
@@ -317,7 +372,7 @@
    }
   ],
   "name": "Heroes of M&M",
-  "stars": 13,
+  "stars": 19,
   "tag": "#2QUGQYL82"
  },
  "round": 3,
