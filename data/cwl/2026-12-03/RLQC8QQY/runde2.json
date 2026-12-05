@@ -65,6 +65,39 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#GCL0CRJQV",
+   "ath": 19,
+   "d": "#2YPPPG2L0",
+   "dth": 19,
+   "dur": 160,
+   "o": 7,
+   "p": 94,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#P8L82C2L",
+   "ath": 19,
+   "d": "#2U2QQUURP",
+   "dth": 19,
+   "dur": 165,
+   "o": 8,
+   "p": 95,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#9RLJQJPUJ",
+   "ath": 19,
+   "d": "#8UPR9JCQV",
+   "dth": 19,
+   "dur": 140,
+   "o": 9,
+   "p": 83,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -168,7 +201,7 @@
  },
  "end": "20261206T080106.000Z",
  "opponent": {
-  "destruction": 6.666666666666667,
+  "destruction": 24.8,
   "members": [
    {
     "name": "lando",
@@ -262,7 +295,7 @@
    }
   ],
   "name": "BloodBrothers",
-  "stars": 3,
+  "stars": 9,
   "tag": "#9C80LQQ2"
  },
  "round": 2,

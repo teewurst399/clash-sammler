@@ -54,11 +54,33 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#YYJ2JCGV2",
+   "ath": 19,
+   "d": "#2R9J0G0YP",
+   "dth": 19,
+   "dur": 156,
+   "o": 6,
+   "p": 89,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#PVGJU2VJ9",
+   "ath": 19,
+   "d": "#9RGLCULUG",
+   "dth": 19,
+   "dur": 156,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 6.666666666666667,
+  "destruction": 19.266666666666666,
   "members": [
    {
     "name": "Ben",
@@ -152,7 +174,7 @@
    }
   ],
   "name": "Confusion",
-  "stars": 3,
+  "stars": 8,
   "tag": "#2QU9JJYP"
  },
  "end": "20261206T080106.000Z",
