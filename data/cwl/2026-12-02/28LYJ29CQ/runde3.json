@@ -76,11 +76,22 @@
    "p": 91,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#2P9Q2UPG0",
+   "ath": 19,
+   "d": "#902Y9U0Y",
+   "dth": 19,
+   "dur": 145,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 6.666666666666667,
   "members": [
    {
     "name": " Sindaetwa",
@@ -174,7 +185,7 @@
    }
   ],
   "name": "FruchtLabor",
-  "stars": 0,
+  "stars": 3,
   "tag": "#28LYJ29CQ"
  },
  "end": "20261206T210418.000Z",

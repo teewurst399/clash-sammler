@@ -43,6 +43,28 @@
    "p": 93,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#Q0JQ9JG2Q",
+   "ath": 19,
+   "d": "#Q9VJGU0UR",
+   "dth": 19,
+   "dur": 135,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#80PY2VYRP",
+   "ath": 19,
+   "d": "#2UQ8VJYQ",
+   "dth": 19,
+   "dur": 180,
+   "o": 6,
+   "p": 99,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -146,7 +168,7 @@
  },
  "end": "20261206T213256.000Z",
  "opponent": {
-  "destruction": 19.533333333333335,
+  "destruction": 32.8,
   "members": [
    {
     "name": "lben",
@@ -240,7 +262,7 @@
    }
   ],
   "name": "SV e-Sport",
-  "stars": 8,
+  "stars": 13,
   "tag": "#2Y9JPPYPQ"
  },
  "round": 4,

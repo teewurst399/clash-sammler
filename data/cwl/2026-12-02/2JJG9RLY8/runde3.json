@@ -1,8 +1,20 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#QCL0GJVV0",
+   "ath": 19,
+   "d": "#GRUUQC2Y",
+   "dth": 19,
+   "dur": 179,
+   "o": 1,
+   "p": 80,
+   "s": 2,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 5.333333333333333,
   "members": [
    {
     "name": "DΔツLion",
@@ -96,7 +108,7 @@
    }
   ],
   "name": "Dark Angel",
-  "stars": 0,
+  "stars": 2,
   "tag": "#2JJG9RLY8"
  },
  "end": "20261206T210421.000Z",

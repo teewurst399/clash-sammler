@@ -263,11 +263,44 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#8UPR8P8VC",
+   "ath": 19,
+   "d": "#U2VGY99G",
+   "dth": 19,
+   "dur": 125,
+   "o": 25,
+   "p": 97,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#L8RCRC2G",
+   "ath": 19,
+   "d": "#P8L82C2L",
+   "dth": 19,
+   "dur": 147,
+   "o": 26,
+   "p": 83,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#YP22GY8V",
+   "ath": 19,
+   "d": "#9J8LYLP",
+   "dth": 19,
+   "dur": 151,
+   "o": 27,
+   "p": 65,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 88.8,
+  "destruction": 94.33333333333333,
   "members": [
    {
     "name": "Tobias",
@@ -361,12 +394,12 @@
    }
   ],
   "name": "headstart",
-  "stars": 38,
+  "stars": 40,
   "tag": "#RLQC8QQY"
  },
  "end": "20261206T080106.000Z",
  "opponent": {
-  "destruction": 60.333333333333336,
+  "destruction": 71.13333333333334,
   "members": [
    {
     "name": "lando",
@@ -460,7 +493,7 @@
    }
   ],
   "name": "BloodBrothers",
-  "stars": 23,
+  "stars": 27,
   "tag": "#9C80LQQ2"
  },
  "round": 2,

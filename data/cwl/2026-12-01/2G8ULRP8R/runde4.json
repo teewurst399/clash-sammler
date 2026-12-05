@@ -76,11 +76,33 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#L9C9RGGUU",
+   "ath": 19,
+   "d": "#GQVRJRYVG",
+   "dth": 19,
+   "dur": 151,
+   "o": 8,
+   "p": 87,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#GG8JRRYV",
+   "ath": 17,
+   "d": "#2G2Q2QCLJ",
+   "dth": 19,
+   "dur": 180,
+   "o": 9,
+   "p": 88,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 40.0,
+  "destruction": 45.86666666666667,
   "members": [
    {
     "name": "Moritz ;)",
@@ -174,12 +196,12 @@
    }
   ],
   "name": "#Black Stone# 6",
-  "stars": 18,
+  "stars": 20,
   "tag": "#2G8ULRP8R"
  },
  "end": "20261206T191325.000Z",
  "opponent": {
-  "destruction": 6.666666666666667,
+  "destruction": 12.466666666666667,
   "members": [
    {
     "name": "Powerslave",
@@ -273,7 +295,7 @@
    }
   ],
   "name": "GIGACLAN 2",
-  "stars": 3,
+  "stars": 5,
   "tag": "#LRL2P9YY"
  },
  "round": 4,
