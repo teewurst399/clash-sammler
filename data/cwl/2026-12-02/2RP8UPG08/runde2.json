@@ -219,6 +219,17 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#9G9LP08J9",
+   "ath": 19,
+   "d": "#8V9P9JJQL",
+   "dth": 19,
+   "dur": 178,
+   "o": 21,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -322,7 +333,7 @@
  },
  "end": "20261205T160659.000Z",
  "opponent": {
-  "destruction": 74.0,
+  "destruction": 80.66666666666667,
   "members": [
    {
     "name": "Jess",
@@ -416,7 +427,7 @@
    }
   ],
   "name": "Abyss",
-  "stars": 27,
+  "stars": 30,
   "tag": "#2J0RGJ2V0"
  },
  "round": 2,
