@@ -1,8 +1,42 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#PQRRP08C9",
+   "ath": 19,
+   "d": "#8CRL2P028",
+   "dth": 19,
+   "dur": 158,
+   "o": 1,
+   "p": 93,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#2GLQ2GLY9",
+   "ath": 19,
+   "d": "#L0GC22JPY",
+   "dth": 19,
+   "dur": 156,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2UCVU9YY9",
+   "ath": 19,
+   "d": "#G8GC9CUY0",
+   "dth": 19,
+   "dur": 161,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 19.533333333333335,
   "members": [
    {
     "name": "Rising⚡️Mika",
@@ -96,7 +130,7 @@
    }
   ],
   "name": "Rising Phoenix",
-  "stars": 0,
+  "stars": 8,
   "tag": "#Y9VU09JL"
  },
  "end": "20261206T140535.000Z",
@@ -201,7 +235,7 @@
  "round": 3,
  "season": "2026-12-02",
  "start": "20261205T140535.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8GL0PY9GJ"

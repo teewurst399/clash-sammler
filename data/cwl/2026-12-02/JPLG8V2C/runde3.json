@@ -1,5 +1,50 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#9P809RJYQ",
+   "ath": 19,
+   "d": "#JLC2VQPU",
+   "dth": 19,
+   "dur": 133,
+   "o": 1,
+   "p": 68,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#PVUQVCGJC",
+   "ath": 19,
+   "d": "#U0RC2QGV",
+   "dth": 19,
+   "dur": 180,
+   "o": 2,
+   "p": 87,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2Q9R0Y2JU",
+   "ath": 19,
+   "d": "#LJ29JGQRG",
+   "dth": 19,
+   "dur": 178,
+   "o": 3,
+   "p": 91,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#8LL82RVQ",
+   "ath": 19,
+   "d": "#PVYQQG2LJ",
+   "dth": 19,
+   "dur": 178,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
   "destruction": 0.0,
@@ -101,7 +146,7 @@
  },
  "end": "20261206T140537.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 23.066666666666666,
   "members": [
    {
     "name": "صرصور الليل",
@@ -195,13 +240,13 @@
    }
   ],
   "name": "#اليمن#",
-  "stars": 0,
+  "stars": 9,
   "tag": "#2PP92J2U9"
  },
  "round": 3,
  "season": "2026-12-02",
  "start": "20261205T140537.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8GL0PYQQG"

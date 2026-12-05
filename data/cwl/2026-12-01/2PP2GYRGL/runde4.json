@@ -43,11 +43,66 @@
    "p": 88,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#9Y8CC82VY",
+   "ath": 19,
+   "d": "#LJ8CJ8QJ",
+   "dth": 19,
+   "dur": 116,
+   "o": 5,
+   "p": 84,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#8Y0QJQQGR",
+   "ath": 19,
+   "d": "#2VJ29PPY",
+   "dth": 19,
+   "dur": 135,
+   "o": 6,
+   "p": 92,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#QQ8VCVQPJ",
+   "ath": 19,
+   "d": "#QP8YULP22",
+   "dth": 19,
+   "dur": 131,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2QRRVG9CY",
+   "ath": 19,
+   "d": "#29Q9Q00UR",
+   "dth": 19,
+   "dur": 112,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2LUYV89PP",
+   "ath": 19,
+   "d": "#QQ8VCVQPJ",
+   "dth": 19,
+   "dur": 180,
+   "o": 9,
+   "p": 96,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 13.333333333333334,
+  "destruction": 20.0,
   "members": [
    {
     "name": "{HG} Kratos",
@@ -141,12 +196,12 @@
    }
   ],
   "name": "Hoher Geheimrat",
-  "stars": 6,
+  "stars": 9,
   "tag": "#2PP2GYRGL"
  },
  "end": "20261206T124440.000Z",
  "opponent": {
-  "destruction": 12.533333333333333,
+  "destruction": 37.333333333333336,
   "members": [
    {
     "name": "MAKHSUDOV144✓",
@@ -240,7 +295,7 @@
    }
   ],
   "name": "qariya",
-  "stars": 5,
+  "stars": 13,
   "tag": "#2QYJQVCJ0"
  },
  "round": 4,

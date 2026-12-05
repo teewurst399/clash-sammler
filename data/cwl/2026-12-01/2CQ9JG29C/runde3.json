@@ -274,11 +274,22 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#QL8UYQ22V",
+   "ath": 19,
+   "d": "#QV9YR0QJG",
+   "dth": 19,
+   "dur": 161,
+   "o": 26,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 80.0,
+  "destruction": 86.66666666666667,
   "members": [
    {
     "name": "Daniel",
@@ -372,7 +383,7 @@
    }
   ],
   "name": "KiwiKartell",
-  "stars": 36,
+  "stars": 39,
   "tag": "#2CQ9JG29C"
  },
  "end": "20261205T190817.000Z",

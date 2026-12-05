@@ -1,8 +1,53 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#P2UGGUU9L",
+   "ath": 19,
+   "d": "#YJQUP28GQ",
+   "dth": 19,
+   "dur": 129,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Y0LRRVCJU",
+   "ath": 19,
+   "d": "#LQPLVRQVR",
+   "dth": 19,
+   "dur": 173,
+   "o": 2,
+   "p": 95,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#22J8YYC2C",
+   "ath": 19,
+   "d": "#9PG9URUYU",
+   "dth": 19,
+   "dur": 159,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LQPLVRQVR",
+   "ath": 19,
+   "d": "#RQGRUQQL",
+   "dth": 19,
+   "dur": 158,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 20.0,
   "members": [
    {
     "name": "Hunga Munga",
@@ -96,12 +141,12 @@
    }
   ],
   "name": "Clan #2G8LJGVY8",
-  "stars": 0,
+  "stars": 9,
   "tag": "#2G8LJGVY8"
  },
  "end": "20261206T134226.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 6.333333333333333,
   "members": [
    {
     "name": "『MR』๛ LEGEND ✨",
@@ -195,13 +240,13 @@
    }
   ],
   "name": "Sudan Clasher",
-  "stars": 0,
+  "stars": 2,
   "tag": "#2Q98LCV89"
  },
  "round": 3,
  "season": "2026-12-02",
  "start": "20261205T134226.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8RYV9YLUY"

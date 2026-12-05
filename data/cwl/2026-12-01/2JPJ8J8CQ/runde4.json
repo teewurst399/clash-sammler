@@ -1,8 +1,86 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#9CLUUQL8U",
+   "ath": 19,
+   "d": "#VVYJ9YLQ",
+   "dth": 19,
+   "dur": 155,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#CPUCVCCJ",
+   "ath": 19,
+   "d": "#99JJY9RP",
+   "dth": 19,
+   "dur": 144,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PL9L8P8L",
+   "ath": 19,
+   "d": "#2CCYJQLYR",
+   "dth": 19,
+   "dur": 125,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YRVQ82YJG",
+   "ath": 19,
+   "d": "#Q9YP09PJY",
+   "dth": 19,
+   "dur": 148,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2PGPUGJG9",
+   "ath": 19,
+   "d": "#LYUJ22YGL",
+   "dth": 19,
+   "dur": 110,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QUCV8RC8R",
+   "ath": 19,
+   "d": "#8QY08ULP",
+   "dth": 19,
+   "dur": 116,
+   "o": 6,
+   "p": 86,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#QR8GVQP89",
+   "ath": 19,
+   "d": "#999UUPGC8",
+   "dth": 19,
+   "dur": 178,
+   "o": 7,
+   "p": 93,
+   "s": 2,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 6.666666666666667,
   "members": [
    {
     "name": "Phobos",
@@ -96,12 +174,12 @@
    }
   ],
   "name": "Pokerzone",
-  "stars": 0,
+  "stars": 3,
   "tag": "#2JPJ8J8CQ"
  },
  "end": "20261206T132128.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 38.6,
   "members": [
    {
     "name": "BĐ❤️Huy_Dơi❤️",
@@ -195,7 +273,7 @@
    }
   ],
   "name": "Phú Thọ pro",
-  "stars": 0,
+  "stars": 16,
   "tag": "#Y29YLLUQ"
  },
  "round": 4,
