@@ -230,6 +230,28 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#QV9YR0QJG",
+   "ath": 19,
+   "d": "#LG0Y82QC9",
+   "dth": 19,
+   "dur": 128,
+   "o": 22,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#G990RU228",
+   "ath": 19,
+   "d": "#2GCCYLR9P",
+   "dth": 19,
+   "dur": 91,
+   "o": 23,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -333,7 +355,7 @@
  },
  "end": "20261205T190817.000Z",
  "opponent": {
-  "destruction": 64.66666666666667,
+  "destruction": 78.0,
   "members": [
    {
     "name": "teras",
@@ -427,7 +449,7 @@
    }
   ],
   "name": "Heroes of M&M",
-  "stars": 28,
+  "stars": 34,
   "tag": "#2QUGQYL82"
  },
  "round": 3,
