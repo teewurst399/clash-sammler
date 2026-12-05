@@ -1,8 +1,53 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#9JP2LJR9",
+   "ath": 19,
+   "d": "#G0RYVCLLJ",
+   "dth": 19,
+   "dur": 108,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QJRYVCYJ",
+   "ath": 19,
+   "d": "#GY2VQCU8",
+   "dth": 19,
+   "dur": 143,
+   "o": 2,
+   "p": 95,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#VVCP2Y0G",
+   "ath": 19,
+   "d": "#G80CV9CPU",
+   "dth": 19,
+   "dur": 104,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GPPULVV8R",
+   "ath": 19,
+   "d": "#9JP2LJR9",
+   "dth": 19,
+   "dur": 96,
+   "o": 4,
+   "p": 62,
+   "s": 2,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 6.666666666666667,
   "members": [
    {
     "name": "G!B Zekrom",
@@ -96,12 +141,12 @@
    }
   ],
   "name": "Get Oiled!",
-  "stars": 0,
+  "stars": 3,
   "tag": "#2J2YC22G2"
  },
  "end": "20261206T184458.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 17.133333333333333,
   "members": [
    {
     "name": "☆Pietro☆︻╦デ╤╾━",
@@ -191,17 +236,17 @@
     "name": "El3nt3rr4d0r",
     "pos": 17,
     "tag": "#GPPULVV8R",
-    "th": 18
+    "th": 19
    }
   ],
   "name": "LOS DENIGRANTES",
-  "stars": 0,
+  "stars": 6,
   "tag": "#2G2PCR8CR"
  },
  "round": 4,
  "season": "2026-12-01",
  "start": "20261205T184458.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8JJ00JGRV"

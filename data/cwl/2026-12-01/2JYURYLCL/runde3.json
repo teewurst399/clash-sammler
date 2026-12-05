@@ -318,6 +318,17 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#LGYJ99L9R",
+   "ath": 19,
+   "d": "#28PLJ2RVR",
+   "dth": 19,
+   "dur": 122,
+   "o": 30,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -421,7 +432,7 @@
  },
  "end": "20261205T191349.000Z",
  "opponent": {
-  "destruction": 91.93333333333334,
+  "destruction": 98.6,
   "members": [
    {
     "name": "VLDSLV",
@@ -515,13 +526,13 @@
    }
   ],
   "name": "Dark Questions",
-  "stars": 39,
+  "stars": 42,
   "tag": "#YR0C8VL"
  },
  "round": 3,
  "season": "2026-12-01",
  "start": "20261204T191349.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8JYJCRP82"

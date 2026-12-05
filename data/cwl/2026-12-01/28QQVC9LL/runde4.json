@@ -1,8 +1,31 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#LG98LG9LP",
+   "ath": 19,
+   "d": "#QGCGRPYPY",
+   "dth": 19,
+   "dur": 148,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QGCGRPYPY",
+   "ath": 19,
+   "d": "#9J802R09V",
+   "dth": 19,
+   "dur": 160,
+   "o": 2,
+   "p": 93,
+   "s": 2,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 6.2,
   "members": [
    {
     "name": "McTannizapf",
@@ -96,12 +119,12 @@
    }
   ],
   "name": "Götterdämmerung",
-  "stars": 0,
+  "stars": 2,
   "tag": "#28QQVC9LL"
  },
  "end": "20261206T190909.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 6.666666666666667,
   "members": [
    {
     "name": "¥=¥=¥=¥=¥=¥=¥=¥",
@@ -195,13 +218,13 @@
    }
   ],
   "name": "IMPERIO JL",
-  "stars": 0,
+  "stars": 3,
   "tag": "#2QL08YQPC"
  },
  "round": 4,
  "season": "2026-12-01",
  "start": "20261205T190909.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8RRQ8R200"

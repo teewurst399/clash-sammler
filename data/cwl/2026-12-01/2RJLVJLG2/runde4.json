@@ -1,5 +1,39 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#LCUP8028Y",
+   "ath": 17,
+   "d": "#YPL2YPGUP",
+   "dth": 15,
+   "dur": 89,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QPULLYCCC",
+   "ath": 18,
+   "d": "#GPQJC209Y",
+   "dth": 16,
+   "dur": 88,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LVR292RVV",
+   "ath": 19,
+   "d": "#G0RQRVQUU",
+   "dth": 17,
+   "dur": 97,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
   "destruction": 0.0,
@@ -101,7 +135,7 @@
  },
  "end": "20261206T191529.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 20.0,
   "members": [
    {
     "name": "Alexis",
@@ -195,13 +229,13 @@
    }
   ],
   "name": "les poto 2",
-  "stars": 0,
+  "stars": 9,
   "tag": "#YUGYGYL"
  },
  "round": 4,
  "season": "2026-12-01",
  "start": "20261205T191529.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8JYV2GR00"

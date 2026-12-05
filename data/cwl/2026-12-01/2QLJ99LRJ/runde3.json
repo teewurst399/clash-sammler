@@ -296,11 +296,33 @@
    "p": 73,
    "s": 1,
    "side": "clan"
+  },
+  {
+   "a": "#QY29929J9",
+   "ath": 19,
+   "d": "#RJGYGV08",
+   "dth": 19,
+   "dur": 129,
+   "o": 28,
+   "p": 96,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#Y802882R",
+   "ath": 19,
+   "d": "#L8CVRL8C",
+   "dth": 19,
+   "dur": 180,
+   "o": 29,
+   "p": 73,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 82.66666666666667,
+  "destruction": 89.06666666666666,
   "members": [
    {
     "name": "28",
@@ -394,12 +416,12 @@
    }
   ],
   "name": "Betazone",
-  "stars": 33,
+  "stars": 35,
   "tag": "#2QLJ99LRJ"
  },
  "end": "20261205T193439.000Z",
  "opponent": {
-  "destruction": 89.66666666666667,
+  "destruction": 94.53333333333333,
   "members": [
    {
     "name": "Eddy",
@@ -493,13 +515,13 @@
    }
   ],
   "name": "RageAgainst™️",
-  "stars": 38,
+  "stars": 40,
   "tag": "#22JY2GCQR"
  },
  "round": 3,
  "season": "2026-12-01",
  "start": "20261204T193439.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8QRUUYGLL"

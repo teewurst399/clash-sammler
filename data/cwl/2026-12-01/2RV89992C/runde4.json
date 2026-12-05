@@ -1,8 +1,108 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#YRYQ2V8R8",
+   "ath": 17,
+   "d": "#QP08Y9QGQ",
+   "dth": 17,
+   "dur": 105,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8QVUJQ900",
+   "ath": 16,
+   "d": "#9YVJV8VC2",
+   "dth": 17,
+   "dur": 106,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#JR0R0LC9",
+   "ath": 16,
+   "d": "#G0QRJVYUV",
+   "dth": 18,
+   "dur": 105,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2G2G02LG",
+   "ath": 19,
+   "d": "#Q2822LLRY",
+   "dth": 18,
+   "dur": 69,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#228YQUJ2L",
+   "ath": 19,
+   "d": "#208LURYQ9",
+   "dth": 19,
+   "dur": 129,
+   "o": 5,
+   "p": 52,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#R0QCP9RC9",
+   "ath": 16,
+   "d": "#GUPGPLL0U",
+   "dth": 17,
+   "dur": 70,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2G02080V2",
+   "ath": 19,
+   "d": "#PCG9RU9J8",
+   "dth": 19,
+   "dur": 144,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#L9URVCQUV",
+   "ath": 19,
+   "d": "#2JGCGUPQG",
+   "dth": 18,
+   "dur": 130,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#CUCCQJRC",
+   "ath": 19,
+   "d": "#QCVP2CQQC",
+   "dth": 17,
+   "dur": 80,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 26.666666666666668,
   "members": [
    {
     "name": "Dschini -L-",
@@ -23,16 +123,16 @@
     "th": 17
    },
    {
+    "name": "[TS] Ratplan",
+    "pos": 44,
+    "tag": "#JR0R0LC9",
+    "th": 16
+   },
+   {
     "name": "FL • NoName",
     "pos": 2,
     "tag": "#2G02080V2",
     "th": 19
-   },
-   {
-    "name": "Mr.Slush game",
-    "pos": 34,
-    "tag": "#8JYG0VC0P",
-    "th": 17
    },
    {
     "name": "greengreen",
@@ -86,12 +186,6 @@
     "name": "FL • NoName²",
     "pos": 5,
     "tag": "#L9URVCQUV",
-    "th": 19
-   },
-   {
-    "name": "Drey Flow",
-    "pos": 7,
-    "tag": "#CY082UQ0",
     "th": 19
    },
    {
@@ -161,6 +255,12 @@
     "th": 19
    },
    {
+    "name": "BronzeKing",
+    "pos": 22,
+    "tag": "#GQQ2Q2V2Y",
+    "th": 19
+   },
+   {
     "name": "FL • MKACUKY",
     "pos": 14,
     "tag": "#Y2GGRCLVJ",
@@ -186,12 +286,12 @@
    }
   ],
   "name": "FruchtLabor V",
-  "stars": 0,
+  "stars": 24,
   "tag": "#2RV89992C"
  },
  "end": "20261206T190903.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 1.7333333333333334,
   "members": [
    {
     "name": "E=mc²",
@@ -375,13 +475,13 @@
    }
   ],
   "name": "CBBN LAZY CWL 9",
-  "stars": 0,
+  "stars": 2,
   "tag": "#2UPPUV0RJ"
  },
  "round": 4,
  "season": "2026-12-01",
  "start": "20261205T190903.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 30,
  "type": "cwl",
  "warTag": "#8YVJU2CC9"

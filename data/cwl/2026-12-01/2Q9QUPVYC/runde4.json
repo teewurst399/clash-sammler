@@ -1,8 +1,53 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#QRUR2LGLG",
+   "ath": 19,
+   "d": "#2CYYGU9J",
+   "dth": 19,
+   "dur": 107,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2YYR0P20U",
+   "ath": 19,
+   "d": "#L2UP2LVVQ",
+   "dth": 19,
+   "dur": 125,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#L2UP2LVVQ",
+   "ath": 19,
+   "d": "#YYQR8RQPJ",
+   "dth": 19,
+   "dur": 159,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GQ9CGCUVV",
+   "ath": 19,
+   "d": "#8PCP20LQ0",
+   "dth": 19,
+   "dur": 132,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 13.333333333333334,
   "members": [
    {
     "name": "EG⚡️KING",
@@ -96,12 +141,12 @@
    }
   ],
   "name": "Hokus-Pokus",
-  "stars": 0,
+  "stars": 6,
   "tag": "#2Q9QUPVYC"
  },
  "end": "20261206T185550.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 13.333333333333334,
   "members": [
    {
     "name": "BeeEss",
@@ -195,13 +240,13 @@
    }
   ],
   "name": "Mizoram Emperor",
-  "stars": 0,
+  "stars": 6,
   "tag": "#2G0YVPP9R"
  },
  "round": 4,
  "season": "2026-12-01",
  "start": "20261205T185550.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8R9RC2QPQ"

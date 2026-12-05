@@ -175,11 +175,66 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#2CQCUYGU",
+   "ath": 19,
+   "d": "#LUYUVCLYY",
+   "dth": 19,
+   "dur": 135,
+   "o": 17,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9JCUVQ08",
+   "ath": 19,
+   "d": "#QRVG2GUQ",
+   "dth": 19,
+   "dur": 88,
+   "o": 18,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Q0PU0G8Y",
+   "ath": 19,
+   "d": "#PQC8CCP8",
+   "dth": 19,
+   "dur": 159,
+   "o": 19,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PQC8CCP8",
+   "ath": 19,
+   "d": "#80JQJUR8",
+   "dth": 19,
+   "dur": 175,
+   "o": 20,
+   "p": 89,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#22UJGYCLL",
+   "ath": 19,
+   "d": "#LG882GJLY",
+   "dth": 19,
+   "dur": 180,
+   "o": 21,
+   "p": 86,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 39.63333333333333,
+  "destruction": 49.266666666666666,
   "members": [
    {
     "name": "FL • SKINNYJIMM",
@@ -363,12 +418,12 @@
    }
   ],
   "name": "HolzFrucht",
-  "stars": 35,
+  "stars": 42,
   "tag": "#2JVU2R8Y9"
  },
  "end": "20261206T163413.000Z",
  "opponent": {
-  "destruction": 13.333333333333334,
+  "destruction": 19.533333333333335,
   "members": [
    {
     "name": "Sir Moose",
@@ -552,7 +607,7 @@
    }
   ],
   "name": "Use Code MOOSE",
-  "stars": 12,
+  "stars": 17,
   "tag": "#2YJ8RPJYL"
  },
  "round": 4,

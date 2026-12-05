@@ -1,5 +1,28 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#882JC990Q",
+   "ath": 19,
+   "d": "#29QR02VPR",
+   "dth": 19,
+   "dur": 180,
+   "o": 1,
+   "p": 72,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#VQYJ8RRR",
+   "ath": 19,
+   "d": "#UPPLV9GV",
+   "dth": 19,
+   "dur": 117,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
   "destruction": 0.0,
@@ -101,7 +124,7 @@
  },
  "end": "20261206T191627.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 11.466666666666667,
   "members": [
    {
     "name": "_leonaprofi_",
@@ -195,13 +218,13 @@
    }
   ],
   "name": "HUNGARY",
-  "stars": 0,
+  "stars": 4,
   "tag": "#2UJ9CL2Q"
  },
  "round": 4,
  "season": "2026-12-01",
  "start": "20261205T191627.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8J2VJP8UQ"

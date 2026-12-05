@@ -1,8 +1,42 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#PQQY80RLC",
+   "ath": 19,
+   "d": "#8UJ2VGV9Q",
+   "dth": 19,
+   "dur": 88,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8UJ2VGV9Q",
+   "ath": 19,
+   "d": "#JY88JQLU",
+   "dth": 19,
+   "dur": 167,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#U2JPGRL",
+   "ath": 19,
+   "d": "#VPYU00U2",
+   "dth": 19,
+   "dur": 104,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 13.333333333333334,
   "members": [
    {
     "name": "Ghostface",
@@ -96,12 +130,12 @@
    }
   ],
   "name": "Evolve❤️Gaming",
-  "stars": 0,
+  "stars": 6,
   "tag": "#2G0PU9QJU"
  },
  "end": "20261206T180700.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 6.666666666666667,
   "members": [
    {
     "name": "king",
@@ -195,7 +229,7 @@
    }
   ],
   "name": "Дядя Ваня",
-  "stars": 0,
+  "stars": 3,
   "tag": "#GJ2L2PV2"
  },
  "round": 4,

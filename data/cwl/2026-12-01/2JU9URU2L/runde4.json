@@ -1,8 +1,108 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#CYP2V98R",
+   "ath": 19,
+   "d": "#GCQYC8QL",
+   "dth": 19,
+   "dur": 160,
+   "o": 1,
+   "p": 84,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#GCQYC8QL",
+   "ath": 19,
+   "d": "#222R98LYR",
+   "dth": 19,
+   "dur": 122,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#80LPRVU2C",
+   "ath": 19,
+   "d": "#2QGCPVJV2",
+   "dth": 19,
+   "dur": 155,
+   "o": 3,
+   "p": 80,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#9GQJ92PCJ",
+   "ath": 19,
+   "d": "#LUC0RRG9L",
+   "dth": 19,
+   "dur": 76,
+   "o": 4,
+   "p": 74,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#22V0Q9GJC",
+   "ath": 19,
+   "d": "#80LPRVU2C",
+   "dth": 19,
+   "dur": 132,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8CLR9PPPY",
+   "ath": 19,
+   "d": "#GYRU88PV",
+   "dth": 19,
+   "dur": 125,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LY9LLRUR9",
+   "ath": 19,
+   "d": "#PGJ20QCLR",
+   "dth": 19,
+   "dur": 163,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LG90PUL2",
+   "ath": 19,
+   "d": "#22J8GYP8L",
+   "dth": 19,
+   "dur": 127,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#222R98LYR",
+   "ath": 19,
+   "d": "#22V0Q9GJC",
+   "dth": 19,
+   "dur": 155,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 13.333333333333334,
   "members": [
    {
     "name": "FL • Milkatrix",
@@ -96,12 +196,12 @@
    }
   ],
   "name": "SteinFrucht",
-  "stars": 0,
+  "stars": 6,
   "tag": "#2JU9URU2L"
  },
  "end": "20261206T190218.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 42.53333333333333,
   "members": [
    {
     "name": "SÂW",
@@ -195,13 +295,13 @@
    }
   ],
   "name": "Arab",
-  "stars": 0,
+  "stars": 18,
   "tag": "#9JUR2RLJ"
  },
  "round": 4,
  "season": "2026-12-01",
  "start": "20261205T190218.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8JJ00CQJJ"

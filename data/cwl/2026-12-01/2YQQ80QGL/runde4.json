@@ -1,8 +1,31 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#9JPLVQ8RJ",
+   "ath": 19,
+   "d": "#9L2RCYPUQ",
+   "dth": 19,
+   "dur": 180,
+   "o": 1,
+   "p": 93,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#2RYJUURY9",
+   "ath": 19,
+   "d": "#PUGJV8R8",
+   "dth": 19,
+   "dur": 178,
+   "o": 2,
+   "p": 84,
+   "s": 1,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 6.2,
   "members": [
    {
     "name": "xXStelioXx",
@@ -96,12 +119,12 @@
    }
   ],
   "name": "Firstzone",
-  "stars": 0,
+  "stars": 2,
   "tag": "#2YQQ80QGL"
  },
  "end": "20261206T192413.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 5.6,
   "members": [
    {
     "name": "THE ROCKSTARS",
@@ -152,6 +175,12 @@
     "th": 19
    },
    {
+    "name": "TÜRK",
+    "pos": 5,
+    "tag": "#LJP00C8UP",
+    "th": 19
+   },
+   {
     "name": "JAHIDUL BRO 亗",
     "pos": 3,
     "tag": "#GPJYJ9UY0",
@@ -161,12 +190,6 @@
     "name": "ʀᴏʏᴀʟᴛʏ",
     "pos": 1,
     "tag": "#9L2RCYPUQ",
-    "th": 19
-   },
-   {
-    "name": "BLUR MATRIX",
-    "pos": 18,
-    "tag": "#QR8L98LV9",
     "th": 19
    },
    {
@@ -195,13 +218,13 @@
    }
   ],
   "name": "Ice surge",
-  "stars": 0,
+  "stars": 1,
   "tag": "#2LRLQ0YRR"
  },
  "round": 4,
  "season": "2026-12-01",
  "start": "20261205T192413.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8GL0U2YYU"

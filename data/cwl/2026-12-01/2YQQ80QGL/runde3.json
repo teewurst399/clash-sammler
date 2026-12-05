@@ -285,11 +285,55 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#CVC00QYR",
+   "ath": 19,
+   "d": "#YQPVVLRJ",
+   "dth": 19,
+   "dur": 121,
+   "o": 27,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9JPLVQ8RJ",
+   "ath": 19,
+   "d": "#2QRLL902",
+   "dth": 19,
+   "dur": 160,
+   "o": 28,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Q8RPYQ9VC",
+   "ath": 19,
+   "d": "#YGUUQVV2L",
+   "dth": 19,
+   "dur": 146,
+   "o": 29,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YQPVVLRJ",
+   "ath": 19,
+   "d": "#RY02GQ92",
+   "dth": 19,
+   "dur": 180,
+   "o": 30,
+   "p": 94,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 77.46666666666667,
+  "destruction": 97.46666666666667,
   "members": [
    {
     "name": "xXStelioXx",
@@ -383,12 +427,12 @@
    }
   ],
   "name": "Firstzone",
-  "stars": 29,
+  "stars": 38,
   "tag": "#2YQQ80QGL"
  },
  "end": "20261205T192406.000Z",
  "opponent": {
-  "destruction": 92.0,
+  "destruction": 98.26666666666667,
   "members": [
    {
     "name": "STRN Choca",
@@ -482,13 +526,13 @@
    }
   ],
   "name": "Transcendence",
-  "stars": 40,
+  "stars": 42,
   "tag": "#2CRYY8900"
  },
  "round": 3,
  "season": "2026-12-01",
  "start": "20261204T192406.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8GYURYVPJ"
