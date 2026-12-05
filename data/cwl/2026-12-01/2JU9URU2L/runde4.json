@@ -98,11 +98,66 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#PPPQ0G99P",
+   "ath": 19,
+   "d": "#G9RLGJJU",
+   "dth": 19,
+   "dur": 180,
+   "o": 10,
+   "p": 95,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#QJRJ9VLPY",
+   "ath": 19,
+   "d": "#QC0C0P2J",
+   "dth": 19,
+   "dur": 180,
+   "o": 11,
+   "p": 96,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#QV00PGYV8",
+   "ath": 19,
+   "d": "#GPY0LC9",
+   "dth": 19,
+   "dur": 120,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#98G9RQLYG",
+   "ath": 19,
+   "d": "#QJRJ9VLPY",
+   "dth": 19,
+   "dur": 168,
+   "o": 13,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PP28YU02C",
+   "ath": 19,
+   "d": "#LR9JU8090",
+   "dth": 19,
+   "dur": 132,
+   "o": 14,
+   "p": 86,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 13.333333333333334,
+  "destruction": 20.0,
   "members": [
    {
     "name": "FL • Milkatrix",
@@ -196,12 +251,12 @@
    }
   ],
   "name": "SteinFrucht",
-  "stars": 6,
+  "stars": 9,
   "tag": "#2JU9URU2L"
  },
  "end": "20261206T190218.000Z",
  "opponent": {
-  "destruction": 42.53333333333333,
+  "destruction": 67.66666666666667,
   "members": [
    {
     "name": "SÂW",
@@ -295,7 +350,7 @@
    }
   ],
   "name": "Arab",
-  "stars": 18,
+  "stars": 27,
   "tag": "#9JUR2RLJ"
  },
  "round": 4,

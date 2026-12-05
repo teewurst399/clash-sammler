@@ -21,11 +21,55 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#2YVGY0JG9",
+   "ath": 19,
+   "d": "#YRV80Y0C",
+   "dth": 19,
+   "dur": 159,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#28R9880CL",
+   "ath": 19,
+   "d": "#RR8U80YC",
+   "dth": 19,
+   "dur": 158,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LP8R9LJJY",
+   "ath": 19,
+   "d": "#CQVG2VPC",
+   "dth": 19,
+   "dur": 180,
+   "o": 5,
+   "p": 95,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#PP8UUR02L",
+   "ath": 19,
+   "d": "#G20C208LP",
+   "dth": 19,
+   "dur": 110,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 6.333333333333333,
   "members": [
    {
     "name": "Sinan |",
@@ -119,12 +163,12 @@
    }
   ],
   "name": "#Black Stone# 3",
-  "stars": 0,
+  "stars": 2,
   "tag": "#2LQYPR2GQ"
  },
  "end": "20261206T191627.000Z",
  "opponent": {
-  "destruction": 11.466666666666667,
+  "destruction": 31.466666666666665,
   "members": [
    {
     "name": "_leonaprofi_",
@@ -218,7 +262,7 @@
    }
   ],
   "name": "HUNGARY",
-  "stars": 4,
+  "stars": 13,
   "tag": "#2UJ9CL2Q"
  },
  "round": 4,

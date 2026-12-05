@@ -1,9 +1,71 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#8PVRRGRVC",
+   "ath": 19,
+   "d": "#LRUC99UG2",
+   "dth": 19,
+   "dur": 115,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9P89L9Q2R",
+   "ath": 19,
+   "d": "#QLJRP0PGY",
+   "dth": 19,
+   "dur": 111,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8YG29RU88",
+   "ath": 19,
+   "d": "#980LY9ULV",
+   "dth": 19,
+   "dur": 128,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LL0Q8GP2C",
+   "ath": 19,
+   "d": "#90U29PLJU",
+   "dth": 19,
+   "dur": 163,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#VL8RV0LJ",
+   "ath": 19,
+   "d": "#99VRJUG2",
+   "dth": 19,
+   "dur": 146,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 26.666666666666668,
   "members": [
+   {
+    "name": "Michi",
+    "pos": 15,
+    "tag": "#Y8J28J80",
+    "th": 18
+   },
    {
     "name": "leo\"::",
     "pos": 2,
@@ -59,12 +121,6 @@
     "th": 19
    },
    {
-    "name": "❤Chiller❤",
-    "pos": 12,
-    "tag": "#GL0U8UYL",
-    "th": 19
-   },
-   {
     "name": "⭐️Black_Posi⭐️",
     "pos": 9,
     "tag": "#Q289JGP90",
@@ -96,12 +152,12 @@
    }
   ],
   "name": "the forgotten",
-  "stars": 0,
+  "stars": 12,
   "tag": "#2R2PJRCGR"
  },
  "end": "20261206T201733.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 6.666666666666667,
   "members": [
    {
     "name": "PREDATOR",
@@ -195,13 +251,13 @@
    }
   ],
   "name": "SLOVENCI",
-  "stars": 0,
+  "stars": 3,
   "tag": "#R2PQ88G"
  },
  "round": 4,
  "season": "2026-12-01",
  "start": "20261205T201733.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8JJ089PRP"

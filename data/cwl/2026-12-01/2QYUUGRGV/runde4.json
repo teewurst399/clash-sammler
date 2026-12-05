@@ -1,5 +1,39 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#YCJP2V2CV",
+   "ath": 19,
+   "d": "#Q0YRGVJUL",
+   "dth": 19,
+   "dur": 135,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8QL0V2L8Q",
+   "ath": 19,
+   "d": "#YCYJLUCYJ",
+   "dth": 19,
+   "dur": 151,
+   "o": 2,
+   "p": 97,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#YGUY2GQUQ",
+   "ath": 19,
+   "d": "#GCRRVQL2",
+   "dth": 19,
+   "dur": 180,
+   "o": 3,
+   "p": 87,
+   "s": 2,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
   "destruction": 0.0,
@@ -101,8 +135,14 @@
  },
  "end": "20261206T202351.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 18.933333333333334,
   "members": [
+   {
+    "name": "youri^",
+    "pos": 19,
+    "tag": "#8G8QLYUP",
+    "th": 17
+   },
    {
     "name": "kendrick lamar",
     "pos": 16,
@@ -120,12 +160,6 @@
     "pos": 6,
     "tag": "#9LYQ8VP82",
     "th": 19
-   },
-   {
-    "name": "BS YoungMrDuke",
-    "pos": 14,
-    "tag": "#8LUQ0UG0",
-    "th": 18
    },
    {
     "name": "SkouzyThree",
@@ -195,13 +229,13 @@
    }
   ],
   "name": "Warlords",
-  "stars": 0,
+  "stars": 7,
   "tag": "#20PUGR9GR"
  },
  "round": 4,
  "season": "2026-12-01",
  "start": "20261205T202351.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8RU0C0QU2"

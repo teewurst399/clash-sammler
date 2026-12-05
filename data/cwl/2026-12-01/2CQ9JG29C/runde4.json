@@ -1,8 +1,53 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#20LL9QP0P",
+   "ath": 19,
+   "d": "#QUQ02V08Y",
+   "dth": 18,
+   "dur": 123,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QGVJL8RQR",
+   "ath": 19,
+   "d": "#QJV8PVC09",
+   "dth": 19,
+   "dur": 120,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LG0Y82QC9",
+   "ath": 19,
+   "d": "#LY0LUVLU9",
+   "dth": 19,
+   "dur": 140,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2LQVJLCJP",
+   "ath": 19,
+   "d": "#YGRVGJG2",
+   "dth": 19,
+   "dur": 117,
+   "o": 4,
+   "p": 99,
+   "s": 2,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 26.6,
   "members": [
    {
     "name": "Daniel",
@@ -96,7 +141,7 @@
    }
   ],
   "name": "KiwiKartell",
-  "stars": 0,
+  "stars": 11,
   "tag": "#2CQ9JG29C"
  },
  "end": "20261206T190857.000Z",

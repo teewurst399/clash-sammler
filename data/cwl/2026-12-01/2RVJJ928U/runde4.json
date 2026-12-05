@@ -1,8 +1,108 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#YR02Q0R8",
+   "ath": 19,
+   "d": "#LJ2YUJL2R",
+   "dth": 19,
+   "dur": 155,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PVUUCRVC",
+   "ath": 19,
+   "d": "#U2QYL8GJ",
+   "dth": 19,
+   "dur": 129,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2G2PJ09LU",
+   "ath": 19,
+   "d": "#22GJVVPUP",
+   "dth": 19,
+   "dur": 127,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PVUGGRQRY",
+   "ath": 19,
+   "d": "#8VG0UCR98",
+   "dth": 19,
+   "dur": 141,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PCRUU2YGG",
+   "ath": 19,
+   "d": "#RJLR02VJ",
+   "dth": 19,
+   "dur": 134,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#L0UY9QPLG",
+   "ath": 19,
+   "d": "#2P9GPPJR",
+   "dth": 19,
+   "dur": 171,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8VG0UCR98",
+   "ath": 19,
+   "d": "#PVUGGRQRY",
+   "dth": 19,
+   "dur": 117,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#U22VUCR",
+   "ath": 19,
+   "d": "#PCRUU2YGG",
+   "dth": 19,
+   "dur": 137,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#RJLR02VJ",
+   "ath": 19,
+   "d": "#8LJ8L8RY8",
+   "dth": 19,
+   "dur": 119,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 20.0,
   "members": [
    {
     "name": "⚡⚡MathiaS⚡⚡",
@@ -96,12 +196,12 @@
    }
   ],
   "name": "Get Toasted!",
-  "stars": 0,
+  "stars": 9,
   "tag": "#2RVJJ928U"
  },
  "end": "20261206T194320.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 40.0,
   "members": [
    {
     "name": "Shadarise",
@@ -195,13 +295,13 @@
    }
   ],
   "name": "POWER OF COOL",
-  "stars": 0,
+  "stars": 18,
   "tag": "#28R22PQCL"
  },
  "round": 4,
  "season": "2026-12-01",
  "start": "20261205T194320.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8RV9U20RL"

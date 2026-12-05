@@ -318,11 +318,22 @@
    "p": 92,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#98P0CR8JJ",
+   "ath": 19,
+   "d": "#UYC89YLQ",
+   "dth": 19,
+   "dur": 125,
+   "o": 30,
+   "p": 86,
+   "s": 1,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 91.53333333333333,
+  "destruction": 97.26666666666667,
   "members": [
    {
     "name": "Epictetus III",
@@ -416,7 +427,7 @@
    }
   ],
   "name": "Secondzone",
-  "stars": 39,
+  "stars": 40,
   "tag": "#2QQPYRRCU"
  },
  "end": "20261205T201549.000Z",
@@ -521,7 +532,7 @@
  "round": 3,
  "season": "2026-12-01",
  "start": "20261204T201549.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8RRY2YYCL"

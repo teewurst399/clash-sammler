@@ -1,8 +1,64 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#LPU8C8RQV",
+   "ath": 19,
+   "d": "#QL8YLPJYL",
+   "dth": 19,
+   "dur": 90,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8Q2UJJJCP",
+   "ath": 19,
+   "d": "#R9LRP8J2",
+   "dth": 19,
+   "dur": 123,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YGUPVRRUP",
+   "ath": 19,
+   "d": "#2LPGR202",
+   "dth": 19,
+   "dur": 141,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GYQLRQ2GY",
+   "ath": 19,
+   "d": "#YRRYV0VP",
+   "dth": 19,
+   "dur": 102,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LLUCLGLV0",
+   "ath": 19,
+   "d": "#LPU8C8RQV",
+   "dth": 19,
+   "dur": 180,
+   "o": 5,
+   "p": 75,
+   "s": 1,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 5.0,
   "members": [
    {
     "name": "Fįkį♚",
@@ -96,12 +152,12 @@
    }
   ],
   "name": "Fourthzone",
-  "stars": 0,
+  "stars": 1,
   "tag": "#2GU0V2VCR"
  },
  "end": "20261206T200340.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 26.666666666666668,
   "members": [
    {
     "name": "『T-ARMY』TR-1453",
@@ -195,13 +251,13 @@
    }
   ],
   "name": "TURKİSH ARMY",
-  "stars": 0,
+  "stars": 12,
   "tag": "#2LPQ9P22P"
  },
  "round": 4,
  "season": "2026-12-01",
  "start": "20261205T200340.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8J9VULJQL"

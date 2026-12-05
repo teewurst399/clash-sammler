@@ -32,11 +32,44 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#LLQVYJYC",
+   "ath": 19,
+   "d": "#QYVPP28GY",
+   "dth": 17,
+   "dur": 100,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LYGYP88PL",
+   "ath": 16,
+   "d": "#Y2QVV2QVY",
+   "dth": 18,
+   "dur": 89,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GCVP0VVCG",
+   "ath": 19,
+   "d": "#GL20RC0RR",
+   "dth": 16,
+   "dur": 142,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 6.666666666666667,
   "members": [
    {
     "name": "CrazySheep",
@@ -130,12 +163,12 @@
    }
   ],
   "name": "#BS# League",
-  "stars": 0,
+  "stars": 3,
   "tag": "#2RJLVJLG2"
  },
  "end": "20261206T191529.000Z",
  "opponent": {
-  "destruction": 20.0,
+  "destruction": 33.333333333333336,
   "members": [
    {
     "name": "Alexis",
@@ -229,7 +262,7 @@
    }
   ],
   "name": "les poto 2",
-  "stars": 9,
+  "stars": 15,
   "tag": "#YUGYGYL"
  },
  "round": 4,

@@ -43,11 +43,33 @@
    "p": 62,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#G80CV9CPU",
+   "ath": 19,
+   "d": "#9QVJL9QUC",
+   "dth": 19,
+   "dur": 143,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2QRYPCV8P",
+   "ath": 19,
+   "d": "#YPLU8VQL2",
+   "dth": 19,
+   "dur": 149,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 6.666666666666667,
+  "destruction": 20.0,
   "members": [
    {
     "name": "G!B Zekrom",
@@ -141,7 +163,7 @@
    }
   ],
   "name": "Get Oiled!",
-  "stars": 3,
+  "stars": 9,
   "tag": "#2J2YC22G2"
  },
  "end": "20261206T184458.000Z",

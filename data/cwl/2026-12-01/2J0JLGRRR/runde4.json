@@ -1,8 +1,97 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#L02RYJULQ",
+   "ath": 18,
+   "d": "#20UJQRC22",
+   "dth": 19,
+   "dur": 150,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YC0P89CGJ",
+   "ath": 17,
+   "d": "#LUJRQUL22",
+   "dth": 19,
+   "dur": 108,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LPQ9LJRPC",
+   "ath": 15,
+   "d": "#GUQJP2282",
+   "dth": 13,
+   "dur": 144,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LRRRJ0QJG",
+   "ath": 16,
+   "d": "#L9L29J8QC",
+   "dth": 18,
+   "dur": 91,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#98VQ90GQJ",
+   "ath": 17,
+   "d": "#G0LCGPYVG",
+   "dth": 18,
+   "dur": 92,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#R9CP02GCY",
+   "ath": 17,
+   "d": "#QPPRG2RPP",
+   "dth": 17,
+   "dur": 180,
+   "o": 6,
+   "p": 79,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#GUQRRUVL2",
+   "ath": 15,
+   "d": "#YVRQ9PLJ8",
+   "dth": 18,
+   "dur": 112,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GC9UYCQVY",
+   "ath": 17,
+   "d": "#9LPGQ9VGY",
+   "dth": 19,
+   "dur": 124,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 22.633333333333333,
   "members": [
    {
     "name": "「BTR」T.TV/MB",
@@ -50,7 +139,7 @@
     "name": "DETROX lll",
     "pos": 18,
     "tag": "#89299QPG0",
-    "th": 15
+    "th": 16
    },
    {
     "name": "Tainis",
@@ -186,12 +275,12 @@
    }
   ],
   "name": "Get Smurfed!",
-  "stars": 0,
+  "stars": 20,
   "tag": "#2J0JLGRRR"
  },
  "end": "20261206T195506.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 3.3333333333333335,
   "members": [
    {
     "name": "القائد الكبير",
@@ -375,13 +464,13 @@
    }
   ],
   "name": "نجوم العالم HRF",
-  "stars": 0,
+  "stars": 3,
   "tag": "#20PVGGQ2P"
  },
  "round": 4,
  "season": "2026-12-01",
  "start": "20261205T195506.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 30,
  "type": "cwl",
  "warTag": "#8RU0GGVRP"
