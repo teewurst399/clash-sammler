@@ -98,6 +98,28 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#YPRUPCJJ",
+   "ath": 19,
+   "d": "#2R0CC2RCL",
+   "dth": 19,
+   "dur": 132,
+   "o": 10,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9G22CY0CY",
+   "ath": 19,
+   "d": "#Q2CUUGCR2",
+   "dth": 19,
+   "dur": 110,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -201,7 +223,7 @@
  },
  "end": "20261205T180646.000Z",
  "opponent": {
-  "destruction": 6.666666666666667,
+  "destruction": 20.0,
   "members": [
    {
     "name": "~apar",
@@ -295,7 +317,7 @@
    }
   ],
   "name": "MAHABHARAT",
-  "stars": 3,
+  "stars": 9,
   "tag": "#2CGJLCVCP"
  },
  "round": 3,
