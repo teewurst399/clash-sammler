@@ -32,11 +32,44 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#QG8GY8QG8",
+   "ath": 19,
+   "d": "#P8URCGU9",
+   "dth": 19,
+   "dur": 149,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LJP8JL880",
+   "ath": 19,
+   "d": "#QG8GY8QG8",
+   "dth": 19,
+   "dur": 171,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9UGGUQ0C",
+   "ath": 19,
+   "d": "#2YG0CCJYY",
+   "dth": 19,
+   "dur": 180,
+   "o": 6,
+   "p": 88,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 19.533333333333335,
+  "destruction": 32.06666666666667,
   "members": [
    {
     "name": "Rising⚡️Mika",
@@ -130,12 +163,12 @@
    }
   ],
   "name": "Rising Phoenix",
-  "stars": 8,
+  "stars": 13,
   "tag": "#Y9VU09JL"
  },
  "end": "20261206T140535.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 6.666666666666667,
   "members": [
    {
     "name": "✨ Shokoufeh ✨",
@@ -229,7 +262,7 @@
    }
   ],
   "name": "persian warrior",
-  "stars": 0,
+  "stars": 3,
   "tag": "#QGCPYV8V"
  },
  "round": 3,

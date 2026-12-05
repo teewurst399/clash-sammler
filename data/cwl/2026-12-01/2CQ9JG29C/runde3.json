@@ -285,6 +285,28 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#Q9LRVVLG9",
+   "ath": 19,
+   "d": "#8UR2LJ8G",
+   "dth": 19,
+   "dur": 176,
+   "o": 27,
+   "p": 89,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q8Q0LPU8P",
+   "ath": 19,
+   "d": "#20LL9QP0P",
+   "dth": 19,
+   "dur": 132,
+   "o": 28,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -388,7 +410,7 @@
  },
  "end": "20261205T190817.000Z",
  "opponent": {
-  "destruction": 84.66666666666667,
+  "destruction": 97.26666666666667,
   "members": [
    {
     "name": "teras",
@@ -482,7 +504,7 @@
    }
   ],
   "name": "Heroes of M&M",
-  "stars": 37,
+  "stars": 42,
   "tag": "#2QUGQYL82"
  },
  "round": 3,

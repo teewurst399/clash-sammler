@@ -219,6 +219,17 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#2C9YG09VG",
+   "ath": 19,
+   "d": "#2U9PPU2P9",
+   "dth": 19,
+   "dur": 163,
+   "o": 21,
+   "p": 64,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -322,7 +333,7 @@
  },
  "end": "20261205T203947.000Z",
  "opponent": {
-  "destruction": 32.733333333333334,
+  "destruction": 37.0,
   "members": [
    {
     "name": "Ramin",
@@ -416,7 +427,7 @@
    }
   ],
   "name": "Green Land",
-  "stars": 14,
+  "stars": 16,
   "tag": "#2Q0CGYVY"
  },
  "round": 3,

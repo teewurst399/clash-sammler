@@ -43,11 +43,55 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#P9UQJU2CU",
+   "ath": 19,
+   "d": "#2UVGVRQP",
+   "dth": 19,
+   "dur": 180,
+   "o": 5,
+   "p": 73,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#88GJJVGGP",
+   "ath": 19,
+   "d": "#QPC8RUP0",
+   "dth": 19,
+   "dur": 180,
+   "o": 6,
+   "p": 92,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#8UG2R0R0",
+   "ath": 19,
+   "d": "#90GRYC29U",
+   "dth": 19,
+   "dur": 180,
+   "o": 7,
+   "p": 99,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#U0RC2QGV",
+   "ath": 19,
+   "d": "#PYLYRJ28C",
+   "dth": 19,
+   "dur": 143,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 13.266666666666667,
   "members": [
    {
     "name": "Brotbert",
@@ -141,12 +185,12 @@
    }
   ],
   "name": "GhostZone",
-  "stars": 0,
+  "stars": 5,
   "tag": "#JPLG8V2C"
  },
  "end": "20261206T140537.000Z",
  "opponent": {
-  "destruction": 23.066666666666666,
+  "destruction": 34.06666666666667,
   "members": [
    {
     "name": "صرصور الليل",
@@ -240,7 +284,7 @@
    }
   ],
   "name": "#اليمن#",
-  "stars": 9,
+  "stars": 13,
   "tag": "#2PP92J2U9"
  },
  "round": 3,
