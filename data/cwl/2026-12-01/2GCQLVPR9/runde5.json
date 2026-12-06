@@ -1,8 +1,64 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#2YQ988UJ9",
+   "ath": 19,
+   "d": "#GGQL29CGY",
+   "dth": 19,
+   "dur": 126,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8GG00Q2PY",
+   "ath": 19,
+   "d": "#YVU0G8JP",
+   "dth": 19,
+   "dur": 128,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2CRVJQJY",
+   "ath": 19,
+   "d": "#LJYQ022L",
+   "dth": 19,
+   "dur": 122,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#J2YQRQQ",
+   "ath": 19,
+   "d": "#8QPLV80Y2",
+   "dth": 19,
+   "dur": 130,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#VG9PPGUR",
+   "ath": 19,
+   "d": "#82RQQQL2U",
+   "dth": 19,
+   "dur": 166,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 20.0,
   "members": [
    {
     "name": "Mo3Jo3",
@@ -96,12 +152,12 @@
    }
   ],
   "name": "Thirdzone",
-  "stars": 0,
+  "stars": 9,
   "tag": "#2GCQLVPR9"
  },
  "end": "20261207T201529.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 13.333333333333334,
   "members": [
    {
     "name": "A.Paul DX",
@@ -195,7 +251,7 @@
    }
   ],
   "name": "Darkest Knights",
-  "stars": 0,
+  "stars": 6,
   "tag": "#Y82VCRV2"
  },
  "round": 5,

@@ -43,11 +43,55 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#8U829P2J",
+   "ath": 19,
+   "d": "#9V00PRGU",
+   "dth": 19,
+   "dur": 175,
+   "o": 5,
+   "p": 97,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#GYPJPGR00",
+   "ath": 19,
+   "d": "#90J20VRGR",
+   "dth": 19,
+   "dur": 150,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LL2UYUVCV",
+   "ath": 19,
+   "d": "#PPQ90QLL",
+   "dth": 19,
+   "dur": 150,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#UR8RL09",
+   "ath": 19,
+   "d": "#2P8UJY90",
+   "dth": 19,
+   "dur": 125,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 13.333333333333334,
+  "destruction": 33.333333333333336,
   "members": [
    {
     "name": "WB Teewurst",
@@ -141,12 +185,12 @@
    }
   ],
   "name": "Wurstbude",
-  "stars": 6,
+  "stars": 15,
   "tag": "#2LCGGC22L"
  },
  "end": "20261207T191520.000Z",
  "opponent": {
-  "destruction": 13.333333333333334,
+  "destruction": 19.8,
   "members": [
    {
     "name": "Farodyn",
@@ -240,7 +284,7 @@
    }
   ],
   "name": "........",
-  "stars": 6,
+  "stars": 8,
   "tag": "#298QPUCCC"
  },
  "round": 5,

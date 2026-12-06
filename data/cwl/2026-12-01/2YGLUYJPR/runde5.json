@@ -109,11 +109,44 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#889PC9V0L",
+   "ath": 19,
+   "d": "#YP9PLLQVU",
+   "dth": 19,
+   "dur": 108,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#CQR0U8VV",
+   "ath": 19,
+   "d": "#CRJ2CUQR",
+   "dth": 19,
+   "dur": 144,
+   "o": 12,
+   "p": 73,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#CRJ2CUQR",
+   "ath": 19,
+   "d": "#LY2PCYUCP",
+   "dth": 19,
+   "dur": 180,
+   "o": 13,
+   "p": 95,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 29.066666666666666,
+  "destruction": 33.93333333333333,
   "members": [
    {
     "name": "M A X",
@@ -207,12 +240,12 @@
    }
   ],
   "name": "Beerenbrüder",
-  "stars": 13,
+  "stars": 15,
   "tag": "#2YGLUYJPR"
  },
  "end": "20261207T155910.000Z",
  "opponent": {
-  "destruction": 33.266666666666666,
+  "destruction": 46.266666666666666,
   "members": [
    {
     "name": "参战者A\"",
@@ -306,7 +339,7 @@
    }
   ],
   "name": "SilverHaze",
-  "stars": 14,
+  "stars": 19,
   "tag": "#29JY9C0VR"
  },
  "round": 5,
