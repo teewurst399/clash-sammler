@@ -186,11 +186,66 @@
    "p": 66,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#V8G8UG8Y",
+   "ath": 19,
+   "d": "#9R9J89YQ",
+   "dth": 19,
+   "dur": 134,
+   "o": 18,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LRJQU2PQ",
+   "ath": 19,
+   "d": "#RQ802Q0J",
+   "dth": 19,
+   "dur": 159,
+   "o": 19,
+   "p": 84,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#GJQUL2CQU",
+   "ath": 19,
+   "d": "#GY09JUL98",
+   "dth": 19,
+   "dur": 126,
+   "o": 20,
+   "p": 87,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#R2QG0L0R",
+   "ath": 19,
+   "d": "#LC0GJL882",
+   "dth": 19,
+   "dur": 156,
+   "o": 21,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YVJRGYQR",
+   "ath": 19,
+   "d": "#PR8R0L29U",
+   "dth": 19,
+   "dur": 163,
+   "o": 22,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 62.733333333333334,
+  "destruction": 75.0,
   "members": [
    {
     "name": "Epictetus III",
@@ -284,12 +339,12 @@
    }
   ],
   "name": "Secondzone",
-  "stars": 25,
+  "stars": 29,
   "tag": "#2QQPYRRCU"
  },
  "end": "20261206T201849.000Z",
  "opponent": {
-  "destruction": 41.2,
+  "destruction": 60.333333333333336,
   "members": [
    {
     "name": "Lεgσlλѕ",
@@ -383,7 +438,7 @@
    }
   ],
   "name": "Dark Phoenix",
-  "stars": 17,
+  "stars": 25,
   "tag": "#2J0CLCJCY"
  },
  "round": 4,

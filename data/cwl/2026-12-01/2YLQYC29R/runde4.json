@@ -120,11 +120,33 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#Q92V9GRYJ",
+   "ath": 19,
+   "d": "#90GY0LPQC",
+   "dth": 19,
+   "dur": 154,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QGGUCUGQC",
+   "ath": 19,
+   "d": "#Q92V9GRYJ",
+   "dth": 19,
+   "dur": 135,
+   "o": 13,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 39.46666666666667,
+  "destruction": 46.13333333333333,
   "members": [
    {
     "name": "sava",
@@ -218,12 +240,12 @@
    }
   ],
   "name": "#Black Stone# 4",
-  "stars": 17,
+  "stars": 20,
   "tag": "#2YLQYC29R"
  },
  "end": "20261206T194819.000Z",
  "opponent": {
-  "destruction": 31.2,
+  "destruction": 37.86666666666667,
   "members": [
    {
     "name": "Burak",
@@ -317,7 +339,7 @@
    }
   ],
   "name": "KARAOĞLAN",
-  "stars": 13,
+  "stars": 16,
   "tag": "#YGVGUY9L"
  },
  "round": 4,

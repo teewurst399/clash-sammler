@@ -54,11 +54,77 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#L22URU9LY",
+   "ath": 19,
+   "d": "#9CV9GGVR2",
+   "dth": 19,
+   "dur": 161,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2CRJQVUVG",
+   "ath": 19,
+   "d": "#2Y2QQ9RV2",
+   "dth": 19,
+   "dur": 139,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9CV9GGVR2",
+   "ath": 19,
+   "d": "#JPGVPJVY",
+   "dth": 19,
+   "dur": 162,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YR0U2VLPU",
+   "ath": 19,
+   "d": "#QCV0PVCJ2",
+   "dth": 19,
+   "dur": 117,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8RJJV2R88",
+   "ath": 18,
+   "d": "#RLUJUVC9",
+   "dth": 19,
+   "dur": 116,
+   "o": 10,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GL8229Q",
+   "ath": 19,
+   "d": "#YR0U2VLPU",
+   "dth": 19,
+   "dur": 152,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 20.0,
   "members": [
    {
     "name": "K.K⚡️HIDO",
@@ -152,12 +218,12 @@
    }
   ],
   "name": "kurdish king",
-  "stars": 0,
+  "stars": 9,
   "tag": "#208QGVVCC"
  },
  "end": "20261207T032628.000Z",
  "opponent": {
-  "destruction": 33.333333333333336,
+  "destruction": 53.333333333333336,
   "members": [
    {
     "name": "العطار",
@@ -251,7 +317,7 @@
    }
   ],
   "name": "UNCLE FAMS",
-  "stars": 15,
+  "stars": 24,
   "tag": "#J899RG9P"
  },
  "round": 3,

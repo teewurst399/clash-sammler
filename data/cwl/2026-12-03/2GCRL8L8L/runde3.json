@@ -32,11 +32,66 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#PP8UU88R8",
+   "ath": 19,
+   "d": "#J0JQVRC8",
+   "dth": 19,
+   "dur": 146,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#P82VCYJGJ",
+   "ath": 19,
+   "d": "#PUCCY828L",
+   "dth": 19,
+   "dur": 141,
+   "o": 5,
+   "p": 81,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#9RPCJ2UR2",
+   "ath": 19,
+   "d": "#P20VLYQ29",
+   "dth": 19,
+   "dur": 109,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#CVRGR0UU",
+   "ath": 19,
+   "d": "#PV8089LL",
+   "dth": 19,
+   "dur": 180,
+   "o": 7,
+   "p": 94,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#LYJ00U0R9",
+   "ath": 19,
+   "d": "#Y2JGG8JG0",
+   "dth": 19,
+   "dur": 160,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 6.666666666666667,
+  "destruction": 20.0,
   "members": [
    {
     "name": "BB •Nico•",
@@ -130,12 +185,12 @@
    }
   ],
   "name": "BrawlerBaller",
-  "stars": 3,
+  "stars": 9,
   "tag": "#2GCRL8L8L"
  },
  "end": "20261207T080131.000Z",
  "opponent": {
-  "destruction": 11.533333333333333,
+  "destruction": 29.866666666666667,
   "members": [
    {
     "name": "FF X SATHW!K",
@@ -229,7 +284,7 @@
    }
   ],
   "name": "Friends Forever",
-  "stars": 4,
+  "stars": 10,
   "tag": "#8QRUYP9U"
  },
  "round": 3,
