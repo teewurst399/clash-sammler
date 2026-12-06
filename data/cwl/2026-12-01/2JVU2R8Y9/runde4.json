@@ -373,6 +373,50 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#CJRVPVR8",
+   "ath": 19,
+   "d": "#PCVVJY9GQ",
+   "dth": 19,
+   "dur": 126,
+   "o": 35,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#JP22VL8J",
+   "ath": 19,
+   "d": "#YU908JR9C",
+   "dth": 19,
+   "dur": 111,
+   "o": 36,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YJVYCYL",
+   "ath": 19,
+   "d": "#28YR2LJ0Y",
+   "dth": 19,
+   "dur": 158,
+   "o": 37,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#JQ22PGL0",
+   "ath": 19,
+   "d": "#2U20C2VQU",
+   "dth": 19,
+   "dur": 118,
+   "o": 38,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -566,7 +610,7 @@
  },
  "end": "20261206T163413.000Z",
  "opponent": {
-  "destruction": 50.06666666666667,
+  "destruction": 63.4,
   "members": [
    {
     "name": "Sir Moose",
@@ -750,7 +794,7 @@
    }
   ],
   "name": "Use Code MOOSE",
-  "stars": 43,
+  "stars": 55,
   "tag": "#2YJ8RPJYL"
  },
  "round": 4,
