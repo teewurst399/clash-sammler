@@ -1,5 +1,39 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#8RYYRUQRC",
+   "ath": 19,
+   "d": "#CRQRL0PV",
+   "dth": 19,
+   "dur": 111,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#R9V0PPJ",
+   "ath": 19,
+   "d": "#URPQR9Q",
+   "dth": 19,
+   "dur": 143,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QLP2VR2LP",
+   "ath": 19,
+   "d": "#Y8V8VYRL",
+   "dth": 19,
+   "dur": 141,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
   "destruction": 0.0,
@@ -101,7 +135,7 @@
  },
  "end": "20261207T202358.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 20.0,
   "members": [
    {
     "name": "Chien écrasé",
@@ -195,13 +229,13 @@
    }
   ],
   "name": "Method",
-  "stars": 0,
+  "stars": 9,
   "tag": "#2YUJC2VUP"
  },
  "round": 5,
  "season": "2026-12-01",
  "start": "20261206T202358.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8RU90RPJ2"

@@ -1,8 +1,141 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#G0UJ0LG92",
+   "ath": 19,
+   "d": "#LGCPRQYJ",
+   "dth": 19,
+   "dur": 160,
+   "o": 1,
+   "p": 81,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#U0YUCQUQ",
+   "ath": 19,
+   "d": "#QYV2UQ0U0",
+   "dth": 19,
+   "dur": 155,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#G9C2VR9GU",
+   "ath": 19,
+   "d": "#R9LRP8J2",
+   "dth": 19,
+   "dur": 180,
+   "o": 3,
+   "p": 91,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#QCULC9UL2",
+   "ath": 19,
+   "d": "#9Y82P9YP",
+   "dth": 19,
+   "dur": 159,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#R9LRP8J2",
+   "ath": 19,
+   "d": "#QCULC9UL2",
+   "dth": 19,
+   "dur": 117,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#V29090R0",
+   "ath": 19,
+   "d": "#YLLY80P8R",
+   "dth": 19,
+   "dur": 117,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#90QL9L0U9",
+   "ath": 19,
+   "d": "#QL8YLPJYL",
+   "dth": 19,
+   "dur": 129,
+   "o": 7,
+   "p": 74,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#2LPGR202",
+   "ath": 19,
+   "d": "#QJQ090G99",
+   "dth": 19,
+   "dur": 169,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QL099JRLR",
+   "ath": 19,
+   "d": "#8Y9QRVGCL",
+   "dth": 19,
+   "dur": 131,
+   "o": 9,
+   "p": 84,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#YL09Q2P8V",
+   "ath": 19,
+   "d": "#20YYVGJQR",
+   "dth": 19,
+   "dur": 170,
+   "o": 10,
+   "p": 77,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q8YR2J8PC",
+   "ath": 19,
+   "d": "#PRJVGPRP",
+   "dth": 19,
+   "dur": 157,
+   "o": 11,
+   "p": 79,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#LR0V998J9",
+   "ath": 19,
+   "d": "#8020G0PYC",
+   "dth": 19,
+   "dur": 176,
+   "o": 12,
+   "p": 89,
+   "s": 2,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 37.53333333333333,
   "members": [
    {
     "name": "Fįkį♚",
@@ -96,12 +229,12 @@
    }
   ],
   "name": "Fourthzone",
-  "stars": 0,
+  "stars": 16,
   "tag": "#2GU0V2VCR"
  },
  "end": "20261207T200357.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 34.13333333333333,
   "members": [
    {
     "name": "دولار",
@@ -195,13 +328,13 @@
    }
   ],
   "name": "جيش الظلام",
-  "stars": 0,
+  "stars": 12,
   "tag": "#2R8992VUY"
  },
  "round": 5,
  "season": "2026-12-01",
  "start": "20261206T200357.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8JP8898UG"

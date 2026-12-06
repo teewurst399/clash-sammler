@@ -1,8 +1,42 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#8R0GG9LG",
+   "ath": 19,
+   "d": "#2V9L0G8J",
+   "dth": 19,
+   "dur": 114,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9UVGQ898",
+   "ath": 19,
+   "d": "#GPYJUPGU",
+   "dth": 19,
+   "dur": 137,
+   "o": 2,
+   "p": 74,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#LQL02RGC8",
+   "ath": 19,
+   "d": "#YU8P9PRL",
+   "dth": 19,
+   "dur": 173,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 6.666666666666667,
   "members": [
    {
     "name": "xXStelioXx",
@@ -96,12 +130,12 @@
    }
   ],
   "name": "Firstzone",
-  "stars": 0,
+  "stars": 3,
   "tag": "#2YQQ80QGL"
  },
  "end": "20261207T192418.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 11.6,
   "members": [
    {
     "name": "foos",
@@ -195,7 +229,7 @@
    }
   ],
   "name": "『Savage Stars』™",
-  "stars": 0,
+  "stars": 5,
   "tag": "#2RQGYULG8"
  },
  "round": 5,

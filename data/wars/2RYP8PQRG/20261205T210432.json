@@ -1,0 +1,212 @@
+{
+ "attacks": [
+  {
+   "a": "#P29YRVGJ",
+   "ath": 19,
+   "d": "#8J0YYJ09",
+   "dth": 19,
+   "dur": 165,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#G2GPC0UPJ",
+   "ath": 19,
+   "d": "#YR2GGGPL",
+   "dth": 19,
+   "dur": 157,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#P29YRVGJ",
+   "ath": 19,
+   "d": "#RC8YPQGY",
+   "dth": 19,
+   "dur": 136,
+   "o": 3,
+   "p": 94,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#YR2GGGPL",
+   "ath": 19,
+   "d": "#P29YRVGJ",
+   "dth": 19,
+   "dur": 156,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#G2GPC0UPJ",
+   "ath": 19,
+   "d": "#RUJVU98",
+   "dth": 19,
+   "dur": 127,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YR2GGGPL",
+   "ath": 19,
+   "d": "#GR9QCPVC",
+   "dth": 19,
+   "dur": 117,
+   "o": 6,
+   "p": 66,
+   "s": 1,
+   "side": "gegner"
+  }
+ ],
+ "attacksPerMember": 2,
+ "clan": {
+  "destruction": 39.4,
+  "members": [
+   {
+    "name": "FL • Schookie",
+    "pos": 2,
+    "tag": "#GR9QCPVC",
+    "th": 19
+   },
+   {
+    "name": "FL • HΔDRA",
+    "pos": 1,
+    "tag": "#P29YRVGJ",
+    "th": 19
+   },
+   {
+    "name": "FL • Airwolf",
+    "pos": 5,
+    "tag": "#9VUGLUGGJ",
+    "th": 19
+   },
+   {
+    "name": "FL • Reaper",
+    "pos": 4,
+    "tag": "#GCU2JLJ",
+    "th": 19
+   },
+   {
+    "name": "FL‌ • Paul",
+    "pos": 7,
+    "tag": "#G2GPC0UPJ",
+    "th": 19
+   },
+   {
+    "name": "servus!",
+    "pos": 8,
+    "tag": "#JCCRVY0R",
+    "th": 19
+   },
+   {
+    "name": "FL • AntiNyx",
+    "pos": 10,
+    "tag": "#QPVU09VYG",
+    "th": 19
+   },
+   {
+    "name": "Hannes",
+    "pos": 9,
+    "tag": "#8LYJLUP8",
+    "th": 19
+   },
+   {
+    "name": "FL • heihei",
+    "pos": 3,
+    "tag": "#8GGYYJ0LQ",
+    "th": 19
+   },
+   {
+    "name": "FL • Anti",
+    "pos": 6,
+    "tag": "#LJ99C2UYY",
+    "th": 19
+   }
+  ],
+  "name": "FruchtLabörchen",
+  "stars": 11,
+  "tag": "#2RYP8PQRG"
+ },
+ "end": "20261207T200432.000Z",
+ "opponent": {
+  "destruction": 16.6,
+  "members": [
+   {
+    "name": "Ebony Maw",
+    "pos": 4,
+    "tag": "#RC8YPQGY",
+    "th": 19
+   },
+   {
+    "name": "Zed2A",
+    "pos": 9,
+    "tag": "#PJV0YULL",
+    "th": 19
+   },
+   {
+    "name": "Corvus Glaive",
+    "pos": 5,
+    "tag": "#P92LCLRC",
+    "th": 19
+   },
+   {
+    "name": "ted",
+    "pos": 3,
+    "tag": "#8J0YYJ09",
+    "th": 19
+   },
+   {
+    "name": "Cull Obsidian",
+    "pos": 6,
+    "tag": "#RUJVU98",
+    "th": 19
+   },
+   {
+    "name": "Proxima Midnigt",
+    "pos": 7,
+    "tag": "#YULP8UGPL",
+    "th": 19
+   },
+   {
+    "name": "tohff",
+    "pos": 10,
+    "tag": "#R9VVYCR02",
+    "th": 15
+   },
+   {
+    "name": "Quentin",
+    "pos": 1,
+    "tag": "#YR2GGGPL",
+    "th": 19
+   },
+   {
+    "name": "Nebula",
+    "pos": 8,
+    "tag": "#GLC0CVPG8",
+    "th": 19
+   },
+   {
+    "name": "streeTOHFFligue",
+    "pos": 2,
+    "tag": "#GQ8CPY9JJ",
+    "th": 19
+   }
+  ],
+  "name": "street ligue 2",
+  "stars": 4,
+  "tag": "#2CRPJ9YYY"
+ },
+ "start": "20261206T200432.000Z",
+ "state": "inWar",
+ "teamSize": 10,
+ "type": "krieg"
+}

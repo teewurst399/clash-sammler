@@ -54,11 +54,55 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#98G9RQLYG",
+   "ath": 19,
+   "d": "#LJUQ98PR9",
+   "dth": 19,
+   "dur": 120,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#G0PGGCJ0Y",
+   "ath": 19,
+   "d": "#R9JCLCVP",
+   "dth": 19,
+   "dur": 147,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GCQYC8QL",
+   "ath": 19,
+   "d": "#P2Q8RRCVV",
+   "dth": 19,
+   "dur": 99,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LJUQ98PR9",
+   "ath": 19,
+   "d": "#9PYJ0PJUY",
+   "dth": 19,
+   "dur": 134,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 13.333333333333334,
+  "destruction": 26.666666666666668,
   "members": [
    {
     "name": "FL • Milkatrix",
@@ -152,12 +196,12 @@
    }
   ],
   "name": "SteinFrucht",
-  "stars": 6,
+  "stars": 12,
   "tag": "#2JU9URU2L"
  },
  "end": "20261207T190231.000Z",
  "opponent": {
-  "destruction": 17.066666666666666,
+  "destruction": 30.4,
   "members": [
    {
     "name": "Zeck",
@@ -251,7 +295,7 @@
    }
   ],
   "name": "M⭐e⭐K⭐a⭐N",
-  "stars": 5,
+  "stars": 11,
   "tag": "#2YVJPV8JV"
  },
  "round": 5,

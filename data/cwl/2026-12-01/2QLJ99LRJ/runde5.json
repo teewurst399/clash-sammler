@@ -1,8 +1,53 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#PVJR2UYVL",
+   "ath": 19,
+   "d": "#R2YUULP2",
+   "dth": 19,
+   "dur": 91,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#JCCJLUUL",
+   "ath": 19,
+   "d": "#QV8YYQU9R",
+   "dth": 19,
+   "dur": 134,
+   "o": 2,
+   "p": 79,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#8C8RP02U",
+   "ath": 19,
+   "d": "#QRPVQGR8L",
+   "dth": 19,
+   "dur": 115,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9QLQC9LRQ",
+   "ath": 19,
+   "d": "#YYYY8RRRC",
+   "dth": 19,
+   "dur": 108,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 18.6,
   "members": [
    {
     "name": "~Fighter~☆☆",
@@ -96,12 +141,12 @@
    }
   ],
   "name": "Betazone",
-  "stars": 0,
+  "stars": 8,
   "tag": "#2QLJ99LRJ"
  },
  "end": "20261207T193921.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 6.666666666666667,
   "members": [
    {
     "name": "أدلبيه وهيكااا❤",
@@ -195,7 +240,7 @@
    }
   ],
   "name": "اسود لحرب❤",
-  "stars": 0,
+  "stars": 3,
   "tag": "#20LU0YGGL"
  },
  "round": 5,
