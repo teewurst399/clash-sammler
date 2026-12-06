@@ -1,8 +1,31 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#8R0CPV0YP",
+   "ath": 19,
+   "d": "#2YGV29JGR",
+   "dth": 19,
+   "dur": 180,
+   "o": 1,
+   "p": 88,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#PGC0U9CP",
+   "ath": 19,
+   "d": "#28LQ0992U",
+   "dth": 19,
+   "dur": 180,
+   "o": 2,
+   "p": 96,
+   "s": 2,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 6.4,
   "members": [
    {
     "name": "AnonymuZz",
@@ -96,12 +119,12 @@
    }
   ],
   "name": "Endzone CWL",
-  "stars": 0,
+  "stars": 2,
   "tag": "#2QYJV0CJ2"
  },
  "end": "20261207T080227.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 5.866666666666666,
   "members": [
    {
     "name": "JK❗QUTAIBA",
@@ -195,13 +218,13 @@
    }
   ],
   "name": "JK EMPIRE",
-  "stars": 0,
+  "stars": 2,
   "tag": "#2JY9P80GR"
  },
  "round": 3,
  "season": "2026-12-03",
  "start": "20261206T080227.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8QCUPRUQJ"

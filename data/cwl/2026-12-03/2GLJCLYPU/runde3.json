@@ -1,5 +1,28 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#PGG29UCC",
+   "ath": 19,
+   "d": "#YPVUQYCG",
+   "dth": 19,
+   "dur": 170,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2220LVRUR",
+   "ath": 19,
+   "d": "#GUJQ0LYP",
+   "dth": 19,
+   "dur": 125,
+   "o": 2,
+   "p": 96,
+   "s": 1,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
   "destruction": 0.0,
@@ -101,7 +124,7 @@
  },
  "end": "20261207T080732.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 13.066666666666666,
   "members": [
    {
     "name": "✰HNW♥ßŐ₷₷♥✰",
@@ -195,13 +218,13 @@
    }
   ],
   "name": "❣️Hà Nội❣️War ✨",
-  "stars": 0,
+  "stars": 4,
   "tag": "#2L02YPVL9"
  },
  "round": 3,
  "season": "2026-12-03",
  "start": "20261206T080732.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8QJ9LQR8L"

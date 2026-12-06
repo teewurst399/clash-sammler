@@ -1,8 +1,75 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#L2RJCVUYJ",
+   "ath": 19,
+   "d": "#L2GGRVL9P",
+   "dth": 19,
+   "dur": 180,
+   "o": 1,
+   "p": 72,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#G9U9YLYU2",
+   "ath": 19,
+   "d": "#209YR2L8P",
+   "dth": 19,
+   "dur": 159,
+   "o": 2,
+   "p": 94,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#2LG2CV99",
+   "ath": 19,
+   "d": "#2UCQGJQYY",
+   "dth": 19,
+   "dur": 128,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8PGCJL0JJ",
+   "ath": 19,
+   "d": "#LUYG9ULU2",
+   "dth": 19,
+   "dur": 131,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#G9VQ098GG",
+   "ath": 19,
+   "d": "#8LL9C92JG",
+   "dth": 19,
+   "dur": 178,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LGVGGGVU0",
+   "ath": 19,
+   "d": "#YPQJ92UVC",
+   "dth": 19,
+   "dur": 148,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 8.866666666666667,
   "members": [
    {
     "name": "•KaAT Nait7•",
@@ -83,6 +150,12 @@
     "th": 19
    },
    {
+    "name": "ToG⚡️Losti⚡️2",
+    "pos": 24,
+    "tag": "#QV82V2URV",
+    "th": 19
+   },
+   {
     "name": "kaltes Blondes",
     "pos": 27,
     "tag": "#QUVJL8PYY",
@@ -149,12 +222,6 @@
     "th": 19
    },
    {
-    "name": "Jstn",
-    "pos": 14,
-    "tag": "#YY0LV8JC0",
-    "th": 19
-   },
-   {
     "name": "ToS♠️Mixer⁶⁷",
     "pos": 19,
     "tag": "#82QYGQRPC",
@@ -186,12 +253,12 @@
    }
   ],
   "name": "Throne_of_SRG",
-  "stars": 0,
+  "stars": 7,
   "tag": "#2CU98J0CU"
  },
  "end": "20261207T080235.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 10.0,
   "members": [
    {
     "name": "Carlonight",
@@ -329,7 +396,7 @@
     "name": "[2S3] Karakura",
     "pos": 38,
     "tag": "#RL28PRQ8",
-    "th": 18
+    "th": 19
    },
    {
     "name": "[2S3] Fureur",
@@ -375,13 +442,13 @@
    }
   ],
   "name": "Jamais 2 ss 3",
-  "stars": 0,
+  "stars": 9,
   "tag": "#L0PVJQYY"
  },
  "round": 3,
  "season": "2026-12-03",
  "start": "20261206T080235.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 30,
  "type": "cwl",
  "warTag": "#8JP0GVPLP"

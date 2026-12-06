@@ -131,11 +131,33 @@
    "p": 99,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#Y2C08P8P",
+   "ath": 19,
+   "d": "#Q0JQ9JG2Q",
+   "dth": 19,
+   "dur": 126,
+   "o": 13,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#U8VGC9VG",
+   "ath": 19,
+   "d": "#LV298CCGJ",
+   "dth": 19,
+   "dur": 128,
+   "o": 14,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 26.666666666666668,
+  "destruction": 33.333333333333336,
   "members": [
    {
     "name": "FL • Kaiser",
@@ -229,12 +251,12 @@
    }
   ],
   "name": "Der Obstorden",
-  "stars": 12,
+  "stars": 15,
   "tag": "#2Q8QPCUCU"
  },
  "end": "20261206T213256.000Z",
  "opponent": {
-  "destruction": 52.4,
+  "destruction": 59.06666666666667,
   "members": [
    {
     "name": "lben",
@@ -328,7 +350,7 @@
    }
   ],
   "name": "SV e-Sport",
-  "stars": 20,
+  "stars": 23,
   "tag": "#2Y9JPPYPQ"
  },
  "round": 4,

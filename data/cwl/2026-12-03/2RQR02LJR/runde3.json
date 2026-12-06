@@ -1,5 +1,83 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#8RGLPUQR",
+   "ath": 19,
+   "d": "#2UJPCCL8C",
+   "dth": 19,
+   "dur": 151,
+   "o": 1,
+   "p": 93,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#9CP8V9GU9",
+   "ath": 19,
+   "d": "#9GCCGQ0G8",
+   "dth": 19,
+   "dur": 180,
+   "o": 2,
+   "p": 92,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#LCYP89C9R",
+   "ath": 19,
+   "d": "#YLCJ8GUCG",
+   "dth": 19,
+   "dur": 140,
+   "o": 3,
+   "p": 79,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#8GCUQVYR9",
+   "ath": 19,
+   "d": "#CYQCGPV0",
+   "dth": 19,
+   "dur": 154,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#CYYG22V",
+   "ath": 19,
+   "d": "#C2UGGQGG",
+   "dth": 19,
+   "dur": 180,
+   "o": 5,
+   "p": 91,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#22QYRG08J",
+   "ath": 19,
+   "d": "#Q2GYVL00",
+   "dth": 19,
+   "dur": 160,
+   "o": 6,
+   "p": 79,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#PLRPVY02Y",
+   "ath": 19,
+   "d": "#LCJQGQL2R",
+   "dth": 19,
+   "dur": 123,
+   "o": 7,
+   "p": 80,
+   "s": 2,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
   "destruction": 0.0,
@@ -101,7 +179,7 @@
  },
  "end": "20261207T080150.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 40.93333333333333,
   "members": [
    {
     "name": "⸙・عـبـ℘ـﯠډ〢✨❤️",
@@ -195,13 +273,13 @@
    }
   ],
   "name": "احلى شباب العرب",
-  "stars": 0,
+  "stars": 15,
   "tag": "#YGLRQUR8"
  },
  "round": 3,
  "season": "2026-12-03",
  "start": "20261206T080150.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8RU2LU9RC"
