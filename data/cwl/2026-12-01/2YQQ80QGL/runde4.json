@@ -252,11 +252,44 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#LJP00C8UP",
+   "ath": 19,
+   "d": "#2V9L0G8J",
+   "dth": 19,
+   "dur": 130,
+   "o": 24,
+   "p": 74,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#9Y90V89PL",
+   "ath": 19,
+   "d": "#9JPLVQ8RJ",
+   "dth": 19,
+   "dur": 180,
+   "o": 25,
+   "p": 96,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#9R2GCULGP",
+   "ath": 19,
+   "d": "#G8QRYLUU2",
+   "dth": 19,
+   "dur": 125,
+   "o": 26,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 71.6,
+  "destruction": 78.26666666666667,
   "members": [
    {
     "name": "xXStelioXx",
@@ -350,12 +383,12 @@
    }
   ],
   "name": "Firstzone",
-  "stars": 29,
+  "stars": 32,
   "tag": "#2YQQ80QGL"
  },
  "end": "20261206T192413.000Z",
  "opponent": {
-  "destruction": 78.0,
+  "destruction": 89.33333333333333,
   "members": [
    {
     "name": "THE ROCKSTARS",
@@ -449,7 +482,7 @@
    }
   ],
   "name": "Ice surge",
-  "stars": 30,
+  "stars": 34,
   "tag": "#2LRLQ0YRR"
  },
  "round": 4,

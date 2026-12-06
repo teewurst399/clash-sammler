@@ -252,11 +252,66 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#28CVLRLU",
+   "ath": 19,
+   "d": "#8L2LYU82V",
+   "dth": 19,
+   "dur": 165,
+   "o": 24,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PRUPJL0Q9",
+   "ath": 19,
+   "d": "#8PY9C82LC",
+   "dth": 18,
+   "dur": 144,
+   "o": 25,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#28PLJ2RVR",
+   "ath": 19,
+   "d": "#2C9ULRJ08",
+   "dth": 19,
+   "dur": 135,
+   "o": 26,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#L02YUGQL",
+   "ath": 19,
+   "d": "#LQRJULUP",
+   "dth": 19,
+   "dur": 180,
+   "o": 27,
+   "p": 95,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#9LL298YJ",
+   "ath": 19,
+   "d": "#G0G00Q9VL",
+   "dth": 19,
+   "dur": 155,
+   "o": 28,
+   "p": 88,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 72.6,
+  "destruction": 98.93333333333334,
   "members": [
    {
     "name": "WB Lukas",
@@ -350,12 +405,12 @@
    }
   ],
   "name": "Würstchenbude",
-  "stars": 32,
+  "stars": 43,
   "tag": "#2JYURYLCL"
  },
  "end": "20261206T191501.000Z",
  "opponent": {
-  "destruction": 78.26666666666667,
+  "destruction": 84.13333333333334,
   "members": [
    {
     "name": "ciclope",
@@ -449,7 +504,7 @@
    }
   ],
   "name": "502 LEGEND GT",
-  "stars": 32,
+  "stars": 34,
   "tag": "#VPYYPP9U"
  },
  "round": 4,

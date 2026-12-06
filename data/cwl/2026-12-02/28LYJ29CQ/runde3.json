@@ -241,11 +241,55 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#8YPVLCV9",
+   "ath": 19,
+   "d": "#LVL8LYUQU",
+   "dth": 19,
+   "dur": 166,
+   "o": 23,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PGQUP9GGL",
+   "ath": 19,
+   "d": "#2L2JJC2VG",
+   "dth": 19,
+   "dur": 150,
+   "o": 24,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#C8G9RRGQ",
+   "ath": 19,
+   "d": "#2YVQ90GL",
+   "dth": 19,
+   "dur": 150,
+   "o": 25,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#L92U2GG8C",
+   "ath": 19,
+   "d": "#C8G9RRGQ",
+   "dth": 19,
+   "dur": 129,
+   "o": 26,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 57.266666666666666,
+  "destruction": 70.6,
   "members": [
    {
     "name": " Sindaetwa",
@@ -339,12 +383,12 @@
    }
   ],
   "name": "FruchtLabor",
-  "stars": 24,
+  "stars": 30,
   "tag": "#28LYJ29CQ"
  },
  "end": "20261206T210418.000Z",
  "opponent": {
-  "destruction": 78.26666666666667,
+  "destruction": 91.6,
   "members": [
    {
     "name": "FedePede",
@@ -438,7 +482,7 @@
    }
   ],
   "name": "Danish Vikings",
-  "stars": 28,
+  "stars": 34,
   "tag": "#2JULQPPQ9"
  },
  "round": 3,

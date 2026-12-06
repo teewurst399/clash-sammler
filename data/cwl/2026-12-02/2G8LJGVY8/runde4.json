@@ -76,11 +76,66 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#L9QPJRU89",
+   "ath": 19,
+   "d": "#LQPLVRQVR",
+   "dth": 19,
+   "dur": 138,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QQLVVJL9R",
+   "ath": 19,
+   "d": "#8LGYGG0QC",
+   "dth": 19,
+   "dur": 122,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8GGY009QG",
+   "ath": 19,
+   "d": "#UPPQ2PLV",
+   "dth": 19,
+   "dur": 168,
+   "o": 10,
+   "p": 76,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#Q22RVRUC",
+   "ath": 19,
+   "d": "#QQLVVJL9R",
+   "dth": 19,
+   "dur": 143,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#P2UGGUU9L",
+   "ath": 19,
+   "d": "#Q22RVRUC",
+   "dth": 19,
+   "dur": 180,
+   "o": 12,
+   "p": 88,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 25.866666666666667,
+  "destruction": 43.46666666666667,
   "members": [
    {
     "name": "Hunga Munga",
@@ -174,12 +229,12 @@
    }
   ],
   "name": "Clan #2G8LJGVY8",
-  "stars": 11,
+  "stars": 18,
   "tag": "#2G8LJGVY8"
  },
  "end": "20261207T134238.000Z",
  "opponent": {
-  "destruction": 18.933333333333334,
+  "destruction": 32.266666666666666,
   "members": [
    {
     "name": "DANGER !!",
@@ -273,7 +328,7 @@
    }
   ],
   "name": "JusticeLeague",
-  "stars": 6,
+  "stars": 12,
   "tag": "#2JQJQYPRQ"
  },
  "round": 4,
