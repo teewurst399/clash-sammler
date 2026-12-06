@@ -197,6 +197,39 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#Q2GQRYQ09",
+   "ath": 19,
+   "d": "#98VQ90GQJ",
+   "dth": 17,
+   "dur": 180,
+   "o": 19,
+   "p": 71,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#GLJ28R0YV",
+   "ath": 19,
+   "d": "#GC9UYCQVY",
+   "dth": 17,
+   "dur": 125,
+   "o": 20,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#J9V89LPP",
+   "ath": 19,
+   "d": "#CG0Q8Y8V",
+   "dth": 17,
+   "dur": 134,
+   "o": 21,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -390,7 +423,7 @@
  },
  "end": "20261206T195506.000Z",
  "opponent": {
-  "destruction": 9.9,
+  "destruction": 18.933333333333334,
   "members": [
    {
     "name": "القائد الكبير",
@@ -574,7 +607,7 @@
    }
   ],
   "name": "نجوم العالم HRF",
-  "stars": 7,
+  "stars": 15,
   "tag": "#20PVGGQ2P"
  },
  "round": 4,

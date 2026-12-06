@@ -1,8 +1,20 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#U8C2JPUV",
+   "ath": 19,
+   "d": "#JQJJVRCU",
+   "dth": 19,
+   "dur": 180,
+   "o": 1,
+   "p": 96,
+   "s": 2,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 6.4,
   "members": [
    {
     "name": "shokzy",
@@ -96,7 +108,7 @@
    }
   ],
   "name": "Gammazone",
-  "stars": 0,
+  "stars": 2,
   "tag": "#YG20CR0U"
  },
  "end": "20261206T234741.000Z",

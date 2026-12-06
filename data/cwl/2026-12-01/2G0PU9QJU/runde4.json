@@ -208,6 +208,17 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#889UUGVQ0",
+   "ath": 19,
+   "d": "#RP0UQYR",
+   "dth": 19,
+   "dur": 103,
+   "o": 20,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -311,7 +322,7 @@
  },
  "end": "20261206T180700.000Z",
  "opponent": {
-  "destruction": 73.33333333333333,
+  "destruction": 80.0,
   "members": [
    {
     "name": "king",
@@ -405,7 +416,7 @@
    }
   ],
   "name": "Дядя Ваня",
-  "stars": 33,
+  "stars": 36,
   "tag": "#GJ2L2PV2"
  },
  "round": 4,
