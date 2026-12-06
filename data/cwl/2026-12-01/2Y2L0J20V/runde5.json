@@ -1,8 +1,75 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#LGYUYVG0",
+   "ath": 19,
+   "d": "#L8UGUGPCG",
+   "dth": 19,
+   "dur": 119,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GJ88QJG8V",
+   "ath": 19,
+   "d": "#RG00VYLJ",
+   "dth": 19,
+   "dur": 115,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YJVU9QUY",
+   "ath": 19,
+   "d": "#LJJUU9LC2",
+   "dth": 19,
+   "dur": 125,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GR9U2PCU",
+   "ath": 19,
+   "d": "#PVVYJLL9",
+   "dth": 19,
+   "dur": 121,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LLRUPPGYP",
+   "ath": 19,
+   "d": "#8QJUVLUYU",
+   "dth": 19,
+   "dur": 103,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LJJUU9LC2",
+   "ath": 19,
+   "d": "#C8PQ888U",
+   "dth": 19,
+   "dur": 98,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 33.333333333333336,
   "members": [
    {
     "name": "[GGL] Trixon",
@@ -96,12 +163,12 @@
    }
   ],
   "name": "GermanGladiator",
-  "stars": 0,
+  "stars": 15,
   "tag": "#2Y2L0J20V"
  },
  "end": "20261207T215657.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 6.666666666666667,
   "members": [
    {
     "name": "PaPaPatrick",
@@ -195,13 +262,13 @@
    }
   ],
   "name": "Confusion CWL",
-  "stars": 0,
+  "stars": 3,
   "tag": "#2J89C9QVJ"
  },
  "round": 5,
  "season": "2026-12-01",
  "start": "20261206T215657.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8RQC02L00"

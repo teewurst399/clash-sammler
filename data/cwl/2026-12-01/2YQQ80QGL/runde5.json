@@ -54,6 +54,39 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#9LQ8VQVVQ",
+   "ath": 19,
+   "d": "#9JPLVQ8RJ",
+   "dth": 19,
+   "dur": 150,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2GPL82QU",
+   "ath": 19,
+   "d": "#8YPGU90R",
+   "dth": 19,
+   "dur": 145,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#L0Y8GLVQP",
+   "ath": 19,
+   "d": "#RY02GQ92",
+   "dth": 19,
+   "dur": 159,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -157,7 +190,7 @@
  },
  "end": "20261207T192418.000Z",
  "opponent": {
-  "destruction": 18.066666666666666,
+  "destruction": 38.06666666666667,
   "members": [
    {
     "name": "foos",
@@ -251,7 +284,7 @@
    }
   ],
   "name": "『Savage Stars』™",
-  "stars": 7,
+  "stars": 16,
   "tag": "#2RQGYULG8"
  },
  "round": 5,

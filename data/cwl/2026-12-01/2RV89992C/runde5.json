@@ -186,11 +186,66 @@
    "p": 80,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#8QVUJQ900",
+   "ath": 16,
+   "d": "#928CGG2Y",
+   "dth": 18,
+   "dur": 180,
+   "o": 18,
+   "p": 97,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#R9RYLYRV",
+   "ath": 18,
+   "d": "#P0GUC880G",
+   "dth": 16,
+   "dur": 101,
+   "o": 19,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#89VVQLV",
+   "ath": 19,
+   "d": "#9J220P8UV",
+   "dth": 19,
+   "dur": 151,
+   "o": 20,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LGP2QJC2J",
+   "ath": 19,
+   "d": "#GRVQG8RLQ",
+   "dth": 19,
+   "dur": 141,
+   "o": 21,
+   "p": 77,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#RGV8JJ8U",
+   "ath": 19,
+   "d": "#2GY0QC80R",
+   "dth": 18,
+   "dur": 146,
+   "o": 22,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 33.13333333333333,
+  "destruction": 36.36666666666667,
   "members": [
    {
     "name": "Dschini -L-",
@@ -374,12 +429,12 @@
    }
   ],
   "name": "FruchtLabor V",
-  "stars": 28,
+  "stars": 30,
   "tag": "#2RV89992C"
  },
  "end": "20261207T190937.000Z",
  "opponent": {
-  "destruction": 21.1,
+  "destruction": 33.666666666666664,
   "members": [
    {
     "name": "Touf",
@@ -563,7 +618,7 @@
    }
   ],
   "name": "SmoshClan974",
-  "stars": 18,
+  "stars": 29,
   "tag": "#CVU8CGJ"
  },
  "round": 5,

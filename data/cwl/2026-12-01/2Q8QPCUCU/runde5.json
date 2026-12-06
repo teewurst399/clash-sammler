@@ -1,8 +1,64 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#8R9CJC29L",
+   "ath": 19,
+   "d": "#QUL2VY20",
+   "dth": 19,
+   "dur": 170,
+   "o": 1,
+   "p": 84,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#J98VJQPL",
+   "ath": 19,
+   "d": "#2VG9GU00L",
+   "dth": 19,
+   "dur": 111,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#902C29LU9",
+   "ath": 19,
+   "d": "#QL2JGRP9V",
+   "dth": 19,
+   "dur": 130,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Y2C08P8P",
+   "ath": 19,
+   "d": "#QVRLRLCVP",
+   "dth": 19,
+   "dur": 137,
+   "o": 4,
+   "p": 97,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#2UQ8VJYQ",
+   "ath": 19,
+   "d": "#GULYC9VCJ",
+   "dth": 19,
+   "dur": 152,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 26.466666666666665,
   "members": [
    {
     "name": "FL • Kaiser",
@@ -96,12 +152,12 @@
    }
   ],
   "name": "Der Obstorden",
-  "stars": 0,
+  "stars": 11,
   "tag": "#2Q8QPCUCU"
  },
  "end": "20261207T213621.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 5.6,
   "members": [
    {
     "name": "4RanqerSs",
@@ -195,13 +251,13 @@
    }
   ],
   "name": "Mathilda",
-  "stars": 0,
+  "stars": 2,
   "tag": "#ULYYCUV8"
  },
  "round": 5,
  "season": "2026-12-01",
  "start": "20261206T213621.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8QJLRCRG0"
