@@ -1,8 +1,53 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#QVLC0VC",
+   "ath": 19,
+   "d": "#QLRGLQPYY",
+   "dth": 18,
+   "dur": 106,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QGVJL8RQR",
+   "ath": 19,
+   "d": "#8VLG9UUR",
+   "dth": 19,
+   "dur": 180,
+   "o": 2,
+   "p": 97,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#LG0Y82QC9",
+   "ath": 19,
+   "d": "#2GC0CYLJ0",
+   "dth": 19,
+   "dur": 131,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QLRGLQPYY",
+   "ath": 18,
+   "d": "#QVLC0VC",
+   "dth": 19,
+   "dur": 118,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 19.8,
   "members": [
    {
     "name": "Daniel",
@@ -96,12 +141,12 @@
    }
   ],
   "name": "KiwiKartell",
-  "stars": 0,
+  "stars": 8,
   "tag": "#2CQ9JG29C"
  },
  "end": "20261207T190909.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 6.666666666666667,
   "members": [
    {
     "name": "Dumé",
@@ -195,13 +240,13 @@
    }
   ],
   "name": "Ｎｏｘ Ｉｒａｅ",
-  "stars": 0,
+  "stars": 3,
   "tag": "#2U90YC8UP"
  },
  "round": 5,
  "season": "2026-12-01",
  "start": "20261206T190909.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8RUPJLRGJ"

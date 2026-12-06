@@ -1,8 +1,20 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#208CY00UV",
+   "ath": 19,
+   "d": "#PC09VCLCV",
+   "dth": 19,
+   "dur": 164,
+   "o": 1,
+   "p": 87,
+   "s": 2,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 5.8,
   "members": [
    {
     "name": "SpiceLPK",
@@ -96,7 +108,7 @@
    }
   ],
   "name": "GNADENLOS™",
-  "stars": 0,
+  "stars": 2,
   "tag": "#U2JVY229"
  },
  "end": "20261207T192800.000Z",
@@ -201,7 +213,7 @@
  "round": 5,
  "season": "2026-12-01",
  "start": "20261206T192800.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8YVV89GGR"

@@ -1,8 +1,97 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#2JP00QY0",
+   "ath": 19,
+   "d": "#Y9UQCC9VQ",
+   "dth": 19,
+   "dur": 149,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GGPJPL9RG",
+   "ath": 18,
+   "d": "#2029PC9UC",
+   "dth": 19,
+   "dur": 143,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QV29Q0Q0V",
+   "ath": 19,
+   "d": "#PRVRG8C82",
+   "dth": 19,
+   "dur": 103,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#G8922GPVY",
+   "ath": 18,
+   "d": "#YY22V2U00",
+   "dth": 19,
+   "dur": 130,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QVJGLGV8U",
+   "ath": 19,
+   "d": "#P2C88GPP2",
+   "dth": 19,
+   "dur": 140,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#CUC9JYU",
+   "ath": 19,
+   "d": "#2QCRYUV0U",
+   "dth": 19,
+   "dur": 108,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YJGUPLYGL",
+   "ath": 18,
+   "d": "#YYP20L92V",
+   "dth": 18,
+   "dur": 144,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QCJRULJG9",
+   "ath": 19,
+   "d": "#2C2PG9LJJ",
+   "dth": 19,
+   "dur": 141,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 23.333333333333332,
   "members": [
    {
     "name": "Zerbrösler",
@@ -113,6 +202,12 @@
     "th": 19
    },
    {
+    "name": "G!B Shady",
+    "pos": 19,
+    "tag": "#QLPULQRQ8",
+    "th": 19
+   },
+   {
     "name": "•DZ⚜️Hædbænger™",
     "pos": 29,
     "tag": "#YVYYRVJRJ",
@@ -140,12 +235,6 @@
     "name": "GetOnMy23kGGbag",
     "pos": 2,
     "tag": "#Y9UQCC9VQ",
-    "th": 19
-   },
-   {
-    "name": "WB™ NikolaySa❄️",
-    "pos": 14,
-    "tag": "#LC98P20YY",
     "th": 19
    },
    {
@@ -186,12 +275,12 @@
    }
   ],
   "name": "Get Clapped!",
-  "stars": 0,
+  "stars": 21,
   "tag": "#2GRY89U9U"
  },
  "end": "20261207T185329.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 3.3333333333333335,
   "members": [
    {
     "name": "AKATSUKI",
@@ -375,13 +464,13 @@
    }
   ],
   "name": "GNTT",
-  "stars": 0,
+  "stars": 3,
   "tag": "#2CU0QL2"
  },
  "round": 5,
  "season": "2026-12-01",
  "start": "20261206T185329.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 30,
  "type": "cwl",
  "warTag": "#8RU8YRRYL"

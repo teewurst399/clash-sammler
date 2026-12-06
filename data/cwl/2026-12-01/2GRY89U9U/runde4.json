@@ -637,6 +637,17 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#LJUC0Q9LV",
+   "ath": 19,
+   "d": "#GGPJPL9RG",
+   "dth": 18,
+   "dur": 121,
+   "o": 59,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -830,7 +841,7 @@
  },
  "end": "20261206T185320.000Z",
  "opponent": {
-  "destruction": 89.96666666666667,
+  "destruction": 93.3,
   "members": [
    {
     "name": "Arik Ahamed",
@@ -1014,13 +1025,13 @@
    }
   ],
   "name": "THE GANG OF BD",
-  "stars": 75,
+  "stars": 78,
   "tag": "#RCUPYPR8"
  },
  "round": 4,
  "season": "2026-12-01",
  "start": "20261205T185320.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 30,
  "type": "cwl",
  "warTag": "#8RU082Y0U"

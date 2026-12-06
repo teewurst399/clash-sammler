@@ -1,8 +1,86 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#YRYQ2V8R8",
+   "ath": 17,
+   "d": "#LP0QC20JR",
+   "dth": 18,
+   "dur": 155,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#RUUPPQCY",
+   "ath": 19,
+   "d": "#GQQ2Q2V2Y",
+   "dth": 19,
+   "dur": 126,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PPYGCLUCU",
+   "ath": 19,
+   "d": "#PR800QVR",
+   "dth": 19,
+   "dur": 112,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#28C2PQ2QV",
+   "ath": 19,
+   "d": "#2G02080V2",
+   "dth": 19,
+   "dur": 123,
+   "o": 4,
+   "p": 76,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#8GCVYCQRL",
+   "ath": 19,
+   "d": "#Y2GGRCLVJ",
+   "dth": 19,
+   "dur": 163,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#CUCCQJRC",
+   "ath": 19,
+   "d": "#8L0RPC8UR",
+   "dth": 19,
+   "dur": 96,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Y0LUVGGYJ",
+   "ath": 18,
+   "d": "#LV0Y9RRG",
+   "dth": 16,
+   "dur": 111,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 10.0,
   "members": [
    {
     "name": "Dschini -L-",
@@ -21,12 +99,6 @@
     "pos": 39,
     "tag": "#UV2L88J0",
     "th": 17
-   },
-   {
-    "name": "[TS] Ratplan",
-    "pos": 44,
-    "tag": "#JR0R0LC9",
-    "th": 16
    },
    {
     "name": "FL • NoName",
@@ -80,6 +152,12 @@
     "name": "FL • NoName²",
     "pos": 5,
     "tag": "#L9URVCQUV",
+    "th": 19
+   },
+   {
+    "name": "Drey Flow",
+    "pos": 7,
+    "tag": "#CY082UQ0",
     "th": 19
    },
    {
@@ -186,12 +264,12 @@
    }
   ],
   "name": "FruchtLabor V",
-  "stars": 0,
+  "stars": 9,
   "tag": "#2RV89992C"
  },
  "end": "20261207T190937.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 12.533333333333333,
   "members": [
    {
     "name": "Touf",
@@ -375,13 +453,13 @@
    }
   ],
   "name": "SmoshClan974",
-  "stars": 0,
+  "stars": 11,
   "tag": "#CVU8CGJ"
  },
  "round": 5,
  "season": "2026-12-01",
  "start": "20261206T190937.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 30,
  "type": "cwl",
  "warTag": "#8YVV2J82C"

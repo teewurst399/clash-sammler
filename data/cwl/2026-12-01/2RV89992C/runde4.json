@@ -505,6 +505,72 @@
    "p": 96,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#GP0RLGYL",
+   "ath": 17,
+   "d": "#P0GUC880G",
+   "dth": 16,
+   "dur": 81,
+   "o": 47,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GUPGPLL0U",
+   "ath": 17,
+   "d": "#LV0Y9RRG",
+   "dth": 16,
+   "dur": 100,
+   "o": 48,
+   "p": 66,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#QQ2G8PGY0",
+   "ath": 18,
+   "d": "#YRYQ2V8R8",
+   "dth": 17,
+   "dur": 64,
+   "o": 49,
+   "p": 54,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#8PLL2J2J8",
+   "ath": 17,
+   "d": "#GPQCJQLQ2",
+   "dth": 18,
+   "dur": 57,
+   "o": 50,
+   "p": 66,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#QP08Y9QGQ",
+   "ath": 17,
+   "d": "#QPJ2RP988",
+   "dth": 17,
+   "dur": 89,
+   "o": 51,
+   "p": 89,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#8J8R988JL",
+   "ath": 18,
+   "d": "#CUCCQJRC",
+   "dth": 19,
+   "dur": 69,
+   "o": 52,
+   "p": 65,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -698,7 +764,7 @@
  },
  "end": "20261206T190903.000Z",
  "opponent": {
-  "destruction": 42.266666666666666,
+  "destruction": 56.93333333333333,
   "members": [
    {
     "name": "E=mc²",
@@ -882,13 +948,13 @@
    }
   ],
   "name": "CBBN LAZY CWL 9",
-  "stars": 35,
+  "stars": 48,
   "tag": "#2UPPUV0RJ"
  },
  "round": 4,
  "season": "2026-12-01",
  "start": "20261205T190903.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 30,
  "type": "cwl",
  "warTag": "#8YVJU2CC9"

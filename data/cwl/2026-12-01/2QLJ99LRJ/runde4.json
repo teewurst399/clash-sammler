@@ -318,6 +318,17 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#99QJVUGR",
+   "ath": 19,
+   "d": "#20Y9C2CYL",
+   "dth": 19,
+   "dur": 177,
+   "o": 30,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -421,7 +432,7 @@
  },
  "end": "20261206T193641.000Z",
  "opponent": {
-  "destruction": 92.93333333333334,
+  "destruction": 99.6,
   "members": [
    {
     "name": "Niels",
@@ -515,13 +526,13 @@
    }
   ],
   "name": "TEAM NL",
-  "stars": 38,
+  "stars": 41,
   "tag": "#2QCCV0VUY"
  },
  "round": 4,
  "season": "2026-12-01",
  "start": "20261205T193641.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8QJ222JVU"
