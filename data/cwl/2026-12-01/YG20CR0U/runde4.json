@@ -10,6 +10,28 @@
    "p": 96,
    "s": 2,
    "side": "clan"
+  },
+  {
+   "a": "#2YCJUJR9G",
+   "ath": 19,
+   "d": "#9CCJGGL9J",
+   "dth": 19,
+   "dur": 107,
+   "o": 2,
+   "p": 69,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#RJYLYGVG",
+   "ath": 19,
+   "d": "#GCU2YPJ2U",
+   "dth": 19,
+   "dur": 107,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -113,7 +135,7 @@
  },
  "end": "20261206T234741.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 11.266666666666667,
   "members": [
    {
     "name": "piratus",
@@ -207,7 +229,7 @@
    }
   ],
   "name": "Muchland",
-  "stars": 0,
+  "stars": 4,
   "tag": "#29LJVV0QJ"
  },
  "round": 4,
