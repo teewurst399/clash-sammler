@@ -1,5 +1,50 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#2QJPJVJ28",
+   "ath": 19,
+   "d": "#QLGJY8L9U",
+   "dth": 19,
+   "dur": 156,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#JPGVPJVY",
+   "ath": 19,
+   "d": "#8YG8LQC2Q",
+   "dth": 19,
+   "dur": 139,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#92UCG98UJ",
+   "ath": 19,
+   "d": "#99R0LPP8V",
+   "dth": 19,
+   "dur": 149,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PJG08PJRU",
+   "ath": 19,
+   "d": "#2JRYP8VP",
+   "dth": 19,
+   "dur": 174,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
   "destruction": 0.0,
@@ -101,7 +146,7 @@
  },
  "end": "20261207T032628.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 26.666666666666668,
   "members": [
    {
     "name": "العطار",
@@ -195,13 +240,13 @@
    }
   ],
   "name": "UNCLE FAMS",
-  "stars": 0,
+  "stars": 12,
   "tag": "#J899RG9P"
  },
  "round": 3,
  "season": "2026-12-03",
  "start": "20261206T032628.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8RVVG2LLU"
