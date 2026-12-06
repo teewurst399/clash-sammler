@@ -285,11 +285,33 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#9R9U0P2J",
+   "ath": 19,
+   "d": "#2CRVJQJY",
+   "dth": 19,
+   "dur": 111,
+   "o": 27,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QGVQGV09",
+   "ath": 19,
+   "d": "#PJGQYPGY",
+   "dth": 19,
+   "dur": 152,
+   "o": 28,
+   "p": 91,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 84.26666666666667,
+  "destruction": 90.33333333333333,
   "members": [
    {
     "name": "Mo3Jo3",
@@ -383,12 +405,12 @@
    }
   ],
   "name": "Thirdzone",
-  "stars": 33,
+  "stars": 35,
   "tag": "#2GCQLVPR9"
  },
  "end": "20261206T201346.000Z",
  "opponent": {
-  "destruction": 82.26666666666667,
+  "destruction": 88.93333333333334,
   "members": [
    {
     "name": "A&M Riccardo",
@@ -482,7 +504,7 @@
    }
   ],
   "name": "A&M Crew",
-  "stars": 33,
+  "stars": 36,
   "tag": "#2R2JPPC9G"
  },
  "round": 4,

@@ -1,8 +1,75 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#8P0Y9RCJU",
+   "ath": 19,
+   "d": "#89JRPJGC2",
+   "dth": 19,
+   "dur": 180,
+   "o": 1,
+   "p": 93,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#290QVQ88U",
+   "ath": 19,
+   "d": "#CGU02YUR",
+   "dth": 19,
+   "dur": 97,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LP29Y0CL",
+   "ath": 19,
+   "d": "#LCVLJ2J82",
+   "dth": 19,
+   "dur": 120,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#28UGG2RY",
+   "ath": 19,
+   "d": "#89R22LU02",
+   "dth": 19,
+   "dur": 144,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#28JJ809J",
+   "ath": 19,
+   "d": "#JUJJRQ0P",
+   "dth": 19,
+   "dur": 125,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#UQ298J9R",
+   "ath": 19,
+   "d": "#CVLV90Y8",
+   "dth": 19,
+   "dur": 143,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 33.333333333333336,
   "members": [
    {
     "name": "Predator",
@@ -96,12 +163,12 @@
    }
   ],
   "name": "swiss evil",
-  "stars": 0,
+  "stars": 15,
   "tag": "#29C99G8VC"
  },
  "end": "20261207T162720.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 6.2,
   "members": [
    {
     "name": "sam main gp",
@@ -195,13 +262,13 @@
    }
   ],
   "name": "#GIRLS PoWeRs#",
-  "stars": 0,
+  "stars": 2,
   "tag": "#2P0800GYV"
  },
  "round": 5,
  "season": "2026-12-01",
  "start": "20261206T162720.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8G9P0JCPP"

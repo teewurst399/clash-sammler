@@ -1,8 +1,141 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#Y89GL9QU0",
+   "ath": 19,
+   "d": "#90P8LL2P",
+   "dth": 19,
+   "dur": 150,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#G82JCYJ9P",
+   "ath": 19,
+   "d": "#UYVY92PG",
+   "dth": 19,
+   "dur": 86,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2R2QVU0UC",
+   "ath": 19,
+   "d": "#G9U0UQY8L",
+   "dth": 19,
+   "dur": 162,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9L0PU09RQ",
+   "ath": 19,
+   "d": "#8JJYL2JRP",
+   "dth": 18,
+   "dur": 133,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YU908JR9C",
+   "ath": 19,
+   "d": "#Y89GL9QU0",
+   "dth": 19,
+   "dur": 130,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GQ92Y99YV",
+   "ath": 19,
+   "d": "#2R2QVU0UC",
+   "dth": 19,
+   "dur": 174,
+   "o": 6,
+   "p": 94,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#2JUVJUGV",
+   "ath": 18,
+   "d": "#JCY0VULR",
+   "dth": 18,
+   "dur": 149,
+   "o": 7,
+   "p": 85,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#9PQYC00R0",
+   "ath": 19,
+   "d": "#PYQLVV02",
+   "dth": 18,
+   "dur": 136,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PPLCLCL2G",
+   "ath": 19,
+   "d": "#Q9QGUVGVR",
+   "dth": 19,
+   "dur": 139,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q802LYPQP",
+   "ath": 19,
+   "d": "#2U20C2VQU",
+   "dth": 19,
+   "dur": 129,
+   "o": 10,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2099QGJ8R",
+   "ath": 19,
+   "d": "#GQ92Y99YV",
+   "dth": 19,
+   "dur": 142,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#800C8R9U8",
+   "ath": 19,
+   "d": "#202RU8GJG",
+   "dth": 19,
+   "dur": 138,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 6.466666666666667,
   "members": [
    {
     "name": "FL • SKINNYJIMM",
@@ -186,12 +319,12 @@
    }
   ],
   "name": "HolzFrucht",
-  "stars": 0,
+  "stars": 5,
   "tag": "#2JVU2R8Y9"
  },
  "end": "20261207T163553.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 32.833333333333336,
   "members": [
    {
     "name": "Sang Lão Đại",
@@ -375,13 +508,13 @@
    }
   ],
   "name": "Oách Xà Lách",
-  "stars": 0,
+  "stars": 28,
   "tag": "#2QV028CCG"
  },
  "round": 5,
  "season": "2026-12-01",
  "start": "20261206T163553.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 30,
  "type": "cwl",
  "warTag": "#8J82Q2UCL"
