@@ -1,5 +1,72 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#2PU8RLC8U",
+   "ath": 19,
+   "d": "#GV9V88LJ",
+   "dth": 19,
+   "dur": 144,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8LUJL8J0L",
+   "ath": 19,
+   "d": "#YCU0YJV9Y",
+   "dth": 19,
+   "dur": 92,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2RCCU90Q",
+   "ath": 19,
+   "d": "#PVL2Y20PQ",
+   "dth": 19,
+   "dur": 146,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2UPJYJQGJ",
+   "ath": 19,
+   "d": "#8JRRJLV0U",
+   "dth": 19,
+   "dur": 160,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PVY9P89UL",
+   "ath": 19,
+   "d": "#U2JPGRL",
+   "dth": 19,
+   "dur": 161,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Y2L8LC2PL",
+   "ath": 19,
+   "d": "#20LCQQ9LY",
+   "dth": 19,
+   "dur": 100,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
   "destruction": 0.0,
@@ -101,7 +168,7 @@
  },
  "end": "20261207T181124.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 40.0,
   "members": [
    {
     "name": "WARRIOR ❤️SAM",
@@ -195,13 +262,13 @@
    }
   ],
   "name": "noah clan cwl",
-  "stars": 0,
+  "stars": 18,
   "tag": "#2RYRPPVU0"
  },
  "round": 5,
  "season": "2026-12-01",
  "start": "20261206T181124.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8RU8RCRC0"

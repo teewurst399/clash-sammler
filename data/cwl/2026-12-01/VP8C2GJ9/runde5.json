@@ -164,6 +164,50 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#LVR89GC9R",
+   "ath": 19,
+   "d": "#29GVCULQR",
+   "dth": 19,
+   "dur": 180,
+   "o": 16,
+   "p": 11,
+   "s": 0,
+   "side": "gegner"
+  },
+  {
+   "a": "#QUR92902Q",
+   "ath": 19,
+   "d": "#Y2Q0GC08",
+   "dth": 19,
+   "dur": 163,
+   "o": 17,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q2CVYRJP8",
+   "ath": 19,
+   "d": "#22GVU220",
+   "dth": 19,
+   "dur": 161,
+   "o": 18,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8QPJY980G",
+   "ath": 19,
+   "d": "#9YYGP0J9",
+   "dth": 19,
+   "dur": 176,
+   "o": 19,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -267,7 +311,7 @@
  },
  "end": "20261207T161646.000Z",
  "opponent": {
-  "destruction": 49.666666666666664,
+  "destruction": 70.4,
   "members": [
    {
     "name": "『Ｌ』",
@@ -361,7 +405,7 @@
    }
   ],
   "name": "Avenger",
-  "stars": 21,
+  "stars": 30,
   "tag": "#2YRVPUG2C"
  },
  "round": 5,
