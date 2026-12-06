@@ -120,6 +120,28 @@
    "p": 99,
    "s": 2,
    "side": "clan"
+  },
+  {
+   "a": "#22QY9G9LQ",
+   "ath": 19,
+   "d": "#LLGPQ9CVU",
+   "dth": 19,
+   "dur": 177,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GPRYVPGV",
+   "ath": 19,
+   "d": "#82VQGLC8",
+   "dth": 19,
+   "dur": 180,
+   "o": 13,
+   "p": 99,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -223,7 +245,7 @@
  },
  "end": "20261206T201346.000Z",
  "opponent": {
-  "destruction": 26.266666666666666,
+  "destruction": 39.53333333333333,
   "members": [
    {
     "name": "A&M Riccardo",
@@ -317,7 +339,7 @@
    }
   ],
   "name": "A&M Crew",
-  "stars": 10,
+  "stars": 15,
   "tag": "#2R2JPPC9G"
  },
  "round": 4,

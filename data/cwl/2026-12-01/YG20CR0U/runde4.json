@@ -32,11 +32,88 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#GPP8Y08VP",
+   "ath": 19,
+   "d": "#JRVPR0VP",
+   "dth": 19,
+   "dur": 164,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2LPJVPL9V",
+   "ath": 19,
+   "d": "#U8C2JPUV",
+   "dth": 19,
+   "dur": 127,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QJ9CYPGG2",
+   "ath": 19,
+   "d": "#CYCPYJY0",
+   "dth": 19,
+   "dur": 97,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#888QY0YJ0",
+   "ath": 19,
+   "d": "#QJ9CYPGG2",
+   "dth": 19,
+   "dur": 116,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#CYCPYJY0",
+   "ath": 19,
+   "d": "#GRVY0YC2R",
+   "dth": 19,
+   "dur": 133,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#29C2VQRYL",
+   "ath": 19,
+   "d": "#Q2LG0PGC",
+   "dth": 19,
+   "dur": 144,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9VG2JV0V",
+   "ath": 19,
+   "d": "#LRVYY0CG",
+   "dth": 19,
+   "dur": 129,
+   "o": 10,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 6.4,
+  "destruction": 13.066666666666666,
   "members": [
    {
     "name": "shokzy",
@@ -130,12 +207,12 @@
    }
   ],
   "name": "Gammazone",
-  "stars": 2,
+  "stars": 5,
   "tag": "#YG20CR0U"
  },
  "end": "20261206T234741.000Z",
  "opponent": {
-  "destruction": 11.266666666666667,
+  "destruction": 51.266666666666666,
   "members": [
    {
     "name": "piratus",
@@ -229,7 +306,7 @@
    }
   ],
   "name": "Muchland",
-  "stars": 4,
+  "stars": 22,
   "tag": "#29LJVV0QJ"
  },
  "round": 4,

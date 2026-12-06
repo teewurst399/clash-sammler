@@ -175,6 +175,28 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#99VRJUG2",
+   "ath": 19,
+   "d": "#PCPJGJ2J2",
+   "dth": 19,
+   "dur": 121,
+   "o": 17,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2PCCL080",
+   "ath": 19,
+   "d": "#8YG29RU88",
+   "dth": 19,
+   "dur": 126,
+   "o": 18,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -278,7 +300,7 @@
  },
  "end": "20261206T201733.000Z",
  "opponent": {
-  "destruction": 40.0,
+  "destruction": 53.333333333333336,
   "members": [
    {
     "name": "PREDATOR",
@@ -372,7 +394,7 @@
    }
   ],
   "name": "SLOVENCI",
-  "stars": 18,
+  "stars": 24,
   "tag": "#R2PQ88G"
  },
  "round": 4,
