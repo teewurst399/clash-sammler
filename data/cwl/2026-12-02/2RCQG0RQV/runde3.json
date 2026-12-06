@@ -318,6 +318,17 @@
    "p": 80,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#2JG0LCJLV",
+   "ath": 19,
+   "d": "#L08CGQPQC",
+   "dth": 19,
+   "dur": 180,
+   "o": 30,
+   "p": 90,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -421,7 +432,7 @@
  },
  "end": "20261206T053618.000Z",
  "opponent": {
-  "destruction": 84.0,
+  "destruction": 90.0,
   "members": [
    {
     "name": "BAD : BOY",
@@ -515,7 +526,7 @@
    }
   ],
   "name": "Persian Empire",
-  "stars": 31,
+  "stars": 33,
   "tag": "#YQCY9L80"
  },
  "round": 3,

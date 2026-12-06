@@ -626,11 +626,44 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#PGC820VJ0",
+   "ath": 16,
+   "d": "#LPJLQVVU8",
+   "dth": 16,
+   "dur": 169,
+   "o": 58,
+   "p": 89,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#Y2CGUUPL0",
+   "ath": 15,
+   "d": "#9RUG98QRR",
+   "dth": 16,
+   "dur": 165,
+   "o": 59,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2PRCRCL90",
+   "ath": 19,
+   "d": "#R82J08GUV",
+   "dth": 19,
+   "dur": 132,
+   "o": 60,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 96.3,
+  "destruction": 99.63333333333334,
   "members": [
    {
     "name": "Rediza2",
@@ -814,12 +847,12 @@
    }
   ],
   "name": "Beta-Beeren",
-  "stars": 85,
+  "stars": 88,
   "tag": "#2LQJP2L0P"
  },
  "end": "20261206T002611.000Z",
  "opponent": {
-  "destruction": 86.53333333333333,
+  "destruction": 92.83333333333333,
   "members": [
    {
     "name": "Armando Baez⚡️",
@@ -1003,13 +1036,13 @@
    }
   ],
   "name": "NicaVengers",
-  "stars": 66,
+  "stars": 71,
   "tag": "#2J2JRLGY0"
  },
  "round": 3,
  "season": "2026-12-02",
  "start": "20261205T002611.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 30,
  "type": "cwl",
  "warTag": "#8QJ8YVGRL"
