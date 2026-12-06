@@ -230,6 +230,17 @@
    "p": 93,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#PPJPJQVRP",
+   "ath": 19,
+   "d": "#Q0RUJC9J2",
+   "dth": 19,
+   "dur": 136,
+   "o": 22,
+   "p": 85,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -333,7 +344,7 @@
  },
  "end": "20261206T160706.000Z",
  "opponent": {
-  "destruction": 36.4,
+  "destruction": 42.06666666666667,
   "members": [
    {
     "name": "فـــارس العنزي",
@@ -427,13 +438,13 @@
    }
   ],
   "name": "THE FREEDOM",
-  "stars": 13,
+  "stars": 15,
   "tag": "#LRPY29G"
  },
  "round": 3,
  "season": "2026-12-02",
  "start": "20261205T160706.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8JYUVRPP9"

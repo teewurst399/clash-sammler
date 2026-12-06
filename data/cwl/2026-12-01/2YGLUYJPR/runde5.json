@@ -1,8 +1,31 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#2PY0U8UVQ",
+   "ath": 19,
+   "d": "#889PC9V0L",
+   "dth": 19,
+   "dur": 121,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#20VPY9V90",
+   "ath": 19,
+   "d": "#8029PCUP",
+   "dth": 19,
+   "dur": 145,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 6.666666666666667,
   "members": [
    {
     "name": "M A X",
@@ -14,12 +37,6 @@
     "name": "Lu",
     "pos": 2,
     "tag": "#CQR0U8VV",
-    "th": 19
-   },
-   {
-    "name": "⚡Julian⚡",
-    "pos": 10,
-    "tag": "#PGL8RJ00V",
     "th": 19
    },
    {
@@ -83,6 +100,12 @@
     "th": 19
    },
    {
+    "name": "derSchredder",
+    "pos": 14,
+    "tag": "#LPVJY0R8P",
+    "th": 19
+   },
+   {
     "name": "FL • WeisName",
     "pos": 21,
     "tag": "#LY2PCYUCP",
@@ -96,12 +119,12 @@
    }
   ],
   "name": "Beerenbrüder",
-  "stars": 0,
+  "stars": 3,
   "tag": "#2YGLUYJPR"
  },
  "end": "20261207T155910.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 6.666666666666667,
   "members": [
    {
     "name": "参战者A\"",
@@ -195,13 +218,13 @@
    }
   ],
   "name": "SilverHaze",
-  "stars": 0,
+  "stars": 3,
   "tag": "#29JY9C0VR"
  },
  "round": 5,
  "season": "2026-12-01",
  "start": "20261206T155910.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8RL2J0VVP"

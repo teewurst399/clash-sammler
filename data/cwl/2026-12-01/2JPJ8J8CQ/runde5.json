@@ -87,11 +87,33 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#9LCPQU8GP",
+   "ath": 19,
+   "d": "#Q9YP09PJY",
+   "dth": 19,
+   "dur": 150,
+   "o": 9,
+   "p": 68,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#8GVLGCQ2C",
+   "ath": 19,
+   "d": "#L90GQ8UJ0",
+   "dth": 19,
+   "dur": 157,
+   "o": 10,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 24.733333333333334,
+  "destruction": 31.4,
   "members": [
    {
     "name": "TrainerPaul",
@@ -185,12 +207,12 @@
    }
   ],
   "name": "Pokerzone",
-  "stars": 11,
+  "stars": 14,
   "tag": "#2JPJ8J8CQ"
  },
  "end": "20261207T132137.000Z",
  "opponent": {
-  "destruction": 23.2,
+  "destruction": 27.733333333333334,
   "members": [
    {
     "name": "Leakz",
@@ -284,7 +306,7 @@
    }
   ],
   "name": "KOPI HITAM",
-  "stars": 9,
+  "stars": 11,
   "tag": "#2YQPP2VC9"
  },
  "round": 5,

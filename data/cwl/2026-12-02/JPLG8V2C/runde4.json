@@ -54,11 +54,88 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#RVPG9RL8",
+   "ath": 19,
+   "d": "#U0RC2QGV",
+   "dth": 19,
+   "dur": 180,
+   "o": 6,
+   "p": 88,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#9PU8LQYQ",
+   "ath": 19,
+   "d": "#GGJJLJ0P",
+   "dth": 19,
+   "dur": 180,
+   "o": 7,
+   "p": 85,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#9CJLUUYVU",
+   "ath": 19,
+   "d": "#PLU0RJ0G2",
+   "dth": 19,
+   "dur": 175,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YRCGQ9GLG",
+   "ath": 19,
+   "d": "#RJR9VR0",
+   "dth": 19,
+   "dur": 126,
+   "o": 9,
+   "p": 96,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#P9V0LL00",
+   "ath": 19,
+   "d": "#8UP0U0JC2",
+   "dth": 19,
+   "dur": 174,
+   "o": 10,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8UP0U0JC2",
+   "ath": 19,
+   "d": "#LLL29R8J",
+   "dth": 19,
+   "dur": 90,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2PPJR8QV",
+   "ath": 19,
+   "d": "#L2YGU0808",
+   "dth": 19,
+   "dur": 78,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 13.333333333333334,
+  "destruction": 38.733333333333334,
   "members": [
    {
     "name": "Brotbert",
@@ -152,12 +229,12 @@
    }
   ],
   "name": "GhostZone",
-  "stars": 6,
+  "stars": 16,
   "tag": "#JPLG8V2C"
  },
  "end": "20261207T140549.000Z",
  "opponent": {
-  "destruction": 20.0,
+  "destruction": 39.2,
   "members": [
    {
     "name": "kaled",
@@ -251,7 +328,7 @@
    }
   ],
   "name": "Q8_Legends",
-  "stars": 9,
+  "stars": 17,
   "tag": "#20LGRP0LY"
  },
  "round": 4,

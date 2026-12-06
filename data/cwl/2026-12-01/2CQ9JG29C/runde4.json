@@ -219,11 +219,33 @@
    "p": 68,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#QL8UYQ22V",
+   "ath": 19,
+   "d": "#GPLG22Y0Q",
+   "dth": 19,
+   "dur": 162,
+   "o": 21,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#G0CQQYYY2",
+   "ath": 19,
+   "d": "#YGU800RGL",
+   "dth": 19,
+   "dur": 116,
+   "o": 22,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 86.33333333333333,
+  "destruction": 93.0,
   "members": [
    {
     "name": "Daniel",
@@ -317,12 +339,12 @@
    }
   ],
   "name": "KiwiKartell",
-  "stars": 37,
+  "stars": 40,
   "tag": "#2CQ9JG29C"
  },
  "end": "20261206T190857.000Z",
  "opponent": {
-  "destruction": 37.333333333333336,
+  "destruction": 44.0,
   "members": [
    {
     "name": "BOOM",
@@ -416,7 +438,7 @@
    }
   ],
   "name": "LetsGetDownTo",
-  "stars": 11,
+  "stars": 14,
   "tag": "#2QGVYY0YG"
  },
  "round": 4,

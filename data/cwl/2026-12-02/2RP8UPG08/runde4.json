@@ -1,8 +1,20 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#Q0RUJC9J2",
+   "ath": 19,
+   "d": "#GP8PQQ",
+   "dth": 19,
+   "dur": 104,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 6.666666666666667,
   "members": [
    {
     "name": "G!B Betzzz",
@@ -96,7 +108,7 @@
    }
   ],
   "name": "Get Defeated!",
-  "stars": 0,
+  "stars": 3,
   "tag": "#2RP8UPG08"
  },
  "end": "20261207T160856.000Z",
@@ -201,7 +213,7 @@
  "round": 4,
  "season": "2026-12-02",
  "start": "20261206T160856.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8JL298RQV"
