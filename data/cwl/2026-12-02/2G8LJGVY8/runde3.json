@@ -318,11 +318,22 @@
    "p": 99,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#2RLC0J8V9",
+   "ath": 19,
+   "d": "#998200RJC",
+   "dth": 19,
+   "dur": 144,
+   "o": 30,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 88.33333333333333,
+  "destruction": 95.0,
   "members": [
    {
     "name": "Hunga Munga",
@@ -416,7 +427,7 @@
    }
   ],
   "name": "Clan #2G8LJGVY8",
-  "stars": 38,
+  "stars": 41,
   "tag": "#2G8LJGVY8"
  },
  "end": "20261206T134226.000Z",
@@ -521,7 +532,7 @@
  "round": 3,
  "season": "2026-12-02",
  "start": "20261205T134226.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8RYV9YLUY"
