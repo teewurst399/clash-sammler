@@ -21,11 +21,55 @@
    "p": 92,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#UUPJUQ28",
+   "ath": 19,
+   "d": "#LGY09QLY8",
+   "dth": 19,
+   "dur": 107,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2J0VRV2PR",
+   "ath": 19,
+   "d": "#2989R0R82",
+   "dth": 19,
+   "dur": 180,
+   "o": 4,
+   "p": 89,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#22LC2CVJP",
+   "ath": 19,
+   "d": "#90JC9P9RV",
+   "dth": 19,
+   "dur": 144,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YGLJY289Q",
+   "ath": 19,
+   "d": "#Y9JPYL02V",
+   "dth": 19,
+   "dur": 88,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 13.333333333333334,
   "members": [
    {
     "name": "Nikoツ",
@@ -119,12 +163,12 @@
    }
   ],
   "name": "Confusion II",
-  "stars": 0,
+  "stars": 6,
   "tag": "#2J2RY0GRL"
  },
  "end": "20261207T080258.000Z",
  "opponent": {
-  "destruction": 10.866666666666667,
+  "destruction": 23.466666666666665,
   "members": [
    {
     "name": "⚔️DYAF♦️SAMIR⚔️",
@@ -218,7 +262,7 @@
    }
   ],
   "name": "DYAF club",
-  "stars": 4,
+  "stars": 9,
   "tag": "#LUUCU0PC"
  },
  "round": 3,

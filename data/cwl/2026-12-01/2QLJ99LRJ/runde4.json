@@ -175,11 +175,33 @@
    "p": 98,
    "s": 1,
    "side": "gegner"
+  },
+  {
+   "a": "#LJG82Y9C9",
+   "ath": 19,
+   "d": "#JVPR08LR",
+   "dth": 19,
+   "dur": 162,
+   "o": 17,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#P02PC8UPU",
+   "ath": 19,
+   "d": "#PVVUCJYY2",
+   "dth": 19,
+   "dur": 144,
+   "o": 18,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 45.86666666666667,
+  "destruction": 52.53333333333333,
   "members": [
    {
     "name": "28",
@@ -273,12 +295,12 @@
    }
   ],
   "name": "Betazone",
-  "stars": 19,
+  "stars": 22,
   "tag": "#2QLJ99LRJ"
  },
  "end": "20261206T193641.000Z",
  "opponent": {
-  "destruction": 59.733333333333334,
+  "destruction": 66.4,
   "members": [
    {
     "name": "Niels",
@@ -372,7 +394,7 @@
    }
   ],
   "name": "TEAM NL",
-  "stars": 24,
+  "stars": 27,
   "tag": "#2QCCV0VUY"
  },
  "round": 4,
