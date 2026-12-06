@@ -439,11 +439,44 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#CPQ9PPL0",
+   "ath": 19,
+   "d": "#Q0RR2L8YV",
+   "dth": 19,
+   "dur": 106,
+   "o": 41,
+   "p": 65,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#GGPG9JY2C",
+   "ath": 19,
+   "d": "#YRQCJUP9",
+   "dth": 19,
+   "dur": 130,
+   "o": 42,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#28PPPUQQU",
+   "ath": 19,
+   "d": "#QUJY9UQ8Y",
+   "dth": 19,
+   "dur": 113,
+   "o": 43,
+   "p": 73,
+   "s": 1,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 60.13333333333333,
+  "destruction": 63.46666666666667,
   "members": [
    {
     "name": "Zantarx",
@@ -627,12 +660,12 @@
    }
   ],
   "name": "Beta-Beeren",
-  "stars": 48,
+  "stars": 51,
   "tag": "#2LQJP2L0P"
  },
  "end": "20261207T002614.000Z",
  "opponent": {
-  "destruction": 60.233333333333334,
+  "destruction": 64.83333333333333,
   "members": [
    {
     "name": "PODKIN",
@@ -816,7 +849,7 @@
    }
   ],
   "name": "Les Sages ll",
-  "stars": 48,
+  "stars": 51,
   "tag": "#2GQC8YLR9"
  },
  "round": 4,

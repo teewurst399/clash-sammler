@@ -120,11 +120,44 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#G90G9PJY",
+   "ath": 19,
+   "d": "#PQ2YUVCG",
+   "dth": 19,
+   "dur": 160,
+   "o": 12,
+   "p": 95,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#GQ9LLJU20",
+   "ath": 19,
+   "d": "#LQYRPRJP",
+   "dth": 19,
+   "dur": 156,
+   "o": 13,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9RYY8P2Q",
+   "ath": 19,
+   "d": "#LV2Y28C0J",
+   "dth": 19,
+   "dur": 134,
+   "o": 14,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 13.333333333333334,
+  "destruction": 20.0,
   "members": [
    {
     "name": "JN ⋆ ↣ N.I.C.O",
@@ -218,12 +251,12 @@
    }
   ],
   "name": "Confusion",
-  "stars": 6,
+  "stars": 9,
   "tag": "#2QU9JJYP"
  },
  "end": "20261207T080114.000Z",
  "opponent": {
-  "destruction": 59.46666666666667,
+  "destruction": 72.46666666666667,
   "members": [
    {
     "name": "Robinhood",
@@ -317,7 +350,7 @@
    }
   ],
   "name": "백의",
-  "stars": 25,
+  "stars": 30,
   "tag": "#LQ20RP8V"
  },
  "round": 3,

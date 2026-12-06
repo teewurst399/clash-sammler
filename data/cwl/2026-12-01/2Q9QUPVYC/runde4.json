@@ -230,6 +230,28 @@
    "p": 99,
    "s": 2,
    "side": "clan"
+  },
+  {
+   "a": "#PU8UPPQJR",
+   "ath": 19,
+   "d": "#2GP0GVGC",
+   "dth": 19,
+   "dur": 111,
+   "o": 22,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#99PQC9QP8",
+   "ath": 19,
+   "d": "#UVLCJ9RR",
+   "dth": 19,
+   "dur": 114,
+   "o": 23,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -333,7 +355,7 @@
  },
  "end": "20261206T185550.000Z",
  "opponent": {
-  "destruction": 46.666666666666664,
+  "destruction": 60.0,
   "members": [
    {
     "name": "BeeEss",
@@ -427,7 +449,7 @@
    }
   ],
   "name": "Mizoram Emperor",
-  "stars": 21,
+  "stars": 27,
   "tag": "#2G0YVPP9R"
  },
  "round": 4,

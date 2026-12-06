@@ -208,6 +208,17 @@
    "p": 83,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#C22CCR08",
+   "ath": 18,
+   "d": "#2GJYLLPCG",
+   "dth": 19,
+   "dur": 144,
+   "o": 20,
+   "p": 68,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -311,7 +322,7 @@
  },
  "end": "20261206T190857.000Z",
  "opponent": {
-  "destruction": 32.8,
+  "destruction": 37.333333333333336,
   "members": [
    {
     "name": "BOOM",
@@ -405,7 +416,7 @@
    }
   ],
   "name": "LetsGetDownTo",
-  "stars": 9,
+  "stars": 11,
   "tag": "#2QGVYY0YG"
  },
  "round": 4,

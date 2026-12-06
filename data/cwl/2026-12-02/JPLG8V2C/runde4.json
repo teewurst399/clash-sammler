@@ -1,13 +1,48 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#RJR9VR0",
+   "ath": 19,
+   "d": "#YCV2R8L2",
+   "dth": 19,
+   "dur": 160,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#U0RC2QGV",
+   "ath": 19,
+   "d": "#QYURL02CU",
+   "dth": 19,
+   "dur": 159,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 6.666666666666667,
   "members": [
    {
     "name": "Brotbert",
     "pos": 6,
     "tag": "#2UVGVRQP",
+    "th": 19
+   },
+   {
+    "name": "Unendlich",
+    "pos": 7,
+    "tag": "#8UP0U0JC2",
+    "th": 19
+   },
+   {
+    "name": "Muffin",
+    "pos": 4,
+    "tag": "#YCV2R8L2",
     "th": 19
    },
    {
@@ -53,12 +88,6 @@
     "th": 19
    },
    {
-    "name": "Ashura",
-    "pos": 10,
-    "tag": "#LJ29JGQRG",
-    "th": 19
-   },
-   {
     "name": "SMILE",
     "pos": 1,
     "tag": "#JLC2VQPU",
@@ -68,12 +97,6 @@
     "name": "EZ⚡Banana⚡",
     "pos": 16,
     "tag": "#PLU0RJ0G2",
-    "th": 19
-   },
-   {
-    "name": "⚫️BigBingo⚫️",
-    "pos": 9,
-    "tag": "#PVYQQG2LJ",
     "th": 19
    },
    {
@@ -96,12 +119,12 @@
    }
   ],
   "name": "GhostZone",
-  "stars": 0,
+  "stars": 3,
   "tag": "#JPLG8V2C"
  },
  "end": "20261207T140549.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 6.666666666666667,
   "members": [
    {
     "name": "kaled",
@@ -195,13 +218,13 @@
    }
   ],
   "name": "Q8_Legends",
-  "stars": 0,
+  "stars": 3,
   "tag": "#20LGRP0LY"
  },
  "round": 4,
  "season": "2026-12-02",
  "start": "20261206T140549.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8GL8Q0RRU"

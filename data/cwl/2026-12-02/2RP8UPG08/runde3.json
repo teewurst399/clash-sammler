@@ -197,11 +197,33 @@
    "p": 90,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#RQ2CGRVY",
+   "ath": 19,
+   "d": "#892U2GPPY",
+   "dth": 19,
+   "dur": 157,
+   "o": 19,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#L8G8GR0C9",
+   "ath": 19,
+   "d": "#98LU8R0CU",
+   "dth": 19,
+   "dur": 180,
+   "o": 20,
+   "p": 91,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 84.26666666666667,
+  "destruction": 97.0,
   "members": [
    {
     "name": "G!B Adriana",
@@ -295,7 +317,7 @@
    }
   ],
   "name": "Get Defeated!",
-  "stars": 34,
+  "stars": 39,
   "tag": "#2RP8UPG08"
  },
  "end": "20261206T160706.000Z",
