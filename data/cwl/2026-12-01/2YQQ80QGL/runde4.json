@@ -208,6 +208,17 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#8YRLUJYJR",
+   "ath": 19,
+   "d": "#Q8RPYQ9VC",
+   "dth": 19,
+   "dur": 158,
+   "o": 20,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -311,7 +322,7 @@
  },
  "end": "20261206T192413.000Z",
  "opponent": {
-  "destruction": 71.33333333333333,
+  "destruction": 78.0,
   "members": [
    {
     "name": "THE ROCKSTARS",
@@ -405,7 +416,7 @@
    }
   ],
   "name": "Ice surge",
-  "stars": 27,
+  "stars": 30,
   "tag": "#2LRLQ0YRR"
  },
  "round": 4,

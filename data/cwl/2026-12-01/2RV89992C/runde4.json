@@ -362,11 +362,55 @@
    "p": 64,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#GJ9JPLCVG",
+   "ath": 18,
+   "d": "#LQVQVR8QR",
+   "dth": 17,
+   "dur": 93,
+   "o": 34,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YY8RVCC9Q",
+   "ath": 18,
+   "d": "#GG0QY2QRQ",
+   "dth": 18,
+   "dur": 53,
+   "o": 35,
+   "p": 77,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#GRVQG8RLQ",
+   "ath": 19,
+   "d": "#8J8R988JL",
+   "dth": 18,
+   "dur": 96,
+   "o": 36,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GC9VGU0LL",
+   "ath": 18,
+   "d": "#9G9UR0PP9",
+   "dth": 18,
+   "dur": 85,
+   "o": 37,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 86.66666666666667,
+  "destruction": 93.33333333333333,
   "members": [
    {
     "name": "Dschini -L-",
@@ -550,12 +594,12 @@
    }
   ],
   "name": "FruchtLabor V",
-  "stars": 78,
+  "stars": 84,
   "tag": "#2RV89992C"
  },
  "end": "20261206T190903.000Z",
  "opponent": {
-  "destruction": 15.866666666666667,
+  "destruction": 21.766666666666666,
   "members": [
    {
     "name": "E=mc²",
@@ -739,7 +783,7 @@
    }
   ],
   "name": "CBBN LAZY CWL 9",
-  "stars": 15,
+  "stars": 20,
   "tag": "#2UPPUV0RJ"
  },
  "round": 4,
