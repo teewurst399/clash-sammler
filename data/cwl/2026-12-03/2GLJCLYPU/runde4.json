@@ -164,11 +164,33 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#9LJUL9J2R",
+   "ath": 19,
+   "d": "#9CYVQGJ9G",
+   "dth": 19,
+   "dur": 180,
+   "o": 16,
+   "p": 89,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#99Q8CJGPR",
+   "ath": 19,
+   "d": "#2GJV88L82",
+   "dth": 19,
+   "dur": 180,
+   "o": 17,
+   "p": 72,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 26.066666666666666,
+  "destruction": 32.0,
   "members": [
    {
     "name": "༺LS༻",
@@ -262,12 +284,12 @@
    }
   ],
   "name": "Northfront",
-  "stars": 10,
+  "stars": 12,
   "tag": "#2GLJCLYPU"
  },
  "end": "20261208T080738.000Z",
  "opponent": {
-  "destruction": 71.8,
+  "destruction": 76.6,
   "members": [
    {
     "name": "LUX ShinChan",
@@ -361,7 +383,7 @@
    }
   ],
   "name": "LuxAeterna CWL",
-  "stars": 31,
+  "stars": 33,
   "tag": "#2JUU809PL"
  },
  "round": 4,

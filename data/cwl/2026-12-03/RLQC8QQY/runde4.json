@@ -32,11 +32,44 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#22RJ2UR0R",
+   "ath": 19,
+   "d": "#G0CG8GRL",
+   "dth": 19,
+   "dur": 144,
+   "o": 4,
+   "p": 83,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#9VUVUYJR",
+   "ath": 19,
+   "d": "#CQYYQJUY",
+   "dth": 19,
+   "dur": 138,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#P9GYGLGRJ",
+   "ath": 19,
+   "d": "#YYP8YLJ2",
+   "dth": 19,
+   "dur": 180,
+   "o": 6,
+   "p": 94,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 12.933333333333334,
   "members": [
    {
     "name": "Tobias",
@@ -130,12 +163,12 @@
    }
   ],
   "name": "headstart",
-  "stars": 0,
+  "stars": 5,
   "tag": "#RLQC8QQY"
  },
  "end": "20261208T080441.000Z",
  "opponent": {
-  "destruction": 19.8,
+  "destruction": 25.333333333333332,
   "members": [
    {
     "name": "ll",
@@ -229,7 +262,7 @@
    }
   ],
   "name": "淺月流歌",
-  "stars": 8,
+  "stars": 10,
   "tag": "#2GR8LJ0VV"
  },
  "round": 4,
