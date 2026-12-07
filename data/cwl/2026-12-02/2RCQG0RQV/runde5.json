@@ -43,11 +43,22 @@
    "p": 91,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#9GUJG9QR",
+   "ath": 19,
+   "d": "#9LRU82CYP",
+   "dth": 19,
+   "dur": 149,
+   "o": 5,
+   "p": 80,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 5.333333333333333,
   "members": [
    {
     "name": "-VeniVidiVici-",
@@ -141,7 +152,7 @@
    }
   ],
   "name": "ButteredRecruit",
-  "stars": 0,
+  "stars": 2,
   "tag": "#2RCQG0RQV"
  },
  "end": "20261208T054636.000Z",

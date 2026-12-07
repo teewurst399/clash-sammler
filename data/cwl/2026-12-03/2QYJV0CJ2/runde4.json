@@ -1,5 +1,28 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#282PJGVP8",
+   "ath": 19,
+   "d": "#YQ2GJJCU",
+   "dth": 19,
+   "dur": 139,
+   "o": 1,
+   "p": 90,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#R8GC9RY0",
+   "ath": 19,
+   "d": "#LJPCRGPPG",
+   "dth": 19,
+   "dur": 146,
+   "o": 2,
+   "p": 97,
+   "s": 2,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
   "destruction": 0.0,
@@ -101,7 +124,7 @@
  },
  "end": "20261208T080233.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 12.466666666666667,
   "members": [
    {
     "name": "AC:) Luca",
@@ -195,13 +218,13 @@
    }
   ],
   "name": "PREDATOR LIGUE",
-  "stars": 0,
+  "stars": 4,
   "tag": "#2LL9UY9LQ"
  },
  "round": 4,
  "season": "2026-12-03",
  "start": "20261207T080233.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8QU0RYPLG"

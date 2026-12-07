@@ -318,11 +318,22 @@
    "p": 91,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#20GCPRV0R",
+   "ath": 19,
+   "d": "#2Y809VC2Y",
+   "dth": 19,
+   "dur": 170,
+   "o": 30,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 87.6,
+  "destruction": 94.26666666666667,
   "members": [
    {
     "name": "pAx",
@@ -416,7 +427,7 @@
    }
   ],
   "name": "FruchtLabor III",
-  "stars": 34,
+  "stars": 37,
   "tag": "#2RGV2UQY9"
  },
  "end": "20261207T080317.000Z",
@@ -521,7 +532,7 @@
  "round": 3,
  "season": "2026-12-03",
  "start": "20261206T080317.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8QJ2CJLVP"

@@ -1,8 +1,42 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#QJYCYYVJV",
+   "ath": 19,
+   "d": "#YCG9YR2JY",
+   "dth": 19,
+   "dur": 89,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PV0J20GCJ",
+   "ath": 19,
+   "d": "#LR8PPC2VR",
+   "dth": 19,
+   "dur": 149,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GPU2PJGVY",
+   "ath": 19,
+   "d": "#8PYL2UV2G",
+   "dth": 19,
+   "dur": 108,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 13.333333333333334,
   "members": [
    {
     "name": "BB •Nico•",
@@ -96,12 +130,12 @@
    }
   ],
   "name": "BrawlerBaller",
-  "stars": 0,
+  "stars": 6,
   "tag": "#2GCRL8L8L"
  },
  "end": "20261208T080821.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 6.666666666666667,
   "members": [
    {
     "name": "ᴹᴿメJ A H I D",
@@ -195,13 +229,13 @@
    }
   ],
   "name": "BD TIGER",
-  "stars": 0,
+  "stars": 3,
   "tag": "#2QUU89UVQ"
  },
  "round": 4,
  "season": "2026-12-03",
  "start": "20261207T080821.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8RQCU2Y09"

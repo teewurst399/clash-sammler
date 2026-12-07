@@ -1,8 +1,42 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#29U99RLCJ",
+   "ath": 19,
+   "d": "#20GCPRV0R",
+   "dth": 19,
+   "dur": 176,
+   "o": 1,
+   "p": 79,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#G0RCVCC",
+   "ath": 19,
+   "d": "#9VL8RV0GU",
+   "dth": 19,
+   "dur": 106,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QPPLCLYY",
+   "ath": 19,
+   "d": "#PPCV228UR",
+   "dth": 19,
+   "dur": 162,
+   "o": 3,
+   "p": 94,
+   "s": 2,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 12.933333333333334,
   "members": [
    {
     "name": "pAx",
@@ -96,12 +130,12 @@
    }
   ],
   "name": "FruchtLabor III",
-  "stars": 0,
+  "stars": 5,
   "tag": "#2RGV2UQY9"
  },
  "end": "20261208T080505.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 5.266666666666667,
   "members": [
    {
     "name": "｡･ﾟNorth❄️",
@@ -195,13 +229,13 @@
    }
   ],
   "name": "The Legends 1",
-  "stars": 0,
+  "stars": 2,
   "tag": "#2PGPL8CGR"
  },
  "round": 4,
  "season": "2026-12-03",
  "start": "20261207T080505.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8QJP8PGG8"

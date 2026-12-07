@@ -1,8 +1,42 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#82QYRLUG9",
+   "ath": 19,
+   "d": "#YU9V0URCY",
+   "dth": 19,
+   "dur": 127,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#L2RJCVUYJ",
+   "ath": 19,
+   "d": "#2RQCCCPUC",
+   "dth": 19,
+   "dur": 180,
+   "o": 2,
+   "p": 58,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#QV29PRCJ0",
+   "ath": 19,
+   "d": "#YGRVL2PQ0",
+   "dth": 19,
+   "dur": 134,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 8.6,
   "members": [
    {
     "name": "•KaAT Nait7•",
@@ -14,6 +48,12 @@
     "name": "LightinJin",
     "pos": 11,
     "tag": "#2VR29CLUR",
+    "th": 19
+   },
+   {
+    "name": "Flow",
+    "pos": 12,
+    "tag": "#220UVPYRP",
     "th": 19
    },
    {
@@ -143,12 +183,6 @@
     "th": 19
    },
    {
-    "name": "ToG⚡️Davidᶟ⚡️",
-    "pos": 33,
-    "tag": "#YQ922YRJR",
-    "th": 18
-   },
-   {
     "name": "Tobro",
     "pos": 4,
     "tag": "#22PVVLRLJ",
@@ -186,7 +220,7 @@
    }
   ],
   "name": "Throne_of_SRG",
-  "stars": 0,
+  "stars": 7,
   "tag": "#2CU98J0CU"
  },
  "end": "20261208T080510.000Z",
@@ -381,7 +415,7 @@
  "round": 4,
  "season": "2026-12-03",
  "start": "20261207T080510.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 30,
  "type": "cwl",
  "warTag": "#8JP8VJYUP"

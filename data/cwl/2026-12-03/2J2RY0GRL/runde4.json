@@ -1,8 +1,64 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#2U0PQLV0G",
+   "ath": 19,
+   "d": "#LV2QC0C2",
+   "dth": 19,
+   "dur": 169,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#22LC2CVJP",
+   "ath": 19,
+   "d": "#8LQJ80990",
+   "dth": 19,
+   "dur": 129,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YUJGYRCGL",
+   "ath": 19,
+   "d": "#YCLGPG2V",
+   "dth": 19,
+   "dur": 180,
+   "o": 3,
+   "p": 95,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#8RQL2UV92",
+   "ath": 19,
+   "d": "#YGLJY289Q",
+   "dth": 19,
+   "dur": 169,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PCQJ9UQ80",
+   "ath": 19,
+   "d": "#8V92UPG9L",
+   "dth": 19,
+   "dur": 180,
+   "o": 5,
+   "p": 82,
+   "s": 2,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 6.666666666666667,
   "members": [
    {
     "name": "Nikoツ",
@@ -96,12 +152,12 @@
    }
   ],
   "name": "Confusion II",
-  "stars": 0,
+  "stars": 3,
   "tag": "#2J2RY0GRL"
  },
  "end": "20261208T080309.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 25.133333333333333,
   "members": [
    {
     "name": "steveo",
@@ -195,13 +251,13 @@
    }
   ],
   "name": "THE RED ROOM",
-  "stars": 0,
+  "stars": 10,
   "tag": "#PL9VPPYP"
  },
  "round": 4,
  "season": "2026-12-03",
  "start": "20261207T080309.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8G9QV9JJV"

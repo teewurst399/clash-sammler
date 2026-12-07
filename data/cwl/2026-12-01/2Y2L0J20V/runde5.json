@@ -120,6 +120,17 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#QVJ9GPR8",
+   "ath": 19,
+   "d": "#L8LG22J80",
+   "dth": 19,
+   "dur": 180,
+   "o": 12,
+   "p": 90,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -223,7 +234,7 @@
  },
  "end": "20261207T215657.000Z",
  "opponent": {
-  "destruction": 13.333333333333334,
+  "destruction": 19.333333333333332,
   "members": [
    {
     "name": "PaPaPatrick",
@@ -317,7 +328,7 @@
    }
   ],
   "name": "Confusion CWL",
-  "stars": 6,
+  "stars": 8,
   "tag": "#2J89C9QVJ"
  },
  "round": 5,
