@@ -318,11 +318,22 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#RCR8CJ9J",
+   "ath": 19,
+   "d": "#Y0C22V9V8",
+   "dth": 19,
+   "dur": 139,
+   "o": 30,
+   "p": 78,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 85.53333333333333,
+  "destruction": 90.73333333333333,
   "members": [
    {
     "name": "DΔツLion",
@@ -416,7 +427,7 @@
    }
   ],
   "name": "Dark Angel",
-  "stars": 35,
+  "stars": 37,
   "tag": "#2JJG9RLY8"
  },
  "end": "20261207T210425.000Z",
@@ -521,7 +532,7 @@
  "round": 4,
  "season": "2026-12-02",
  "start": "20261206T210425.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8L8JPLJRV"

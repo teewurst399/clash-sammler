@@ -1,8 +1,31 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#PCY8U98LR",
+   "ath": 19,
+   "d": "#Q0ULP9GQ",
+   "dth": 19,
+   "dur": 143,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QPVU09VYG",
+   "ath": 19,
+   "d": "#L2QGQJRGG",
+   "dth": 19,
+   "dur": 137,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 13.333333333333334,
   "members": [
    {
     "name": "Bozz⚡️Bandit",
@@ -96,7 +119,7 @@
    }
   ],
   "name": "Infructus",
-  "stars": 0,
+  "stars": 6,
   "tag": "#2QQJQ2CJP"
  },
  "end": "20261208T204335.000Z",
@@ -113,6 +136,12 @@
     "name": "jgm",
     "pos": 3,
     "tag": "#ULRYCC0Q",
+    "th": 19
+   },
+   {
+    "name": "VALAIA",
+    "pos": 16,
+    "tag": "#U0VQU9YU",
     "th": 19
    },
    {
@@ -158,12 +187,6 @@
     "th": 18
    },
    {
-    "name": "DavidCR",
-    "pos": 1,
-    "tag": "#8JQP282C9",
-    "th": 19
-   },
-   {
     "name": "AC *HISHAM*",
     "pos": 7,
     "tag": "#9GGQVUU8",
@@ -201,7 +224,7 @@
  "round": 6,
  "season": "2026-12-01",
  "start": "20261207T204335.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8RQV2GJ2J"

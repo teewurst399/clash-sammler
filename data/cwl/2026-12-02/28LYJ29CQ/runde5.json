@@ -1,8 +1,20 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#8QU2V2Y",
+   "ath": 19,
+   "d": "#PQR08CRJR",
+   "dth": 19,
+   "dur": 174,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 6.666666666666667,
   "members": [
    {
     "name": " Sindaetwa",
@@ -17,9 +29,9 @@
     "th": 19
    },
    {
-    "name": "Obsi",
-    "pos": 13,
-    "tag": "#GCJV29VY",
+    "name": "FL • Dеnnis1894",
+    "pos": 14,
+    "tag": "#Q09U92PJ",
     "th": 19
    },
    {
@@ -29,15 +41,21 @@
     "th": 19
    },
    {
-    "name": "julian",
-    "pos": 5,
-    "tag": "#QGPLG8QR",
+    "name": "MiniObsi",
+    "pos": 22,
+    "tag": "#JUJ9QCUR",
     "th": 19
    },
    {
     "name": "FL • Super",
     "pos": 15,
     "tag": "#YCQYCLVRL",
+    "th": 19
+   },
+   {
+    "name": "Aurelius",
+    "pos": 10,
+    "tag": "#8QU2V2Y",
     "th": 19
    },
    {
@@ -59,6 +77,12 @@
     "th": 19
    },
    {
+    "name": "FL • Sandman",
+    "pos": 21,
+    "tag": "#PUVPC2V2C",
+    "th": 19
+   },
+   {
     "name": "FL • Bøgøtá",
     "pos": 16,
     "tag": "#PGQUP9GGL",
@@ -77,26 +101,14 @@
     "th": 19
    },
    {
-    "name": "FL • arri",
-    "pos": 11,
-    "tag": "#LVL8LYUQU",
-    "th": 19
-   },
-   {
     "name": "Moaths",
     "pos": 6,
     "tag": "#L92U2GG8C",
     "th": 19
-   },
-   {
-    "name": "FL • SASND",
-    "pos": 3,
-    "tag": "#8UC9C280U",
-    "th": 19
    }
   ],
   "name": "FruchtLabor",
-  "stars": 0,
+  "stars": 3,
   "tag": "#28LYJ29CQ"
  },
  "end": "20261208T210436.000Z",
@@ -201,7 +213,7 @@
  "round": 5,
  "season": "2026-12-02",
  "start": "20261207T210436.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8L8UQPQL9"

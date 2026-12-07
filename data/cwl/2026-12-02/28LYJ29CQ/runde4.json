@@ -296,11 +296,44 @@
    "p": 99,
    "s": 2,
    "side": "clan"
+  },
+  {
+   "a": "#8UC9C280U",
+   "ath": 19,
+   "d": "#GL222RUPU",
+   "dth": 19,
+   "dur": 169,
+   "o": 28,
+   "p": 84,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#2L0LYU22Q",
+   "ath": 19,
+   "d": "#PG8CVYGUR",
+   "dth": 19,
+   "dur": 154,
+   "o": 29,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YCU0RGUL",
+   "ath": 19,
+   "d": "#GRUUQC2Y",
+   "dth": 19,
+   "dur": 116,
+   "o": 30,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 76.6,
+  "destruction": 95.53333333333333,
   "members": [
    {
     "name": " Sindaetwa",
@@ -394,7 +427,7 @@
    }
   ],
   "name": "FruchtLabor",
-  "stars": 30,
+  "stars": 38,
   "tag": "#28LYJ29CQ"
  },
  "end": "20261207T210428.000Z",
@@ -499,7 +532,7 @@
  "round": 4,
  "season": "2026-12-02",
  "start": "20261206T210428.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8L8JPLRYR"

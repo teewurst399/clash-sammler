@@ -1,8 +1,64 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#988Y0RPU8",
+   "ath": 18,
+   "d": "#V2YY29J",
+   "dth": 19,
+   "dur": 118,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2QRY8RQY",
+   "ath": 18,
+   "d": "#2YVRUYCU9",
+   "dth": 19,
+   "dur": 113,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YCYJLUCYJ",
+   "ath": 19,
+   "d": "#229U9JV2R",
+   "dth": 19,
+   "dur": 165,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GCRRVQL2",
+   "ath": 19,
+   "d": "#YG9J2URPJ",
+   "dth": 19,
+   "dur": 154,
+   "o": 4,
+   "p": 79,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#Q2J80GLPR",
+   "ath": 19,
+   "d": "#GCRRVQL2",
+   "dth": 19,
+   "dur": 146,
+   "o": 5,
+   "p": 72,
+   "s": 1,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 11.933333333333334,
   "members": [
    {
     "name": "Pascalle1985",
@@ -96,12 +152,12 @@
    }
   ],
   "name": "HIGH LEVEL ✩",
-  "stars": 0,
+  "stars": 5,
   "tag": "#2QYUUGRGV"
  },
  "end": "20261208T202556.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 18.133333333333333,
   "members": [
    {
     "name": "frr554",
@@ -195,13 +251,13 @@
    }
   ],
   "name": "Hajdu",
-  "stars": 0,
+  "stars": 7,
   "tag": "#998GJ0QG"
  },
  "round": 6,
  "season": "2026-12-01",
  "start": "20261207T202556.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8RUY9LUCC"
