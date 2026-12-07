@@ -186,11 +186,55 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#V8LR0LC8",
+   "ath": 19,
+   "d": "#8R9CJC29L",
+   "dth": 19,
+   "dur": 131,
+   "o": 18,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8L98CP8CV",
+   "ath": 19,
+   "d": "#J98VJQPL",
+   "dth": 19,
+   "dur": 166,
+   "o": 19,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8PPV9LVPP",
+   "ath": 19,
+   "d": "#2YG8ULCC2",
+   "dth": 19,
+   "dur": 154,
+   "o": 20,
+   "p": 95,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#GULYC9VCJ",
+   "ath": 19,
+   "d": "#8CQLRCP2",
+   "dth": 19,
+   "dur": 139,
+   "o": 21,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 58.333333333333336,
+  "destruction": 65.0,
   "members": [
    {
     "name": "FL • Kaiser",
@@ -284,12 +328,12 @@
    }
   ],
   "name": "Der Obstorden",
-  "stars": 25,
+  "stars": 28,
   "tag": "#2Q8QPCUCU"
  },
  "end": "20261207T213621.000Z",
  "opponent": {
-  "destruction": 50.8,
+  "destruction": 70.46666666666667,
   "members": [
    {
     "name": "4RanqerSs",
@@ -383,7 +427,7 @@
    }
   ],
   "name": "Mathilda",
-  "stars": 20,
+  "stars": 28,
   "tag": "#ULYYCUV8"
  },
  "round": 5,

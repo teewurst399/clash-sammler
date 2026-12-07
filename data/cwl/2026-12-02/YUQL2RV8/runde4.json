@@ -252,11 +252,33 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#G02R0QR9Y",
+   "ath": 17,
+   "d": "#GQ0RR0GV",
+   "dth": 18,
+   "dur": 146,
+   "o": 24,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LPP8JGR0L",
+   "ath": 18,
+   "d": "#GP2CGGQRL",
+   "dth": 14,
+   "dur": 128,
+   "o": 25,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 84.73333333333333,
+  "destruction": 91.4,
   "members": [
    {
     "name": "Marv",
@@ -350,12 +372,12 @@
    }
   ],
   "name": "Eye Tv",
-  "stars": 38,
+  "stars": 41,
   "tag": "#YUQL2RV8"
  },
  "end": "20261207T192911.000Z",
  "opponent": {
-  "destruction": 50.733333333333334,
+  "destruction": 57.4,
   "members": [
    {
     "name": "Destiny",
@@ -449,7 +471,7 @@
    }
   ],
   "name": "Klingenbund",
-  "stars": 21,
+  "stars": 24,
   "tag": "#2JY9QR8UC"
  },
  "round": 4,
