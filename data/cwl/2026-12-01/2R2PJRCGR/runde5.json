@@ -87,6 +87,28 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#2L2UV28LR",
+   "ath": 19,
+   "d": "#QLJRP0PGY",
+   "dth": 19,
+   "dur": 180,
+   "o": 9,
+   "p": 95,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2VPRRGUP8",
+   "ath": 19,
+   "d": "#VL8RV0LJ",
+   "dth": 19,
+   "dur": 158,
+   "o": 10,
+   "p": 89,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -190,7 +212,7 @@
  },
  "end": "20261207T202033.000Z",
  "opponent": {
-  "destruction": 32.2,
+  "destruction": 44.46666666666667,
   "members": [
    {
     "name": "Elian",
@@ -284,7 +306,7 @@
    }
   ],
   "name": "Spartan Warrior",
-  "stars": 11,
+  "stars": 15,
   "tag": "#8C80Y8JQ"
  },
  "round": 5,

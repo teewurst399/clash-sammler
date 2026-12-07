@@ -120,6 +120,17 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#2RC2YRQ2Y",
+   "ath": 19,
+   "d": "#R2UQPUGL",
+   "dth": 19,
+   "dur": 153,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -223,7 +234,7 @@
  },
  "end": "20261207T202358.000Z",
  "opponent": {
-  "destruction": 60.0,
+  "destruction": 66.66666666666667,
   "members": [
    {
     "name": "Chien écrasé",
@@ -317,7 +328,7 @@
    }
   ],
   "name": "Method",
-  "stars": 27,
+  "stars": 30,
   "tag": "#2YUJC2VUP"
  },
  "round": 5,
