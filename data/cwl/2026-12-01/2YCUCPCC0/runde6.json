@@ -1,8 +1,64 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#QGCL98VGR",
+   "ath": 19,
+   "d": "#Y22U2U2LV",
+   "dth": 19,
+   "dur": 118,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#L8ULPU9JV",
+   "ath": 19,
+   "d": "#Y0YLJVVUY",
+   "dth": 19,
+   "dur": 149,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PU9VG808Q",
+   "ath": 19,
+   "d": "#2RQ9UV8J2",
+   "dth": 19,
+   "dur": 142,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LRCPJ08Q8",
+   "ath": 19,
+   "d": "#9URRRL2P",
+   "dth": 19,
+   "dur": 164,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q28VVY0PL",
+   "ath": 19,
+   "d": "#PGYYJ89Y9",
+   "dth": 19,
+   "dur": 137,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 20.0,
   "members": [
    {
     "name": "EZ⚡️Fabian⚡️",
@@ -96,12 +152,12 @@
    }
   ],
   "name": "Alphazone",
-  "stars": 0,
+  "stars": 9,
   "tag": "#2YCUCPCC0"
  },
  "end": "20261208T191832.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 13.333333333333334,
   "members": [
    {
     "name": "انت الحیات❣️",
@@ -195,13 +251,13 @@
    }
   ],
   "name": "PAK ARMY!!",
-  "stars": 0,
+  "stars": 6,
   "tag": "#GGLR0YR0"
  },
  "round": 6,
  "season": "2026-12-01",
  "start": "20261207T191832.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8RQ0U20G2"

@@ -1,8 +1,42 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#VG9PPGUR",
+   "ath": 19,
+   "d": "#9G2LY9V",
+   "dth": 19,
+   "dur": 140,
+   "o": 1,
+   "p": 92,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#LCV828P2V",
+   "ath": 19,
+   "d": "#2CRVJQJY",
+   "dth": 19,
+   "dur": 107,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#82VQGLC8",
+   "ath": 19,
+   "d": "#LV8P8P2VL",
+   "dth": 19,
+   "dur": 166,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 12.8,
   "members": [
    {
     "name": "Mo3Jo3",
@@ -96,12 +130,12 @@
    }
   ],
   "name": "Thirdzone",
-  "stars": 0,
+  "stars": 5,
   "tag": "#2GCQLVPR9"
  },
  "end": "20261208T201534.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 6.666666666666667,
   "members": [
    {
     "name": "꧁YØUYØU꧂",
@@ -195,13 +229,13 @@
    }
   ],
   "name": "*Brehoh.289*",
-  "stars": 0,
+  "stars": 3,
   "tag": "#QGQJ80LU"
  },
  "round": 6,
  "season": "2026-12-01",
  "start": "20261207T201534.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8J2C22VC9"

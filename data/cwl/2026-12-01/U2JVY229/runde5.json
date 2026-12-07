@@ -285,6 +285,50 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#29CRGJPGQ",
+   "ath": 19,
+   "d": "#9UJ2RPU0P",
+   "dth": 19,
+   "dur": 125,
+   "o": 27,
+   "p": 81,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2UYLJYQ8J",
+   "ath": 19,
+   "d": "#PRRPRQU82",
+   "dth": 19,
+   "dur": 180,
+   "o": 28,
+   "p": 99,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#PC09VCLCV",
+   "ath": 19,
+   "d": "#LYU2PPG2",
+   "dth": 19,
+   "dur": 118,
+   "o": 29,
+   "p": 87,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#8YQVPRUJV",
+   "ath": 19,
+   "d": "#2C02PYQCP",
+   "dth": 19,
+   "dur": 110,
+   "o": 30,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -388,7 +432,7 @@
  },
  "end": "20261207T192800.000Z",
  "opponent": {
-  "destruction": 70.93333333333334,
+  "destruction": 95.4,
   "members": [
    {
     "name": "Dr.Ahmed",
@@ -482,13 +526,13 @@
    }
   ],
   "name": "احلى الاصدقاء",
-  "stars": 25,
+  "stars": 34,
   "tag": "#L8PGYCUU"
  },
  "round": 5,
  "season": "2026-12-01",
  "start": "20261206T192800.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8YVV89GGR"

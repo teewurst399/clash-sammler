@@ -1,8 +1,31 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#GCYCCQR8P",
+   "ath": 19,
+   "d": "#P0G99PC8Q",
+   "dth": 19,
+   "dur": 168,
+   "o": 1,
+   "p": 89,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#GRR08G99P",
+   "ath": 19,
+   "d": "#GJGJ8C88",
+   "dth": 19,
+   "dur": 141,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 12.6,
   "members": [
    {
     "name": "sava",
@@ -96,7 +119,7 @@
    }
   ],
   "name": "#Black Stone# 4",
-  "stars": 0,
+  "stars": 5,
   "tag": "#2YLQYC29R"
  },
  "end": "20261208T194918.000Z",
@@ -146,6 +169,12 @@
     "th": 19
    },
    {
+    "name": "Blood Hound",
+    "pos": 14,
+    "tag": "#GJGJ8C88",
+    "th": 19
+   },
+   {
     "name": "Thenamesjack77",
     "pos": 11,
     "tag": "#VPQ0GC",
@@ -167,12 +196,6 @@
     "name": "DOMINATOR",
     "pos": 1,
     "tag": "#PY89UJUQL",
-    "th": 19
-   },
-   {
-    "name": "N01SE_M4KER",
-    "pos": 4,
-    "tag": "#8VU8GVLRR",
     "th": 19
    },
    {
@@ -201,7 +224,7 @@
  "round": 6,
  "season": "2026-12-01",
  "start": "20261207T194918.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8L02YR2JR"

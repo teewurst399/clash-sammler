@@ -329,6 +329,116 @@
    "p": 96,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#GLC0CVPG8",
+   "ath": 19,
+   "d": "#8LYJLUP8",
+   "dth": 19,
+   "dur": 153,
+   "o": 31,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#RUJVU98",
+   "ath": 19,
+   "d": "#G2GPC0UPJ",
+   "dth": 19,
+   "dur": 158,
+   "o": 32,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YULP8UGPL",
+   "ath": 19,
+   "d": "#LJ99C2UYY",
+   "dth": 19,
+   "dur": 180,
+   "o": 33,
+   "p": 99,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#RC8YPQGY",
+   "ath": 19,
+   "d": "#9VUGLUGGJ",
+   "dth": 19,
+   "dur": 180,
+   "o": 34,
+   "p": 90,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#P92LCLRC",
+   "ath": 19,
+   "d": "#GCU2JLJ",
+   "dth": 19,
+   "dur": 180,
+   "o": 35,
+   "p": 89,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#GLC0CVPG8",
+   "ath": 19,
+   "d": "#LJ99C2UYY",
+   "dth": 19,
+   "dur": 176,
+   "o": 36,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#RUJVU98",
+   "ath": 19,
+   "d": "#9VUGLUGGJ",
+   "dth": 19,
+   "dur": 179,
+   "o": 37,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YULP8UGPL",
+   "ath": 19,
+   "d": "#GCU2JLJ",
+   "dth": 19,
+   "dur": 163,
+   "o": 38,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#RC8YPQGY",
+   "ath": 19,
+   "d": "#P29YRVGJ",
+   "dth": 19,
+   "dur": 180,
+   "o": 39,
+   "p": 96,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#P92LCLRC",
+   "ath": 19,
+   "d": "#8GGYYJ0LQ",
+   "dth": 19,
+   "dur": 153,
+   "o": 40,
+   "p": 68,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -402,7 +512,7 @@
  },
  "end": "20261207T200432.000Z",
  "opponent": {
-  "destruction": 60.2,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Ebony Maw",
@@ -466,11 +576,11 @@
    }
   ],
   "name": "street ligue 2",
-  "stars": 19,
+  "stars": 30,
   "tag": "#2CRPJ9YYY"
  },
  "start": "20261206T200432.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 10,
  "type": "krieg"
 }

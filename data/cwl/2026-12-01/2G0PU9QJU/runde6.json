@@ -1,8 +1,86 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#Q2CUUGCR2",
+   "ath": 19,
+   "d": "#QUPY8PLC",
+   "dth": 19,
+   "dur": 121,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PQQY80RLC",
+   "ath": 19,
+   "d": "#80QQ0JCJ2",
+   "dth": 19,
+   "dur": 88,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8PRCGUU2R",
+   "ath": 19,
+   "d": "#Q2CUUGCR2",
+   "dth": 19,
+   "dur": 88,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#90YUYGYGJ",
+   "ath": 19,
+   "d": "#LQC2PPR2V",
+   "dth": 19,
+   "dur": 153,
+   "o": 4,
+   "p": 95,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#80RY29PL0",
+   "ath": 19,
+   "d": "#8JRRJLV0U",
+   "dth": 19,
+   "dur": 98,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#U2JPGRL",
+   "ath": 19,
+   "d": "#YY00VV8P",
+   "dth": 19,
+   "dur": 167,
+   "o": 6,
+   "p": 88,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#2R0CC2RCL",
+   "ath": 19,
+   "d": "#90YUYGYGJ",
+   "dth": 19,
+   "dur": 143,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 25.866666666666667,
   "members": [
    {
     "name": "Ghostface",
@@ -96,12 +174,12 @@
    }
   ],
   "name": "Evolve❤️Gaming",
-  "stars": 0,
+  "stars": 11,
   "tag": "#2G0PU9QJU"
  },
  "end": "20261208T181129.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 19.666666666666668,
   "members": [
    {
     "name": "KLAUS",
@@ -195,7 +273,7 @@
    }
   ],
   "name": "Persian War",
-  "stars": 0,
+  "stars": 8,
   "tag": "#2U09C9VVL"
  },
  "round": 6,

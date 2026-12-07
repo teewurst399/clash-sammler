@@ -1,8 +1,64 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#GC029QVVV",
+   "ath": 19,
+   "d": "#PUGJV8R8",
+   "dth": 19,
+   "dur": 145,
+   "o": 1,
+   "p": 84,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#GYLC2JC08",
+   "ath": 19,
+   "d": "#GPYJUPGU",
+   "dth": 19,
+   "dur": 151,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2VRV2URGP",
+   "ath": 19,
+   "d": "#YL2V89V9V",
+   "dth": 19,
+   "dur": 161,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PUGJV8R8",
+   "ath": 19,
+   "d": "#G2CGVYRUY",
+   "dth": 19,
+   "dur": 178,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#99RJ8LL9",
+   "ath": 19,
+   "d": "#YJV9VC9PY",
+   "dth": 19,
+   "dur": 169,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 13.333333333333334,
   "members": [
    {
     "name": "xXStelioXx",
@@ -20,12 +76,6 @@
     "name": "¥ Robin ¥",
     "pos": 12,
     "tag": "#2V9L0G8J",
-    "th": 19
-   },
-   {
-    "name": "DarkWolf",
-    "pos": 11,
-    "tag": "#CVC00QYR",
     "th": 19
    },
    {
@@ -93,15 +143,21 @@
     "pos": 4,
     "tag": "#PQCJC9C2L",
     "th": 19
+   },
+   {
+    "name": "Michael",
+    "pos": 5,
+    "tag": "#98899CP2P",
+    "th": 19
    }
   ],
   "name": "Firstzone",
-  "stars": 0,
+  "stars": 6,
   "tag": "#2YQQ80QGL"
  },
  "end": "20261208T192428.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 18.933333333333334,
   "members": [
    {
     "name": "悲傷小鳥 j",
@@ -195,13 +251,13 @@
    }
   ],
   "name": "最强 五月定级",
-  "stars": 0,
+  "stars": 8,
   "tag": "#2J8YJG9GL"
  },
  "round": 6,
  "season": "2026-12-01",
  "start": "20261207T192428.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8GLYPVQYP"

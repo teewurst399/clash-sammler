@@ -1,5 +1,28 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#L0RCLYVG8",
+   "ath": 19,
+   "d": "#8QCC82C28",
+   "dth": 19,
+   "dur": 112,
+   "o": 1,
+   "p": 85,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#QY02GVY9P",
+   "ath": 19,
+   "d": "#29L08YYRC",
+   "dth": 19,
+   "dur": 97,
+   "o": 2,
+   "p": 72,
+   "s": 2,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
   "destruction": 0.0,
@@ -101,7 +124,7 @@
  },
  "end": "20261208T200358.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 10.466666666666667,
   "members": [
    {
     "name": "DSM♦️OTAVIO²",
@@ -195,13 +218,13 @@
    }
   ],
   "name": "الدسم",
-  "stars": 0,
+  "stars": 4,
   "tag": "#YQJU0U8V"
  },
  "round": 5,
  "season": "2026-12-02",
  "start": "20261207T200358.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8RUY8L9JU"

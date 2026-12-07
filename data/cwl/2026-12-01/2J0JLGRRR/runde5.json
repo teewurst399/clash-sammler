@@ -637,11 +637,22 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#L02RYJULQ",
+   "ath": 18,
+   "d": "#G0VPCQGUU",
+   "dth": 19,
+   "dur": 97,
+   "o": 59,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 92.3,
+  "destruction": 95.63333333333334,
   "members": [
    {
     "name": "「BTR」T.TV/MB",
@@ -825,7 +836,7 @@
    }
   ],
   "name": "Get Smurfed!",
-  "stars": 81,
+  "stars": 84,
   "tag": "#2J0JLGRRR"
  },
  "end": "20261207T195515.000Z",
@@ -1020,7 +1031,7 @@
  "round": 5,
  "season": "2026-12-01",
  "start": "20261206T195515.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 30,
  "type": "cwl",
  "warTag": "#8RU8U9QUJ"

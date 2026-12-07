@@ -1,8 +1,75 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#YRRYV0VP",
+   "ath": 19,
+   "d": "#LY8VLPU",
+   "dth": 19,
+   "dur": 166,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2LPGR202",
+   "ath": 19,
+   "d": "#92CQQU0CG",
+   "dth": 19,
+   "dur": 179,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#V29090R0",
+   "ath": 19,
+   "d": "#8VJGPR9YR",
+   "dth": 19,
+   "dur": 105,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LUUJ08C8",
+   "ath": 19,
+   "d": "#2UUGQULY",
+   "dth": 19,
+   "dur": 135,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#U0YUCQUQ",
+   "ath": 19,
+   "d": "#YCVCQQRR9",
+   "dth": 19,
+   "dur": 142,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#28800UPL",
+   "ath": 19,
+   "d": "#QL8YLPJYL",
+   "dth": 19,
+   "dur": 154,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 26.666666666666668,
   "members": [
    {
     "name": "Fįkį♚",
@@ -35,6 +102,12 @@
     "th": 19
    },
    {
+    "name": "SHADOW影のロゴ",
+    "pos": 21,
+    "tag": "#LLUCLGLV0",
+    "th": 19
+   },
+   {
     "name": "Evilmode",
     "pos": 1,
     "tag": "#2UUGQULY",
@@ -59,9 +132,9 @@
     "th": 19
    },
    {
-    "name": "HZN Erik",
-    "pos": 16,
-    "tag": "#Q8YR2J8PC",
+    "name": "nhsoida",
+    "pos": 4,
+    "tag": "#LRYY8URQV",
     "th": 19
    },
    {
@@ -87,21 +160,15 @@
     "pos": 7,
     "tag": "#QL099JRLR",
     "th": 19
-   },
-   {
-    "name": "tim999",
-    "pos": 12,
-    "tag": "#20YYVGJQR",
-    "th": 19
    }
   ],
   "name": "Fourthzone",
-  "stars": 0,
+  "stars": 12,
   "tag": "#2GU0V2VCR"
  },
  "end": "20261208T200404.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 13.333333333333334,
   "members": [
    {
     "name": "محمد المدمر",
@@ -195,13 +262,13 @@
    }
   ],
   "name": "قوات القيصر..♡",
-  "stars": 0,
+  "stars": 6,
   "tag": "#YCUV29C2"
  },
  "round": 6,
  "season": "2026-12-01",
  "start": "20261207T200404.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8JPPY2QLG"

@@ -1,8 +1,97 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#YRYQ2V8R8",
+   "ath": 17,
+   "d": "#VRY88RGR",
+   "dth": 17,
+   "dur": 117,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#CUCCQJRC",
+   "ath": 19,
+   "d": "#YYG8RPYJQ",
+   "dth": 17,
+   "dur": 102,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8QVUJQ900",
+   "ath": 16,
+   "d": "#QRCGPYV9L",
+   "dth": 17,
+   "dur": 133,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GRLYPCCLR",
+   "ath": 14,
+   "d": "#QLP29V8PU",
+   "dth": 14,
+   "dur": 166,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PPYGCLUCU",
+   "ath": 19,
+   "d": "#9UV8Q29JG",
+   "dth": 18,
+   "dur": 134,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LV0Y9RRG",
+   "ath": 16,
+   "d": "#8JGY99YR2",
+   "dth": 16,
+   "dur": 102,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#CY082UQ0",
+   "ath": 19,
+   "d": "#G2G89J980",
+   "dth": 19,
+   "dur": 88,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#JR0R0LC9",
+   "ath": 16,
+   "d": "#GG0JJJUGV",
+   "dth": 16,
+   "dur": 142,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 26.666666666666668,
   "members": [
    {
     "name": "Dschini -L-",
@@ -119,12 +208,6 @@
     "th": 16
    },
    {
-    "name": "Lennon",
-    "pos": 15,
-    "tag": "#GUY0JLJLR",
-    "th": 19
-   },
-   {
     "name": "Russak",
     "pos": 3,
     "tag": "#JVUQRUP",
@@ -167,6 +250,12 @@
     "th": 19
    },
    {
+    "name": "FL • MKACUKY",
+    "pos": 14,
+    "tag": "#Y2GGRCLVJ",
+    "th": 19
+   },
+   {
     "name": "FL • Savage",
     "pos": 29,
     "tag": "#YRYQ2V8R8",
@@ -186,7 +275,7 @@
    }
   ],
   "name": "FruchtLabor V",
-  "stars": 0,
+  "stars": 24,
   "tag": "#2RV89992C"
  },
  "end": "20261208T191013.000Z",
@@ -381,7 +470,7 @@
  "round": 6,
  "season": "2026-12-01",
  "start": "20261207T191013.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 30,
  "type": "cwl",
  "warTag": "#8L02PJ88V"
