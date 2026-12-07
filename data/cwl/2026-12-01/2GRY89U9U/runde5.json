@@ -549,11 +549,44 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#2029PC9UC",
+   "ath": 19,
+   "d": "#QVJGLGV8U",
+   "dth": 19,
+   "dur": 142,
+   "o": 51,
+   "p": 80,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#QLPULQRQ8",
+   "ath": 19,
+   "d": "#GJ9C2VYGR",
+   "dth": 18,
+   "dur": 82,
+   "o": 52,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#99YL022JR",
+   "ath": 19,
+   "d": "#QLPULQRQ8",
+   "dth": 19,
+   "dur": 103,
+   "o": 53,
+   "p": 75,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 89.83333333333333,
+  "destruction": 93.16666666666667,
   "members": [
    {
     "name": "Zerbrösler",
@@ -737,12 +770,12 @@
    }
   ],
   "name": "Get Clapped!",
-  "stars": 79,
+  "stars": 82,
   "tag": "#2GRY89U9U"
  },
  "end": "20261207T185329.000Z",
  "opponent": {
-  "destruction": 69.8,
+  "destruction": 74.96666666666667,
   "members": [
    {
     "name": "AKATSUKI",
@@ -926,7 +959,7 @@
    }
   ],
   "name": "GNTT",
-  "stars": 52,
+  "stars": 56,
   "tag": "#2CU0QL2"
  },
  "round": 5,

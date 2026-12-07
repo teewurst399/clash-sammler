@@ -1,8 +1,31 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#22J8YYC2C",
+   "ath": 19,
+   "d": "#UGYC9LG8",
+   "dth": 19,
+   "dur": 134,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#UGYC9LG8",
+   "ath": 19,
+   "d": "#2RLC0J8V9",
+   "dth": 19,
+   "dur": 160,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 6.666666666666667,
   "members": [
    {
     "name": "Hunga Munga",
@@ -96,12 +119,12 @@
    }
   ],
   "name": "Clan #2G8LJGVY8",
-  "stars": 0,
+  "stars": 3,
   "tag": "#2G8LJGVY8"
  },
  "end": "20261208T134327.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 6.666666666666667,
   "members": [
    {
     "name": "⚜️⚔️KBLIM⚔️⚜️",
@@ -182,9 +205,9 @@
     "th": 19
    },
    {
-    "name": "SWT MaGNuS",
-    "pos": 3,
-    "tag": "#L2YCV298P",
+    "name": "SWT AXEL❄️",
+    "pos": 10,
+    "tag": "#C2G2JG9J",
     "th": 19
    },
    {
@@ -195,13 +218,13 @@
    }
   ],
   "name": "PaiN Gaming",
-  "stars": 0,
+  "stars": 3,
   "tag": "#2RYVRJPL"
  },
  "round": 5,
  "season": "2026-12-02",
  "start": "20261207T134327.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8RL9RUYRC"

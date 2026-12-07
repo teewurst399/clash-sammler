@@ -120,11 +120,33 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#99RPV9GVV",
+   "ath": 19,
+   "d": "#PR2L0090Q",
+   "dth": 19,
+   "dur": 107,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YJC99UCVR",
+   "ath": 19,
+   "d": "#90QLRLRPG",
+   "dth": 19,
+   "dur": 104,
+   "o": 13,
+   "p": 96,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 48.06666666666667,
+  "destruction": 61.13333333333333,
   "members": [
    {
     "name": "DΔツLion",
@@ -218,7 +240,7 @@
    }
   ],
   "name": "Dark Angel",
-  "stars": 22,
+  "stars": 27,
   "tag": "#2JJG9RLY8"
  },
  "end": "20261207T210425.000Z",

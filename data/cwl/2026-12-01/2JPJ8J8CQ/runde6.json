@@ -1,8 +1,86 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#G20GVJGUG",
+   "ath": 19,
+   "d": "#VVYJ9YLQ",
+   "dth": 19,
+   "dur": 180,
+   "o": 1,
+   "p": 86,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#P2UP8CRQ8",
+   "ath": 19,
+   "d": "#9QRV2GR",
+   "dth": 19,
+   "dur": 154,
+   "o": 2,
+   "p": 94,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#VVYJ9YLQ",
+   "ath": 19,
+   "d": "#P2UP8CRQ8",
+   "dth": 19,
+   "dur": 149,
+   "o": 3,
+   "p": 98,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#99JJY9RP",
+   "ath": 19,
+   "d": "#QPJ9UJP2P",
+   "dth": 19,
+   "dur": 162,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8GVLGCQ2C",
+   "ath": 19,
+   "d": "#8VUGY2G9",
+   "dth": 19,
+   "dur": 142,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#R0GRRUC2",
+   "ath": 19,
+   "d": "#2CCYJQLYR",
+   "dth": 19,
+   "dur": 175,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#89RR0RCCV",
+   "ath": 19,
+   "d": "#802LYCPG2",
+   "dth": 19,
+   "dur": 134,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 19.866666666666667,
   "members": [
    {
     "name": "Phobos",
@@ -96,12 +174,12 @@
    }
   ],
   "name": "Pokerzone",
-  "stars": 0,
+  "stars": 8,
   "tag": "#2JPJ8J8CQ"
  },
  "end": "20261208T132240.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 18.666666666666668,
   "members": [
    {
     "name": "❤️chung én❤️",
@@ -195,13 +273,13 @@
    }
   ],
   "name": "Xin 1 Lần Thua",
-  "stars": 0,
+  "stars": 6,
   "tag": "#2J8RY9LJJ"
  },
  "round": 6,
  "season": "2026-12-01",
  "start": "20261207T132240.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8JL988RVQ"

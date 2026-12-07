@@ -1,8 +1,119 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#L089U20U0",
+   "ath": 19,
+   "d": "#QVVP2C8YY",
+   "dth": 19,
+   "dur": 151,
+   "o": 1,
+   "p": 77,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#G9QL2VLV8",
+   "ath": 19,
+   "d": "#29Q9Q00UR",
+   "dth": 19,
+   "dur": 180,
+   "o": 2,
+   "p": 99,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#G28VUG2C9",
+   "ath": 19,
+   "d": "#LJ8CJ8QJ",
+   "dth": 19,
+   "dur": 168,
+   "o": 3,
+   "p": 88,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#LJ8CJ8QJ",
+   "ath": 19,
+   "d": "#G299P8URP",
+   "dth": 19,
+   "dur": 159,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#G80C08LJ2",
+   "ath": 19,
+   "d": "#RQLL8QV",
+   "dth": 19,
+   "dur": 132,
+   "o": 5,
+   "p": 90,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#Y898YJY",
+   "ath": 19,
+   "d": "#G9QL2VLV8",
+   "dth": 19,
+   "dur": 152,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#G2G0GQU0L",
+   "ath": 19,
+   "d": "#92JVL0C2",
+   "dth": 19,
+   "dur": 161,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QQ8VCVQPJ",
+   "ath": 19,
+   "d": "#G28VUG2C9",
+   "dth": 19,
+   "dur": 132,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9CQJPCVL",
+   "ath": 19,
+   "d": "#Y898YJY",
+   "dth": 19,
+   "dur": 149,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YJJC808P2",
+   "ath": 19,
+   "d": "#G80C08LJ2",
+   "dth": 19,
+   "dur": 165,
+   "o": 10,
+   "p": 91,
+   "s": 2,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 26.066666666666666,
   "members": [
    {
     "name": "{HG} Kratos",
@@ -96,12 +207,12 @@
    }
   ],
   "name": "Hoher Geheimrat",
-  "stars": 0,
+  "stars": 11,
   "tag": "#2PP2GYRGL"
  },
  "end": "20261208T125029.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 36.93333333333333,
   "members": [
    {
     "name": "loving moon",
@@ -195,7 +306,7 @@
    }
   ],
   "name": "黄金手指",
-  "stars": 0,
+  "stars": 13,
   "tag": "#2RPRP0UPP"
  },
  "round": 6,

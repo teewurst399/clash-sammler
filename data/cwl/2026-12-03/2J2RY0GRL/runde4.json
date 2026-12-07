@@ -109,11 +109,33 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#JVPCR0YU",
+   "ath": 19,
+   "d": "#QRQVJ8L09",
+   "dth": 19,
+   "dur": 180,
+   "o": 11,
+   "p": 82,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#LGY09QLY8",
+   "ath": 19,
+   "d": "#8U0VQVLLQ",
+   "dth": 19,
+   "dur": 108,
+   "o": 12,
+   "p": 76,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 20.0,
+  "destruction": 25.066666666666666,
   "members": [
    {
     "name": "Nikoツ",
@@ -207,12 +229,12 @@
    }
   ],
   "name": "Confusion II",
-  "stars": 9,
+  "stars": 11,
   "tag": "#2J2RY0GRL"
  },
  "end": "20261208T080309.000Z",
  "opponent": {
-  "destruction": 41.2,
+  "destruction": 46.666666666666664,
   "members": [
    {
     "name": "steveo",
@@ -306,7 +328,7 @@
    }
   ],
   "name": "THE RED ROOM",
-  "stars": 15,
+  "stars": 17,
   "tag": "#PL9VPPYP"
  },
  "round": 4,
