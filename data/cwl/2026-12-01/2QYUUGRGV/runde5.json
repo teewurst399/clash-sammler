@@ -131,11 +131,33 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#LJV8U02R2",
+   "ath": 19,
+   "d": "#GYU20Q2J",
+   "dth": 19,
+   "dur": 119,
+   "o": 13,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Q0YRGVJUL",
+   "ath": 19,
+   "d": "#UYQ22JQ2",
+   "dth": 19,
+   "dur": 180,
+   "o": 14,
+   "p": 90,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 12.333333333333334,
+  "destruction": 25.0,
   "members": [
    {
     "name": "Pascalle1985",
@@ -229,7 +251,7 @@
    }
   ],
   "name": "HIGH LEVEL ✩",
-  "stars": 5,
+  "stars": 10,
   "tag": "#2QYUUGRGV"
  },
  "end": "20261207T202358.000Z",

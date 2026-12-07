@@ -395,6 +395,28 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#P2C88GPP2",
+   "ath": 19,
+   "d": "#9YU2QR9GV",
+   "dth": 19,
+   "dur": 123,
+   "o": 37,
+   "p": 69,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2CRVCGL8G",
+   "ath": 17,
+   "d": "#2UJ8RRGUP",
+   "dth": 19,
+   "dur": 143,
+   "o": 38,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -588,7 +610,7 @@
  },
  "end": "20261207T185329.000Z",
  "opponent": {
-  "destruction": 48.93333333333333,
+  "destruction": 54.56666666666667,
   "members": [
    {
     "name": "AKATSUKI",
@@ -772,7 +794,7 @@
    }
   ],
   "name": "GNTT",
-  "stars": 37,
+  "stars": 42,
   "tag": "#2CU0QL2"
  },
  "round": 5,

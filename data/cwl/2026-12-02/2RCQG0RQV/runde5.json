@@ -1,5 +1,50 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#2RJRQPR8Q",
+   "ath": 19,
+   "d": "#9R92UYRUC",
+   "dth": 19,
+   "dur": 156,
+   "o": 1,
+   "p": 79,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#80Q0LCLCG",
+   "ath": 19,
+   "d": "#LGR9QP8LU",
+   "dth": 19,
+   "dur": 180,
+   "o": 2,
+   "p": 87,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#9LRU82CYP",
+   "ath": 19,
+   "d": "#QL08QYVR0",
+   "dth": 19,
+   "dur": 180,
+   "o": 3,
+   "p": 79,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#9UJGVP2Y0",
+   "ath": 19,
+   "d": "#Q9GUQ0J2Q",
+   "dth": 19,
+   "dur": 154,
+   "o": 4,
+   "p": 91,
+   "s": 2,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
   "destruction": 0.0,
@@ -101,7 +146,7 @@
  },
  "end": "20261208T054636.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 22.4,
   "members": [
    {
     "name": "Rorro el guapo",
@@ -195,7 +240,7 @@
    }
   ],
   "name": "Turin ✨",
-  "stars": 0,
+  "stars": 7,
   "tag": "#L8JYCQC"
  },
  "round": 5,
