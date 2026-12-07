@@ -54,11 +54,55 @@
    "p": 92,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#9GJJPRRQJ",
+   "ath": 19,
+   "d": "#C2G2JG9J",
+   "dth": 19,
+   "dur": 151,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QQLVVJL9R",
+   "ath": 19,
+   "d": "#2C0U0YVUY",
+   "dth": 19,
+   "dur": 130,
+   "o": 7,
+   "p": 83,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#2C0U0YVUY",
+   "ath": 19,
+   "d": "#JV2PV",
+   "dth": 19,
+   "dur": 159,
+   "o": 8,
+   "p": 76,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#GVJVGC0P",
+   "ath": 19,
+   "d": "#9CYJG2VRP",
+   "dth": 19,
+   "dur": 180,
+   "o": 9,
+   "p": 97,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 18.8,
+  "destruction": 31.0,
   "members": [
    {
     "name": "Hunga Munga",
@@ -152,12 +196,12 @@
    }
   ],
   "name": "Clan #2G8LJGVY8",
-  "stars": 8,
+  "stars": 13,
   "tag": "#2G8LJGVY8"
  },
  "end": "20261208T134327.000Z",
  "opponent": {
-  "destruction": 12.8,
+  "destruction": 24.333333333333332,
   "members": [
    {
     "name": "⚜️⚔️KBLIM⚔️⚜️",
@@ -251,7 +295,7 @@
    }
   ],
   "name": "PaiN Gaming",
-  "stars": 5,
+  "stars": 9,
   "tag": "#2RYVRJPL"
  },
  "round": 5,

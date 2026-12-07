@@ -1,8 +1,53 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#LUQ8V9J",
+   "ath": 19,
+   "d": "#CQR0U8VV",
+   "dth": 19,
+   "dur": 156,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#G88V09JCP",
+   "ath": 19,
+   "d": "#8029PCUP",
+   "dth": 19,
+   "dur": 159,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LQQJ9L9QY",
+   "ath": 19,
+   "d": "#82YGRVPRV",
+   "dth": 19,
+   "dur": 168,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#JCCRVY0R",
+   "ath": 19,
+   "d": "#LU0C28LQR",
+   "dth": 19,
+   "dur": 161,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 13.333333333333334,
   "members": [
    {
     "name": "M A X",
@@ -96,12 +141,12 @@
    }
   ],
   "name": "Beerenbrüder",
-  "stars": 0,
+  "stars": 6,
   "tag": "#2YGLUYJPR"
  },
  "end": "20261208T155919.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 13.333333333333334,
   "members": [
    {
     "name": "天束幽花",
@@ -195,13 +240,13 @@
    }
   ],
   "name": "瑞志书阁",
-  "stars": 0,
+  "stars": 6,
   "tag": "#2QGCPYVP2"
  },
  "round": 6,
  "season": "2026-12-01",
  "start": "20261207T155919.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8RL9VRJCP"

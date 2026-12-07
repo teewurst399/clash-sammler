@@ -241,11 +241,33 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#PJ20RLUG",
+   "ath": 19,
+   "d": "#Q9VJGU0UR",
+   "dth": 19,
+   "dur": 122,
+   "o": 23,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LCVP2VULU",
+   "ath": 19,
+   "d": "#Y8J2R8YR",
+   "dth": 18,
+   "dur": 106,
+   "o": 24,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 71.66666666666667,
+  "destruction": 78.33333333333333,
   "members": [
    {
     "name": "FL • Kaiser",
@@ -339,12 +361,12 @@
    }
   ],
   "name": "Der Obstorden",
-  "stars": 31,
+  "stars": 34,
   "tag": "#2Q8QPCUCU"
  },
  "end": "20261207T213621.000Z",
  "opponent": {
-  "destruction": 70.46666666666667,
+  "destruction": 77.13333333333334,
   "members": [
    {
     "name": "4RanqerSs",
@@ -438,7 +460,7 @@
    }
   ],
   "name": "Mathilda",
-  "stars": 28,
+  "stars": 31,
   "tag": "#ULYYCUV8"
  },
  "round": 5,

@@ -109,11 +109,55 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#G0GQG8VPV",
+   "ath": 18,
+   "d": "#L8C0VJU82",
+   "dth": 19,
+   "dur": 163,
+   "o": 11,
+   "p": 93,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2GQ0JQUGY",
+   "ath": 19,
+   "d": "#2VG28PR08",
+   "dth": 17,
+   "dur": 123,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#G9RUYYP2",
+   "ath": 19,
+   "d": "#GVY0QC80",
+   "dth": 19,
+   "dur": 153,
+   "o": 13,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8UQ8PUVG",
+   "ath": 19,
+   "d": "#82CCVCQ89",
+   "dth": 19,
+   "dur": 158,
+   "o": 14,
+   "p": 89,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 24.6,
+  "destruction": 43.86666666666667,
   "members": [
    {
     "name": "kdg007",
@@ -207,12 +251,12 @@
    }
   ],
   "name": "RAMMBOCK",
-  "stars": 10,
+  "stars": 18,
   "tag": "#2JU0YJUQP"
  },
  "end": "20261207T214939.000Z",
  "opponent": {
-  "destruction": 34.53333333333333,
+  "destruction": 40.733333333333334,
   "members": [
    {
     "name": "ScarfaceDuGheto",
@@ -306,7 +350,7 @@
    }
   ],
   "name": "TEMPLIERS",
-  "stars": 13,
+  "stars": 15,
   "tag": "#22LQCQYR2"
  },
  "round": 5,

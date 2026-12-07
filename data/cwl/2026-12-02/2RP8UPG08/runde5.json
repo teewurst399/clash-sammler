@@ -1,8 +1,31 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#8V9P9JJQL",
+   "ath": 19,
+   "d": "#G8YRU88GQ",
+   "dth": 19,
+   "dur": 108,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YPU99RQV0",
+   "ath": 19,
+   "d": "#LL9VP228G",
+   "dth": 19,
+   "dur": 119,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 13.333333333333334,
   "members": [
    {
     "name": "G!B Betzzz",
@@ -96,7 +119,7 @@
    }
   ],
   "name": "Get Defeated!",
-  "stars": 0,
+  "stars": 6,
   "tag": "#2RP8UPG08"
  },
  "end": "20261208T160907.000Z",
@@ -131,7 +154,7 @@
     "name": "MWG ʕᵔᴥᵔʔ",
     "pos": 17,
     "tag": "#L282QJPGY",
-    "th": 18
+    "th": 19
    },
    {
     "name": "Tiigraz",
@@ -201,7 +224,7 @@
  "round": 5,
  "season": "2026-12-02",
  "start": "20261207T160907.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8JL9LPLLQ"

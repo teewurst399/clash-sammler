@@ -1,8 +1,53 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#92YJY2UQL",
+   "ath": 19,
+   "d": "#PPVQVRPQY",
+   "dth": 19,
+   "dur": 119,
+   "o": 1,
+   "p": 70,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#2CYCQG0CC",
+   "ath": 19,
+   "d": "#2VRRCQ8PQ",
+   "dth": 19,
+   "dur": 165,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PCVVJY9GQ",
+   "ath": 19,
+   "d": "#90RY8GJ2Q",
+   "dth": 18,
+   "dur": 147,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#JCY0VULR",
+   "ath": 18,
+   "d": "#82U02088Q",
+   "dth": 18,
+   "dur": 128,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 10.0,
   "members": [
    {
     "name": "FL • SKINNYJIMM",
@@ -89,12 +134,6 @@
     "th": 19
    },
    {
-    "name": "EiS❄️Tee",
-    "pos": 18,
-    "tag": "#90P8LL2P",
-    "th": 19
-   },
-   {
     "name": "Bowler",
     "pos": 28,
     "tag": "#PCVVJY9GQ",
@@ -155,6 +194,12 @@
     "th": 18
    },
    {
+    "name": "oliver1815",
+    "pos": 9,
+    "tag": "#2CYCQG0CC",
+    "th": 19
+   },
+   {
     "name": "lord ernst",
     "pos": 5,
     "tag": "#Q9QGUVGVR",
@@ -186,12 +231,12 @@
    }
   ],
   "name": "HolzFrucht",
-  "stars": 0,
+  "stars": 9,
   "tag": "#2JVU2R8Y9"
  },
  "end": "20261208T163556.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 2.3333333333333335,
   "members": [
    {
     "name": "Scobilly",
@@ -375,13 +420,13 @@
    }
   ],
   "name": "EVER KISS",
-  "stars": 0,
+  "stars": 1,
   "tag": "#GGU0RG82"
  },
  "round": 6,
  "season": "2026-12-01",
  "start": "20261207T163556.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 30,
  "type": "cwl",
  "warTag": "#8J89JP9QJ"

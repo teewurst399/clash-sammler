@@ -1,8 +1,97 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#2PLQCJ0UG",
+   "ath": 19,
+   "d": "#22202VJPG",
+   "dth": 19,
+   "dur": 180,
+   "o": 1,
+   "p": 95,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#QQJCQVL9Q",
+   "ath": 19,
+   "d": "#29GVCULQR",
+   "dth": 19,
+   "dur": 116,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YJJ0CRJ0V",
+   "ath": 19,
+   "d": "#QQJCQVL9Q",
+   "dth": 19,
+   "dur": 149,
+   "o": 3,
+   "p": 96,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#282QCL8P0",
+   "ath": 19,
+   "d": "#9YYGP0J9",
+   "dth": 19,
+   "dur": 136,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9YYGP0J9",
+   "ath": 19,
+   "d": "#QRJGG0J0L",
+   "dth": 19,
+   "dur": 168,
+   "o": 5,
+   "p": 86,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#JQVUGYJ9",
+   "ath": 19,
+   "d": "#282QCL8P0",
+   "dth": 19,
+   "dur": 114,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#22202VJPG",
+   "ath": 19,
+   "d": "#Y2Q0GC08",
+   "dth": 19,
+   "dur": 156,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#P9UYPU2U0",
+   "ath": 19,
+   "d": "#QU8Y8P0PC",
+   "dth": 19,
+   "dur": 157,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 31.8,
   "members": [
    {
     "name": "Minh",
@@ -96,12 +185,12 @@
    }
   ],
   "name": "RoCk NaTiOn",
-  "stars": 0,
+  "stars": 11,
   "tag": "#VP8C2GJ9"
  },
  "end": "20261208T162231.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 20.0,
   "members": [
    {
     "name": "马服策划没马",
@@ -195,13 +284,13 @@
    }
   ],
   "name": "黎明",
-  "stars": 0,
+  "stars": 9,
   "tag": "#2QU9298YR"
  },
  "round": 6,
  "season": "2026-12-01",
  "start": "20261207T162231.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8LU0YV92L"

@@ -230,6 +230,17 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#29QRRPQ9L",
+   "ath": 19,
+   "d": "#GLVU89UP",
+   "dth": 19,
+   "dur": 150,
+   "o": 22,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -333,7 +344,7 @@
  },
  "end": "20261207T235134.000Z",
  "opponent": {
-  "destruction": 59.0,
+  "destruction": 65.66666666666667,
   "members": [
    {
     "name": "Ramoo",
@@ -427,7 +438,7 @@
    }
   ],
   "name": "Des Pro",
-  "stars": 25,
+  "stars": 28,
   "tag": "#229VRPRPQ"
  },
  "round": 5,
