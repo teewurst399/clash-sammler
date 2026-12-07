@@ -285,6 +285,50 @@
    "p": 2,
    "s": 1,
    "side": "clan"
+  },
+  {
+   "a": "#GCU2JLJ",
+   "ath": 19,
+   "d": "#GQ8CPY9JJ",
+   "dth": 19,
+   "dur": 13,
+   "o": 27,
+   "p": 2,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#GCU2JLJ",
+   "ath": 19,
+   "d": "#PJV0YULL",
+   "dth": 19,
+   "dur": 22,
+   "o": 28,
+   "p": 4,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#PJV0YULL",
+   "ath": 19,
+   "d": "#QPVU09VYG",
+   "dth": 19,
+   "dur": 104,
+   "o": 29,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PJV0YULL",
+   "ath": 19,
+   "d": "#GCU2JLJ",
+   "dth": 19,
+   "dur": 180,
+   "o": 30,
+   "p": 96,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -358,7 +402,7 @@
  },
  "end": "20261207T200432.000Z",
  "opponent": {
-  "destruction": 40.6,
+  "destruction": 60.2,
   "members": [
    {
     "name": "Ebony Maw",
@@ -422,7 +466,7 @@
    }
   ],
   "name": "street ligue 2",
-  "stars": 14,
+  "stars": 19,
   "tag": "#2CRPJ9YYY"
  },
  "start": "20261206T200432.000Z",

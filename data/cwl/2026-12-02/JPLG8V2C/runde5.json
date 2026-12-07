@@ -76,11 +76,55 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#L99QV2YG8",
+   "ath": 19,
+   "d": "#LJ29JGQRG",
+   "dth": 19,
+   "dur": 168,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#RC9PJJ0G",
+   "ath": 19,
+   "d": "#PVYQQG2LJ",
+   "dth": 19,
+   "dur": 101,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#CPQRPYLL",
+   "ath": 19,
+   "d": "#PLU0RJ0G2",
+   "dth": 19,
+   "dur": 130,
+   "o": 10,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2UVGVRQP",
+   "ath": 19,
+   "d": "#RC9PJJ0G",
+   "dth": 19,
+   "dur": 170,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 24.4,
+  "destruction": 31.066666666666666,
   "members": [
    {
     "name": "Brotbert",
@@ -174,12 +218,12 @@
    }
   ],
   "name": "GhostZone",
-  "stars": 11,
+  "stars": 14,
   "tag": "#JPLG8V2C"
  },
  "end": "20261208T140603.000Z",
  "opponent": {
-  "destruction": 19.333333333333332,
+  "destruction": 39.333333333333336,
   "members": [
    {
     "name": "Solo",
@@ -273,7 +317,7 @@
    }
   ],
   "name": "Phoenix Reborn",
-  "stars": 8,
+  "stars": 17,
   "tag": "#28VUPJRPU"
  },
  "round": 5,

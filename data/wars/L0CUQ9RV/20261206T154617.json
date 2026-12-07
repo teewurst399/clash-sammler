@@ -1,0 +1,130 @@
+{
+ "attacks": [
+  {
+   "a": "#YP0R0CGQU",
+   "ath": 19,
+   "d": "#2RQLLUYU",
+   "dth": 19,
+   "dur": 131,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YP0R0CGQU",
+   "ath": 19,
+   "d": "#Y9JQY2P8",
+   "dth": 19,
+   "dur": 134,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GG0J2RR82",
+   "ath": 19,
+   "d": "#PGUVQGUQJ",
+   "dth": 19,
+   "dur": 83,
+   "o": 3,
+   "p": 69,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#GG0J2RR82",
+   "ath": 19,
+   "d": "#YP0R0CGQU",
+   "dth": 19,
+   "dur": 180,
+   "o": 4,
+   "p": 79,
+   "s": 2,
+   "side": "gegner"
+  }
+ ],
+ "attacksPerMember": 2,
+ "clan": {
+  "destruction": 40.0,
+  "members": [
+   {
+    "name": "VTC BERLIN",
+    "pos": 1,
+    "tag": "#PGYY00UL0",
+    "th": 19
+   },
+   {
+    "name": "AN.NAYAK",
+    "pos": 5,
+    "tag": "#PGUVQGUQJ",
+    "th": 19
+   },
+   {
+    "name": "Kratos",
+    "pos": 3,
+    "tag": "#P0VL2GJC",
+    "th": 19
+   },
+   {
+    "name": "Americano",
+    "pos": 2,
+    "tag": "#8J8R2PCJ",
+    "th": 19
+   },
+   {
+    "name": "BAX ✨WEIWEI✨",
+    "pos": 4,
+    "tag": "#YP0R0CGQU",
+    "th": 19
+   }
+  ],
+  "name": "3 Star in SUN",
+  "stars": 6,
+  "tag": "#L0CUQ9RV"
+ },
+ "end": "20261208T144617.000Z",
+ "opponent": {
+  "destruction": 29.6,
+  "members": [
+   {
+    "name": "✨Ali✨",
+    "pos": 2,
+    "tag": "#Y9JQY2P8",
+    "th": 19
+   },
+   {
+    "name": "✨ Miss Xixon ✨",
+    "pos": 3,
+    "tag": "#8PU28YPP",
+    "th": 19
+   },
+   {
+    "name": "Rio°∆04_06_19∆°",
+    "pos": 1,
+    "tag": "#2RQLLUYU",
+    "th": 19
+   },
+   {
+    "name": "⚡️LongKa⚡️",
+    "pos": 4,
+    "tag": "#YU22C0VR",
+    "th": 19
+   },
+   {
+    "name": "150HHT",
+    "pos": 5,
+    "tag": "#GG0J2RR82",
+    "th": 19
+   }
+  ],
+  "name": "Sài Gòn 2811",
+  "stars": 4,
+  "tag": "#2UG20LV0P"
+ },
+ "start": "20261207T144617.000Z",
+ "state": "inWar",
+ "teamSize": 5,
+ "type": "krieg"
+}

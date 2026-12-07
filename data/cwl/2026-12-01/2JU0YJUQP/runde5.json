@@ -186,6 +186,28 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#2092G09U8",
+   "ath": 18,
+   "d": "#8882J820C",
+   "dth": 19,
+   "dur": 132,
+   "o": 18,
+   "p": 74,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2P0Y992CR",
+   "ath": 19,
+   "d": "#90LRLUPJ",
+   "dth": 19,
+   "dur": 174,
+   "o": 19,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -289,7 +311,7 @@
  },
  "end": "20261207T214939.000Z",
  "opponent": {
-  "destruction": 60.733333333333334,
+  "destruction": 72.33333333333333,
   "members": [
    {
     "name": "ScarfaceDuGheto",
@@ -383,7 +405,7 @@
    }
   ],
   "name": "TEMPLIERS",
-  "stars": 24,
+  "stars": 29,
   "tag": "#22LQCQYR2"
  },
  "round": 5,

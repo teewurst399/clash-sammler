@@ -87,11 +87,33 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#8LYJLUP8",
+   "ath": 19,
+   "d": "#G88V09JCP",
+   "dth": 19,
+   "dur": 178,
+   "o": 9,
+   "p": 79,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#22V099G8",
+   "ath": 19,
+   "d": "#LGVQ8YYPV",
+   "dth": 19,
+   "dur": 180,
+   "o": 10,
+   "p": 82,
+   "s": 1,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 26.333333333333332,
+  "destruction": 31.6,
   "members": [
    {
     "name": "M A X",
@@ -185,12 +207,12 @@
    }
   ],
   "name": "Beerenbrüder",
-  "stars": 11,
+  "stars": 13,
   "tag": "#2YGLUYJPR"
  },
  "end": "20261208T155919.000Z",
  "opponent": {
-  "destruction": 26.666666666666668,
+  "destruction": 32.13333333333333,
   "members": [
    {
     "name": "天束幽花",
@@ -284,7 +306,7 @@
    }
   ],
   "name": "瑞志书阁",
-  "stars": 12,
+  "stars": 13,
   "tag": "#2QGCPYVP2"
  },
  "round": 6,
