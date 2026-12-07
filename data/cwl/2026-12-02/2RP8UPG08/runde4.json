@@ -296,11 +296,33 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#U80R2VLL",
+   "ath": 19,
+   "d": "#CGJ8CGCP",
+   "dth": 19,
+   "dur": 112,
+   "o": 28,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2Y9VUY02L",
+   "ath": 19,
+   "d": "#288LGRVR2",
+   "dth": 19,
+   "dur": 170,
+   "o": 29,
+   "p": 70,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 82.26666666666667,
+  "destruction": 93.6,
   "members": [
    {
     "name": "G!B Betzzz",
@@ -394,7 +416,7 @@
    }
   ],
   "name": "Get Defeated!",
-  "stars": 32,
+  "stars": 37,
   "tag": "#2RP8UPG08"
  },
  "end": "20261207T160856.000Z",
