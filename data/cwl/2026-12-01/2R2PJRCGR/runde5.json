@@ -109,11 +109,55 @@
    "p": 89,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#PQY22CPJP",
+   "ath": 19,
+   "d": "#LL0Q8GP2C",
+   "dth": 19,
+   "dur": 110,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PC0VP20QP",
+   "ath": 19,
+   "d": "#Y2YCY2GJJ",
+   "dth": 19,
+   "dur": 180,
+   "o": 12,
+   "p": 86,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#YLYLRUUP",
+   "ath": 19,
+   "d": "#9L9GCR9L",
+   "dth": 19,
+   "dur": 121,
+   "o": 13,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#82PGLY9YV",
+   "ath": 18,
+   "d": "#99Q0UY0VJ",
+   "dth": 19,
+   "dur": 137,
+   "o": 14,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 19.333333333333332,
+  "destruction": 32.666666666666664,
   "members": [
    {
     "name": "Michi",
@@ -207,12 +251,12 @@
    }
   ],
   "name": "the forgotten",
-  "stars": 7,
+  "stars": 13,
   "tag": "#2R2PJRCGR"
  },
  "end": "20261207T202033.000Z",
  "opponent": {
-  "destruction": 44.46666666666667,
+  "destruction": 56.86666666666667,
   "members": [
    {
     "name": "Elian",
@@ -306,7 +350,7 @@
    }
   ],
   "name": "Spartan Warrior",
-  "stars": 15,
+  "stars": 20,
   "tag": "#8C80Y8JQ"
  },
  "round": 5,

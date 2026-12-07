@@ -120,11 +120,33 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#GLVU89UP",
+   "ath": 19,
+   "d": "#PVQ9G980V",
+   "dth": 19,
+   "dur": 129,
+   "o": 12,
+   "p": 76,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#PVQ9G980V",
+   "ath": 19,
+   "d": "#2CGLPRGQU",
+   "dth": 19,
+   "dur": 135,
+   "o": 13,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 45.4,
+  "destruction": 50.46666666666667,
   "members": [
    {
     "name": "shokzy",
@@ -218,12 +240,12 @@
    }
   ],
   "name": "Gammazone",
-  "stars": 19,
+  "stars": 21,
   "tag": "#YG20CR0U"
  },
  "end": "20261207T235134.000Z",
  "opponent": {
-  "destruction": 26.666666666666668,
+  "destruction": 33.333333333333336,
   "members": [
    {
     "name": "Ramoo",
@@ -317,7 +339,7 @@
    }
   ],
   "name": "Des Pro",
-  "stars": 12,
+  "stars": 15,
   "tag": "#229VRPRPQ"
  },
  "round": 5,

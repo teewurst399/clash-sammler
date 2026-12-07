@@ -153,11 +153,77 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#GQ8CPY9JJ",
+   "ath": 19,
+   "d": "#GR9QCPVC",
+   "dth": 19,
+   "dur": 114,
+   "o": 15,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GQ8CPY9JJ",
+   "ath": 19,
+   "d": "#8GGYYJ0LQ",
+   "dth": 19,
+   "dur": 89,
+   "o": 16,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#R9VVYCR02",
+   "ath": 15,
+   "d": "#8LYJLUP8",
+   "dth": 19,
+   "dur": 7,
+   "o": 17,
+   "p": 3,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#R9VVYCR02",
+   "ath": 15,
+   "d": "#9VUGLUGGJ",
+   "dth": 19,
+   "dur": 6,
+   "o": 18,
+   "p": 3,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#JCCRVY0R",
+   "ath": 19,
+   "d": "#R9VVYCR02",
+   "dth": 15,
+   "dur": 101,
+   "o": 19,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#JCCRVY0R",
+   "ath": 19,
+   "d": "#GQ8CPY9JJ",
+   "dth": 19,
+   "dur": 11,
+   "o": 20,
+   "p": 5,
+   "s": 1,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 90.0,
+  "destruction": 100.0,
   "members": [
    {
     "name": "FL • Schookie",
@@ -221,12 +287,12 @@
    }
   ],
   "name": "FruchtLabörchen",
-  "stars": 27,
+  "stars": 30,
   "tag": "#2RYP8PQRG"
  },
  "end": "20261207T200432.000Z",
  "opponent": {
-  "destruction": 35.2,
+  "destruction": 40.6,
   "members": [
    {
     "name": "Ebony Maw",
@@ -290,7 +356,7 @@
    }
   ],
   "name": "street ligue 2",
-  "stars": 9,
+  "stars": 14,
   "tag": "#2CRPJ9YYY"
  },
  "start": "20261206T200432.000Z",

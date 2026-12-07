@@ -263,11 +263,44 @@
    "p": 93,
    "s": 1,
    "side": "gegner"
+  },
+  {
+   "a": "#Y898YJY",
+   "ath": 19,
+   "d": "#L2GY2GUR",
+   "dth": 19,
+   "dur": 146,
+   "o": 25,
+   "p": 97,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#QRU22CLYU",
+   "ath": 19,
+   "d": "#8802LPQ8",
+   "dth": 19,
+   "dur": 118,
+   "o": 26,
+   "p": 64,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#98QUPYRU",
+   "ath": 19,
+   "d": "#QRU22CLYU",
+   "dth": 19,
+   "dur": 119,
+   "o": 27,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 69.26666666666667,
+  "destruction": 80.0,
   "members": [
    {
     "name": "{HG} Kratos",
@@ -361,12 +394,12 @@
    }
   ],
   "name": "Hoher Geheimrat",
-  "stars": 27,
+  "stars": 31,
   "tag": "#2PP2GYRGL"
  },
  "end": "20261207T125019.000Z",
  "opponent": {
-  "destruction": 80.8,
+  "destruction": 87.46666666666667,
   "members": [
    {
     "name": "Isanoor R",
@@ -460,7 +493,7 @@
    }
   ],
   "name": "Dharma Eternity",
-  "stars": 28,
+  "stars": 31,
   "tag": "#2J9YC0L9"
  },
  "round": 5,

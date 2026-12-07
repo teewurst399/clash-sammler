@@ -1,8 +1,20 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#9RYY8P2Q",
+   "ath": 19,
+   "d": "#9Q90QLRLY",
+   "dth": 19,
+   "dur": 108,
+   "o": 1,
+   "p": 80,
+   "s": 1,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 5.333333333333333,
   "members": [
    {
     "name": "JN ⋆ ↣ N.I.C.O",
@@ -96,7 +108,7 @@
    }
   ],
   "name": "Confusion",
-  "stars": 0,
+  "stars": 1,
   "tag": "#2QU9JJYP"
  },
  "end": "20261208T080120.000Z",

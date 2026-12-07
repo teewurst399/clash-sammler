@@ -208,6 +208,17 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#GQYJ2CCL8",
+   "ath": 19,
+   "d": "#2PG9C2P0Q",
+   "dth": 16,
+   "dur": 90,
+   "o": 20,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -311,7 +322,7 @@
  },
  "end": "20261207T191856.000Z",
  "opponent": {
-  "destruction": 40.0,
+  "destruction": 46.666666666666664,
   "members": [
    {
     "name": "wr",
@@ -405,7 +416,7 @@
    }
   ],
   "name": "lesdegueulasses",
-  "stars": 18,
+  "stars": 21,
   "tag": "#2CVGLYVL"
  },
  "round": 5,

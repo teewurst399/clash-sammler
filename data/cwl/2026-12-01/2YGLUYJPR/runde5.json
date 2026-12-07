@@ -241,11 +241,44 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#8029PCUP",
+   "ath": 19,
+   "d": "#GR28Q8GY",
+   "dth": 19,
+   "dur": 168,
+   "o": 23,
+   "p": 70,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#JCCRVY0R",
+   "ath": 19,
+   "d": "#2YU2JU0JR",
+   "dth": 19,
+   "dur": 121,
+   "o": 24,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LY2PCYUCP",
+   "ath": 19,
+   "d": "#20PLGL8V9",
+   "dth": 19,
+   "dur": 121,
+   "o": 25,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 60.6,
+  "destruction": 78.6,
   "members": [
    {
     "name": "M A X",
@@ -339,7 +372,7 @@
    }
   ],
   "name": "Beerenbrüder",
-  "stars": 27,
+  "stars": 34,
   "tag": "#2YGLUYJPR"
  },
  "end": "20261207T155910.000Z",

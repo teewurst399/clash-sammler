@@ -21,11 +21,44 @@
    "p": 97,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#9Y9G8J9Q9",
+   "ath": 19,
+   "d": "#G98LCRQL",
+   "dth": 19,
+   "dur": 163,
+   "o": 3,
+   "p": 93,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#Y9Q2JUL9",
+   "ath": 19,
+   "d": "#QPGV08J",
+   "dth": 19,
+   "dur": 137,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#JLC2YQ0P",
+   "ath": 19,
+   "d": "#Y9Q2JUL9",
+   "dth": 19,
+   "dur": 117,
+   "o": 5,
+   "p": 74,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 12.866666666666667,
   "members": [
    {
     "name": "AnonymuZz",
@@ -119,12 +152,12 @@
    }
   ],
   "name": "Endzone CWL",
-  "stars": 0,
+  "stars": 5,
   "tag": "#2QYJV0CJ2"
  },
  "end": "20261208T080233.000Z",
  "opponent": {
-  "destruction": 12.466666666666667,
+  "destruction": 17.4,
   "members": [
    {
     "name": "AC:) Luca",
@@ -218,7 +251,7 @@
    }
   ],
   "name": "PREDATOR LIGUE",
-  "stars": 4,
+  "stars": 6,
   "tag": "#2LL9UY9LQ"
  },
  "round": 4,

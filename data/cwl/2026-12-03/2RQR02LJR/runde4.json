@@ -1,8 +1,53 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#2QY00QYRR",
+   "ath": 19,
+   "d": "#YV8RR99U",
+   "dth": 19,
+   "dur": 160,
+   "o": 1,
+   "p": 98,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#CYQCGPV0",
+   "ath": 19,
+   "d": "#LUGVYY22J",
+   "dth": 19,
+   "dur": 174,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2YCRG8VL8",
+   "ath": 19,
+   "d": "#2UJPCCL8C",
+   "dth": 19,
+   "dur": 126,
+   "o": 3,
+   "p": 57,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#88RLRU0Q8",
+   "ath": 19,
+   "d": "#20PJ02GC2",
+   "dth": 19,
+   "dur": 146,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 6.666666666666667,
   "members": [
    {
     "name": "⇢♕☆下尺丹爪モ☆♕⇠",
@@ -96,12 +141,12 @@
    }
   ],
   "name": "Legacy",
-  "stars": 0,
+  "stars": 3,
   "tag": "#2RQR02LJR"
  },
  "end": "20261208T080222.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 17.0,
   "members": [
    {
     "name": "⚡️PG❤️ZOOS⚡️",
@@ -195,7 +240,7 @@
    }
   ],
   "name": "Lava Kings",
-  "stars": 0,
+  "stars": 7,
   "tag": "#PG9LCP9P"
  },
  "round": 4,
