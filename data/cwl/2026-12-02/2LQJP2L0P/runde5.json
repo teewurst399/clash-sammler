@@ -1,5 +1,17 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#8Q92UQ2LR",
+   "ath": 17,
+   "d": "#QQ9YY9YLU",
+   "dth": 17,
+   "dur": 94,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
   "destruction": 0.0,
@@ -191,7 +203,7 @@
  },
  "end": "20261208T003240.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 3.3333333333333335,
   "members": [
    {
     "name": "HotDogWater",
@@ -269,12 +281,6 @@
     "name": "sifat",
     "pos": 30,
     "tag": "#G2GCPG8GU",
-    "th": 18
-   },
-   {
-    "name": "KM",
-    "pos": 19,
-    "tag": "#Q8R9YC020",
     "th": 18
    },
    {
@@ -368,6 +374,12 @@
     "th": 19
    },
    {
+    "name": "DR. Jackal",
+    "pos": 38,
+    "tag": "#9J020GQLR",
+    "th": 17
+   },
+   {
     "name": "bittu",
     "pos": 4,
     "tag": "#YLGYC2UQ0",
@@ -375,13 +387,13 @@
    }
   ],
   "name": "dreamwaves",
-  "stars": 0,
+  "stars": 3,
   "tag": "#2R9PUGJQR"
  },
  "round": 5,
  "season": "2026-12-02",
  "start": "20261207T003240.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 30,
  "type": "cwl",
  "warTag": "#8QJLULQLU"
