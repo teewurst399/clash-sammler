@@ -1,8 +1,42 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#L8C0VJU82",
+   "ath": 19,
+   "d": "#20J0YQ2Q9",
+   "dth": 19,
+   "dur": 123,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#C8V99JUL",
+   "ath": 19,
+   "d": "#G0GJ0",
+   "dth": 19,
+   "dur": 180,
+   "o": 2,
+   "p": 96,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#RJJUY29G",
+   "ath": 19,
+   "d": "#LL9UP998Q",
+   "dth": 19,
+   "dur": 154,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 6.666666666666667,
   "members": [
    {
     "name": "kdg007",
@@ -83,9 +117,9 @@
     "th": 19
    },
    {
-    "name": "makzx",
-    "pos": 27,
-    "tag": "#2G0G2QYYL",
+    "name": "Waldek",
+    "pos": 12,
+    "tag": "#Q9YLG29V9",
     "th": 19
    },
    {
@@ -96,12 +130,12 @@
    }
   ],
   "name": "RAMMBOCK",
-  "stars": 0,
+  "stars": 3,
   "tag": "#2JU0YJUQP"
  },
  "end": "20261208T215805.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 13.066666666666666,
   "members": [
    {
     "name": "Larsson",
@@ -195,13 +229,13 @@
    }
   ],
   "name": "little kingdom",
-  "stars": 0,
+  "stars": 5,
   "tag": "#2QRPRRGV"
  },
  "round": 6,
  "season": "2026-12-01",
  "start": "20261207T215805.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8RQ2LLRG2"

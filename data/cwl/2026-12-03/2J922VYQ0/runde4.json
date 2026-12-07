@@ -230,11 +230,55 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#PPYR8VC2R",
+   "ath": 19,
+   "d": "#RLP8P82C",
+   "dth": 19,
+   "dur": 162,
+   "o": 22,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2PUC8QVPV",
+   "ath": 19,
+   "d": "#8JU8YGJJY",
+   "dth": 19,
+   "dur": 180,
+   "o": 23,
+   "p": 82,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#QGPUR8YJ",
+   "ath": 19,
+   "d": "#2QP8PV2CG",
+   "dth": 19,
+   "dur": 162,
+   "o": 24,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PP0P9V9VG",
+   "ath": 19,
+   "d": "#8UPR8L009",
+   "dth": 19,
+   "dur": 180,
+   "o": 25,
+   "p": 91,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 76.53333333333333,
+  "destruction": 83.2,
   "members": [
    {
     "name": "Wolfsflow",
@@ -328,12 +372,12 @@
    }
   ],
   "name": "Get Cooked!",
-  "stars": 30,
+  "stars": 33,
   "tag": "#2J922VYQ0"
  },
  "end": "20261208T080125.000Z",
  "opponent": {
-  "destruction": 50.8,
+  "destruction": 69.0,
   "members": [
    {
     "name": "TheSkillerGAB",
@@ -427,7 +471,7 @@
    }
   ],
   "name": "Red Phoenix",
-  "stars": 20,
+  "stars": 26,
   "tag": "#CGUVC90R"
  },
  "round": 4,

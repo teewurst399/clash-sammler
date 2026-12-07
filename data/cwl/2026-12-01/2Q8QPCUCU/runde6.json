@@ -1,8 +1,31 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#2URLCG2G0",
+   "ath": 19,
+   "d": "#CLUYR89L",
+   "dth": 19,
+   "dur": 156,
+   "o": 1,
+   "p": 90,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#CLUYR89L",
+   "ath": 19,
+   "d": "#PQYCPV2LL",
+   "dth": 19,
+   "dur": 131,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 6.666666666666667,
   "members": [
    {
     "name": "Travel327",
@@ -96,12 +119,12 @@
    }
   ],
   "name": "Der Obstorden",
-  "stars": 0,
+  "stars": 3,
   "tag": "#2Q8QPCUCU"
  },
  "end": "20261208T213631.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 6.0,
   "members": [
    {
     "name": "MAKA",
@@ -195,13 +218,13 @@
    }
   ],
   "name": "MANCHESTER CITY",
-  "stars": 0,
+  "stars": 2,
   "tag": "#28YRVGL08"
  },
  "round": 6,
  "season": "2026-12-01",
  "start": "20261207T213631.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8QJGUL8GP"

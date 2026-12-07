@@ -131,6 +131,39 @@
    "p": 85,
    "s": 2,
    "side": "clan"
+  },
+  {
+   "a": "#GJ2V22R2",
+   "ath": 19,
+   "d": "#PQ0LJ9UL9",
+   "dth": 19,
+   "dur": 147,
+   "o": 13,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#828G2CGPJ",
+   "ath": 19,
+   "d": "#2Y9VUY02L",
+   "dth": 19,
+   "dur": 180,
+   "o": 14,
+   "p": 82,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#L282QJPGY",
+   "ath": 19,
+   "d": "#QJUYR9VV",
+   "dth": 19,
+   "dur": 168,
+   "o": 15,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -234,7 +267,7 @@
  },
  "end": "20261208T160907.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 18.8,
   "members": [
    {
     "name": "dennischr",
@@ -328,7 +361,7 @@
    }
   ],
   "name": "The Pantheon",
-  "stars": 0,
+  "stars": 7,
   "tag": "#2LCJ0LU02"
  },
  "round": 5,

@@ -593,11 +593,44 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#Q09Q9QP2",
+   "ath": 19,
+   "d": "#LG9GGUYRR",
+   "dth": 19,
+   "dur": 161,
+   "o": 55,
+   "p": 61,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#8RC02Y8UQ",
+   "ath": 19,
+   "d": "#28Q0UVPY8",
+   "dth": 19,
+   "dur": 138,
+   "o": 56,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PJYJ80280",
+   "ath": 19,
+   "d": "#G2Q0U89G9",
+   "dth": 17,
+   "dur": 150,
+   "o": 57,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 91.56666666666666,
+  "destruction": 98.23333333333333,
   "members": [
    {
     "name": "Zantarx",
@@ -781,12 +814,12 @@
    }
   ],
   "name": "Beta-Beeren",
-  "stars": 79,
+  "stars": 85,
   "tag": "#2LQJP2L0P"
  },
  "end": "20261208T003240.000Z",
  "opponent": {
-  "destruction": 73.83333333333333,
+  "destruction": 75.86666666666666,
   "members": [
    {
     "name": "HotDogWater",
@@ -970,7 +1003,7 @@
    }
   ],
   "name": "dreamwaves",
-  "stars": 55,
+  "stars": 57,
   "tag": "#2R9PUGJQR"
  },
  "round": 5,
