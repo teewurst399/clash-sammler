@@ -1,0 +1,396 @@
+{
+ "attacks": [
+  {
+   "a": "#80PC8C9PR",
+   "ath": 11,
+   "d": "#G0UYJJ8L9",
+   "dth": 15,
+   "dur": 40,
+   "o": 1,
+   "p": 16,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#YVQ9888YR",
+   "ath": 13,
+   "d": "#LQ8P88GJ",
+   "dth": 12,
+   "dur": 111,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QPRULCQUU",
+   "ath": 10,
+   "d": "#2LJ9UL098",
+   "dth": 14,
+   "dur": 98,
+   "o": 3,
+   "p": 28,
+   "s": 0,
+   "side": "clan"
+  },
+  {
+   "a": "#Q0U89PQ0L",
+   "ath": 11,
+   "d": "#9LY09UG89",
+   "dth": 15,
+   "dur": 85,
+   "o": 4,
+   "p": 36,
+   "s": 0,
+   "side": "clan"
+  },
+  {
+   "a": "#QVVYJ2VV9",
+   "ath": 17,
+   "d": "#GRLL0JCPG",
+   "dth": 18,
+   "dur": 107,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GYRRVPJP8",
+   "ath": 16,
+   "d": "#9LY09UG89",
+   "dth": 15,
+   "dur": 144,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#G2JLPQVU8",
+   "ath": 17,
+   "d": "#2LJ9UL098",
+   "dth": 14,
+   "dur": 161,
+   "o": 7,
+   "p": 85,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#GQP9R2LPC",
+   "ath": 12,
+   "d": "#UQQRLG8P",
+   "dth": 11,
+   "dur": 102,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#28JUGQQ9U",
+   "ath": 18,
+   "d": "#9PC2VJ2VJ",
+   "dth": 15,
+   "dur": 121,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PJYCR22YC",
+   "ath": 16,
+   "d": "#G2JLPQVU8",
+   "dth": 17,
+   "dur": 159,
+   "o": 10,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GVJR28QYL",
+   "ath": 9,
+   "d": "#2LJ9UL098",
+   "dth": 14,
+   "dur": 57,
+   "o": 11,
+   "p": 25,
+   "s": 0,
+   "side": "clan"
+  },
+  {
+   "a": "#LY2RPYCR",
+   "ath": 19,
+   "d": "#QVVYJ2VV9",
+   "dth": 17,
+   "dur": 96,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q0VC2YL0U",
+   "ath": 13,
+   "d": "#QCRRC2P8R",
+   "dth": 15,
+   "dur": 81,
+   "o": 13,
+   "p": 42,
+   "s": 0,
+   "side": "clan"
+  },
+  {
+   "a": "#QUC0CRLCL",
+   "ath": 16,
+   "d": "#CGYVV8RP",
+   "dth": 14,
+   "dur": 131,
+   "o": 14,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PPQQCGG8",
+   "ath": 19,
+   "d": "#GYRRVPJP8",
+   "dth": 16,
+   "dur": 128,
+   "o": 15,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#G0UYJJ8L9",
+   "ath": 15,
+   "d": "#Q0VC2YL0U",
+   "dth": 13,
+   "dur": 79,
+   "o": 16,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#R8RPL9CRG",
+   "ath": 15,
+   "d": "#8YVR9PPJQ",
+   "dth": 15,
+   "dur": 108,
+   "o": 17,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
+ "attacksPerMember": null,
+ "clan": {
+  "destruction": 42.86666666666667,
+  "members": [
+   {
+    "name": "COCO",
+    "pos": 26,
+    "tag": "#GVJR28QYL",
+    "th": 9
+   },
+   {
+    "name": "Papillon",
+    "pos": 6,
+    "tag": "#CGYVV8RP",
+    "th": 14
+   },
+   {
+    "name": "Tomb",
+    "pos": 15,
+    "tag": "#QPRULCQUU",
+    "th": 10
+   },
+   {
+    "name": "leon",
+    "pos": 11,
+    "tag": "#GQQV8VLQG",
+    "th": 11
+   },
+   {
+    "name": "Kuebo2708",
+    "pos": 18,
+    "tag": "#R92JQQP2Q",
+    "th": 10
+   },
+   {
+    "name": "#dreamer#",
+    "pos": 5,
+    "tag": "#9PC2VJ2VJ",
+    "th": 15
+   },
+   {
+    "name": "Dragonfighter",
+    "pos": 1,
+    "tag": "#QVVYJ2VV9",
+    "th": 17
+   },
+   {
+    "name": "Dragonfighter 3",
+    "pos": 7,
+    "tag": "#G2JLPQVU8",
+    "th": 17
+   },
+   {
+    "name": "liamdupenner",
+    "pos": 9,
+    "tag": "#Q0VC2YL0U",
+    "th": 13
+   },
+   {
+    "name": "Vikes52",
+    "pos": 14,
+    "tag": "#Q0U89PQ0L",
+    "th": 11
+   },
+   {
+    "name": "Dragonfighter 4",
+    "pos": 2,
+    "tag": "#GYRRVPJP8",
+    "th": 16
+   },
+   {
+    "name": "said",
+    "pos": 13,
+    "tag": "#80PC8C9PR",
+    "th": 11
+   },
+   {
+    "name": "Prisoner",
+    "pos": 4,
+    "tag": "#R8RPL9CRG",
+    "th": 15
+   },
+   {
+    "name": "Dragonfighter 5",
+    "pos": 10,
+    "tag": "#GQP9R2LPC",
+    "th": 12
+   },
+   {
+    "name": "Kronos",
+    "pos": 8,
+    "tag": "#YVQ9888YR",
+    "th": 13
+   }
+  ],
+  "name": "Die Dragons",
+  "stars": 18,
+  "tag": "#2GU9CRPRQ"
+ },
+ "end": "20261205T084744.000Z",
+ "opponent": {
+  "destruction": 40.0,
+  "members": [
+   {
+    "name": "٩(✿ka╹n◡n╹na✿)۶",
+    "pos": 15,
+    "tag": "#UQQRLG8P",
+    "th": 11
+   },
+   {
+    "name": "ten",
+    "pos": 1,
+    "tag": "#LY2RPYCR",
+    "th": 19
+   },
+   {
+    "name": "なえ",
+    "pos": 2,
+    "tag": "#PPQQCGG8",
+    "th": 19
+   },
+   {
+    "name": "ごうお",
+    "pos": 11,
+    "tag": "#G0UYJJ8L9",
+    "th": 15
+   },
+   {
+    "name": "刹那",
+    "pos": 8,
+    "tag": "#LGJQRVRCU",
+    "th": 15
+   },
+   {
+    "name": "SEUC",
+    "pos": 4,
+    "tag": "#28JUGQQ9U",
+    "th": 18
+   },
+   {
+    "name": "たかお",
+    "pos": 3,
+    "tag": "#PQV02U2L",
+    "th": 18
+   },
+   {
+    "name": "よっちゃん",
+    "pos": 7,
+    "tag": "#GRLL0JCPG",
+    "th": 18
+   },
+   {
+    "name": "ぶんぶじな亜種",
+    "pos": 5,
+    "tag": "#QUC0CRLCL",
+    "th": 16
+   },
+   {
+    "name": "shin_k 43",
+    "pos": 14,
+    "tag": "#LQ8P88GJ",
+    "th": 12
+   },
+   {
+    "name": "seuc",
+    "pos": 6,
+    "tag": "#PJYCR22YC",
+    "th": 16
+   },
+   {
+    "name": "さぶてん",
+    "pos": 10,
+    "tag": "#QCRRC2P8R",
+    "th": 15
+   },
+   {
+    "name": "STWS",
+    "pos": 12,
+    "tag": "#9LY09UG89",
+    "th": 15
+   },
+   {
+    "name": "Lynn",
+    "pos": 9,
+    "tag": "#8YVR9PPJQ",
+    "th": 15
+   },
+   {
+    "name": "えば",
+    "pos": 13,
+    "tag": "#2LJ9UL098",
+    "th": 14
+   }
+  ],
+  "name": "ものづくりサイエンちゅ",
+  "stars": 18,
+  "tag": "#RC9PRYUV"
+ },
+ "round": 3,
+ "season": "2026-12-01",
+ "start": "20261204T084744.000Z",
+ "state": "warEnded",
+ "teamSize": 15,
+ "type": "cwl",
+ "warTag": "#8JRJL0V0Y"
+}

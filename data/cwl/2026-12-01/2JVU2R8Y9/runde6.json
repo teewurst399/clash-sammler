@@ -43,11 +43,66 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#J8J99VL",
+   "ath": 19,
+   "d": "#299RP0URR",
+   "dth": 19,
+   "dur": 149,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Q9QGUVGVR",
+   "ath": 19,
+   "d": "#2YPL9QG08",
+   "dth": 19,
+   "dur": 120,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GRYP9CCJ0",
+   "ath": 19,
+   "d": "#LL2RV98QJ",
+   "dth": 19,
+   "dur": 131,
+   "o": 7,
+   "p": 85,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#L9C2CCG90",
+   "ath": 19,
+   "d": "#J8J99VL",
+   "dth": 19,
+   "dur": 146,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YU908JR9C",
+   "ath": 19,
+   "d": "#92YJY2UQL",
+   "dth": 19,
+   "dur": 133,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 10.0,
+  "destruction": 20.0,
   "members": [
    {
     "name": "FL • SKINNYJIMM",
@@ -231,12 +286,12 @@
    }
   ],
   "name": "HolzFrucht",
-  "stars": 9,
+  "stars": 18,
   "tag": "#2JVU2R8Y9"
  },
  "end": "20261208T163556.000Z",
  "opponent": {
-  "destruction": 2.3333333333333335,
+  "destruction": 8.5,
   "members": [
    {
     "name": "Scobilly",
@@ -420,7 +475,7 @@
    }
   ],
   "name": "EVER KISS",
-  "stars": 1,
+  "stars": 5,
   "tag": "#GGU0RG82"
  },
  "round": 6,
