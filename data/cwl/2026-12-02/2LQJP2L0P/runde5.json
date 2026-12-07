@@ -65,6 +65,50 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#QUC90CGU2",
+   "ath": 18,
+   "d": "#GGPG9JY2C",
+   "dth": 19,
+   "dur": 157,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#28Q0UVPY8",
+   "ath": 19,
+   "d": "#8RC02Y8UQ",
+   "dth": 19,
+   "dur": 127,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#G2Q0U89G9",
+   "ath": 17,
+   "d": "#PJYJ80280",
+   "dth": 19,
+   "dur": 145,
+   "o": 9,
+   "p": 82,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#L98RU2CYJ",
+   "ath": 17,
+   "d": "#JRJVJLQL",
+   "dth": 17,
+   "dur": 91,
+   "o": 10,
+   "p": 64,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -258,7 +302,7 @@
  },
  "end": "20261208T003240.000Z",
  "opponent": {
-  "destruction": 13.033333333333333,
+  "destruction": 24.566666666666666,
   "members": [
    {
     "name": "HotDogWater",
@@ -442,7 +486,7 @@
    }
   ],
   "name": "dreamwaves",
-  "stars": 10,
+  "stars": 20,
   "tag": "#2R9PUGJQR"
  },
  "round": 5,

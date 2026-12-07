@@ -98,11 +98,33 @@
    "p": 89,
    "s": 2,
    "side": "clan"
+  },
+  {
+   "a": "#P0P8CGGJ",
+   "ath": 19,
+   "d": "#20LURGJPC",
+   "dth": 19,
+   "dur": 123,
+   "o": 10,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#L9C0J0CP",
+   "ath": 19,
+   "d": "#JGYCCCVY",
+   "dth": 19,
+   "dur": 170,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 52.6,
+  "destruction": 59.266666666666666,
   "members": [
    {
     "name": "[GGL] Trixon",
@@ -196,12 +218,12 @@
    }
   ],
   "name": "GermanGladiator",
-  "stars": 23,
+  "stars": 26,
   "tag": "#2Y2L0J20V"
  },
  "end": "20261207T215657.000Z",
  "opponent": {
-  "destruction": 6.666666666666667,
+  "destruction": 13.333333333333334,
   "members": [
    {
     "name": "PaPaPatrick",
@@ -295,7 +317,7 @@
    }
   ],
   "name": "Confusion CWL",
-  "stars": 3,
+  "stars": 6,
   "tag": "#2J89C9QVJ"
  },
  "round": 5,
