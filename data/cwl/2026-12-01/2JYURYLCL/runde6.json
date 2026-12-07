@@ -164,11 +164,33 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#R2Q8UU9U",
+   "ath": 19,
+   "d": "#8VLYCVLP",
+   "dth": 19,
+   "dur": 179,
+   "o": 16,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LGVYLQ02Y",
+   "ath": 19,
+   "d": "#R2Q8UU9U",
+   "dth": 19,
+   "dur": 133,
+   "o": 17,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 40.0,
+  "destruction": 46.666666666666664,
   "members": [
    {
     "name": "WB Lukas",
@@ -262,12 +284,12 @@
    }
   ],
   "name": "Würstchenbude",
-  "stars": 18,
+  "stars": 21,
   "tag": "#2JYURYLCL"
  },
  "end": "20261208T191846.000Z",
  "opponent": {
-  "destruction": 60.0,
+  "destruction": 66.66666666666667,
   "members": [
    {
     "name": "SH「Bʀᴏᴋɴ」",
@@ -361,7 +383,7 @@
    }
   ],
   "name": "3 Double 3",
-  "stars": 27,
+  "stars": 30,
   "tag": "#2LRU8YC82"
  },
  "round": 6,

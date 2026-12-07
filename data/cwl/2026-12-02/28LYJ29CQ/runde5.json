@@ -54,11 +54,44 @@
    "p": 94,
    "s": 1,
    "side": "clan"
+  },
+  {
+   "a": "#2YVQ90GL",
+   "ath": 19,
+   "d": "#YJC99UCVR",
+   "dth": 19,
+   "dur": 180,
+   "o": 6,
+   "p": 95,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#PURQQVV8P",
+   "ath": 19,
+   "d": "#2L0LYU22Q",
+   "dth": 19,
+   "dur": 136,
+   "o": 7,
+   "p": 77,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#L92U2GG8C",
+   "ath": 19,
+   "d": "#2QJCPL8GR",
+   "dth": 19,
+   "dur": 170,
+   "o": 8,
+   "p": 84,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 25.4,
+  "destruction": 37.333333333333336,
   "members": [
    {
     "name": " Sindaetwa",
@@ -152,12 +185,12 @@
    }
   ],
   "name": "FruchtLabor",
-  "stars": 8,
+  "stars": 12,
   "tag": "#28LYJ29CQ"
  },
  "end": "20261208T210436.000Z",
  "opponent": {
-  "destruction": 6.666666666666667,
+  "destruction": 11.8,
   "members": [
    {
     "name": "DΔツLion",
@@ -251,7 +284,7 @@
    }
   ],
   "name": "Dark Angel",
-  "stars": 3,
+  "stars": 5,
   "tag": "#2JJG9RLY8"
  },
  "round": 5,

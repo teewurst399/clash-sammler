@@ -186,6 +186,28 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#QRJGG0J0L",
+   "ath": 19,
+   "d": "#PY92JJYL8",
+   "dth": 19,
+   "dur": 104,
+   "o": 18,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GLCPJP2V2",
+   "ath": 19,
+   "d": "#PUV2RGUGJ",
+   "dth": 19,
+   "dur": 139,
+   "o": 19,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -289,7 +311,7 @@
  },
  "end": "20261208T162231.000Z",
  "opponent": {
-  "destruction": 26.666666666666668,
+  "destruction": 40.0,
   "members": [
    {
     "name": "马服策划没马",
@@ -383,7 +405,7 @@
    }
   ],
   "name": "黎明",
-  "stars": 12,
+  "stars": 18,
   "tag": "#2QU9298YR"
  },
  "round": 6,
