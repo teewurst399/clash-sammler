@@ -21,6 +21,28 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#8JYVY8CP0",
+   "ath": 19,
+   "d": "#GLVU89UP",
+   "dth": 19,
+   "dur": 134,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2RUVPYGYV",
+   "ath": 19,
+   "d": "#Y2RQL9GR",
+   "dth": 19,
+   "dur": 142,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -124,7 +146,7 @@
  },
  "end": "20261209T000138.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 13.333333333333334,
   "members": [
    {
     "name": "little dragoss",
@@ -218,7 +240,7 @@
    }
   ],
   "name": "WoD • Legacy",
-  "stars": 0,
+  "stars": 6,
   "tag": "#YVP9GRPQ"
  },
  "round": 6,
