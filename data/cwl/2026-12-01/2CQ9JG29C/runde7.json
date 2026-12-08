@@ -120,6 +120,50 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#22V28LQUJ",
+   "ath": 19,
+   "d": "#29UJPR2YC",
+   "dth": 19,
+   "dur": 101,
+   "o": 12,
+   "p": 71,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2QGYQYQ2Q",
+   "ath": 19,
+   "d": "#LG0Y82QC9",
+   "dth": 19,
+   "dur": 128,
+   "o": 13,
+   "p": 88,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q8RCCUGU",
+   "ath": 19,
+   "d": "#GJGPLQJJ",
+   "dth": 19,
+   "dur": 178,
+   "o": 14,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YV20LR9R",
+   "ath": 19,
+   "d": "#2PCV8Q8PP",
+   "dth": 19,
+   "dur": 180,
+   "o": 15,
+   "p": 94,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -223,7 +267,7 @@
  },
  "end": "20261209T194241.000Z",
  "opponent": {
-  "destruction": 19.133333333333333,
+  "destruction": 42.666666666666664,
   "members": [
    {
     "name": "ThunderTurtle",
@@ -317,7 +361,7 @@
    }
   ],
   "name": "BATTLE FIELD 5",
-  "stars": 8,
+  "stars": 17,
   "tag": "#YJY8Y028"
  },
  "round": 7,
