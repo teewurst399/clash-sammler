@@ -153,11 +153,77 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#CYJ0JQ90",
+   "ath": 19,
+   "d": "#G0G00Q9VL",
+   "dth": 19,
+   "dur": 137,
+   "o": 15,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GURVV2R9L",
+   "ath": 19,
+   "d": "#RULP00R",
+   "dth": 19,
+   "dur": 102,
+   "o": 16,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8YCURR0C",
+   "ath": 19,
+   "d": "#28CVLRLU",
+   "dth": 19,
+   "dur": 108,
+   "o": 17,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#J90CCPC0",
+   "ath": 19,
+   "d": "#89JY0GQ0",
+   "dth": 19,
+   "dur": 164,
+   "o": 18,
+   "p": 93,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#RJPGC2JV",
+   "ath": 19,
+   "d": "#LCYU8JQQR",
+   "dth": 19,
+   "dur": 161,
+   "o": 19,
+   "p": 97,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#LCYU8JQQR",
+   "ath": 19,
+   "d": "#RJPGC2JV",
+   "dth": 19,
+   "dur": 78,
+   "o": 20,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 42.733333333333334,
+  "destruction": 62.06666666666667,
   "members": [
    {
     "name": "WB Lukas",
@@ -251,12 +317,12 @@
    }
   ],
   "name": "Würstchenbude",
-  "stars": 16,
+  "stars": 23,
   "tag": "#2JYURYLCL"
  },
  "end": "20261209T195310.000Z",
  "opponent": {
-  "destruction": 45.4,
+  "destruction": 65.4,
   "members": [
    {
     "name": "dolomiti",
@@ -350,7 +416,7 @@
    }
   ],
   "name": "Warriors!",
-  "stars": 18,
+  "stars": 27,
   "tag": "#8PGU2PUU"
  },
  "round": 7,

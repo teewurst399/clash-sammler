@@ -87,11 +87,44 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#VV0G09JP",
+   "ath": 19,
+   "d": "#GG8PCYQGJ",
+   "dth": 19,
+   "dur": 180,
+   "o": 9,
+   "p": 99,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#8PPGGVGYG",
+   "ath": 19,
+   "d": "#VV0G09JP",
+   "dth": 19,
+   "dur": 158,
+   "o": 10,
+   "p": 61,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#22GJVVPUP",
+   "ath": 19,
+   "d": "#L0QYVLUG",
+   "dth": 19,
+   "dur": 140,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 33.333333333333336,
+  "destruction": 46.6,
   "members": [
    {
     "name": "BuLLetStOrM II",
@@ -185,12 +218,12 @@
    }
   ],
   "name": "Get Toasted!",
-  "stars": 15,
+  "stars": 20,
   "tag": "#2RVJJ928U"
  },
  "end": "20261209T202252.000Z",
  "opponent": {
-  "destruction": 20.0,
+  "destruction": 24.066666666666666,
   "members": [
    {
     "name": "Sezer",
@@ -284,7 +317,7 @@
    }
   ],
   "name": "R A C O N",
-  "stars": 9,
+  "stars": 11,
   "tag": "#J0PUVL02"
  },
  "round": 7,

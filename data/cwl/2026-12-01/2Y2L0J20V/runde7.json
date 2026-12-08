@@ -1,8 +1,20 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#JGYCCCVY",
+   "ath": 19,
+   "d": "#Q298V0JRU",
+   "dth": 19,
+   "dur": 121,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 6.666666666666667,
   "members": [
    {
     "name": "[GGL] Trixon",
@@ -96,7 +108,7 @@
    }
   ],
   "name": "GermanGladiator",
-  "stars": 0,
+  "stars": 3,
   "tag": "#2Y2L0J20V"
  },
  "end": "20261209T222921.000Z",
@@ -170,12 +182,6 @@
     "th": 19
    },
    {
-    "name": "мυнαɳαđ»™«",
-    "pos": 6,
-    "tag": "#Y09QGJ9G9",
-    "th": 19
-   },
-   {
     "name": "『❤️』๛✨لَحــن✨",
     "pos": 17,
     "tag": "#YYJ0JYCUY",
@@ -185,6 +191,12 @@
     "name": "wly",
     "pos": 3,
     "tag": "#28Y29J2L",
+    "th": 19
+   },
+   {
+    "name": "ATC❄Hussein",
+    "pos": 16,
+    "tag": "#YYY89JQ2V",
     "th": 19
    },
    {
@@ -201,7 +213,7 @@
  "round": 7,
  "season": "2026-12-01",
  "start": "20261208T222921.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8RG2L2J28"

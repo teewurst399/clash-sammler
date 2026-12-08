@@ -65,11 +65,33 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#Q289JGP90",
+   "ath": 19,
+   "d": "#QYG009PQ",
+   "dth": 19,
+   "dur": 160,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GQ2UL88V9",
+   "ath": 18,
+   "d": "#J0QYLGQ2",
+   "dth": 19,
+   "dur": 108,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 19.4,
+  "destruction": 32.733333333333334,
   "members": [
    {
     "name": "Michi",
@@ -163,7 +185,7 @@
    }
   ],
   "name": "the forgotten",
-  "stars": 8,
+  "stars": 14,
   "tag": "#2R2PJRCGR"
  },
  "end": "20261209T205744.000Z",

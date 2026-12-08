@@ -285,11 +285,33 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#QQUVV0PQP",
+   "ath": 19,
+   "d": "#2P8L2J8VU",
+   "dth": 19,
+   "dur": 163,
+   "o": 27,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2LGV9G8P",
+   "ath": 19,
+   "d": "#LJ0QLYY8Y",
+   "dth": 19,
+   "dur": 160,
+   "o": 28,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 72.46666666666667,
+  "destruction": 85.8,
   "members": [
    {
     "name": "Nikoツ",
@@ -383,7 +405,7 @@
    }
   ],
   "name": "Confusion II",
-  "stars": 29,
+  "stars": 35,
   "tag": "#2J2RY0GRL"
  },
  "end": "20261209T083434.000Z",

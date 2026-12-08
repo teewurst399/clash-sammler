@@ -1,5 +1,17 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#LVYV9PJGG",
+   "ath": 19,
+   "d": "#2GQ0JQUGY",
+   "dth": 19,
+   "dur": 114,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
   "destruction": 0.0,
@@ -101,7 +113,7 @@
  },
  "end": "20261209T223043.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 6.666666666666667,
   "members": [
    {
     "name": "XxIApplei",
@@ -195,13 +207,13 @@
    }
   ],
   "name": "Smith & Wesson",
-  "stars": 0,
+  "stars": 3,
   "tag": "#JY8LQL2"
  },
  "round": 7,
  "season": "2026-12-01",
  "start": "20261208T223043.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8RQ9J0L0V"
