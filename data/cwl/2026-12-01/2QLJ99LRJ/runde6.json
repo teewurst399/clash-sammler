@@ -285,11 +285,33 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#PQ2U90C2",
+   "ath": 18,
+   "d": "#YYYY8RRRC",
+   "dth": 19,
+   "dur": 118,
+   "o": 27,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QQV88C0U2",
+   "ath": 19,
+   "d": "#2VCRV0JC9",
+   "dth": 19,
+   "dur": 170,
+   "o": 28,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 78.53333333333333,
+  "destruction": 85.2,
   "members": [
    {
     "name": "~Fighter~☆☆",
@@ -383,12 +405,12 @@
    }
   ],
   "name": "Betazone",
-  "stars": 35,
+  "stars": 38,
   "tag": "#2QLJ99LRJ"
  },
  "end": "20261208T201054.000Z",
  "opponent": {
-  "destruction": 91.6,
+  "destruction": 98.26666666666667,
   "members": [
    {
     "name": "sam86",
@@ -482,13 +504,13 @@
    }
   ],
   "name": "War Legends",
-  "stars": 38,
+  "stars": 41,
   "tag": "#2QLVV2CV8"
  },
  "round": 6,
  "season": "2026-12-01",
  "start": "20261207T193925.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8QJYQRGU8"

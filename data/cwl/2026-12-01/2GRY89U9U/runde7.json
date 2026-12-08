@@ -43,11 +43,66 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#8RQYY8JPY",
+   "ath": 19,
+   "d": "#LC98P20YY",
+   "dth": 19,
+   "dur": 95,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#L8PPYRY8J",
+   "ath": 19,
+   "d": "#QV29Q0Q0V",
+   "dth": 19,
+   "dur": 136,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LCG2QJG99",
+   "ath": 19,
+   "d": "#Q8JLG8UPJ",
+   "dth": 19,
+   "dur": 97,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#82VGUC280",
+   "ath": 19,
+   "d": "#RYGJ08G0",
+   "dth": 19,
+   "dur": 146,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YPLPQGY2L",
+   "ath": 19,
+   "d": "#GC9PPYC22",
+   "dth": 19,
+   "dur": 80,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 13.333333333333334,
+  "destruction": 23.333333333333332,
   "members": [
    {
     "name": "Zerbrösler",
@@ -231,12 +286,12 @@
    }
   ],
   "name": "Get Clapped!",
-  "stars": 12,
+  "stars": 21,
   "tag": "#2GRY89U9U"
  },
  "end": "20261209T192951.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 6.666666666666667,
   "members": [
    {
     "name": "Otto",
@@ -420,7 +475,7 @@
    }
   ],
   "name": "BaZooKa",
-  "stars": 0,
+  "stars": 6,
   "tag": "#GQJCCJY8"
  },
  "round": 7,

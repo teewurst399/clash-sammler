@@ -1,8 +1,53 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#LRQRRPQLP",
+   "ath": 19,
+   "d": "#QC0C0P2J",
+   "dth": 19,
+   "dur": 109,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#G82G8J2V2",
+   "ath": 19,
+   "d": "#2LLY9UC99",
+   "dth": 19,
+   "dur": 88,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PGJ20QCLR",
+   "ath": 19,
+   "d": "#9VU0GJCR0",
+   "dth": 19,
+   "dur": 137,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#98G9RQLYG",
+   "ath": 19,
+   "d": "#2LLG0YVG",
+   "dth": 19,
+   "dur": 164,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 20.0,
   "members": [
    {
     "name": "FL • Milkatrix",
@@ -96,12 +141,12 @@
    }
   ],
   "name": "SteinFrucht",
-  "stars": 0,
+  "stars": 9,
   "tag": "#2JU9URU2L"
  },
  "end": "20261209T193923.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 6.666666666666667,
   "members": [
    {
     "name": "هـಿشـ❤️ಿـام✨️YE",
@@ -195,7 +240,7 @@
    }
   ],
   "name": "⚡احبك✨والله⚡",
-  "stars": 0,
+  "stars": 3,
   "tag": "#2QVYGUQRJ"
  },
  "round": 7,

@@ -1,8 +1,86 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#82U2G808",
+   "ath": 19,
+   "d": "#P08LVGR0U",
+   "dth": 19,
+   "dur": 147,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PU9VG808Q",
+   "ath": 19,
+   "d": "#8YQCUUGCQ",
+   "dth": 19,
+   "dur": 162,
+   "o": 2,
+   "p": 88,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#G2V89JU00",
+   "ath": 19,
+   "d": "#YRPCJVV22",
+   "dth": 19,
+   "dur": 126,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#228V8C9C8",
+   "ath": 19,
+   "d": "#PU9VG808Q",
+   "dth": 19,
+   "dur": 180,
+   "o": 4,
+   "p": 86,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#GLC288JLU",
+   "ath": 19,
+   "d": "#92U2JGQ9",
+   "dth": 19,
+   "dur": 127,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#G98LV9LR0",
+   "ath": 18,
+   "d": "#8JVCJQQ8P",
+   "dth": 19,
+   "dur": 86,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#P08LVGR0U",
+   "ath": 19,
+   "d": "#GLC288JLU",
+   "dth": 19,
+   "dur": 103,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 25.866666666666667,
   "members": [
    {
     "name": "EZ⚡️Fabian⚡️",
@@ -96,12 +174,12 @@
    }
   ],
   "name": "Alphazone",
-  "stars": 0,
+  "stars": 11,
   "tag": "#2YCUCPCC0"
  },
  "end": "20261209T195010.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 19.066666666666666,
   "members": [
    {
     "name": "ЖуМиК",
@@ -195,7 +273,7 @@
    }
   ],
   "name": "Каракалпакстан",
-  "stars": 0,
+  "stars": 8,
   "tag": "#RCCV0GLY"
  },
  "round": 7,

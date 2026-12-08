@@ -1,5 +1,28 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#LRJGJL8JY",
+   "ath": 19,
+   "d": "#Q2QCQ200",
+   "dth": 19,
+   "dur": 80,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YLJ0Q02JG",
+   "ath": 19,
+   "d": "#QQV88C0U2",
+   "dth": 19,
+   "dur": 150,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
   "destruction": 0.0,
@@ -41,15 +64,15 @@
     "th": 19
    },
    {
-    "name": "Fidan",
-    "pos": 17,
-    "tag": "#YYYY8RRRC",
-    "th": 19
-   },
-   {
     "name": "Neav",
     "pos": 14,
     "tag": "#L8CVRL8C",
+    "th": 19
+   },
+   {
+    "name": "VF〽️LBBVB",
+    "pos": 13,
+    "tag": "#JCCJLUUL",
     "th": 19
    },
    {
@@ -101,7 +124,7 @@
  },
  "end": "20261209T201325.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 13.333333333333334,
   "members": [
    {
     "name": "ADA",
@@ -195,13 +218,13 @@
    }
   ],
   "name": "Hookah",
-  "stars": 0,
+  "stars": 6,
   "tag": "#V2LQVV2"
  },
  "round": 7,
  "season": "2026-12-01",
  "start": "20261208T201325.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8QJQCYQYG"
