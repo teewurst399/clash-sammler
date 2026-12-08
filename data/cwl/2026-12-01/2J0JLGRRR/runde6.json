@@ -164,6 +164,28 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#GU0YJGU80",
+   "ath": 16,
+   "d": "#8QLQU29Y",
+   "dth": 17,
+   "dur": 90,
+   "o": 16,
+   "p": 91,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#GGRLVQ8YV",
+   "ath": 16,
+   "d": "#GC9UYCQVY",
+   "dth": 17,
+   "dur": 148,
+   "o": 17,
+   "p": 74,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -357,7 +379,7 @@
  },
  "end": "20261208T195711.000Z",
  "opponent": {
-  "destruction": 10.0,
+  "destruction": 15.5,
   "members": [
    {
     "name": "Senator",
@@ -541,7 +563,7 @@
    }
   ],
   "name": "ارتش آریایی",
-  "stars": 9,
+  "stars": 13,
   "tag": "#R8VUU0PR"
  },
  "round": 6,

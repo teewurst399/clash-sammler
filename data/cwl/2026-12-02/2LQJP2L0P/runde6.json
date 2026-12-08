@@ -65,11 +65,55 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#8VPURQPQC",
+   "ath": 19,
+   "d": "#8LRJCLPYQ",
+   "dth": 19,
+   "dur": 153,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#289Y8VQPR",
+   "ath": 19,
+   "d": "#GVVVVRL8",
+   "dth": 18,
+   "dur": 112,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#89R0LJQC",
+   "ath": 18,
+   "d": "#QQ9YY9YLU",
+   "dth": 17,
+   "dur": 130,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QUVUY9JL2",
+   "ath": 19,
+   "d": "#LRQVJQLV",
+   "dth": 19,
+   "dur": 104,
+   "o": 10,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 3.3333333333333335,
+  "destruction": 10.0,
   "members": [
    {
     "name": "Zantarx",
@@ -253,12 +297,12 @@
    }
   ],
   "name": "Beta-Beeren",
-  "stars": 3,
+  "stars": 9,
   "tag": "#2LQJP2L0P"
  },
  "end": "20261209T003251.000Z",
  "opponent": {
-  "destruction": 15.533333333333333,
+  "destruction": 22.2,
   "members": [
    {
     "name": "stockton28",
@@ -442,7 +486,7 @@
    }
   ],
   "name": "#misfittoys",
-  "stars": 13,
+  "stars": 19,
   "tag": "#8JC2PYYR"
  },
  "round": 6,
