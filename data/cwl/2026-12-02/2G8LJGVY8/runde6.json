@@ -1,8 +1,75 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#U9PVY920",
+   "ath": 19,
+   "d": "#RJRV20CC",
+   "dth": 19,
+   "dur": 97,
+   "o": 1,
+   "p": 74,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2GLUCC98",
+   "ath": 19,
+   "d": "#JV2PV",
+   "dth": 19,
+   "dur": 117,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LQU0UJGG8",
+   "ath": 19,
+   "d": "#QL90L8CY",
+   "dth": 19,
+   "dur": 95,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LYQQVUVGG",
+   "ath": 19,
+   "d": "#P2UGGUU9L",
+   "dth": 19,
+   "dur": 180,
+   "o": 4,
+   "p": 96,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#GP8GLC9PP",
+   "ath": 19,
+   "d": "#9GJJPRRQJ",
+   "dth": 19,
+   "dur": 135,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9CY0P0VYJ",
+   "ath": 19,
+   "d": "#GP8GLC9PP",
+   "dth": 19,
+   "dur": 96,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 13.333333333333334,
   "members": [
    {
     "name": "Hunga Munga",
@@ -96,12 +163,12 @@
    }
   ],
   "name": "Clan #2G8LJGVY8",
-  "stars": 0,
+  "stars": 6,
   "tag": "#2G8LJGVY8"
  },
  "end": "20261209T141512.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 24.666666666666668,
   "members": [
    {
     "name": "samsam",
@@ -195,13 +262,13 @@
    }
   ],
   "name": "BORN FIGHTER",
-  "stars": 0,
+  "stars": 10,
   "tag": "#GYQQ909C"
  },
  "round": 6,
  "season": "2026-12-02",
  "start": "20261208T141512.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8RLYUV9QQ"

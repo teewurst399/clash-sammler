@@ -197,11 +197,66 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#2GCCYLR9P",
+   "ath": 19,
+   "d": "#L2RGQGPLR",
+   "dth": 19,
+   "dur": 106,
+   "o": 19,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9280UCJY",
+   "ath": 19,
+   "d": "#29UJPR2YC",
+   "dth": 19,
+   "dur": 118,
+   "o": 20,
+   "p": 76,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#828RCQY0",
+   "ath": 19,
+   "d": "#2GJYLLPCG",
+   "dth": 19,
+   "dur": 140,
+   "o": 21,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YPLCLYP98",
+   "ath": 19,
+   "d": "#GJGPLQJJ",
+   "dth": 19,
+   "dur": 120,
+   "o": 22,
+   "p": 76,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#L2RGQGPLR",
+   "ath": 19,
+   "d": "#2PCV8Q8PP",
+   "dth": 19,
+   "dur": 131,
+   "o": 23,
+   "p": 98,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 70.86666666666666,
+  "destruction": 77.53333333333333,
   "members": [
    {
     "name": "Daniel",
@@ -295,12 +350,12 @@
    }
   ],
   "name": "KiwiKartell",
-  "stars": 30,
+  "stars": 33,
   "tag": "#2CQ9JG29C"
  },
  "end": "20261208T194203.000Z",
  "opponent": {
-  "destruction": 37.6,
+  "destruction": 60.93333333333333,
   "members": [
    {
     "name": "klauki",
@@ -394,7 +449,7 @@
    }
   ],
   "name": "GRIZZLY IMPACT",
-  "stars": 17,
+  "stars": 26,
   "tag": "#2JGQY9RRR"
  },
  "round": 6,

@@ -1,8 +1,31 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#U0RC2QGV",
+   "ath": 19,
+   "d": "#2J8LLGPQJ",
+   "dth": 19,
+   "dur": 174,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9UGGUQ0C",
+   "ath": 19,
+   "d": "#YRCGQ9GLG",
+   "dth": 19,
+   "dur": 134,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 6.666666666666667,
   "members": [
    {
     "name": "Brotbert",
@@ -17,9 +40,9 @@
     "th": 19
    },
    {
-    "name": "-Muffin-",
-    "pos": 15,
-    "tag": "#8UG2R0R0",
+    "name": "Muffin",
+    "pos": 4,
+    "tag": "#YCV2R8L2",
     "th": 19
    },
    {
@@ -96,12 +119,12 @@
    }
   ],
   "name": "GhostZone",
-  "stars": 0,
+  "stars": 3,
   "tag": "#JPLG8V2C"
  },
  "end": "20261209T144110.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 6.666666666666667,
   "members": [
    {
     "name": "Rising⚡️Mika",
@@ -195,13 +218,13 @@
    }
   ],
   "name": "Rising Phoenix",
-  "stars": 0,
+  "stars": 3,
   "tag": "#Y9VU09JL"
  },
  "round": 6,
  "season": "2026-12-02",
  "start": "20261208T144110.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8GLLVV09U"

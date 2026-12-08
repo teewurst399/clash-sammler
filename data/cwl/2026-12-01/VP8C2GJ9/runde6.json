@@ -285,11 +285,55 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#PY92JJYL8",
+   "ath": 19,
+   "d": "#9JC2PY20U",
+   "dth": 19,
+   "dur": 180,
+   "o": 27,
+   "p": 47,
+   "s": 0,
+   "side": "clan"
+  },
+  {
+   "a": "#QU8Y8P0PC",
+   "ath": 19,
+   "d": "#YQ09G0RC9",
+   "dth": 19,
+   "dur": 152,
+   "o": 28,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9JVPJQ228",
+   "ath": 19,
+   "d": "#8829Y22U",
+   "dth": 19,
+   "dur": 152,
+   "o": 29,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QUY22GYGQ",
+   "ath": 19,
+   "d": "#P9UYPU2U0",
+   "dth": 19,
+   "dur": 113,
+   "o": 30,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 87.0,
+  "destruction": 90.13333333333334,
   "members": [
    {
     "name": "Minh",
@@ -388,7 +432,7 @@
  },
  "end": "20261208T165531.000Z",
  "opponent": {
-  "destruction": 80.0,
+  "destruction": 100.0,
   "members": [
    {
     "name": "马服策划没马",
@@ -482,7 +526,7 @@
    }
   ],
   "name": "黎明",
-  "stars": 36,
+  "stars": 45,
   "tag": "#2QU9298YR"
  },
  "round": 6,

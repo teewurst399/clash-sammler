@@ -54,11 +54,66 @@
    "p": 95,
    "s": 1,
    "side": "gegner"
+  },
+  {
+   "a": "#Y9V0GLRV2",
+   "ath": 19,
+   "d": "#RPP09LQY",
+   "dth": 19,
+   "dur": 158,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2PGVQV22U",
+   "ath": 19,
+   "d": "#Q22Y299C2",
+   "dth": 19,
+   "dur": 174,
+   "o": 7,
+   "p": 93,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#2C9UQ2U8V",
+   "ath": 19,
+   "d": "#9VUVUYJR",
+   "dth": 19,
+   "dur": 100,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PRU9VP0LQ",
+   "ath": 19,
+   "d": "#P9GYGLGRJ",
+   "dth": 19,
+   "dur": 148,
+   "o": 9,
+   "p": 94,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2CR0GJUGR",
+   "ath": 19,
+   "d": "#PCPLGURRQ",
+   "dth": 19,
+   "dur": 146,
+   "o": 10,
+   "p": 74,
+   "s": 1,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 12.866666666666667,
   "members": [
    {
     "name": "Tobias",
@@ -152,12 +207,12 @@
    }
   ],
   "name": "headstart",
-  "stars": 0,
+  "stars": 5,
   "tag": "#RLQC8QQY"
  },
  "end": "20261209T084006.000Z",
  "opponent": {
-  "destruction": 30.333333333333332,
+  "destruction": 48.2,
   "members": [
    {
     "name": "DSM ♦️ Red Bull",
@@ -251,7 +306,7 @@
    }
   ],
   "name": "ATTACK ON TITAN",
-  "stars": 9,
+  "stars": 15,
   "tag": "#29CJUC800"
  },
  "round": 5,

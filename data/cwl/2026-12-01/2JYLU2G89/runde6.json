@@ -197,11 +197,33 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#9RGYVCP8",
+   "ath": 19,
+   "d": "#QY00RQR9",
+   "dth": 19,
+   "dur": 159,
+   "o": 19,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#VPQ99RP2",
+   "ath": 19,
+   "d": "#9RGYVCP8",
+   "dth": 19,
+   "dur": 180,
+   "o": 20,
+   "p": 96,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 58.46666666666667,
+  "destruction": 64.86666666666666,
   "members": [
    {
     "name": "JUBA",
@@ -295,12 +317,12 @@
    }
   ],
   "name": "Get Roasted!",
-  "stars": 25,
+  "stars": 27,
   "tag": "#2JYLU2G89"
  },
  "end": "20261208T203137.000Z",
  "opponent": {
-  "destruction": 58.46666666666667,
+  "destruction": 65.13333333333334,
   "members": [
    {
     "name": "Wo0dy Jr",
@@ -394,7 +416,7 @@
    }
   ],
   "name": "Ukr Cats",
-  "stars": 26,
+  "stars": 29,
   "tag": "#99G9RY8"
  },
  "round": 6,

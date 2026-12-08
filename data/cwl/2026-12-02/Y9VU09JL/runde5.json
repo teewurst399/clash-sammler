@@ -318,6 +318,17 @@
    "p": 98,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#RVPG9RL8",
+   "ath": 19,
+   "d": "#YLQJJ9UU8",
+   "dth": 19,
+   "dur": 147,
+   "o": 30,
+   "p": 86,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -421,7 +432,7 @@
  },
  "end": "20261208T143811.000Z",
  "opponent": {
-  "destruction": 90.6,
+  "destruction": 96.33333333333333,
   "members": [
    {
     "name": "kaled",
@@ -515,13 +526,13 @@
    }
   ],
   "name": "Q8_Legends",
-  "stars": 36,
+  "stars": 38,
   "tag": "#20LGRP0LY"
  },
  "round": 5,
  "season": "2026-12-02",
  "start": "20261207T140603.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8GLPJCYVU"
