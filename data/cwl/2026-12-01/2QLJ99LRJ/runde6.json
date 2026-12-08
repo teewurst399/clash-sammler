@@ -186,11 +186,44 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#R8RC0Q2C",
+   "ath": 19,
+   "d": "#YY0YGYLJL",
+   "dth": 19,
+   "dur": 139,
+   "o": 18,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#P889RQJUV",
+   "ath": 19,
+   "d": "#R8RC0Q2C",
+   "dth": 19,
+   "dur": 105,
+   "o": 19,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QYQYC09RJ",
+   "ath": 19,
+   "d": "#P889RQJUV",
+   "dth": 19,
+   "dur": 145,
+   "o": 20,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 38.53333333333333,
+  "destruction": 51.86666666666667,
   "members": [
    {
     "name": "~Fighter~☆☆",
@@ -284,12 +317,12 @@
    }
   ],
   "name": "Betazone",
-  "stars": 17,
+  "stars": 23,
   "tag": "#2QLJ99LRJ"
  },
  "end": "20261208T201054.000Z",
  "opponent": {
-  "destruction": 72.93333333333334,
+  "destruction": 79.6,
   "members": [
    {
     "name": "sam86",
@@ -383,7 +416,7 @@
    }
   ],
   "name": "War Legends",
-  "stars": 31,
+  "stars": 34,
   "tag": "#2QLVV2CV8"
  },
  "round": 6,
