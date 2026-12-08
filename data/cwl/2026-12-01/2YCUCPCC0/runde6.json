@@ -318,11 +318,22 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#G2V89JU00",
+   "ath": 19,
+   "d": "#LRCPJ08Q8",
+   "dth": 19,
+   "dur": 141,
+   "o": 30,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 90.2,
+  "destruction": 96.86666666666666,
   "members": [
    {
     "name": "EZ⚡️Fabian⚡️",
@@ -416,7 +427,7 @@
    }
   ],
   "name": "Alphazone",
-  "stars": 36,
+  "stars": 39,
   "tag": "#2YCUCPCC0"
  },
  "end": "20261208T195040.000Z",
@@ -521,7 +532,7 @@
  "round": 6,
  "season": "2026-12-01",
  "start": "20261207T191832.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8RQ0U20G2"

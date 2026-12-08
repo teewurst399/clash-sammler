@@ -285,11 +285,55 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#P9QQVCYP2",
+   "ath": 19,
+   "d": "#9CRYV0PY",
+   "dth": 19,
+   "dur": 135,
+   "o": 27,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9G9GQ0LQ",
+   "ath": 19,
+   "d": "#GCJYPCL8L",
+   "dth": 19,
+   "dur": 145,
+   "o": 28,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GCJYPCL8L",
+   "ath": 19,
+   "d": "#VL020LG0",
+   "dth": 19,
+   "dur": 122,
+   "o": 29,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#VL020LG0",
+   "ath": 19,
+   "d": "#P9QQVCYP2",
+   "dth": 19,
+   "dur": 141,
+   "o": 30,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 85.93333333333334,
+  "destruction": 99.26666666666667,
   "members": [
    {
     "name": "Sinan |",
@@ -383,12 +427,12 @@
    }
   ],
   "name": "#Black Stone# 3",
-  "stars": 38,
+  "stars": 44,
   "tag": "#2LQYPR2GQ"
  },
  "end": "20261208T194802.000Z",
  "opponent": {
-  "destruction": 86.53333333333333,
+  "destruction": 99.86666666666666,
   "members": [
    {
     "name": "KacinKurbaasi",
@@ -482,13 +526,13 @@
    }
   ],
   "name": "KIZIL ORDU",
-  "stars": 38,
+  "stars": 44,
   "tag": "#2RVJ0VVG8"
  },
  "round": 6,
  "season": "2026-12-01",
  "start": "20261207T191645.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8J8P8J2PC"

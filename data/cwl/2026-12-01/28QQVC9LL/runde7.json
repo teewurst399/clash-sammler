@@ -1,8 +1,31 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#GV9922J0",
+   "ath": 19,
+   "d": "#9899820C",
+   "dth": 19,
+   "dur": 142,
+   "o": 1,
+   "p": 88,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#PCYLUQJQ",
+   "ath": 19,
+   "d": "#92LG00GPP",
+   "dth": 19,
+   "dur": 160,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 6.666666666666667,
   "members": [
    {
     "name": "McTannizapf",
@@ -96,23 +119,29 @@
    }
   ],
   "name": "Götterdämmerung",
-  "stars": 0,
+  "stars": 3,
   "tag": "#28QQVC9LL"
  },
  "end": "20261209T194220.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 5.866666666666666,
   "members": [
-   {
-    "name": "FL • Ragnar",
-    "pos": 4,
-    "tag": "#QV8YG2UL",
-    "th": 19
-   },
    {
     "name": "FL • leV1on",
     "pos": 7,
     "tag": "#Y9QGCVYY",
+    "th": 19
+   },
+   {
+    "name": "FL • Max",
+    "pos": 5,
+    "tag": "#YLRR0LQPY",
+    "th": 19
+   },
+   {
+    "name": "Dunklerkristall",
+    "pos": 10,
+    "tag": "#8QQ8U9P88",
     "th": 19
    },
    {
@@ -140,12 +169,6 @@
     "th": 19
    },
    {
-    "name": "FL • JC",
-    "pos": 9,
-    "tag": "#8QG2UPP2G",
-    "th": 19
-   },
-   {
     "name": "FL • Skio™",
     "pos": 6,
     "tag": "#RL98GUGJ",
@@ -158,27 +181,27 @@
     "th": 19
    },
    {
-    "name": "FL • Ахтох",
-    "pos": 14,
-    "tag": "#2YVY9QLYY",
-    "th": 19
-   },
-   {
     "name": "eVe n999",
     "pos": 18,
     "tag": "#9URQUQG8",
     "th": 19
    },
    {
-    "name": "Mæx⚡️",
-    "pos": 1,
-    "tag": "#LRCLRV9CP",
+    "name": "JbD⚡Tobi",
+    "pos": 17,
+    "tag": "#QGVUCU2",
     "th": 19
    },
    {
     "name": "IᵃᵐZᵉᶤⁿ2",
     "pos": 16,
     "tag": "#YRQRVGL0V",
+    "th": 19
+   },
+   {
+    "name": "Lu2",
+    "pos": 12,
+    "tag": "#82908L9LL",
     "th": 19
    },
    {
@@ -195,13 +218,13 @@
    }
   ],
   "name": "Beerenschwester",
-  "stars": 0,
+  "stars": 2,
   "tag": "#2J8VPYGL9"
  },
  "round": 7,
  "season": "2026-12-01",
  "start": "20261208T194220.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8RRVUVQU0"

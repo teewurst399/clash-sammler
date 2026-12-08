@@ -241,11 +241,66 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#L02YRC0Q",
+   "ath": 19,
+   "d": "#GLVRULLP",
+   "dth": 19,
+   "dur": 180,
+   "o": 23,
+   "p": 80,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#2RG9V20P",
+   "ath": 19,
+   "d": "#90LRLUPJ",
+   "dth": 19,
+   "dur": 127,
+   "o": 24,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#G9RUYYP2",
+   "ath": 19,
+   "d": "#8PV9G8Q2Q",
+   "dth": 19,
+   "dur": 171,
+   "o": 25,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8UQ8PUVG",
+   "ath": 19,
+   "d": "#8QU2VVVJL",
+   "dth": 19,
+   "dur": 177,
+   "o": 26,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9CRC0P8G",
+   "ath": 19,
+   "d": "#8YRCQLCG",
+   "dth": 19,
+   "dur": 180,
+   "o": 27,
+   "p": 91,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 56.4,
+  "destruction": 75.06666666666666,
   "members": [
    {
     "name": "kdg007",
@@ -339,12 +394,12 @@
    }
   ],
   "name": "RAMMBOCK",
-  "stars": 23,
+  "stars": 31,
   "tag": "#2JU0YJUQP"
  },
  "end": "20261208T222934.000Z",
  "opponent": {
-  "destruction": 79.66666666666667,
+  "destruction": 92.4,
   "members": [
    {
     "name": "Larsson",
@@ -438,7 +493,7 @@
    }
   ],
   "name": "little kingdom",
-  "stars": 34,
+  "stars": 39,
   "tag": "#2QRPRRGV"
  },
  "round": 6,

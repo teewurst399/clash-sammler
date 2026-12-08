@@ -1,5 +1,17 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#CPCLJLVP",
+   "ath": 19,
+   "d": "#RR8U80YC",
+   "dth": 19,
+   "dur": 140,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
   "destruction": 0.0,
@@ -101,7 +113,7 @@
  },
  "end": "20261209T194821.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 6.666666666666667,
   "members": [
    {
     "name": "_(Erdem)_",
@@ -195,13 +207,13 @@
    }
   ],
   "name": "Kardeşler Acd",
-  "stars": 0,
+  "stars": 3,
   "tag": "#2JVC8GU2J"
  },
  "round": 7,
  "season": "2026-12-01",
  "start": "20261208T194821.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8J8LYCJV2"

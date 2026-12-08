@@ -274,6 +274,61 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#PYRQGRRJ0",
+   "ath": 19,
+   "d": "#PLGLGY88V",
+   "dth": 19,
+   "dur": 124,
+   "o": 26,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Y0QVJPPR9",
+   "ath": 19,
+   "d": "#2QY0CL0G0",
+   "dth": 19,
+   "dur": 161,
+   "o": 27,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9UUR29CRU",
+   "ath": 19,
+   "d": "#8JC8CGV8",
+   "dth": 19,
+   "dur": 156,
+   "o": 28,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9VUPPPJLG",
+   "ath": 19,
+   "d": "#8U008CQCJ",
+   "dth": 19,
+   "dur": 165,
+   "o": 29,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9PJ89LPP8",
+   "ath": 19,
+   "d": "#JYGL88G0",
+   "dth": 19,
+   "dur": 130,
+   "o": 30,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -377,7 +432,7 @@
  },
  "end": "20261208T192841.000Z",
  "opponent": {
-  "destruction": 65.73333333333333,
+  "destruction": 99.06666666666666,
   "members": [
    {
     "name": "么 Ｔａｓｌｉｍａ ❣️",
@@ -471,13 +526,13 @@
    }
   ],
   "name": "THE HEROS OF BD",
-  "stars": 29,
+  "stars": 44,
   "tag": "#2YCYRJRL"
  },
  "round": 6,
  "season": "2026-12-01",
  "start": "20261207T185712.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8RP0P02CY"

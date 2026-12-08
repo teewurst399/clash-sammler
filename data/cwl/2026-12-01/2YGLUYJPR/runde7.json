@@ -153,11 +153,77 @@
    "p": 99,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#P08CQQPUJ",
+   "ath": 19,
+   "d": "#8029PCUP",
+   "dth": 19,
+   "dur": 136,
+   "o": 15,
+   "p": 64,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#QLR08CLP",
+   "ath": 19,
+   "d": "#P8PGGPGVQ",
+   "dth": 19,
+   "dur": 165,
+   "o": 16,
+   "p": 88,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#YVLRYCY9C",
+   "ath": 19,
+   "d": "#9LP2V8CJ",
+   "dth": 19,
+   "dur": 141,
+   "o": 17,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8V2JUQCJR",
+   "ath": 19,
+   "d": "#9J80CV828",
+   "dth": 19,
+   "dur": 104,
+   "o": 18,
+   "p": 84,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#9J80CV828",
+   "ath": 19,
+   "d": "#8RVL2Q29",
+   "dth": 19,
+   "dur": 159,
+   "o": 19,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#P8PGGPGVQ",
+   "ath": 19,
+   "d": "#YP9PLLQVU",
+   "dth": 19,
+   "dur": 166,
+   "o": 20,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 32.4,
+  "destruction": 43.86666666666667,
   "members": [
    {
     "name": "M A X",
@@ -251,12 +317,12 @@
    }
   ],
   "name": "Beerenbrüder",
-  "stars": 12,
+  "stars": 15,
   "tag": "#2YGLUYJPR"
  },
  "end": "20261209T163301.000Z",
  "opponent": {
-  "destruction": 55.733333333333334,
+  "destruction": 80.0,
   "members": [
    {
     "name": "ASALET ⚡️ TARIK",
@@ -350,7 +416,7 @@
    }
   ],
   "name": "ASALET",
-  "stars": 21,
+  "stars": 32,
   "tag": "#89UJRJYC"
  },
  "round": 7,

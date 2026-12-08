@@ -142,11 +142,44 @@
    "p": 99,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#2YGV29JGR",
+   "ath": 19,
+   "d": "#L0GQGUV00",
+   "dth": 19,
+   "dur": 113,
+   "o": 14,
+   "p": 85,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#LJPCRGPPG",
+   "ath": 19,
+   "d": "#PL9J229RQ",
+   "dth": 19,
+   "dur": 149,
+   "o": 15,
+   "p": 68,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#898Q82VP9",
+   "ath": 19,
+   "d": "#9Y9G8J9Q9",
+   "dth": 19,
+   "dur": 169,
+   "o": 16,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 50.333333333333336,
+  "destruction": 60.53333333333333,
   "members": [
    {
     "name": "AnonymuZz",
@@ -240,12 +273,12 @@
    }
   ],
   "name": "Endzone CWL",
-  "stars": 21,
+  "stars": 25,
   "tag": "#2QYJV0CJ2"
  },
  "end": "20261209T084230.000Z",
  "opponent": {
-  "destruction": 31.333333333333332,
+  "destruction": 38.0,
   "members": [
    {
     "name": "RB",
@@ -339,7 +372,7 @@
    }
   ],
   "name": "GhostDivision",
-  "stars": 12,
+  "stars": 15,
   "tag": "#2GUQRLQCJ"
  },
  "round": 5,

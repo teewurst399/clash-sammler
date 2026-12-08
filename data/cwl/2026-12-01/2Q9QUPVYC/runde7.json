@@ -1,8 +1,42 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#PLGLGY88V",
+   "ath": 19,
+   "d": "#9GRGG8G0Q",
+   "dth": 19,
+   "dur": 135,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#L2UP2LVVQ",
+   "ath": 19,
+   "d": "#9CYGGVYCU",
+   "dth": 19,
+   "dur": 151,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GQ9CGCUVV",
+   "ath": 19,
+   "d": "#LCLC90Q00",
+   "dth": 19,
+   "dur": 122,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 20.0,
   "members": [
    {
     "name": "EG⚡️KING",
@@ -65,6 +99,12 @@
     "th": 19
    },
    {
+    "name": "EG⚡️WERNER☢️",
+    "pos": 3,
+    "tag": "#8YL89PLVR",
+    "th": 19
+   },
+   {
     "name": "G!B Arda",
     "pos": 12,
     "tag": "#PRRPP82GR",
@@ -74,12 +114,6 @@
     "name": "M.S.M",
     "pos": 7,
     "tag": "#2GP0GVGC",
-    "th": 19
-   },
-   {
-    "name": "EG⚡️Crota'sWort",
-    "pos": 10,
-    "tag": "#2QY0CL0G0",
     "th": 19
    },
    {
@@ -96,7 +130,7 @@
    }
   ],
   "name": "Hokus-Pokus",
-  "stars": 0,
+  "stars": 9,
   "tag": "#2Q9QUPVYC"
  },
  "end": "20261209T193038.000Z",
@@ -201,7 +235,7 @@
  "round": 7,
  "season": "2026-12-01",
  "start": "20261208T193038.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8RP8QLP2Y"

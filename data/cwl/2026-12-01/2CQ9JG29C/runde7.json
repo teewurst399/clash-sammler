@@ -1,8 +1,64 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#QVLC0VC",
+   "ath": 19,
+   "d": "#L8GJGJJ2",
+   "dth": 18,
+   "dur": 132,
+   "o": 1,
+   "p": 97,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#2GCCYLR9P",
+   "ath": 19,
+   "d": "#Q8Y2UCRRV",
+   "dth": 19,
+   "dur": 99,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9CRQ2YQYR",
+   "ath": 19,
+   "d": "#8UR2LJ8G",
+   "dth": 19,
+   "dur": 145,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QGVJL8RQR",
+   "ath": 19,
+   "d": "#9CRQ2YQYR",
+   "dth": 19,
+   "dur": 123,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QU2V8PJP",
+   "ath": 19,
+   "d": "#20LL9QP0P",
+   "dth": 19,
+   "dur": 167,
+   "o": 5,
+   "p": 87,
+   "s": 2,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 19.8,
   "members": [
    {
     "name": "Daniel",
@@ -96,12 +152,12 @@
    }
   ],
   "name": "KiwiKartell",
-  "stars": 0,
+  "stars": 8,
   "tag": "#2CQ9JG29C"
  },
  "end": "20261209T194241.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 12.466666666666667,
   "members": [
    {
     "name": "ThunderTurtle",
@@ -195,13 +251,13 @@
    }
   ],
   "name": "BATTLE FIELD 5",
-  "stars": 0,
+  "stars": 5,
   "tag": "#YJY8Y028"
  },
  "round": 7,
  "season": "2026-12-01",
  "start": "20261208T194241.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8RUR90QQ0"

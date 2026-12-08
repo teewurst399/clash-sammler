@@ -142,6 +142,28 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#992GUUU0U",
+   "ath": 19,
+   "d": "#U80R2VLL",
+   "dth": 19,
+   "dur": 180,
+   "o": 14,
+   "p": 87,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#PP2G02JV9",
+   "ath": 19,
+   "d": "#QJUYR9VV",
+   "dth": 19,
+   "dur": 117,
+   "o": 15,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -245,7 +267,7 @@
  },
  "end": "20261209T164213.000Z",
  "opponent": {
-  "destruction": 52.53333333333333,
+  "destruction": 65.0,
   "members": [
    {
     "name": "varun",
@@ -339,7 +361,7 @@
    }
   ],
   "name": "Sticky Notes",
-  "stars": 23,
+  "stars": 28,
   "tag": "#QUUJJJUY"
  },
  "round": 6,

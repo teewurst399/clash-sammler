@@ -1,8 +1,53 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#QV29Q0Q0V",
+   "ath": 19,
+   "d": "#LRRGLCYQJ",
+   "dth": 19,
+   "dur": 99,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GGPJPL9RG",
+   "ath": 18,
+   "d": "#L8QG20RQU",
+   "dth": 19,
+   "dur": 143,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#G0JJRGPCG",
+   "ath": 18,
+   "d": "#L8PPYRY8J",
+   "dth": 19,
+   "dur": 146,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PPR2RJ20",
+   "ath": 18,
+   "d": "#Q2CPQ0G0",
+   "dth": 19,
+   "dur": 155,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 13.333333333333334,
   "members": [
    {
     "name": "Zerbrösler",
@@ -59,6 +104,12 @@
     "th": 19
    },
    {
+    "name": "Red Dead Bunny",
+    "pos": 30,
+    "tag": "#PPR2RJ20",
+    "th": 18
+   },
+   {
     "name": "SolarPillarT",
     "pos": 39,
     "tag": "#9JRCV9JCL",
@@ -105,12 +156,6 @@
     "pos": 20,
     "tag": "#QLPULQRQ8",
     "th": 19
-   },
-   {
-    "name": "•DZ⚜️Hædbænger™",
-    "pos": 29,
-    "tag": "#YVYYRVJRJ",
-    "th": 18
    },
    {
     "name": "G!B Saschaツ",
@@ -186,7 +231,7 @@
    }
   ],
   "name": "Get Clapped!",
-  "stars": 0,
+  "stars": 12,
   "tag": "#2GRY89U9U"
  },
  "end": "20261209T192951.000Z",
@@ -381,7 +426,7 @@
  "round": 7,
  "season": "2026-12-01",
  "start": "20261208T192951.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 30,
  "type": "cwl",
  "warTag": "#8RULUJ800"

@@ -307,11 +307,22 @@
    "p": 81,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#L9GRCUVJ",
+   "ath": 19,
+   "d": "#YL9RUYYPV",
+   "dth": 19,
+   "dur": 150,
+   "o": 29,
+   "p": 91,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 79.33333333333333,
+  "destruction": 85.4,
   "members": [
    {
     "name": "FL • Milkatrix",
@@ -405,7 +416,7 @@
    }
   ],
   "name": "SteinFrucht",
-  "stars": 31,
+  "stars": 33,
   "tag": "#2JU9URU2L"
  },
  "end": "20261208T194000.000Z",
@@ -510,7 +521,7 @@
  "round": 6,
  "season": "2026-12-01",
  "start": "20261207T190740.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8JJPQYJU8"
