@@ -230,11 +230,22 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#GY09JUL98",
+   "ath": 19,
+   "d": "#8L29JGCJ2",
+   "dth": 19,
+   "dur": 160,
+   "o": 22,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 67.6,
+  "destruction": 74.26666666666667,
   "members": [
    {
     "name": "Epictetus III",
@@ -328,7 +339,7 @@
    }
   ],
   "name": "Secondzone",
-  "stars": 28,
+  "stars": 31,
   "tag": "#2QQPYRRCU"
  },
  "end": "20261208T212745.000Z",

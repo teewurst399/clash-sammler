@@ -186,6 +186,17 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#G0PLQQULG",
+   "ath": 19,
+   "d": "#2R0CC2RCL",
+   "dth": 19,
+   "dur": 123,
+   "o": 18,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -289,7 +300,7 @@
  },
  "end": "20261208T184246.000Z",
  "opponent": {
-  "destruction": 53.0,
+  "destruction": 59.666666666666664,
   "members": [
    {
     "name": "KLAUS",
@@ -383,7 +394,7 @@
    }
   ],
   "name": "Persian War",
-  "stars": 23,
+  "stars": 26,
   "tag": "#2U09C9VVL"
  },
  "round": 6,

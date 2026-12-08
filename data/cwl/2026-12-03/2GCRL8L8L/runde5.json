@@ -32,11 +32,44 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#LV0G0QJ0L",
+   "ath": 19,
+   "d": "#2VY8PV8G8",
+   "dth": 19,
+   "dur": 108,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Y2G2YV8JP",
+   "ath": 19,
+   "d": "#LR8PPC2VR",
+   "dth": 19,
+   "dur": 108,
+   "o": 5,
+   "p": 84,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2GJRYCL28",
+   "ath": 19,
+   "d": "#LRCJLLULU",
+   "dth": 19,
+   "dur": 157,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 13.333333333333334,
+  "destruction": 20.0,
   "members": [
    {
     "name": "BB •Nico•",
@@ -130,12 +163,12 @@
    }
   ],
   "name": "BrawlerBaller",
-  "stars": 6,
+  "stars": 9,
   "tag": "#2GCRL8L8L"
  },
  "end": "20261209T084059.000Z",
  "opponent": {
-  "destruction": 6.666666666666667,
+  "destruction": 18.933333333333334,
   "members": [
    {
     "name": "ダダンダン",
@@ -229,7 +262,7 @@
    }
   ],
   "name": "神聖オンリーワン帝国",
-  "stars": 3,
+  "stars": 8,
   "tag": "#2LVCLPR88"
  },
  "round": 5,
