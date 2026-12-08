@@ -1,8 +1,31 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#UYGLJJRC",
+   "ath": 19,
+   "d": "#QGYPC9L88",
+   "dth": 19,
+   "dur": 146,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8VCJRY9J",
+   "ath": 19,
+   "d": "#VLPYCY",
+   "dth": 19,
+   "dur": 118,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 6.666666666666667,
   "members": [
    {
     "name": "pAx",
@@ -26,12 +49,6 @@
     "name": "tojamane",
     "pos": 7,
     "tag": "#Q8LJJCYQ9",
-    "th": 19
-   },
-   {
-    "name": "Aurelius.",
-    "pos": 12,
-    "tag": "#9LQ9V0LC",
     "th": 19
    },
    {
@@ -71,6 +88,12 @@
     "th": 19
    },
    {
+    "name": "FUZAR",
+    "pos": 13,
+    "tag": "#P2R8VJURL",
+    "th": 19
+   },
+   {
     "name": "J҉O҉K҉E҉R҉",
     "pos": 11,
     "tag": "#Q0R9QPCJV",
@@ -96,12 +119,12 @@
    }
   ],
   "name": "FruchtLabor III",
-  "stars": 0,
+  "stars": 3,
   "tag": "#2RGV2UQY9"
  },
  "end": "20261209T084206.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 6.666666666666667,
   "members": [
    {
     "name": "柒 • Yappyboy",
@@ -195,13 +218,13 @@
    }
   ],
   "name": "Silent army",
-  "stars": 0,
+  "stars": 3,
   "tag": "#29U9JP9QC"
  },
  "round": 5,
  "season": "2026-12-03",
  "start": "20261208T084206.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8QJLY220L"

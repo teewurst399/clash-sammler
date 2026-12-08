@@ -142,11 +142,33 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#P0QPC8Y82",
+   "ath": 18,
+   "d": "#LVJU8P2VG",
+   "dth": 19,
+   "dur": 115,
+   "o": 14,
+   "p": 57,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#2PCV8Q8PP",
+   "ath": 19,
+   "d": "#QQGRVV8P",
+   "dth": 19,
+   "dur": 118,
+   "o": 15,
+   "p": 96,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 48.93333333333333,
+  "destruction": 59.13333333333333,
   "members": [
    {
     "name": "Daniel",
@@ -240,7 +262,7 @@
    }
   ],
   "name": "KiwiKartell",
-  "stars": 21,
+  "stars": 25,
   "tag": "#2CQ9JG29C"
  },
  "end": "20261208T194203.000Z",

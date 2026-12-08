@@ -76,11 +76,99 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#GQQPCULRL",
+   "ath": 19,
+   "d": "#LGR9QP8LU",
+   "dth": 19,
+   "dur": 95,
+   "o": 8,
+   "p": 87,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#VCUGYU8Q",
+   "ath": 19,
+   "d": "#QCPRU0CU8",
+   "dth": 19,
+   "dur": 135,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PQUJCU0UC",
+   "ath": 19,
+   "d": "#J2CL99R2",
+   "dth": 19,
+   "dur": 171,
+   "o": 10,
+   "p": 96,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q0CLRGGVC",
+   "ath": 19,
+   "d": "#Q9GUQ0J2Q",
+   "dth": 19,
+   "dur": 180,
+   "o": 11,
+   "p": 96,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#G8JGGUPQP",
+   "ath": 19,
+   "d": "#QL08QYVR0",
+   "dth": 19,
+   "dur": 157,
+   "o": 12,
+   "p": 95,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#QVR098PJQ",
+   "ath": 19,
+   "d": "#8RRGGPVU",
+   "dth": 19,
+   "dur": 162,
+   "o": 13,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QL08QYVR0",
+   "ath": 19,
+   "d": "#9RQGP9RCP",
+   "dth": 19,
+   "dur": 105,
+   "o": 14,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9UVJ2LPUQ",
+   "ath": 19,
+   "d": "#QVR098PJQ",
+   "dth": 19,
+   "dur": 148,
+   "o": 15,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 20.0,
   "members": [
    {
     "name": "-VeniVidiVici-",
@@ -174,12 +262,12 @@
    }
   ],
   "name": "ButteredRecruit",
-  "stars": 0,
+  "stars": 9,
   "tag": "#2RCQG0RQV"
  },
  "end": "20261209T063332.000Z",
  "opponent": {
-  "destruction": 44.93333333333333,
+  "destruction": 76.53333333333333,
   "members": [
    {
     "name": "雨夜✨Nareunite",
@@ -273,7 +361,7 @@
    }
   ],
   "name": "摘星伴月归",
-  "stars": 19,
+  "stars": 29,
   "tag": "#2JLJLL2J2"
  },
  "round": 6,

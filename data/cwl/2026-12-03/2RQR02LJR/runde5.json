@@ -1,8 +1,31 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#CYQCGPV0",
+   "ath": 19,
+   "d": "#Q9Q2YJR2",
+   "dth": 19,
+   "dur": 149,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#L22YRRJQU",
+   "ath": 19,
+   "d": "#YYQP82VRC",
+   "dth": 19,
+   "dur": 133,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 6.666666666666667,
   "members": [
    {
     "name": "⇢♕☆下尺丹爪モ☆♕⇠",
@@ -96,12 +119,12 @@
    }
   ],
   "name": "Legacy",
-  "stars": 0,
+  "stars": 3,
   "tag": "#2RQR02LJR"
  },
  "end": "20261209T083456.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 6.666666666666667,
   "members": [
    {
     "name": "LS ✧ Virus™",
@@ -195,13 +218,13 @@
    }
   ],
   "name": "Dark Souls",
-  "stars": 0,
+  "stars": 3,
   "tag": "#2CG2RU9YP"
  },
  "round": 5,
  "season": "2026-12-03",
  "start": "20261208T083456.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8RUYVJG9C"

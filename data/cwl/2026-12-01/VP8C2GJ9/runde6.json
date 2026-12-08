@@ -241,6 +241,28 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#QUR98GU2Y",
+   "ath": 19,
+   "d": "#RP8RRYP2",
+   "dth": 19,
+   "dur": 126,
+   "o": 23,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GQ0L9PVRR",
+   "ath": 19,
+   "d": "#JQVUGYJ9",
+   "dth": 19,
+   "dur": 146,
+   "o": 24,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -344,7 +366,7 @@
  },
  "end": "20261208T165531.000Z",
  "opponent": {
-  "destruction": 60.0,
+  "destruction": 73.33333333333333,
   "members": [
    {
     "name": "马服策划没马",
@@ -438,7 +460,7 @@
    }
   ],
   "name": "黎明",
-  "stars": 27,
+  "stars": 33,
   "tag": "#2QU9298YR"
  },
  "round": 6,

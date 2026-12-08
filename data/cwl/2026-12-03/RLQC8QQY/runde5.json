@@ -1,5 +1,28 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#Y9Y82UCGP",
+   "ath": 19,
+   "d": "#Y9V0GLRV2",
+   "dth": 19,
+   "dur": 154,
+   "o": 1,
+   "p": 96,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#LL88RR8RJ",
+   "ath": 19,
+   "d": "#LJULJ2UJ",
+   "dth": 19,
+   "dur": 180,
+   "o": 2,
+   "p": 87,
+   "s": 2,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
   "destruction": 0.0,
@@ -101,7 +124,7 @@
  },
  "end": "20261209T084006.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 12.2,
   "members": [
    {
     "name": "DSM ♦️ Red Bull",
@@ -195,13 +218,13 @@
    }
   ],
   "name": "ATTACK ON TITAN",
-  "stars": 0,
+  "stars": 4,
   "tag": "#29CJUC800"
  },
  "round": 5,
  "season": "2026-12-03",
  "start": "20261208T084006.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8QC2YUV0U"
