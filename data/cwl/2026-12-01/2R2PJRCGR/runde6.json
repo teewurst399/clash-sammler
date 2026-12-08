@@ -197,6 +197,28 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#PCRGVG8QR",
+   "ath": 19,
+   "d": "#LL0Q8GP2C",
+   "dth": 19,
+   "dur": 130,
+   "o": 19,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YRQRR0VGP",
+   "ath": 19,
+   "d": "#VL8RV0LJ",
+   "dth": 19,
+   "dur": 112,
+   "o": 20,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -300,7 +322,7 @@
  },
  "end": "20261208T205250.000Z",
  "opponent": {
-  "destruction": 73.13333333333334,
+  "destruction": 86.46666666666667,
   "members": [
    {
     "name": "Bombers",
@@ -394,7 +416,7 @@
    }
   ],
   "name": "Darkfarm",
-  "stars": 32,
+  "stars": 38,
   "tag": "#2099UCLGU"
  },
  "round": 6,

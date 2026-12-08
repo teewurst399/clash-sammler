@@ -318,11 +318,22 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#8JRJP8JV",
+   "ath": 19,
+   "d": "#2C9CCYY2G",
+   "dth": 19,
+   "dur": 133,
+   "o": 30,
+   "p": 66,
+   "s": 1,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 93.0,
+  "destruction": 97.4,
   "members": [
    {
     "name": "Phobos",
@@ -416,7 +427,7 @@
    }
   ],
   "name": "Pokerzone",
-  "stars": 39,
+  "stars": 40,
   "tag": "#2JPJ8J8CQ"
  },
  "end": "20261208T135433.000Z",
@@ -521,7 +532,7 @@
  "round": 6,
  "season": "2026-12-01",
  "start": "20261207T132240.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8JL988RVQ"

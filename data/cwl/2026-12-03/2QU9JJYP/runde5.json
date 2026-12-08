@@ -186,11 +186,33 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#22LPGY0QU",
+   "ath": 19,
+   "d": "#229PPR88U",
+   "dth": 19,
+   "dur": 180,
+   "o": 18,
+   "p": 87,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#QJR9L9GCJ",
+   "ath": 19,
+   "d": "#LYVVP200Y",
+   "dth": 19,
+   "dur": 180,
+   "o": 19,
+   "p": 81,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 12.866666666666667,
+  "destruction": 24.066666666666666,
   "members": [
    {
     "name": "JN ⋆ ↣ N.I.C.O",
@@ -284,7 +306,7 @@
    }
   ],
   "name": "Confusion",
-  "stars": 5,
+  "stars": 9,
   "tag": "#2QU9JJYP"
  },
  "end": "20261209T083503.000Z",

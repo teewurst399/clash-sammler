@@ -1,8 +1,75 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#9RRQ8P08J",
+   "ath": 19,
+   "d": "#CCLCU09Q",
+   "dth": 19,
+   "dur": 149,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Y898YJY",
+   "ath": 19,
+   "d": "#8VU2V0LP2",
+   "dth": 19,
+   "dur": 136,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9YYYJUR2",
+   "ath": 19,
+   "d": "#L9CCUV2C8",
+   "dth": 19,
+   "dur": 141,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#CCLCU09Q",
+   "ath": 19,
+   "d": "#RQLL8QV",
+   "dth": 19,
+   "dur": 171,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#29GPCQPY",
+   "ath": 19,
+   "d": "#P0UQR9YU",
+   "dth": 19,
+   "dur": 127,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#P0UQR9YU",
+   "ath": 19,
+   "d": "#9YYYJUR2",
+   "dth": 19,
+   "dur": 94,
+   "o": 6,
+   "p": 83,
+   "s": 1,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 18.866666666666667,
   "members": [
    {
     "name": "{HG} Kratos",
@@ -96,12 +163,12 @@
    }
   ],
   "name": "Hoher Geheimrat",
-  "stars": 0,
+  "stars": 7,
   "tag": "#2PP2GYRGL"
  },
  "end": "20261209T132314.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 20.0,
   "members": [
    {
     "name": "pong sugoi",
@@ -195,13 +262,13 @@
    }
   ],
   "name": "Tom Yum Goong 5",
-  "stars": 0,
+  "stars": 9,
   "tag": "#2RV9VV9QC"
  },
  "round": 7,
  "season": "2026-12-01",
  "start": "20261208T132314.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8QJYCU2C2"

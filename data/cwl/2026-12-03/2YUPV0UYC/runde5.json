@@ -43,6 +43,17 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#Y9CVCUL9",
+   "ath": 19,
+   "d": "#QRQUPU0LU",
+   "dth": 19,
+   "dur": 136,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -146,7 +157,7 @@
  },
  "end": "20261209T084710.000Z",
  "opponent": {
-  "destruction": 13.333333333333334,
+  "destruction": 20.0,
   "members": [
    {
     "name": "Roby",
@@ -240,7 +251,7 @@
    }
   ],
   "name": "Titans2.0",
-  "stars": 6,
+  "stars": 9,
   "tag": "#2PP9UUU8Y"
  },
  "round": 5,
