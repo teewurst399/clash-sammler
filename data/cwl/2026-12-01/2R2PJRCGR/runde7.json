@@ -1,8 +1,75 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#Y8J28J80",
+   "ath": 18,
+   "d": "#GG98RCQ2",
+   "dth": 19,
+   "dur": 115,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#C9GY82J",
+   "ath": 19,
+   "d": "#QYJ0QQLL",
+   "dth": 19,
+   "dur": 138,
+   "o": 2,
+   "p": 93,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#202P2VVY",
+   "ath": 19,
+   "d": "#PCPJGJ2J2",
+   "dth": 19,
+   "dur": 146,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8YG29RU88",
+   "ath": 19,
+   "d": "#8RC2JU282",
+   "dth": 19,
+   "dur": 126,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#VL8RV0LJ",
+   "ath": 19,
+   "d": "#PU9PCYR9",
+   "dth": 19,
+   "dur": 180,
+   "o": 5,
+   "p": 91,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#PU9PCYR9",
+   "ath": 19,
+   "d": "#Q289JGP90",
+   "dth": 19,
+   "dur": 143,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 19.4,
   "members": [
    {
     "name": "Michi",
@@ -96,12 +163,12 @@
    }
   ],
   "name": "the forgotten",
-  "stars": 0,
+  "stars": 8,
   "tag": "#2R2PJRCGR"
  },
  "end": "20261209T205744.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 19.533333333333335,
   "members": [
    {
     "name": "lockon*stratos",
@@ -195,13 +262,13 @@
    }
   ],
   "name": "WILDLINGS",
-  "stars": 0,
+  "stars": 8,
   "tag": "#Q00R8RY"
  },
  "round": 7,
  "season": "2026-12-01",
  "start": "20261208T205744.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8JJLUPJYU"

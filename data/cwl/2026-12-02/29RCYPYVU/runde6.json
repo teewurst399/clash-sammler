@@ -1,8 +1,86 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#2V8VGUVU",
+   "ath": 19,
+   "d": "#LCC8CCGCY",
+   "dth": 19,
+   "dur": 117,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#RRR2889",
+   "ath": 19,
+   "d": "#8QCC82C28",
+   "dth": 19,
+   "dur": 151,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YY9GUPR",
+   "ath": 19,
+   "d": "#CR28P92U",
+   "dth": 19,
+   "dur": 180,
+   "o": 3,
+   "p": 95,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#R02LYVVP",
+   "ath": 19,
+   "d": "#GPLYGPVR",
+   "dth": 19,
+   "dur": 153,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#22VGGYVPJ",
+   "ath": 19,
+   "d": "#8GVC80QV9",
+   "dth": 19,
+   "dur": 101,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2LR90R22",
+   "ath": 19,
+   "d": "#LGQ9P8R9C",
+   "dth": 19,
+   "dur": 159,
+   "o": 6,
+   "p": 99,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#P0L8LC828",
+   "ath": 19,
+   "d": "#RRR2889",
+   "dth": 19,
+   "dur": 150,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 6.666666666666667,
   "members": [
    {
     "name": "G⚡️E꧁☞︎ㄥ乇ㄖ几☜︎꧂",
@@ -96,12 +174,12 @@
    }
   ],
   "name": "German⚡️Elite™️",
-  "stars": 0,
+  "stars": 3,
   "tag": "#29RCYPYVU"
  },
  "end": "20261209T203814.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 39.6,
   "members": [
    {
     "name": "Schiedam",
@@ -195,13 +273,13 @@
    }
   ],
   "name": "Ultimate CwC",
-  "stars": 0,
+  "stars": 15,
   "tag": "#28L9L0QL"
  },
  "round": 6,
  "season": "2026-12-02",
  "start": "20261208T203814.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8RUQYUCP0"

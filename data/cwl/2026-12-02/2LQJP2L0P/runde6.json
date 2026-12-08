@@ -483,11 +483,44 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#20VGGCGG9",
+   "ath": 19,
+   "d": "#8JQQVLJC2",
+   "dth": 19,
+   "dur": 169,
+   "o": 45,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LGUC8PCPJ",
+   "ath": 18,
+   "d": "#9920989C",
+   "dth": 19,
+   "dur": 102,
+   "o": 46,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QQ9YY9YLU",
+   "ath": 17,
+   "d": "#89R0LJQC",
+   "dth": 18,
+   "dur": 174,
+   "o": 47,
+   "p": 71,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 72.2,
+  "destruction": 81.23333333333333,
   "members": [
    {
     "name": "Zantarx",
@@ -671,7 +704,7 @@
    }
   ],
   "name": "Beta-Beeren",
-  "stars": 59,
+  "stars": 67,
   "tag": "#2LQJP2L0P"
  },
  "end": "20261209T010538.000Z",

@@ -1,8 +1,42 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#LC8098GRU",
+   "ath": 19,
+   "d": "#Y0C0PRRUU",
+   "dth": 19,
+   "dur": 180,
+   "o": 1,
+   "p": 75,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#GRYRPV2Y8",
+   "ath": 19,
+   "d": "#GJ9R00Q9",
+   "dth": 19,
+   "dur": 166,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LCJG98VRJ",
+   "ath": 19,
+   "d": "#QVLL0LPJ2",
+   "dth": 19,
+   "dur": 148,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 13.333333333333334,
   "members": [
    {
     "name": "JUBA",
@@ -96,12 +130,12 @@
    }
   ],
   "name": "Get Roasted!",
-  "stars": 0,
+  "stars": 6,
   "tag": "#2JYLU2G89"
  },
  "end": "20261209T205114.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 5.0,
   "members": [
    {
     "name": "Alex",
@@ -195,13 +229,13 @@
    }
   ],
   "name": "MAESTRO Virtus",
-  "stars": 0,
+  "stars": 2,
   "tag": "#2G2LC02QQ"
  },
  "round": 7,
  "season": "2026-12-01",
  "start": "20261208T205114.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8JJYP9V0V"

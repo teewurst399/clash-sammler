@@ -296,11 +296,33 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#G0P0G8L9",
+   "ath": 19,
+   "d": "#8JQ9JG28",
+   "dth": 19,
+   "dur": 108,
+   "o": 28,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YLPCUV2CP",
+   "ath": 19,
+   "d": "#2CGLPRGQU",
+   "dth": 19,
+   "dur": 180,
+   "o": 29,
+   "p": 94,
+   "s": 1,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 91.4,
+  "destruction": 98.06666666666666,
   "members": [
    {
     "name": "shokzy",
@@ -394,12 +416,12 @@
    }
   ],
   "name": "Gammazone",
-  "stars": 37,
+  "stars": 40,
   "tag": "#YG20CR0U"
  },
  "end": "20261209T003315.000Z",
  "opponent": {
-  "destruction": 82.26666666666667,
+  "destruction": 88.53333333333333,
   "members": [
    {
     "name": "little dragoss",
@@ -493,7 +515,7 @@
    }
   ],
   "name": "WoD • Legacy",
-  "stars": 33,
+  "stars": 34,
   "tag": "#YVP9GRPQ"
  },
  "round": 6,

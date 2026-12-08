@@ -1,8 +1,97 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#GGRQGLQJY",
+   "ath": 19,
+   "d": "#YR8R029J",
+   "dth": 19,
+   "dur": 122,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PVUGGRQRY",
+   "ath": 19,
+   "d": "#GQCQ8082",
+   "dth": 19,
+   "dur": 153,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Q98809P2J",
+   "ath": 19,
+   "d": "#98G802GQQ",
+   "dth": 19,
+   "dur": 166,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YY9YUGY9U",
+   "ath": 19,
+   "d": "#22GJVVPUP",
+   "dth": 19,
+   "dur": 137,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PCRUU2YGG",
+   "ath": 19,
+   "d": "#YY9YUGY9U",
+   "dth": 19,
+   "dur": 133,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#L0UY9QPLG",
+   "ath": 19,
+   "d": "#QLY8J2J80",
+   "dth": 19,
+   "dur": 158,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#82YPPP9U2",
+   "ath": 19,
+   "d": "#GGRQGLQJY",
+   "dth": 19,
+   "dur": 164,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8J29UP0CR",
+   "ath": 19,
+   "d": "#8V08GR2L2",
+   "dth": 19,
+   "dur": 121,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 33.333333333333336,
   "members": [
    {
     "name": "BuLLetStOrM II",
@@ -96,12 +185,12 @@
    }
   ],
   "name": "Get Toasted!",
-  "stars": 0,
+  "stars": 15,
   "tag": "#2RVJJ928U"
  },
  "end": "20261209T202252.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 20.0,
   "members": [
    {
     "name": "Sezer",
@@ -195,7 +284,7 @@
    }
   ],
   "name": "R A C O N",
-  "stars": 0,
+  "stars": 9,
   "tag": "#J0PUVL02"
  },
  "round": 7,

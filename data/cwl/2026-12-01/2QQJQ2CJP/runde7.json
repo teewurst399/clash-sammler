@@ -1,8 +1,31 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#G8YYG2RYV",
+   "ath": 19,
+   "d": "#P0V8VC0C2",
+   "dth": 19,
+   "dur": 117,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QQQPJJVGU",
+   "ath": 19,
+   "d": "#2PJJYL0Y8",
+   "dth": 19,
+   "dur": 151,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 13.333333333333334,
   "members": [
    {
     "name": "Bozz⚡️Bandit",
@@ -96,7 +119,7 @@
    }
   ],
   "name": "Infructus",
-  "stars": 0,
+  "stars": 6,
   "tag": "#2QQJQ2CJP"
  },
  "end": "20261209T211554.000Z",
@@ -201,7 +224,7 @@
  "round": 7,
  "season": "2026-12-01",
  "start": "20261208T211554.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8RG2PV8UG"

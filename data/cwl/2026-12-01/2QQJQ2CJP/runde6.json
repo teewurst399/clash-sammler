@@ -318,6 +318,17 @@
    "p": 87,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#L0PU98Y2U",
+   "ath": 19,
+   "d": "#PCY8U98LR",
+   "dth": 19,
+   "dur": 115,
+   "o": 30,
+   "p": 71,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -421,7 +432,7 @@
  },
  "end": "20261208T211543.000Z",
  "opponent": {
-  "destruction": 87.6,
+  "destruction": 92.33333333333333,
   "members": [
    {
     "name": "mana'o",
@@ -515,13 +526,13 @@
    }
   ],
   "name": "Village of War2",
-  "stars": 32,
+  "stars": 34,
   "tag": "#2YJVG2YCL"
  },
  "round": 6,
  "season": "2026-12-01",
  "start": "20261207T204335.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8RQV2GJ2J"
