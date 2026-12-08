@@ -296,11 +296,44 @@
    "p": 78,
    "s": 1,
    "side": "gegner"
+  },
+  {
+   "a": "#G8YRU88GQ",
+   "ath": 19,
+   "d": "#Y2GGYPC8J",
+   "dth": 19,
+   "dur": 174,
+   "o": 28,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2RURUPCU",
+   "ath": 19,
+   "d": "#G2VRPU9RP",
+   "dth": 19,
+   "dur": 164,
+   "o": 29,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QY0RRR9L2",
+   "ath": 19,
+   "d": "#RQ2CGRVY",
+   "dth": 19,
+   "dur": 92,
+   "o": 30,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 86.86666666666666,
+  "destruction": 93.53333333333333,
   "members": [
    {
     "name": "G!B Betzzz",
@@ -394,12 +427,12 @@
    }
   ],
   "name": "Get Defeated!",
-  "stars": 37,
+  "stars": 40,
   "tag": "#2RP8UPG08"
  },
  "end": "20261208T164115.000Z",
  "opponent": {
-  "destruction": 81.66666666666667,
+  "destruction": 95.0,
   "members": [
    {
     "name": "dennischr",
@@ -493,13 +526,13 @@
    }
   ],
   "name": "The Pantheon",
-  "stars": 29,
+  "stars": 35,
   "tag": "#2LCJ0LU02"
  },
  "round": 5,
  "season": "2026-12-02",
  "start": "20261207T160907.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8JL9LPLLQ"

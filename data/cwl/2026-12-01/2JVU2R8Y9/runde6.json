@@ -593,11 +593,66 @@
    "p": 92,
    "s": 2,
    "side": "clan"
+  },
+  {
+   "a": "#2VQ2JR20U",
+   "ath": 18,
+   "d": "#QVLY2Y8VU",
+   "dth": 18,
+   "dur": 133,
+   "o": 55,
+   "p": 94,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#2QULUL0QP",
+   "ath": 19,
+   "d": "#L8QQ9J9GL",
+   "dth": 19,
+   "dur": 180,
+   "o": 56,
+   "p": 93,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#89Y0VJGQG",
+   "ath": 19,
+   "d": "#998CUYJQ9",
+   "dth": 19,
+   "dur": 128,
+   "o": 57,
+   "p": 52,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#9RYCR0CV8",
+   "ath": 19,
+   "d": "#892RVYP8Y",
+   "dth": 18,
+   "dur": 142,
+   "o": 58,
+   "p": 79,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#90JVVP89Q",
+   "ath": 18,
+   "d": "#2PQVGU8GG",
+   "dth": 18,
+   "dur": 133,
+   "o": 59,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 89.43333333333334,
+  "destruction": 91.7,
   "members": [
    {
     "name": "FL • SKINNYJIMM",
@@ -781,12 +836,12 @@
    }
   ],
   "name": "HolzFrucht",
-  "stars": 74,
+  "stars": 76,
   "tag": "#2JVU2R8Y9"
  },
  "end": "20261208T170856.000Z",
  "opponent": {
-  "destruction": 76.2,
+  "destruction": 87.5,
   "members": [
    {
     "name": "Scobilly",
@@ -970,13 +1025,13 @@
    }
   ],
   "name": "EVER KISS",
-  "stars": 61,
+  "stars": 69,
   "tag": "#GGU0RG82"
  },
  "round": 6,
  "season": "2026-12-01",
  "start": "20261207T163556.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 30,
  "type": "cwl",
  "warTag": "#8J89JP9QJ"

@@ -1,8 +1,42 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#LL2RV98QJ",
+   "ath": 19,
+   "d": "#LUPJ0GCP8",
+   "dth": 18,
+   "dur": 154,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2PGV9JG8V",
+   "ath": 19,
+   "d": "#Y0LJUJCQY",
+   "dth": 19,
+   "dur": 114,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PYQLVV02",
+   "ath": 18,
+   "d": "#GYJQ29JPU",
+   "dth": 18,
+   "dur": 106,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 10.0,
   "members": [
    {
     "name": "FL • SKINNYJIMM",
@@ -186,7 +220,7 @@
    }
   ],
   "name": "HolzFrucht",
-  "stars": 0,
+  "stars": 9,
   "tag": "#2JVU2R8Y9"
  },
  "end": "20261209T172318.000Z",
@@ -381,7 +415,7 @@
  "round": 7,
  "season": "2026-12-01",
  "start": "20261208T172318.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 30,
  "type": "cwl",
  "warTag": "#8J8YVJVRL"

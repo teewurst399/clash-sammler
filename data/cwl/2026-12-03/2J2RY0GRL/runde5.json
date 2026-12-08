@@ -98,11 +98,44 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#9QGLPY2CJ",
+   "ath": 19,
+   "d": "#8PJ9J8PVJ",
+   "dth": 19,
+   "dur": 180,
+   "o": 10,
+   "p": 62,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#98LG28G8C",
+   "ath": 19,
+   "d": "#QYLVQ00Q2",
+   "dth": 19,
+   "dur": 143,
+   "o": 11,
+   "p": 95,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#8PJ9J8PVJ",
+   "ath": 19,
+   "d": "#2YUYL99G9",
+   "dth": 19,
+   "dur": 166,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 38.13333333333333,
+  "destruction": 51.13333333333333,
   "members": [
    {
     "name": "Nikoツ",
@@ -196,12 +229,12 @@
    }
   ],
   "name": "Confusion II",
-  "stars": 16,
+  "stars": 21,
   "tag": "#2J2RY0GRL"
  },
  "end": "20261209T083434.000Z",
  "opponent": {
-  "destruction": 19.933333333333334,
+  "destruction": 24.066666666666666,
   "members": [
    {
     "name": "Çağlar",
@@ -295,7 +328,7 @@
    }
   ],
   "name": "LEKESİZLER 2",
-  "stars": 8,
+  "stars": 10,
   "tag": "#29JRVQ2UY"
  },
  "round": 5,

@@ -1,8 +1,130 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#QC9VVC9UJ",
+   "ath": 19,
+   "d": "#JCCRVY0R",
+   "dth": 19,
+   "dur": 168,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#JCCRVY0R",
+   "ath": 19,
+   "d": "#2LUYV290Y",
+   "dth": 19,
+   "dur": 111,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LQQJ9L9QY",
+   "ath": 19,
+   "d": "#G09QV8JPG",
+   "dth": 19,
+   "dur": 164,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YG2PVG0R",
+   "ath": 19,
+   "d": "#QQ2UU92Y9",
+   "dth": 19,
+   "dur": 114,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#99G200UG0",
+   "ath": 19,
+   "d": "#QLR08CLP",
+   "dth": 19,
+   "dur": 180,
+   "o": 5,
+   "p": 81,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#9LRR2Q9UQ",
+   "ath": 19,
+   "d": "#LQQJ9L9QY",
+   "dth": 19,
+   "dur": 180,
+   "o": 6,
+   "p": 98,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#92V0Y0U0Y",
+   "ath": 19,
+   "d": "#8V2JUQCJR",
+   "dth": 19,
+   "dur": 94,
+   "o": 7,
+   "p": 68,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#G09QV8JPG",
+   "ath": 19,
+   "d": "#LPVJY0R8P",
+   "dth": 19,
+   "dur": 170,
+   "o": 8,
+   "p": 90,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2PY0U8UVQ",
+   "ath": 19,
+   "d": "#YVLRYCY9C",
+   "dth": 19,
+   "dur": 116,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LPVJY0R8P",
+   "ath": 19,
+   "d": "#GJG2Q029G",
+   "dth": 19,
+   "dur": 167,
+   "o": 10,
+   "p": 96,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#GJG2Q029G",
+   "ath": 19,
+   "d": "#CQR0U8VV",
+   "dth": 19,
+   "dur": 115,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 26.4,
   "members": [
    {
     "name": "M A X",
@@ -96,12 +218,12 @@
    }
   ],
   "name": "Beerenbrüder",
-  "stars": 0,
+  "stars": 11,
   "tag": "#2YGLUYJPR"
  },
  "end": "20261209T163301.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 42.46666666666667,
   "members": [
    {
     "name": "ASALET ⚡️ TARIK",
@@ -195,13 +317,13 @@
    }
   ],
   "name": "ASALET",
-  "stars": 0,
+  "stars": 16,
   "tag": "#89UJRJYC"
  },
  "round": 7,
  "season": "2026-12-01",
  "start": "20261208T163301.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8RLL8VVRP"

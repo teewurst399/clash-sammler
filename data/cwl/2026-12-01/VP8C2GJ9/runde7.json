@@ -1,8 +1,64 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#2PLQCJ0UG",
+   "ath": 19,
+   "d": "#9RJ98QUY",
+   "dth": 19,
+   "dur": 157,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#JQVUGYJ9",
+   "ath": 19,
+   "d": "#PQL88C2V",
+   "dth": 19,
+   "dur": 180,
+   "o": 2,
+   "p": 73,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#9YYGP0J9",
+   "ath": 19,
+   "d": "#2VUYYC8GR",
+   "dth": 19,
+   "dur": 139,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#P9UYPU2U0",
+   "ath": 19,
+   "d": "#2GRGLYR8U",
+   "dth": 19,
+   "dur": 180,
+   "o": 4,
+   "p": 71,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#YVG0JJY9U",
+   "ath": 19,
+   "d": "#LPQJRPVY",
+   "dth": 19,
+   "dur": 148,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 29.6,
   "members": [
    {
     "name": "⚡#RN⚡ Lukas",
@@ -96,7 +152,7 @@
    }
   ],
   "name": "RoCk NaTiOn",
-  "stars": 0,
+  "stars": 13,
   "tag": "#VP8C2GJ9"
  },
  "end": "20261209T165413.000Z",
@@ -201,7 +257,7 @@
  "round": 7,
  "season": "2026-12-01",
  "start": "20261208T165413.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8LU8RP22L"

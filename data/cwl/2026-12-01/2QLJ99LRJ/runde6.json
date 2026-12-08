@@ -230,11 +230,44 @@
    "p": 80,
    "s": 1,
    "side": "gegner"
+  },
+  {
+   "a": "#L8CVRL8C",
+   "ath": 19,
+   "d": "#PCJYPQ920",
+   "dth": 19,
+   "dur": 138,
+   "o": 22,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8JRLUPCGC",
+   "ath": 18,
+   "d": "#L9UGY9RGV",
+   "dth": 19,
+   "dur": 170,
+   "o": 23,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Q2QCQ200",
+   "ath": 19,
+   "d": "#YV9R02P89",
+   "dth": 19,
+   "dur": 133,
+   "o": 24,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 51.86666666666667,
+  "destruction": 71.86666666666666,
   "members": [
    {
     "name": "~Fighter~☆☆",
@@ -328,7 +361,7 @@
    }
   ],
   "name": "Betazone",
-  "stars": 23,
+  "stars": 32,
   "tag": "#2QLJ99LRJ"
  },
  "end": "20261208T201054.000Z",

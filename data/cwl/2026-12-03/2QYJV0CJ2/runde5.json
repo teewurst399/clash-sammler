@@ -109,11 +109,33 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#YQ2GJJCU",
+   "ath": 19,
+   "d": "#88JRJLCU",
+   "dth": 19,
+   "dur": 152,
+   "o": 11,
+   "p": 84,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#2Y8CCJQ0",
+   "ath": 19,
+   "d": "#RJY2P9Q8",
+   "dth": 19,
+   "dur": 151,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 38.06666666666667,
+  "destruction": 50.333333333333336,
   "members": [
    {
     "name": "AnonymuZz",
@@ -207,7 +229,7 @@
    }
   ],
   "name": "Endzone CWL",
-  "stars": 16,
+  "stars": 21,
   "tag": "#2QYJV0CJ2"
  },
  "end": "20261209T084230.000Z",

@@ -1,8 +1,108 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#P80CYCLCR",
+   "ath": 19,
+   "d": "#PQ0LJ9UL9",
+   "dth": 19,
+   "dur": 149,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2P2RL2LG2",
+   "ath": 19,
+   "d": "#PPLYUJLR",
+   "dth": 19,
+   "dur": 165,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YQ90RY0C2",
+   "ath": 19,
+   "d": "#2RURUPCU",
+   "dth": 19,
+   "dur": 148,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YUUYG82P9",
+   "ath": 19,
+   "d": "#Q0RUJC9J2",
+   "dth": 19,
+   "dur": 142,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2RURUPCU",
+   "ath": 19,
+   "d": "#PP2G02JV9",
+   "dth": 19,
+   "dur": 180,
+   "o": 5,
+   "p": 97,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#Q0RUJC9J2",
+   "ath": 19,
+   "d": "#2P2RL2LG2",
+   "dth": 19,
+   "dur": 102,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8PULUURCV",
+   "ath": 19,
+   "d": "#RQ2CGRVY",
+   "dth": 19,
+   "dur": 127,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PGJG9GJ2J",
+   "ath": 19,
+   "d": "#YPU99RQV0",
+   "dth": 19,
+   "dur": 98,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QJUYR9VV",
+   "ath": 19,
+   "d": "#YQ90RY0C2",
+   "dth": 19,
+   "dur": 120,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 19.8,
   "members": [
    {
     "name": "G!B Betzzz",
@@ -96,12 +196,12 @@
    }
   ],
   "name": "Get Defeated!",
-  "stars": 0,
+  "stars": 8,
   "tag": "#2RP8UPG08"
  },
  "end": "20261209T164213.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 40.0,
   "members": [
    {
     "name": "varun",
@@ -195,13 +295,13 @@
    }
   ],
   "name": "Sticky Notes",
-  "stars": 0,
+  "stars": 18,
   "tag": "#QUUJJJUY"
  },
  "round": 6,
  "season": "2026-12-02",
  "start": "20261208T164213.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8JLYRP9V2"
