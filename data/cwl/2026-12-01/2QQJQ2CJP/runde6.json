@@ -263,6 +263,28 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#C9PPJ9UU",
+   "ath": 19,
+   "d": "#G8YYG2RYV",
+   "dth": 19,
+   "dur": 150,
+   "o": 25,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#L2QGQJRGG",
+   "ath": 19,
+   "d": "#92QJYPCVG",
+   "dth": 19,
+   "dur": 158,
+   "o": 26,
+   "p": 76,
+   "s": 1,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -366,7 +388,7 @@
  },
  "end": "20261208T211543.000Z",
  "opponent": {
-  "destruction": 57.266666666666666,
+  "destruction": 69.0,
   "members": [
    {
     "name": "mana'o",
@@ -460,7 +482,7 @@
    }
   ],
   "name": "Village of War2",
-  "stars": 21,
+  "stars": 25,
   "tag": "#2YJVG2YCL"
  },
  "round": 6,

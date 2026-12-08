@@ -109,11 +109,55 @@
    "p": 94,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#22J8YYC2C",
+   "ath": 19,
+   "d": "#8092QJQCG",
+   "dth": 19,
+   "dur": 143,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QL90L8CY",
+   "ath": 19,
+   "d": "#LGQJQP2GQ",
+   "dth": 19,
+   "dur": 159,
+   "o": 12,
+   "p": 82,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#9UYLRQQU0",
+   "ath": 19,
+   "d": "#LVPVQPY8G",
+   "dth": 19,
+   "dur": 153,
+   "o": 13,
+   "p": 87,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#Y0YGVGG9J",
+   "ath": 19,
+   "d": "#22J8YYC2C",
+   "dth": 19,
+   "dur": 101,
+   "o": 14,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 20.0,
+  "destruction": 26.666666666666668,
   "members": [
    {
     "name": "Hunga Munga",
@@ -207,12 +251,12 @@
    }
   ],
   "name": "Clan #2G8LJGVY8",
-  "stars": 9,
+  "stars": 12,
   "tag": "#2G8LJGVY8"
  },
  "end": "20261209T141512.000Z",
  "opponent": {
-  "destruction": 43.93333333333333,
+  "destruction": 61.86666666666667,
   "members": [
    {
     "name": "samsam",
@@ -306,7 +350,7 @@
    }
   ],
   "name": "BORN FIGHTER",
-  "stars": 17,
+  "stars": 23,
   "tag": "#GYQQ909C"
  },
  "round": 6,

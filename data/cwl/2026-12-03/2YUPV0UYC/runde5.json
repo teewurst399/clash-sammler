@@ -120,11 +120,33 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#QUL208U2",
+   "ath": 19,
+   "d": "#LQ2QJQGUY",
+   "dth": 19,
+   "dur": 131,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#CQQJUUQY",
+   "ath": 19,
+   "d": "#QUL208U2",
+   "dth": 19,
+   "dur": 121,
+   "o": 13,
+   "p": 90,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 45.53333333333333,
+  "destruction": 51.53333333333333,
   "members": [
    {
     "name": "LOST☆stefan",
@@ -218,12 +240,12 @@
    }
   ],
   "name": "LOST 3",
-  "stars": 18,
+  "stars": 20,
   "tag": "#2YUPV0UYC"
  },
  "end": "20261209T084710.000Z",
  "opponent": {
-  "destruction": 26.666666666666668,
+  "destruction": 33.333333333333336,
   "members": [
    {
     "name": "Roby",
@@ -317,7 +339,7 @@
    }
   ],
   "name": "Titans2.0",
-  "stars": 12,
+  "stars": 15,
   "tag": "#2PP9UUU8Y"
  },
  "round": 5,
