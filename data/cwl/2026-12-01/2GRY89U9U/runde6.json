@@ -329,11 +329,33 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#9V00VGCV8",
+   "ath": 18,
+   "d": "#GV2GJLRVG",
+   "dth": 19,
+   "dur": 105,
+   "o": 31,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QVYJ9C0U9",
+   "ath": 19,
+   "d": "#Q0U8RL2UY",
+   "dth": 19,
+   "dur": 151,
+   "o": 32,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 45.1,
+  "destruction": 48.43333333333333,
   "members": [
    {
     "name": "Zerbrösler",
@@ -517,12 +539,12 @@
    }
   ],
   "name": "Get Clapped!",
-  "stars": 36,
+  "stars": 39,
   "tag": "#2GRY89U9U"
  },
  "end": "20261208T185335.000Z",
  "opponent": {
-  "destruction": 48.96666666666667,
+  "destruction": 52.3,
   "members": [
    {
     "name": "سيف العراقي",
@@ -706,7 +728,7 @@
    }
   ],
   "name": "كلان المدمر",
-  "stars": 41,
+  "stars": 44,
   "tag": "#20CUUGQ90"
  },
  "round": 6,
