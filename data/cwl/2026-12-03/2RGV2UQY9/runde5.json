@@ -43,11 +43,55 @@
    "p": 81,
    "s": 2,
    "side": "clan"
+  },
+  {
+   "a": "#L0RVCCV0J",
+   "ath": 19,
+   "d": "#CVQG88VJ",
+   "dth": 19,
+   "dur": 121,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LCJ9Y98UU",
+   "ath": 19,
+   "d": "#2JURVPRC",
+   "dth": 19,
+   "dur": 127,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#20GCPRV0R",
+   "ath": 19,
+   "d": "#LQ9ULVCU",
+   "dth": 19,
+   "dur": 154,
+   "o": 7,
+   "p": 77,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#2CL2LCUV",
+   "ath": 19,
+   "d": "#LRUUCUCRL",
+   "dth": 19,
+   "dur": 165,
+   "o": 8,
+   "p": 79,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 18.733333333333334,
+  "destruction": 29.133333333333333,
   "members": [
    {
     "name": "pAx",
@@ -141,12 +185,12 @@
    }
   ],
   "name": "FruchtLabor III",
-  "stars": 8,
+  "stars": 12,
   "tag": "#2RGV2UQY9"
  },
  "end": "20261209T084206.000Z",
  "opponent": {
-  "destruction": 6.666666666666667,
+  "destruction": 20.0,
   "members": [
    {
     "name": "柒 • Yappyboy",
@@ -240,7 +284,7 @@
    }
   ],
   "name": "Silent army",
-  "stars": 3,
+  "stars": 9,
   "tag": "#29U9JP9QC"
  },
  "round": 5,

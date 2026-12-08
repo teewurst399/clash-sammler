@@ -153,11 +153,33 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#PP8VQQJ80",
+   "ath": 19,
+   "d": "#RJJQJVVY",
+   "dth": 19,
+   "dur": 130,
+   "o": 15,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GQ2UL88V9",
+   "ath": 18,
+   "d": "#PCRGVG8QR",
+   "dth": 19,
+   "dur": 99,
+   "o": 16,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 38.93333333333333,
+  "destruction": 45.6,
   "members": [
    {
     "name": "Michi",
@@ -251,12 +273,12 @@
    }
   ],
   "name": "the forgotten",
-  "stars": 16,
+  "stars": 19,
   "tag": "#2R2PJRCGR"
  },
  "end": "20261208T205250.000Z",
  "opponent": {
-  "destruction": 53.13333333333333,
+  "destruction": 59.8,
   "members": [
    {
     "name": "Bombers",
@@ -350,7 +372,7 @@
    }
   ],
   "name": "Darkfarm",
-  "stars": 23,
+  "stars": 26,
   "tag": "#2099UCLGU"
  },
  "round": 6,
