@@ -87,6 +87,17 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#CQ0R8UCY",
+   "ath": 19,
+   "d": "#2000992L",
+   "dth": 19,
+   "dur": 180,
+   "o": 9,
+   "p": 83,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -190,7 +201,7 @@
  },
  "end": "20261208T204335.000Z",
  "opponent": {
-  "destruction": 18.466666666666665,
+  "destruction": 24.0,
   "members": [
    {
     "name": "mana'o",
@@ -284,7 +295,7 @@
    }
   ],
   "name": "Village of War2",
-  "stars": 5,
+  "stars": 7,
   "tag": "#2YJVG2YCL"
  },
  "round": 6,
