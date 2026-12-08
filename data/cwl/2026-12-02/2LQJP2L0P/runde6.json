@@ -1,5 +1,28 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#8LRJCLPYQ",
+   "ath": 19,
+   "d": "#8VPURQPQC",
+   "dth": 19,
+   "dur": 101,
+   "o": 1,
+   "p": 78,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2GRVPCJJJ",
+   "ath": 19,
+   "d": "#Q822J8YYL",
+   "dth": 19,
+   "dur": 132,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
   "destruction": 0.0,
@@ -191,7 +214,7 @@
  },
  "end": "20261209T003251.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 5.933333333333334,
   "members": [
    {
     "name": "stockton28",
@@ -224,12 +247,6 @@
     "th": 19
    },
    {
-    "name": "JazzOFrazz",
-    "pos": 3,
-    "tag": "#V9RGQGPY",
-    "th": 19
-   },
-   {
     "name": "Planet Murica",
     "pos": 18,
     "tag": "#2GRVPCJJJ",
@@ -240,6 +257,12 @@
     "pos": 1,
     "tag": "#YY2RY0U",
     "th": 19
+   },
+   {
+    "name": "Lil Miker",
+    "pos": 38,
+    "tag": "#288P0PCVV",
+    "th": 18
    },
    {
     "name": "WhAm!SmAsH!ZaP!",
@@ -375,13 +398,13 @@
    }
   ],
   "name": "#misfittoys",
-  "stars": 0,
+  "stars": 5,
   "tag": "#8JC2PYYR"
  },
  "round": 6,
  "season": "2026-12-02",
  "start": "20261208T003251.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 30,
  "type": "cwl",
  "warTag": "#8QJR0V9RJ"
