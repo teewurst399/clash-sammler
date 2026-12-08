@@ -230,6 +230,17 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#9JC2PY20U",
+   "ath": 19,
+   "d": "#YVG0JJY9U",
+   "dth": 19,
+   "dur": 145,
+   "o": 22,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -331,9 +342,9 @@
   "stars": 32,
   "tag": "#VP8C2GJ9"
  },
- "end": "20261208T162231.000Z",
+ "end": "20261208T165531.000Z",
  "opponent": {
-  "destruction": 53.333333333333336,
+  "destruction": 60.0,
   "members": [
    {
     "name": "马服策划没马",
@@ -427,7 +438,7 @@
    }
   ],
   "name": "黎明",
-  "stars": 24,
+  "stars": 27,
   "tag": "#2QU9298YR"
  },
  "round": 6,

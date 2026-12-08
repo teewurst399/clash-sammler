@@ -340,11 +340,33 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#2LRC809V",
+   "ath": 19,
+   "d": "#LG882GJLY",
+   "dth": 19,
+   "dur": 100,
+   "o": 32,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2U20C2VQU",
+   "ath": 19,
+   "d": "#2LRC809V",
+   "dth": 19,
+   "dur": 165,
+   "o": 33,
+   "p": 77,
+   "s": 1,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 54.733333333333334,
+  "destruction": 57.3,
   "members": [
    {
     "name": "FL • SKINNYJIMM",
@@ -528,12 +550,12 @@
    }
   ],
   "name": "HolzFrucht",
-  "stars": 47,
+  "stars": 48,
   "tag": "#2JVU2R8Y9"
  },
- "end": "20261208T163556.000Z",
+ "end": "20261208T170856.000Z",
  "opponent": {
-  "destruction": 42.3,
+  "destruction": 45.63333333333333,
   "members": [
    {
     "name": "Scobilly",
@@ -717,7 +739,7 @@
    }
   ],
   "name": "EVER KISS",
-  "stars": 33,
+  "stars": 36,
   "tag": "#GGU0RG82"
  },
  "round": 6,
