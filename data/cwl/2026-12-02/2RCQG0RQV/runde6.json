@@ -1,5 +1,50 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#9RQGP9RCP",
+   "ath": 19,
+   "d": "#CC222QVG",
+   "dth": 19,
+   "dur": 120,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GU28RVVR",
+   "ath": 19,
+   "d": "#UQ0G82JP",
+   "dth": 19,
+   "dur": 180,
+   "o": 2,
+   "p": 84,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#LQUGY829Q",
+   "ath": 19,
+   "d": "#9GUJG9QR",
+   "dth": 19,
+   "dur": 123,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Y9YU2002",
+   "ath": 19,
+   "d": "#LQ80U9LJY",
+   "dth": 19,
+   "dur": 117,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
   "destruction": 0.0,
@@ -101,7 +146,7 @@
  },
  "end": "20261209T060045.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 25.6,
   "members": [
    {
     "name": "雨夜✨Nareunite",
@@ -195,13 +240,13 @@
    }
   ],
   "name": "摘星伴月归",
-  "stars": 0,
+  "stars": 11,
   "tag": "#2JLJLL2J2"
  },
  "round": 6,
  "season": "2026-12-02",
  "start": "20261208T060045.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8RLY8U9VG"
