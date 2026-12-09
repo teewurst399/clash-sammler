@@ -175,11 +175,44 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#LCVP2VULU",
+   "ath": 19,
+   "d": "#20QCQGRJ",
+   "dth": 19,
+   "dur": 126,
+   "o": 17,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2QLJC00JG",
+   "ath": 19,
+   "d": "#J98VJQPL",
+   "dth": 19,
+   "dur": 167,
+   "o": 18,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2QLQL9YC0",
+   "ath": 19,
+   "d": "#LG8JJV20G",
+   "dth": 19,
+   "dur": 108,
+   "o": 19,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 57.4,
+  "destruction": 70.73333333333333,
   "members": [
    {
     "name": "Travel327",
@@ -273,12 +306,12 @@
    }
   ],
   "name": "Der Obstorden",
-  "stars": 24,
+  "stars": 30,
   "tag": "#2Q8QPCUCU"
  },
  "end": "20261209T220954.000Z",
  "opponent": {
-  "destruction": 46.666666666666664,
+  "destruction": 53.333333333333336,
   "members": [
    {
     "name": "Gsälzbrot",
@@ -372,7 +405,7 @@
    }
   ],
   "name": "headstart 2",
-  "stars": 21,
+  "stars": 24,
   "tag": "#Y800G80V"
  },
  "round": 7,

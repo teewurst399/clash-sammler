@@ -263,11 +263,55 @@
    "p": 84,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#8YYC90CL",
+   "ath": 19,
+   "d": "#22Y0J980R",
+   "dth": 19,
+   "dur": 138,
+   "o": 25,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LRJQU2PQ",
+   "ath": 19,
+   "d": "#P280QYYQU",
+   "dth": 19,
+   "dur": 147,
+   "o": 26,
+   "p": 70,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#V8G8UG8Y",
+   "ath": 19,
+   "d": "#99809GCVU",
+   "dth": 19,
+   "dur": 180,
+   "o": 27,
+   "p": 79,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#98P0CR8JJ",
+   "ath": 19,
+   "d": "#98J2QPQ0V",
+   "dth": 19,
+   "dur": 169,
+   "o": 28,
+   "p": 99,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 57.666666666666664,
+  "destruction": 80.86666666666666,
   "members": [
    {
     "name": "Epictetus III",
@@ -361,7 +405,7 @@
    }
   ],
   "name": "Secondzone",
-  "stars": 23,
+  "stars": 32,
   "tag": "#2QQPYRRCU"
  },
  "end": "20261209T213113.000Z",

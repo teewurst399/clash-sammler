@@ -1,8 +1,119 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#2L2J8V8Y0",
+   "ath": 19,
+   "d": "#2UCVU9YY9",
+   "dth": 19,
+   "dur": 104,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9CLJUY8QP",
+   "ath": 19,
+   "d": "#YU92LVVC",
+   "dth": 19,
+   "dur": 104,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#L99QV2YG8",
+   "ath": 19,
+   "d": "#VYV8CU02",
+   "dth": 19,
+   "dur": 141,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#88J9R88CQ",
+   "ath": 19,
+   "d": "#YLQJJ9UU8",
+   "dth": 19,
+   "dur": 115,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LJP8JL880",
+   "ath": 19,
+   "d": "#L99QV2YG8",
+   "dth": 19,
+   "dur": 180,
+   "o": 5,
+   "p": 84,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#CPQRPYLL",
+   "ath": 19,
+   "d": "#RQYGYC0P",
+   "dth": 19,
+   "dur": 150,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#RC9PJJ0G",
+   "ath": 19,
+   "d": "#8PLVR82QC",
+   "dth": 19,
+   "dur": 98,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8YQYLPG8L",
+   "ath": 19,
+   "d": "#PCGUG9RRP",
+   "dth": 19,
+   "dur": 130,
+   "o": 8,
+   "p": 73,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#GL8U8PCUV",
+   "ath": 19,
+   "d": "#2GLQ2GLY9",
+   "dth": 19,
+   "dur": 153,
+   "o": 9,
+   "p": 99,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#8L0C209P",
+   "ath": 19,
+   "d": "#9VRQ9L9J",
+   "dth": 19,
+   "dur": 180,
+   "o": 10,
+   "p": 98,
+   "s": 2,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 5.6,
   "members": [
    {
     "name": "Rising⚡️Mika",
@@ -96,12 +207,12 @@
    }
   ],
   "name": "Rising Phoenix",
-  "stars": 0,
+  "stars": 2,
   "tag": "#Y9VU09JL"
  },
  "end": "20261210T144225.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 58.0,
   "members": [
    {
     "name": "Solo",
@@ -195,13 +306,13 @@
    }
   ],
   "name": "Phoenix Reborn",
-  "stars": 0,
+  "stars": 24,
   "tag": "#28VUPJRPU"
  },
  "round": 7,
  "season": "2026-12-02",
  "start": "20261209T144225.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8GLGV80LJ"

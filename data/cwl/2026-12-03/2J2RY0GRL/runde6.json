@@ -142,11 +142,55 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#2C00LVP2Q",
+   "ath": 19,
+   "d": "#82RJYCRRC",
+   "dth": 19,
+   "dur": 93,
+   "o": 14,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8JUY22JGP",
+   "ath": 19,
+   "d": "#98LG28G8C",
+   "dth": 19,
+   "dur": 87,
+   "o": 15,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GJQ0VP0V8",
+   "ath": 19,
+   "d": "#QQUVV0PQP",
+   "dth": 19,
+   "dur": 140,
+   "o": 16,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8V92UPG9L",
+   "ath": 19,
+   "d": "#8PPVVVYUY",
+   "dth": 19,
+   "dur": 180,
+   "o": 17,
+   "p": 90,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 33.333333333333336,
+  "destruction": 46.0,
   "members": [
    {
     "name": "Nikoツ",
@@ -240,12 +284,12 @@
    }
   ],
   "name": "Confusion II",
-  "stars": 15,
+  "stars": 20,
   "tag": "#2J2RY0GRL"
  },
  "end": "20261210T083634.000Z",
  "opponent": {
-  "destruction": 50.4,
+  "destruction": 63.733333333333334,
   "members": [
    {
     "name": "南帝",
@@ -339,7 +383,7 @@
    }
   ],
   "name": "最强部落",
-  "stars": 21,
+  "stars": 27,
   "tag": "#22RR0PPUL"
  },
  "round": 6,
