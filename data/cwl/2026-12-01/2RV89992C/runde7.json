@@ -615,6 +615,39 @@
    "p": 96,
    "s": 2,
    "side": "clan"
+  },
+  {
+   "a": "#QLPQ92QVQ",
+   "ath": 18,
+   "d": "#Q2GUJ2Y88",
+   "dth": 17,
+   "dur": 180,
+   "o": 57,
+   "p": 89,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#928VVRC2U",
+   "ath": 18,
+   "d": "#GC9VGU0LL",
+   "dth": 18,
+   "dur": 148,
+   "o": 58,
+   "p": 76,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#YCG0VVPGV",
+   "ath": 18,
+   "d": "#2GY0QC80R",
+   "dth": 18,
+   "dur": 180,
+   "o": 59,
+   "p": 72,
+   "s": 1,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -808,7 +841,7 @@
  },
  "end": "20261209T194240.000Z",
  "opponent": {
-  "destruction": 74.93333333333334,
+  "destruction": 82.83333333333333,
   "members": [
    {
     "name": "Atomic",
@@ -992,13 +1025,13 @@
    }
   ],
   "name": "FinDrunkenDroid",
-  "stars": 58,
+  "stars": 63,
   "tag": "#V8QC90L0"
  },
  "round": 7,
  "season": "2026-12-01",
  "start": "20261208T194240.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 30,
  "type": "cwl",
  "warTag": "#8L09G9GJV"

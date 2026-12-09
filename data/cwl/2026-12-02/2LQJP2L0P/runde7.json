@@ -461,11 +461,66 @@
    "p": 60,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#JVVLQ9V0",
+   "ath": 19,
+   "d": "#PCCGJJ0YY",
+   "dth": 19,
+   "dur": 83,
+   "o": 43,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8R90JUQGP",
+   "ath": 19,
+   "d": "#GVVVVRL8",
+   "dth": 18,
+   "dur": 145,
+   "o": 44,
+   "p": 71,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#LGUC8PCPJ",
+   "ath": 18,
+   "d": "#P922CVL0C",
+   "dth": 19,
+   "dur": 92,
+   "o": 45,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QQ9YY9YLU",
+   "ath": 17,
+   "d": "#YV22QL0UC",
+   "dth": 17,
+   "dur": 135,
+   "o": 46,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GVVVVRL8",
+   "ath": 18,
+   "d": "#8R90JUQGP",
+   "dth": 19,
+   "dur": 125,
+   "o": 47,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 69.13333333333334,
+  "destruction": 82.46666666666667,
   "members": [
    {
     "name": "Zantarx",
@@ -649,12 +704,12 @@
    }
   ],
   "name": "Beta-Beeren",
-  "stars": 60,
+  "stars": 72,
   "tag": "#2LQJP2L0P"
  },
  "end": "20261210T012130.000Z",
  "opponent": {
-  "destruction": 57.5,
+  "destruction": 59.86666666666667,
   "members": [
    {
     "name": "olex",
@@ -838,7 +893,7 @@
    }
   ],
   "name": "Romania",
-  "stars": 43,
+  "stars": 44,
   "tag": "#2Y9G9P9"
  },
  "round": 7,

@@ -32,6 +32,28 @@
    "p": 64,
    "s": 1,
    "side": "gegner"
+  },
+  {
+   "a": "#2YYJ9YQQV",
+   "ath": 19,
+   "d": "#PL90UGPY",
+   "dth": 19,
+   "dur": 90,
+   "o": 4,
+   "p": 73,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#GYPLGRYCG",
+   "ath": 13,
+   "d": "#J98V2QVL",
+   "dth": 13,
+   "dur": 81,
+   "o": 5,
+   "p": 70,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -105,7 +127,7 @@
  },
  "end": "20261210T181049.000Z",
  "opponent": {
-  "destruction": 19.7,
+  "destruction": 34.0,
   "members": [
    {
     "name": "Xend3r",
@@ -169,7 +191,7 @@
    }
   ],
   "name": "RCLens",
-  "stars": 4,
+  "stars": 7,
   "tag": "#2QY00PCY2"
  },
  "start": "20261209T181049.000Z",

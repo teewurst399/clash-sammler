@@ -318,11 +318,22 @@
    "p": 89,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#8LGQ2UGPY",
+   "ath": 19,
+   "d": "#PYLJRGV9U",
+   "dth": 19,
+   "dur": 135,
+   "o": 30,
+   "p": 75,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 90.93333333333334,
+  "destruction": 95.93333333333334,
   "members": [
    {
     "name": "Sinan |",
@@ -416,7 +427,7 @@
    }
   ],
   "name": "#Black Stone# 3",
-  "stars": 40,
+  "stars": 42,
   "tag": "#2LQYPR2GQ"
  },
  "end": "20261209T194821.000Z",
@@ -521,7 +532,7 @@
  "round": 7,
  "season": "2026-12-01",
  "start": "20261208T194821.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8J8LYCJV2"

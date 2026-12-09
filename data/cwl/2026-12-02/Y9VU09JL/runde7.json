@@ -131,11 +131,44 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#PQRRP08C9",
+   "ath": 19,
+   "d": "#8YQYLPG8L",
+   "dth": 19,
+   "dur": 148,
+   "o": 13,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2GLQ2GLY9",
+   "ath": 19,
+   "d": "#9CLJUY8QP",
+   "dth": 19,
+   "dur": 168,
+   "o": 14,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2UCVU9YY9",
+   "ath": 19,
+   "d": "#8L0C209P",
+   "dth": 19,
+   "dur": 158,
+   "o": 15,
+   "p": 88,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 5.6,
+  "destruction": 24.8,
   "members": [
    {
     "name": "Rising⚡️Mika",
@@ -229,7 +262,7 @@
    }
   ],
   "name": "Rising Phoenix",
-  "stars": 2,
+  "stars": 10,
   "tag": "#Y9VU09JL"
  },
  "end": "20261210T144225.000Z",
