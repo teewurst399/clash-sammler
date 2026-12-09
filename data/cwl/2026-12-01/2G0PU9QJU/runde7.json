@@ -197,6 +197,17 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#8RLQ0LVC9",
+   "ath": 19,
+   "d": "#YCU0YJV9Y",
+   "dth": 19,
+   "dur": 120,
+   "o": 19,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -300,7 +311,7 @@
  },
  "end": "20261209T184344.000Z",
  "opponent": {
-  "destruction": 53.333333333333336,
+  "destruction": 60.0,
   "members": [
    {
     "name": "Akaza",
@@ -394,7 +405,7 @@
    }
   ],
   "name": "南巷清风",
-  "stars": 24,
+  "stars": 27,
   "tag": "#2PJYJYP0L"
  },
  "round": 7,

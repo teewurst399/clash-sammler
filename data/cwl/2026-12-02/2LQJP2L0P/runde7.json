@@ -21,6 +21,28 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#GQ8PGCJVY",
+   "ath": 18,
+   "d": "#R0C0L9QGP",
+   "dth": 19,
+   "dur": 84,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YV22QL0UC",
+   "ath": 17,
+   "d": "#QQ9YY9YLU",
+   "dth": 17,
+   "dur": 99,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -214,7 +236,7 @@
  },
  "end": "20261210T012130.000Z",
  "opponent": {
-  "destruction": 3.3333333333333335,
+  "destruction": 10.0,
   "members": [
    {
     "name": "olex",
@@ -398,7 +420,7 @@
    }
   ],
   "name": "Romania",
-  "stars": 3,
+  "stars": 9,
   "tag": "#2Y9G9P9"
  },
  "round": 7,
