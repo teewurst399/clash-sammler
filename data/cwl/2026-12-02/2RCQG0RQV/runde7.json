@@ -43,11 +43,88 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#QVR098PJQ",
+   "ath": 19,
+   "d": "#PGUR0R2P",
+   "dth": 19,
+   "dur": 133,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9GUJG9QR",
+   "ath": 19,
+   "d": "#2V20LYQ9",
+   "dth": 19,
+   "dur": 171,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Y9C9JJ89",
+   "ath": 19,
+   "d": "#L0CYPVPV",
+   "dth": 19,
+   "dur": 138,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LGR9QP8LU",
+   "ath": 19,
+   "d": "#29YP8C8QC",
+   "dth": 19,
+   "dur": 108,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LU9C2LYCR",
+   "ath": 19,
+   "d": "#LJ89RPPU2",
+   "dth": 19,
+   "dur": 109,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#80Y822L9",
+   "ath": 19,
+   "d": "#9PL9LUJV",
+   "dth": 19,
+   "dur": 154,
+   "o": 10,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LJ89RPPU2",
+   "ath": 19,
+   "d": "#Q9GUQ0J2Q",
+   "dth": 19,
+   "dur": 153,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 6.666666666666667,
+  "destruction": 46.666666666666664,
   "members": [
    {
     "name": "-VeniVidiVici-",
@@ -141,12 +218,12 @@
    }
   ],
   "name": "ButteredRecruit",
-  "stars": 3,
+  "stars": 21,
   "tag": "#2RCQG0RQV"
  },
  "end": "20261210T063332.000Z",
  "opponent": {
-  "destruction": 18.933333333333334,
+  "destruction": 25.6,
   "members": [
    {
     "name": "dsst",
@@ -240,7 +317,7 @@
    }
   ],
   "name": "Hero Down",
-  "stars": 8,
+  "stars": 11,
   "tag": "#Q8C08V80"
  },
  "round": 7,

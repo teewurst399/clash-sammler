@@ -1,5 +1,50 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#QLPP8L0LC",
+   "ath": 19,
+   "d": "#2RCCY0V2P",
+   "dth": 19,
+   "dur": 124,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LJV09J9L2",
+   "ath": 19,
+   "d": "#LJULJ2UJ",
+   "dth": 19,
+   "dur": 87,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#V8R8G902",
+   "ath": 19,
+   "d": "#2PGVQV22U",
+   "dth": 19,
+   "dur": 171,
+   "o": 3,
+   "p": 86,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#GR8R9VL80",
+   "ath": 19,
+   "d": "#PCPLGURRQ",
+   "dth": 19,
+   "dur": 167,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
   "destruction": 0.0,
@@ -101,7 +146,7 @@
  },
  "end": "20261210T084814.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 25.733333333333334,
   "members": [
    {
     "name": "Liam✨",
@@ -195,7 +240,7 @@
    }
   ],
   "name": "신의",
-  "stars": 0,
+  "stars": 11,
   "tag": "#2JJURR8UR"
  },
  "round": 6,

@@ -43,11 +43,44 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#YR9L2QVGL",
+   "ath": 19,
+   "d": "#9Y9G8J9Q9",
+   "dth": 19,
+   "dur": 139,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PGC0U9CP",
+   "ath": 19,
+   "d": "#82LVJCP2U",
+   "dth": 19,
+   "dur": 147,
+   "o": 6,
+   "p": 73,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#VC2J2C9U",
+   "ath": 19,
+   "d": "#LJPCRGPPG",
+   "dth": 19,
+   "dur": 128,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 4.866666666666666,
   "members": [
    {
     "name": "AnonymuZz",
@@ -141,12 +174,12 @@
    }
   ],
   "name": "Endzone CWL",
-  "stars": 0,
+  "stars": 2,
   "tag": "#2QYJV0CJ2"
  },
  "end": "20261210T084308.000Z",
  "opponent": {
-  "destruction": 24.8,
+  "destruction": 38.13333333333333,
   "members": [
    {
     "name": "U L T I M A T E",
@@ -240,7 +273,7 @@
    }
   ],
   "name": "O-Va",
-  "stars": 9,
+  "stars": 15,
   "tag": "#2RCLU0R88"
  },
  "round": 6,

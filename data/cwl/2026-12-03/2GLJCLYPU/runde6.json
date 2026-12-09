@@ -1,8 +1,31 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#RPUGV8VV",
+   "ath": 19,
+   "d": "#2LC92LUQQ",
+   "dth": 19,
+   "dur": 180,
+   "o": 1,
+   "p": 86,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#2PVR0J9RG",
+   "ath": 19,
+   "d": "#Y00YPJUG",
+   "dth": 19,
+   "dur": 161,
+   "o": 2,
+   "p": 90,
+   "s": 2,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 5.733333333333333,
   "members": [
    {
     "name": "༺LS༻",
@@ -96,12 +119,12 @@
    }
   ],
   "name": "Northfront",
-  "stars": 0,
+  "stars": 2,
   "tag": "#2GLJCLYPU"
  },
  "end": "20261210T084011.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 6.0,
   "members": [
    {
     "name": "1 star warrior",
@@ -195,7 +218,7 @@
    }
   ],
   "name": "Nexus",
-  "stars": 0,
+  "stars": 2,
   "tag": "#2JGQPYLUY"
  },
  "round": 6,
