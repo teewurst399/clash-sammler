@@ -65,11 +65,33 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#P2CGQVVR",
+   "ath": 18,
+   "d": "#QPVU09VYG",
+   "dth": 19,
+   "dur": 89,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LC82P9PU",
+   "ath": 18,
+   "d": "#LPGCQG99G",
+   "dth": 19,
+   "dur": 134,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 40.0,
+  "destruction": 46.666666666666664,
   "members": [
    {
     "name": "Bozz⚡️Bandit",
@@ -163,12 +185,12 @@
    }
   ],
   "name": "Infructus",
-  "stars": 18,
+  "stars": 21,
   "tag": "#2QQJQ2CJP"
  },
  "end": "20261209T211554.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 6.666666666666667,
   "members": [
    {
     "name": "Thunder man",
@@ -262,7 +284,7 @@
    }
   ],
   "name": "Sl4yers",
-  "stars": 0,
+  "stars": 3,
   "tag": "#2G8V29V2U"
  },
  "round": 7,

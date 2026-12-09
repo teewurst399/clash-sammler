@@ -318,11 +318,55 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#RR8U80YC",
+   "ath": 19,
+   "d": "#PR2809RUV",
+   "dth": 19,
+   "dur": 180,
+   "o": 30,
+   "p": 92,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#RR8U80YC",
+   "ath": 19,
+   "d": "#P28JYGVQV",
+   "dth": 19,
+   "dur": 152,
+   "o": 31,
+   "p": 97,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#GCGUVCGL2",
+   "ath": 17,
+   "d": "#GCVCVYQ0P",
+   "dth": 4,
+   "dur": 16,
+   "o": 32,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GCGUVCGL2",
+   "ath": 17,
+   "d": "#GQGQ9UULU",
+   "dth": 10,
+   "dur": 38,
+   "o": 33,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 25.733334,
+  "destruction": 38.7,
   "members": [
    {
     "name": "Eliwood",
@@ -506,7 +550,7 @@
    }
   ],
   "name": "RAINBOW",
-  "stars": 19,
+  "stars": 29,
   "tag": "#VGGPC802"
  },
  "end": "20261209T195010.000Z",
