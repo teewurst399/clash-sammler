@@ -296,11 +296,44 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#U9890RJQ",
+   "ath": 19,
+   "d": "#LL99G0RJR",
+   "dth": 19,
+   "dur": 139,
+   "o": 28,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PJRVY9LQC",
+   "ath": 19,
+   "d": "#8J0YQQRL0",
+   "dth": 19,
+   "dur": 180,
+   "o": 29,
+   "p": 98,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#GPQUGQ0C",
+   "ath": 19,
+   "d": "#9V20J9PJ9",
+   "dth": 19,
+   "dur": 86,
+   "o": 30,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 79.26666666666667,
+  "destruction": 92.46666666666667,
   "members": [
    {
     "name": "AnonymuZz",
@@ -394,12 +427,12 @@
    }
   ],
   "name": "Endzone CWL",
-  "stars": 33,
+  "stars": 38,
   "tag": "#2QYJV0CJ2"
  },
  "end": "20261209T084230.000Z",
  "opponent": {
-  "destruction": 86.4,
+  "destruction": 93.06666666666666,
   "members": [
    {
     "name": "RB",
@@ -493,13 +526,13 @@
    }
   ],
   "name": "GhostDivision",
-  "stars": 32,
+  "stars": 35,
   "tag": "#2GUQRLQCJ"
  },
  "round": 5,
  "season": "2026-12-03",
  "start": "20261208T084230.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8QU8U2YRJ"

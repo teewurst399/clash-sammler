@@ -230,6 +230,28 @@
    "p": 90,
    "s": 1,
    "side": "gegner"
+  },
+  {
+   "a": "#G88GUQGV8",
+   "ath": 16,
+   "d": "#QPGU2V0LV",
+   "dth": 18,
+   "dur": 88,
+   "o": 22,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LRRUC0JCJ",
+   "ath": 16,
+   "d": "#GUQRRUVL2",
+   "dth": 15,
+   "dur": 94,
+   "o": 23,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -423,7 +445,7 @@
  },
  "end": "20261209T202923.000Z",
  "opponent": {
-  "destruction": 18.633333333333333,
+  "destruction": 25.3,
   "members": [
    {
     "name": "andres",
@@ -607,7 +629,7 @@
    }
   ],
   "name": "BLK and WHITE H",
-  "stars": 14,
+  "stars": 20,
   "tag": "#2CG0C0Y9G"
  },
  "round": 7,

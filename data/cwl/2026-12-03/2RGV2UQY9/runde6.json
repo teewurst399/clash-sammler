@@ -1,8 +1,42 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#2CL2LCUV",
+   "ath": 19,
+   "d": "#8J0RQ82V8",
+   "dth": 19,
+   "dur": 153,
+   "o": 1,
+   "p": 98,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#9UQRL008P",
+   "ath": 19,
+   "d": "#9LQ9V0LC",
+   "dth": 19,
+   "dur": 139,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8VU8R98VL",
+   "ath": 19,
+   "d": "#8LQGYYVP",
+   "dth": 19,
+   "dur": 120,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 6.533333333333333,
   "members": [
    {
     "name": "pAx",
@@ -96,17 +130,29 @@
    }
   ],
   "name": "FruchtLabor III",
-  "stars": 0,
+  "stars": 2,
   "tag": "#2RGV2UQY9"
  },
  "end": "20261210T084250.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 13.333333333333334,
   "members": [
    {
-    "name": "Black wolf\"",
-    "pos": 9,
-    "tag": "#PJ9QVQVQU",
+    "name": "℘☺❦℘✍︎",
+    "pos": 13,
+    "tag": "#YG82VGCCU",
+    "th": 19
+   },
+   {
+    "name": "★Start Man★",
+    "pos": 21,
+    "tag": "#LJ29U9U0U",
+    "th": 19
+   },
+   {
+    "name": "maxpayn",
+    "pos": 11,
+    "tag": "#29PGLPYRR",
     "th": 19
    },
    {
@@ -134,9 +180,15 @@
     "th": 19
    },
    {
-    "name": "ELT⚜️〰️Ess lam➰",
-    "pos": 19,
-    "tag": "#8YV08YPU",
+    "name": "سوراقي/515/",
+    "pos": 15,
+    "tag": "#QGGL290UQ",
+    "th": 19
+   },
+   {
+    "name": "bilel",
+    "pos": 2,
+    "tag": "#PCQ8JUCRP",
     "th": 19
    },
    {
@@ -158,33 +210,15 @@
     "th": 19
    },
    {
-    "name": "آڪَويࢪو〆ッ❤️✨",
-    "pos": 8,
-    "tag": "#YGLCLGY9P",
-    "th": 19
-   },
-   {
     "name": "Barnii",
     "pos": 14,
     "tag": "#P8JY90U0Q",
     "th": 19
    },
    {
-    "name": "AL A3MAa",
-    "pos": 10,
-    "tag": "#LV00R8GUJ",
-    "th": 19
-   },
-   {
-    "name": "ELT/الامبراطور",
-    "pos": 16,
-    "tag": "#J9LGUG2V",
-    "th": 19
-   },
-   {
-    "name": ">BoSs<",
-    "pos": 18,
-    "tag": "#8VR2G0RLP",
+    "name": "MOTAZ. 1",
+    "pos": 1,
+    "tag": "#98YYCGP9G",
     "th": 19
    },
    {
@@ -195,13 +229,13 @@
    }
   ],
   "name": "أبطــال گـلاش™❦",
-  "stars": 0,
+  "stars": 6,
   "tag": "#2RCRVRGRL"
  },
  "round": 6,
  "season": "2026-12-03",
  "start": "20261209T084250.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8QJGJ8CJJ"

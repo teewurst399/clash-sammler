@@ -417,11 +417,77 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#Q2GUJ2Y88",
+   "ath": 17,
+   "d": "#QLPQ92QVQ",
+   "dth": 18,
+   "dur": 157,
+   "o": 39,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#298L9RCU",
+   "ath": 19,
+   "d": "#2G2G02LG",
+   "dth": 19,
+   "dur": 124,
+   "o": 40,
+   "p": 79,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#PU0VL2QQ9",
+   "ath": 18,
+   "d": "#928VVRC2U",
+   "dth": 18,
+   "dur": 180,
+   "o": 41,
+   "p": 94,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#GC9VGU0LL",
+   "ath": 18,
+   "d": "#QRJJPJR",
+   "dth": 19,
+   "dur": 140,
+   "o": 42,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YRG9J02GU",
+   "ath": 19,
+   "d": "#JVUQRUP",
+   "dth": 19,
+   "dur": 136,
+   "o": 43,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YG08PPRJ8",
+   "ath": 19,
+   "d": "#2G02080V2",
+   "dth": 19,
+   "dur": 114,
+   "o": 44,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 66.2,
+  "destruction": 76.0,
   "members": [
    {
     "name": "Dschini -L-",
@@ -605,12 +671,12 @@
    }
   ],
   "name": "FruchtLabor V",
-  "stars": 57,
+  "stars": 65,
   "tag": "#2RV89992C"
  },
  "end": "20261209T194240.000Z",
  "opponent": {
-  "destruction": 51.2,
+  "destruction": 60.5,
   "members": [
    {
     "name": "Atomic",
@@ -794,7 +860,7 @@
    }
   ],
   "name": "FinDrunkenDroid",
-  "stars": 40,
+  "stars": 48,
   "tag": "#V8QC90L0"
  },
  "round": 7,

@@ -285,11 +285,44 @@
    "p": 86,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#P980Q80GR",
+   "ath": 19,
+   "d": "#2PGVQV22U",
+   "dth": 19,
+   "dur": 180,
+   "o": 27,
+   "p": 99,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2RCCY0V2P",
+   "ath": 19,
+   "d": "#Y9Y82UCGP",
+   "dth": 19,
+   "dur": 180,
+   "o": 28,
+   "p": 90,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#U2VGY99G",
+   "ath": 19,
+   "d": "#2UJYQ9UJU",
+   "dth": 19,
+   "dur": 162,
+   "o": 29,
+   "p": 95,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 80.6,
+  "destruction": 92.93333333333334,
   "members": [
    {
     "name": "Tobias",
@@ -383,12 +416,12 @@
    }
   ],
   "name": "headstart",
-  "stars": 33,
+  "stars": 37,
   "tag": "#RLQC8QQY"
  },
  "end": "20261209T084006.000Z",
  "opponent": {
-  "destruction": 74.8,
+  "destruction": 81.4,
   "members": [
    {
     "name": "DSM ♦️ Red Bull",
@@ -482,13 +515,13 @@
    }
   ],
   "name": "ATTACK ON TITAN",
-  "stars": 26,
+  "stars": 28,
   "tag": "#29CJUC800"
  },
  "round": 5,
  "season": "2026-12-03",
  "start": "20261208T084006.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8QC2YUV0U"

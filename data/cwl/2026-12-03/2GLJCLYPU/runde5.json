@@ -285,11 +285,22 @@
    "p": 78,
    "s": 2,
    "side": "clan"
+  },
+  {
+   "a": "#9LJUL9J2R",
+   "ath": 19,
+   "d": "#QGL22Q82",
+   "dth": 19,
+   "dur": 180,
+   "o": 27,
+   "p": 84,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 87.53333333333333,
+  "destruction": 93.13333333333334,
   "members": [
    {
     "name": "༺LS༻",
@@ -383,7 +394,7 @@
    }
   ],
   "name": "Northfront",
-  "stars": 35,
+  "stars": 37,
   "tag": "#2GLJCLYPU"
  },
  "end": "20261209T084005.000Z",
@@ -488,7 +499,7 @@
  "round": 5,
  "season": "2026-12-03",
  "start": "20261208T084005.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8QJQV9QC0"

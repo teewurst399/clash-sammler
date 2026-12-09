@@ -1,8 +1,31 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#28RC89JPV",
+   "ath": 19,
+   "d": "#Y0GQU9QG",
+   "dth": 19,
+   "dur": 131,
+   "o": 1,
+   "p": 73,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#22800PYCR",
+   "ath": 19,
+   "d": "#9QG9P0CY2",
+   "dth": 19,
+   "dur": 150,
+   "o": 2,
+   "p": 96,
+   "s": 2,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 11.266666666666667,
   "members": [
    {
     "name": "LOST☆stefan",
@@ -96,7 +119,7 @@
    }
   ],
   "name": "LOST 3",
-  "stars": 0,
+  "stars": 4,
   "tag": "#2YUPV0UYC"
  },
  "end": "20261210T084716.000Z",
@@ -201,7 +224,7 @@
  "round": 6,
  "season": "2026-12-03",
  "start": "20261209T084716.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8RG88GCCV"

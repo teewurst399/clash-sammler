@@ -626,11 +626,44 @@
    "p": 93,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#Q8Y9UVJUQ",
+   "ath": 19,
+   "d": "#LR0U9QJLU",
+   "dth": 19,
+   "dur": 131,
+   "o": 58,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#P8UYP809P",
+   "ath": 19,
+   "d": "#20YJGYV82",
+   "dth": 19,
+   "dur": 180,
+   "o": 59,
+   "p": 98,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#88GUQPYJR",
+   "ath": 19,
+   "d": "#R099UVUJU",
+   "dth": 19,
+   "dur": 111,
+   "o": 60,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 91.16666666666667,
+  "destruction": 97.76666666666667,
   "members": [
    {
     "name": "•KaAT Nait7•",
@@ -814,12 +847,12 @@
    }
   ],
   "name": "Throne_of_SRG",
-  "stars": 76,
+  "stars": 81,
   "tag": "#2CU98J0CU"
  },
  "end": "20261209T084148.000Z",
  "opponent": {
-  "destruction": 89.93333333333334,
+  "destruction": 93.26666666666667,
   "members": [
    {
     "name": "LeroyT",
@@ -1003,13 +1036,13 @@
    }
   ],
   "name": "Class of Clans!",
-  "stars": 71,
+  "stars": 74,
   "tag": "#2G9QQVV2"
  },
  "round": 5,
  "season": "2026-12-03",
  "start": "20261208T084148.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 30,
  "type": "cwl",
  "warTag": "#8JPY88U8P"
