@@ -285,6 +285,28 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#L2JQPV2U2",
+   "ath": 19,
+   "d": "#P89Q90YYC",
+   "dth": 19,
+   "dur": 121,
+   "o": 27,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#G9VJPCPLY",
+   "ath": 19,
+   "d": "#8GJLG82VY",
+   "dth": 19,
+   "dur": 153,
+   "o": 28,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -388,7 +410,7 @@
  },
  "end": "20261209T184344.000Z",
  "opponent": {
-  "destruction": 80.0,
+  "destruction": 93.33333333333333,
   "members": [
    {
     "name": "Akaza",
@@ -482,7 +504,7 @@
    }
   ],
   "name": "南巷清风",
-  "stars": 36,
+  "stars": 42,
   "tag": "#2PJYJYP0L"
  },
  "round": 7,

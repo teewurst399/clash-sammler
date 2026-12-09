@@ -307,11 +307,22 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#PJYQGV00",
+   "ath": 19,
+   "d": "#2QRCCR8PG",
+   "dth": 19,
+   "dur": 107,
+   "o": 29,
+   "p": 73,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 89.4,
+  "destruction": 94.26666666666667,
   "members": [
    {
     "name": "Lukas",
@@ -405,7 +416,7 @@
    }
   ],
   "name": "Pokerzone",
-  "stars": 36,
+  "stars": 38,
   "tag": "#2JPJ8J8CQ"
  },
  "end": "20261209T135418.000Z",
@@ -510,7 +521,7 @@
  "round": 7,
  "season": "2026-12-01",
  "start": "20261208T135418.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8JLYPVQGV"

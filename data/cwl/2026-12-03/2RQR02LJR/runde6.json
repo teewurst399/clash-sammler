@@ -54,6 +54,17 @@
    "p": 90,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#GL299JJ8U",
+   "ath": 19,
+   "d": "#2UJPCCL8C",
+   "dth": 19,
+   "dur": 180,
+   "o": 6,
+   "p": 88,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -157,7 +168,7 @@
  },
  "end": "20261210T083514.000Z",
  "opponent": {
-  "destruction": 17.6,
+  "destruction": 23.466666666666665,
   "members": [
    {
     "name": "FERRARI",
@@ -251,7 +262,7 @@
    }
   ],
   "name": "SWAT",
-  "stars": 6,
+  "stars": 8,
   "tag": "#2UJLP22Y"
  },
  "round": 6,

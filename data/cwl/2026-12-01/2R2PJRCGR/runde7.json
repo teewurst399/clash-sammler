@@ -186,11 +186,44 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#2C8G02VQ",
+   "ath": 19,
+   "d": "#VL8RV0LJ",
+   "dth": 19,
+   "dur": 120,
+   "o": 18,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#RRQQUCCJ",
+   "ath": 19,
+   "d": "#YLYLRUUP",
+   "dth": 19,
+   "dur": 141,
+   "o": 19,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GL0U8UYL",
+   "ath": 19,
+   "d": "#2C8G02VQ",
+   "dth": 19,
+   "dur": 180,
+   "o": 20,
+   "p": 98,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 59.4,
+  "destruction": 65.93333333333334,
   "members": [
    {
     "name": "Michi",
@@ -284,12 +317,12 @@
    }
   ],
   "name": "the forgotten",
-  "stars": 26,
+  "stars": 28,
   "tag": "#2R2PJRCGR"
  },
  "end": "20261209T205744.000Z",
  "opponent": {
-  "destruction": 52.86666666666667,
+  "destruction": 66.2,
   "members": [
    {
     "name": "lockon*stratos",
@@ -383,7 +416,7 @@
    }
   ],
   "name": "WILDLINGS",
-  "stars": 23,
+  "stars": 29,
   "tag": "#Q00R8RY"
  },
  "round": 7,

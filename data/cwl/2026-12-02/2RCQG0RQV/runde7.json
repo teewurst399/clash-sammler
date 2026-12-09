@@ -153,6 +153,28 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#YJYLPQY",
+   "ath": 19,
+   "d": "#QVR098PJQ",
+   "dth": 19,
+   "dur": 117,
+   "o": 15,
+   "p": 74,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#LYYP8Y8CL",
+   "ath": 19,
+   "d": "#Y9C9JJ89",
+   "dth": 19,
+   "dur": 155,
+   "o": 16,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -256,7 +278,7 @@
  },
  "end": "20261210T063332.000Z",
  "opponent": {
-  "destruction": 32.266666666666666,
+  "destruction": 43.86666666666667,
   "members": [
    {
     "name": "dsst",
@@ -350,7 +372,7 @@
    }
   ],
   "name": "Hero Down",
-  "stars": 14,
+  "stars": 19,
   "tag": "#Q8C08V80"
  },
  "round": 7,

@@ -164,6 +164,17 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#9CC2YGGY",
+   "ath": 19,
+   "d": "#QUL2VY20",
+   "dth": 19,
+   "dur": 107,
+   "o": 16,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -267,7 +278,7 @@
  },
  "end": "20261209T220954.000Z",
  "opponent": {
-  "destruction": 40.0,
+  "destruction": 46.666666666666664,
   "members": [
    {
     "name": "Gsälzbrot",
@@ -361,7 +372,7 @@
    }
   ],
   "name": "headstart 2",
-  "stars": 18,
+  "stars": 21,
   "tag": "#Y800G80V"
  },
  "round": 7,

@@ -318,11 +318,22 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#G8LG8V08V",
+   "ath": 19,
+   "d": "#CYLV0VQC",
+   "dth": 19,
+   "dur": 82,
+   "o": 30,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 93.33333333333333,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Predator",
@@ -416,7 +427,7 @@
    }
   ],
   "name": "swiss evil",
-  "stars": 42,
+  "stars": 45,
   "tag": "#29C99G8VC"
  },
  "end": "20261209T170701.000Z",
