@@ -252,6 +252,17 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#QCRQCV90C",
+   "ath": 14,
+   "d": "#G9C2V89C8",
+   "dth": 6,
+   "dur": 39,
+   "o": 24,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -325,7 +336,7 @@
  },
  "end": "20261209T215339.000Z",
  "opponent": {
-  "destruction": 90.0,
+  "destruction": 100.0,
   "members": [
    {
     "name": "ZUBASTAH",
@@ -389,7 +400,7 @@
    }
   ],
   "name": "spumfee 2",
-  "stars": 27,
+  "stars": 30,
   "tag": "#2LYPYVPCP"
  },
  "start": "20261208T215339.000Z",
