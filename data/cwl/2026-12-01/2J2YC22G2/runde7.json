@@ -109,11 +109,55 @@
    "p": 98,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#UJ2LC0C0",
+   "ath": 18,
+   "d": "#LCL2YCV9R",
+   "dth": 19,
+   "dur": 180,
+   "o": 11,
+   "p": 85,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2RUUCJYQG",
+   "ath": 19,
+   "d": "#P9LP9QYGJ",
+   "dth": 19,
+   "dur": 123,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#288PLGY8U",
+   "ath": 19,
+   "d": "#L22PJP8VQ",
+   "dth": 19,
+   "dur": 105,
+   "o": 13,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#P9LP9QYGJ",
+   "ath": 19,
+   "d": "#QQRCR9RP",
+   "dth": 19,
+   "dur": 133,
+   "o": 14,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 40.0,
+  "destruction": 46.666666666666664,
   "members": [
    {
     "name": "G!B Zekrom",
@@ -207,12 +251,12 @@
    }
   ],
   "name": "Get Oiled!",
-  "stars": 18,
+  "stars": 21,
   "tag": "#2J2YC22G2"
  },
  "end": "20261209T200952.000Z",
  "opponent": {
-  "destruction": 23.333333333333332,
+  "destruction": 42.333333333333336,
   "members": [
    {
     "name": "@(SUN SHINE)@",
@@ -306,7 +350,7 @@
    }
   ],
   "name": "*MM*HERO*COC",
-  "stars": 8,
+  "stars": 16,
   "tag": "#2GRQ20QR8"
  },
  "round": 7,

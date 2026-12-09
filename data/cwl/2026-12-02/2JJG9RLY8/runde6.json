@@ -10,11 +10,33 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#8Q8Y2PVJ",
+   "ath": 19,
+   "d": "#9QYVG8LG2",
+   "dth": 19,
+   "dur": 162,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#P0GU2LLVV",
+   "ath": 19,
+   "d": "#8Q8Y2PVJ",
+   "dth": 19,
+   "dur": 142,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 6.666666666666667,
+  "destruction": 13.333333333333334,
   "members": [
    {
     "name": "DΔツLion",
@@ -108,12 +130,12 @@
    }
   ],
   "name": "Dark Angel",
-  "stars": 3,
+  "stars": 6,
   "tag": "#2JJG9RLY8"
  },
  "end": "20261209T214119.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 6.666666666666667,
   "members": [
    {
     "name": "КОНУНГ РАГНАР'",
@@ -207,7 +229,7 @@
    }
   ],
   "name": "zoro",
-  "stars": 0,
+  "stars": 3,
   "tag": "#G20RQ2GQ"
  },
  "round": 6,
