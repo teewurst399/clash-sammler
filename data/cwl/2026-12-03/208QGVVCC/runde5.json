@@ -164,6 +164,28 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#QCR90QQYV",
+   "ath": 19,
+   "d": "#Q020LUV08",
+   "dth": 19,
+   "dur": 99,
+   "o": 16,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QCRJ99U0V",
+   "ath": 19,
+   "d": "#QLGJY8L9U",
+   "dth": 19,
+   "dur": 112,
+   "o": 17,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -267,7 +289,7 @@
  },
  "end": "20261209T040337.000Z",
  "opponent": {
-  "destruction": 6.0,
+  "destruction": 19.333333333333332,
   "members": [
    {
     "name": "ARES",
@@ -361,7 +383,7 @@
    }
   ],
   "name": "Yukihira",
-  "stars": 2,
+  "stars": 8,
   "tag": "#29UUGGUVL"
  },
  "round": 5,

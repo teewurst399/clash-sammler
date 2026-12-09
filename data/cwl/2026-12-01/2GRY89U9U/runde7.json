@@ -230,6 +230,61 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#GC9PPYC22",
+   "ath": 19,
+   "d": "#QQJUGG0YP",
+   "dth": 18,
+   "dur": 99,
+   "o": 22,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#L8QG20RQU",
+   "ath": 19,
+   "d": "#82VGUC280",
+   "dth": 19,
+   "dur": 149,
+   "o": 23,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#JQUULQQC",
+   "ath": 19,
+   "d": "#22VL22U80",
+   "dth": 19,
+   "dur": 178,
+   "o": 24,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QYJ82QP99",
+   "ath": 18,
+   "d": "#9JRCV9JCL",
+   "dth": 18,
+   "dur": 162,
+   "o": 25,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q8JLG8UPJ",
+   "ath": 19,
+   "d": "#Y9UQCC9VQ",
+   "dth": 19,
+   "dur": 111,
+   "o": 26,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -423,7 +478,7 @@
  },
  "end": "20261209T192951.000Z",
  "opponent": {
-  "destruction": 16.666666666666668,
+  "destruction": 33.333333333333336,
   "members": [
    {
     "name": "Otto",
@@ -607,7 +662,7 @@
    }
   ],
   "name": "BaZooKa",
-  "stars": 15,
+  "stars": 30,
   "tag": "#GQJCCJY8"
  },
  "round": 7,

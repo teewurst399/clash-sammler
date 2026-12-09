@@ -164,11 +164,66 @@
    "p": 94,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#20LL9QP0P",
+   "ath": 19,
+   "d": "#882LUL0V",
+   "dth": 19,
+   "dur": 119,
+   "o": 16,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#28URC08Y",
+   "ath": 19,
+   "d": "#2GJYLLPCG",
+   "dth": 19,
+   "dur": 103,
+   "o": 17,
+   "p": 63,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#882LUL0V",
+   "ath": 19,
+   "d": "#PJRYPRUU",
+   "dth": 19,
+   "dur": 126,
+   "o": 18,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2GYQGY228",
+   "ath": 19,
+   "d": "#99YYRJ0Y8",
+   "dth": 19,
+   "dur": 170,
+   "o": 19,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8QV90RPQ8",
+   "ath": 18,
+   "d": "#VJLC929U",
+   "dth": 19,
+   "dur": 146,
+   "o": 20,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 50.333333333333336,
+  "destruction": 57.0,
   "members": [
    {
     "name": "Daniel",
@@ -262,12 +317,12 @@
    }
   ],
   "name": "KiwiKartell",
-  "stars": 21,
+  "stars": 24,
   "tag": "#2CQ9JG29C"
  },
  "end": "20261209T194241.000Z",
  "opponent": {
-  "destruction": 42.666666666666664,
+  "destruction": 66.86666666666666,
   "members": [
    {
     "name": "ThunderTurtle",
@@ -361,7 +416,7 @@
    }
   ],
   "name": "BATTLE FIELD 5",
-  "stars": 17,
+  "stars": 28,
   "tag": "#YJY8Y028"
  },
  "round": 7,

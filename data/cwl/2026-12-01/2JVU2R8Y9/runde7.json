@@ -175,6 +175,61 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#8YG0R8VJ0",
+   "ath": 19,
+   "d": "#2CQCUYGU",
+   "dth": 19,
+   "dur": 154,
+   "o": 17,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#P8RQ9UYPY",
+   "ath": 19,
+   "d": "#PCVVJY9GQ",
+   "dth": 19,
+   "dur": 168,
+   "o": 18,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q8LVQP8P",
+   "ath": 19,
+   "d": "#J8J99VL",
+   "dth": 19,
+   "dur": 115,
+   "o": 19,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QRQYYRL28",
+   "ath": 19,
+   "d": "#2CYCQG0CC",
+   "dth": 19,
+   "dur": 106,
+   "o": 20,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#CGQY0U0C",
+   "ath": 19,
+   "d": "#Q8LVJL0R8",
+   "dth": 19,
+   "dur": 87,
+   "o": 21,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -368,7 +423,7 @@
  },
  "end": "20261209T172318.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 16.666666666666668,
   "members": [
    {
     "name": "Diệp Vấn",
@@ -552,7 +607,7 @@
    }
   ],
   "name": "VN Anh Em Hội",
-  "stars": 0,
+  "stars": 15,
   "tag": "#2QCJP9Y0V"
  },
  "round": 7,

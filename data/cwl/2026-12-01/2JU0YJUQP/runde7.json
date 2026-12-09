@@ -54,11 +54,44 @@
    "p": 92,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#YRRCCQLR8",
+   "ath": 19,
+   "d": "#20LUG200",
+   "dth": 19,
+   "dur": 144,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#90LRLUPJ",
+   "ath": 19,
+   "d": "#LGCUVPR",
+   "dth": 19,
+   "dur": 150,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#29QJ08GJ",
+   "ath": 19,
+   "d": "#QR2RPUVU",
+   "dth": 19,
+   "dur": 116,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 20.0,
   "members": [
    {
     "name": "kdg007",
@@ -152,7 +185,7 @@
    }
   ],
   "name": "RAMMBOCK",
-  "stars": 0,
+  "stars": 9,
   "tag": "#2JU0YJUQP"
  },
  "end": "20261209T223043.000Z",
