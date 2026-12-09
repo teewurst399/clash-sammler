@@ -285,11 +285,33 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#8LPQGGUU",
+   "ath": 19,
+   "d": "#228G9QCGU",
+   "dth": 19,
+   "dur": 145,
+   "o": 27,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#U00VQ98Y",
+   "ath": 19,
+   "d": "#QYGYUJ9P0",
+   "dth": 19,
+   "dur": 138,
+   "o": 28,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 73.33333333333333,
+  "destruction": 86.66666666666667,
   "members": [
    {
     "name": "JUBA",
@@ -383,7 +405,7 @@
    }
   ],
   "name": "Get Roasted!",
-  "stars": 33,
+  "stars": 39,
   "tag": "#2JYLU2G89"
  },
  "end": "20261209T205114.000Z",
