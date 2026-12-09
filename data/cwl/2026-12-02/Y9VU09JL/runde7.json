@@ -109,6 +109,28 @@
    "p": 98,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#GRLP0P208",
+   "ath": 19,
+   "d": "#2CRP0P2Q8",
+   "dth": 19,
+   "dur": 153,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LCUUU9929",
+   "ath": 19,
+   "d": "#2J8LLGPQJ",
+   "dth": 19,
+   "dur": 124,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -212,7 +234,7 @@
  },
  "end": "20261210T144225.000Z",
  "opponent": {
-  "destruction": 58.0,
+  "destruction": 71.33333333333333,
   "members": [
    {
     "name": "Solo",
@@ -306,7 +328,7 @@
    }
   ],
   "name": "Phoenix Reborn",
-  "stars": 24,
+  "stars": 30,
   "tag": "#28VUPJRPU"
  },
  "round": 7,
