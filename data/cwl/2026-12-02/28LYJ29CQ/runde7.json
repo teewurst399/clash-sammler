@@ -1,8 +1,42 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#8QU2V2Y",
+   "ath": 19,
+   "d": "#2PUQ2VJ8L",
+   "dth": 19,
+   "dur": 152,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LVL8LYUQU",
+   "ath": 19,
+   "d": "#8UYVYVUCC",
+   "dth": 19,
+   "dur": 130,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#L92U2GG8C",
+   "ath": 19,
+   "d": "#LRUQ8Q90G",
+   "dth": 19,
+   "dur": 144,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 20.0,
   "members": [
    {
     "name": "DeModification",
@@ -96,7 +130,7 @@
    }
   ],
   "name": "FruchtLabor",
-  "stars": 0,
+  "stars": 9,
   "tag": "#28LYJ29CQ"
  },
  "end": "20261210T214252.000Z",
@@ -201,7 +235,7 @@
  "round": 7,
  "season": "2026-12-02",
  "start": "20261209T214252.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8L989UQL9"

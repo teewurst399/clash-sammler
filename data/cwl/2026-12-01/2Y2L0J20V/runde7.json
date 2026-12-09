@@ -318,11 +318,22 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#2Y9YU0CQR",
+   "ath": 19,
+   "d": "#28Y29J2L",
+   "dth": 19,
+   "dur": 134,
+   "o": 30,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 92.0,
+  "destruction": 98.66666666666667,
   "members": [
    {
     "name": "[GGL] Trixon",
@@ -416,7 +427,7 @@
    }
   ],
   "name": "GermanGladiator",
-  "stars": 39,
+  "stars": 42,
   "tag": "#2Y2L0J20V"
  },
  "end": "20261209T222921.000Z",
@@ -521,7 +532,7 @@
  "round": 7,
  "season": "2026-12-01",
  "start": "20261208T222921.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8RG2L2J28"
