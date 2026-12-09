@@ -109,11 +109,44 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#R8CQG902",
+   "ath": 19,
+   "d": "#80PQPVLQ",
+   "dth": 19,
+   "dur": 126,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#CR22QPY9",
+   "ath": 19,
+   "d": "#PRR2YUJ20",
+   "dth": 19,
+   "dur": 123,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GJ9R00Q9",
+   "ath": 19,
+   "d": "#LCJG98VRJ",
+   "dth": 19,
+   "dur": 180,
+   "o": 13,
+   "p": 84,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 33.333333333333336,
+  "destruction": 40.0,
   "members": [
    {
     "name": "JUBA",
@@ -207,12 +240,12 @@
    }
   ],
   "name": "Get Roasted!",
-  "stars": 15,
+  "stars": 18,
   "tag": "#2JYLU2G89"
  },
  "end": "20261209T205114.000Z",
  "opponent": {
-  "destruction": 29.933333333333334,
+  "destruction": 42.2,
   "members": [
    {
     "name": "Alex",
@@ -306,7 +339,7 @@
    }
   ],
   "name": "MAESTRO Virtus",
-  "stars": 13,
+  "stars": 18,
   "tag": "#2G2LC02QQ"
  },
  "round": 7,

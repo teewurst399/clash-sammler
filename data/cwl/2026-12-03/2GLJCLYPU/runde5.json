@@ -252,11 +252,44 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#2GJV88L82",
+   "ath": 19,
+   "d": "#PPVYC88R",
+   "dth": 19,
+   "dur": 140,
+   "o": 24,
+   "p": 70,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#Y00YPJUG",
+   "ath": 19,
+   "d": "#8GY8CP9R8",
+   "dth": 19,
+   "dur": 143,
+   "o": 25,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2YRYLCGJ9",
+   "ath": 19,
+   "d": "#YY0820QJ",
+   "dth": 19,
+   "dur": 180,
+   "o": 26,
+   "p": 78,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 71.0,
+  "destruction": 87.53333333333333,
   "members": [
    {
     "name": "༺LS༻",
@@ -350,7 +383,7 @@
    }
   ],
   "name": "Northfront",
-  "stars": 29,
+  "stars": 35,
   "tag": "#2GLJCLYPU"
  },
  "end": "20261209T084005.000Z",

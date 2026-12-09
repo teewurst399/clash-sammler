@@ -120,11 +120,66 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#Q8RY2RGVC",
+   "ath": 18,
+   "d": "#200GGYCRV",
+   "dth": 16,
+   "dur": 95,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GP890LPUJ",
+   "ath": 19,
+   "d": "#8QPUPYRR",
+   "dth": 19,
+   "dur": 172,
+   "o": 13,
+   "p": 93,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#G9LU9G9G8",
+   "ath": 18,
+   "d": "#JJVGLUL8",
+   "dth": 19,
+   "dur": 128,
+   "o": 14,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#G0RQRVQUU",
+   "ath": 17,
+   "d": "#L9UVCVYC2",
+   "dth": 19,
+   "dur": 160,
+   "o": 15,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QUQ0UVV9V",
+   "ath": 17,
+   "d": "#8GV080PU8",
+   "dth": 19,
+   "dur": 178,
+   "o": 16,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 37.333333333333336,
+  "destruction": 63.53333333333333,
   "members": [
    {
     "name": "CrazySheep",
@@ -218,12 +273,12 @@
    }
   ],
   "name": "#BS# League",
-  "stars": 15,
+  "stars": 26,
   "tag": "#2RJLVJLG2"
  },
  "end": "20261209T201212.000Z",
  "opponent": {
-  "destruction": 30.6,
+  "destruction": 37.266666666666666,
   "members": [
    {
     "name": "khattab",
@@ -317,7 +372,7 @@
    }
   ],
   "name": "Brave knights",
-  "stars": 13,
+  "stars": 16,
   "tag": "#P20GQ8VC"
  },
  "round": 7,

@@ -274,6 +274,39 @@
    "p": 90,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#QJ02LJ9Y9",
+   "ath": 19,
+   "d": "#U98YVCUG",
+   "dth": 19,
+   "dur": 100,
+   "o": 26,
+   "p": 83,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#PC2QRC9QY",
+   "ath": 19,
+   "d": "#28RC89JPV",
+   "dth": 19,
+   "dur": 159,
+   "o": 27,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2V8QCCVJ2",
+   "ath": 19,
+   "d": "#G2JULVQUJ",
+   "dth": 19,
+   "dur": 144,
+   "o": 28,
+   "p": 82,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -377,7 +410,7 @@
  },
  "end": "20261209T084710.000Z",
  "opponent": {
-  "destruction": 73.66666666666667,
+  "destruction": 91.33333333333333,
   "members": [
    {
     "name": "Roby",
@@ -471,7 +504,7 @@
    }
   ],
   "name": "Titans2.0",
-  "stars": 30,
+  "stars": 37,
   "tag": "#2PP9UUU8Y"
  },
  "round": 5,

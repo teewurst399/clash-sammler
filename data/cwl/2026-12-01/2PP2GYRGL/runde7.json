@@ -230,11 +230,44 @@
    "p": 90,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#92JVL0C2",
+   "ath": 19,
+   "d": "#2YVJCLYUG",
+   "dth": 19,
+   "dur": 165,
+   "o": 22,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YRPCUCC8Y",
+   "ath": 19,
+   "d": "#RR0989RL",
+   "dth": 19,
+   "dur": 139,
+   "o": 23,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GV99JCLL",
+   "ath": 19,
+   "d": "#9RRQ8P08J",
+   "dth": 19,
+   "dur": 180,
+   "o": 24,
+   "p": 87,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 51.733333333333334,
+  "destruction": 58.4,
   "members": [
    {
     "name": "{HG} Kratos",
@@ -328,12 +361,12 @@
    }
   ],
   "name": "Hoher Geheimrat",
-  "stars": 21,
+  "stars": 24,
   "tag": "#2PP2GYRGL"
  },
  "end": "20261209T132314.000Z",
  "opponent": {
-  "destruction": 80.66666666666667,
+  "destruction": 93.13333333333334,
   "members": [
    {
     "name": "pong sugoi",
@@ -427,7 +460,7 @@
    }
   ],
   "name": "Tom Yum Goong 5",
-  "stars": 32,
+  "stars": 37,
   "tag": "#2RV9VV9QC"
  },
  "round": 7,

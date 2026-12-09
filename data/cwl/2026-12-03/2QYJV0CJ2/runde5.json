@@ -285,6 +285,17 @@
    "p": 92,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#RU9QJUL8",
+   "ath": 19,
+   "d": "#PJRVY9LQC",
+   "dth": 19,
+   "dur": 108,
+   "o": 27,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -388,7 +399,7 @@
  },
  "end": "20261209T084230.000Z",
  "opponent": {
-  "destruction": 79.73333333333333,
+  "destruction": 86.4,
   "members": [
    {
     "name": "RB",
@@ -482,7 +493,7 @@
    }
   ],
   "name": "GhostDivision",
-  "stars": 29,
+  "stars": 32,
   "tag": "#2GUQRLQCJ"
  },
  "round": 5,
