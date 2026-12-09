@@ -307,6 +307,17 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#Q890UP",
+   "ath": 19,
+   "d": "#JCCJLUUL",
+   "dth": 19,
+   "dur": 111,
+   "o": 29,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -410,7 +421,7 @@
  },
  "end": "20261209T201325.000Z",
  "opponent": {
-  "destruction": 92.0,
+  "destruction": 98.66666666666667,
   "members": [
    {
     "name": "ADA",
@@ -504,13 +515,13 @@
    }
   ],
   "name": "Hookah",
-  "stars": 40,
+  "stars": 43,
   "tag": "#V2LQVV2"
  },
  "round": 7,
  "season": "2026-12-01",
  "start": "20261208T201325.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8QJQCYQYG"

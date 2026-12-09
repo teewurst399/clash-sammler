@@ -285,11 +285,55 @@
    "p": 90,
    "s": 1,
    "side": "gegner"
+  },
+  {
+   "a": "#QPVU09VYG",
+   "ath": 19,
+   "d": "#9YQV8CJV2",
+   "dth": 19,
+   "dur": 131,
+   "o": 27,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LL0U8L02U",
+   "ath": 19,
+   "d": "#9G9PU2YRC",
+   "dth": 18,
+   "dur": 180,
+   "o": 28,
+   "p": 95,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#2PJJYL0Y8",
+   "ath": 19,
+   "d": "#2U9PPU2P9",
+   "dth": 19,
+   "dur": 180,
+   "o": 29,
+   "p": 83,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#LQCCLPQCL",
+   "ath": 19,
+   "d": "#9902CQR0",
+   "dth": 19,
+   "dur": 180,
+   "o": 30,
+   "p": 92,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 92.86666666666666,
+  "destruction": 99.53333333333333,
   "members": [
    {
     "name": "Bozz⚡️Bandit",
@@ -383,12 +427,12 @@
    }
   ],
   "name": "Infructus",
-  "stars": 41,
+  "stars": 44,
   "tag": "#2QQJQ2CJP"
  },
  "end": "20261209T211554.000Z",
  "opponent": {
-  "destruction": 73.73333333333333,
+  "destruction": 91.73333333333333,
   "members": [
    {
     "name": "Thunder man",
@@ -482,13 +526,13 @@
    }
   ],
   "name": "Sl4yers",
-  "stars": 27,
+  "stars": 32,
   "tag": "#2G8V29V2U"
  },
  "round": 7,
  "season": "2026-12-01",
  "start": "20261208T211554.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8RG2PV8UG"

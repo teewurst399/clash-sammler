@@ -571,6 +571,17 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#QPY82LY2Y",
+   "ath": 15,
+   "d": "#GUQJP2282",
+   "dth": 13,
+   "dur": 105,
+   "o": 53,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -764,7 +775,7 @@
  },
  "end": "20261209T202923.000Z",
  "opponent": {
-  "destruction": 54.56666666666667,
+  "destruction": 56.2,
   "members": [
    {
     "name": "andres",
@@ -948,13 +959,13 @@
    }
   ],
   "name": "BLK and WHITE H",
-  "stars": 40,
+  "stars": 42,
   "tag": "#2CG0C0Y9G"
  },
  "round": 7,
  "season": "2026-12-01",
  "start": "20261208T202923.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 30,
  "type": "cwl",
  "warTag": "#8RUQPU0V0"

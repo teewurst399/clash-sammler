@@ -274,6 +274,50 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#QJJ9JJP82",
+   "ath": 19,
+   "d": "#YRRCCQLR8",
+   "dth": 19,
+   "dur": 115,
+   "o": 26,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#20LUG200",
+   "ath": 19,
+   "d": "#8UQ8PUVG",
+   "dth": 19,
+   "dur": 147,
+   "o": 27,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QR2RPUVU",
+   "ath": 19,
+   "d": "#G9RUYYP2",
+   "dth": 19,
+   "dur": 180,
+   "o": 28,
+   "p": 97,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#8LYU22PVP",
+   "ath": 19,
+   "d": "#8YRCQLCG",
+   "dth": 19,
+   "dur": 145,
+   "o": 29,
+   "p": 83,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -377,7 +421,7 @@
  },
  "end": "20261209T223043.000Z",
  "opponent": {
-  "destruction": 68.66666666666667,
+  "destruction": 94.0,
   "members": [
    {
     "name": "XxIApplei",
@@ -471,7 +515,7 @@
    }
   ],
   "name": "Smith & Wesson",
-  "stars": 29,
+  "stars": 39,
   "tag": "#JY8LQL2"
  },
  "round": 7,

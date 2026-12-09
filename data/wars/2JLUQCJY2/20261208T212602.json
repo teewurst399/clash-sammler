@@ -1,0 +1,273 @@
+{
+ "attacks": [
+  {
+   "a": "#2PLQCJ0UG",
+   "ath": 19,
+   "d": "#QUC0YUYC9",
+   "dth": 19,
+   "dur": 129,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2PLQCJ0UG",
+   "ath": 19,
+   "d": "#22PY0U89C",
+   "dth": 19,
+   "dur": 146,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Q9UL92QP9",
+   "ath": 19,
+   "d": "#LY2U282R",
+   "dth": 19,
+   "dur": 158,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Q9UL92QP9",
+   "ath": 19,
+   "d": "#90C2UUR9Q",
+   "dth": 19,
+   "dur": 154,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8JV89UU2P",
+   "ath": 18,
+   "d": "#P0V8U8V0Y",
+   "dth": 16,
+   "dur": 145,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8JV89UU2P",
+   "ath": 18,
+   "d": "#QUC0YUYC9",
+   "dth": 19,
+   "dur": 11,
+   "o": 6,
+   "p": 6,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#QVJJVQGL",
+   "ath": 19,
+   "d": "#QUC0YUYC9",
+   "dth": 19,
+   "dur": 4,
+   "o": 7,
+   "p": 6,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#QVJJVQGL",
+   "ath": 19,
+   "d": "#LY2U282R",
+   "dth": 19,
+   "dur": 4,
+   "o": 8,
+   "p": 6,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#YJJ0CRJ0V",
+   "ath": 19,
+   "d": "#QUC0YUYC9",
+   "dth": 19,
+   "dur": 3,
+   "o": 9,
+   "p": 9,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#YJJ0CRJ0V",
+   "ath": 19,
+   "d": "#LY2U282R",
+   "dth": 19,
+   "dur": 4,
+   "o": 10,
+   "p": 10,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#QUC0YUYC9",
+   "ath": 19,
+   "d": "#2PLQCJ0UG",
+   "dth": 19,
+   "dur": 138,
+   "o": 11,
+   "p": 97,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#QUC0YUYC9",
+   "ath": 19,
+   "d": "#YJJ0CRJ0V",
+   "dth": 19,
+   "dur": 168,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#22PY0U89C",
+   "ath": 19,
+   "d": "#2PLQCJ0UG",
+   "dth": 19,
+   "dur": 124,
+   "o": 13,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#22PY0U89C",
+   "ath": 19,
+   "d": "#Q9UL92QP9",
+   "dth": 19,
+   "dur": 142,
+   "o": 14,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LY2U282R",
+   "ath": 19,
+   "d": "#QVJJVQGL",
+   "dth": 19,
+   "dur": 111,
+   "o": 15,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LY2U282R",
+   "ath": 19,
+   "d": "#8JV89UU2P",
+   "dth": 18,
+   "dur": 83,
+   "o": 16,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#90C2UUR9Q",
+   "ath": 19,
+   "d": "#2PLQCJ0UG",
+   "dth": 19,
+   "dur": 121,
+   "o": 17,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  }
+ ],
+ "attacksPerMember": 2,
+ "clan": {
+  "destruction": 100.0,
+  "members": [
+   {
+    "name": "littleStar",
+    "pos": 5,
+    "tag": "#8JV89UU2P",
+    "th": 18
+   },
+   {
+    "name": "oneStar",
+    "pos": 1,
+    "tag": "#2PLQCJ0UG",
+    "th": 19
+   },
+   {
+    "name": "threeStar",
+    "pos": 3,
+    "tag": "#Q9UL92QP9",
+    "th": 19
+   },
+   {
+    "name": "StarBoy",
+    "pos": 4,
+    "tag": "#QVJJVQGL",
+    "th": 19
+   },
+   {
+    "name": "twoStar",
+    "pos": 2,
+    "tag": "#YJJ0CRJ0V",
+    "th": 19
+   }
+  ],
+  "name": "WardenWalkers",
+  "stars": 15,
+  "tag": "#2JLUQCJY2"
+ },
+ "end": "20261210T202602.000Z",
+ "opponent": {
+  "destruction": 100.0,
+  "members": [
+   {
+    "name": "MOD * Dest1ny❄️",
+    "pos": 4,
+    "tag": "#90C2UUR9Q",
+    "th": 19
+   },
+   {
+    "name": "⚡️Dest1ny⚡️",
+    "pos": 1,
+    "tag": "#QUC0YUYC9",
+    "th": 19
+   },
+   {
+    "name": "Ryudi",
+    "pos": 5,
+    "tag": "#P0V8U8V0Y",
+    "th": 16
+   },
+   {
+    "name": "MOD * Dest1ny⚡",
+    "pos": 3,
+    "tag": "#LY2U282R",
+    "th": 19
+   },
+   {
+    "name": "MOD * Dest1ny",
+    "pos": 2,
+    "tag": "#22PY0U89C",
+    "th": 19
+   }
+  ],
+  "name": "Elite War BR",
+  "stars": 15,
+  "tag": "#G8LL0G0J"
+ },
+ "start": "20261209T202602.000Z",
+ "state": "inWar",
+ "teamSize": 5,
+ "type": "krieg"
+}
