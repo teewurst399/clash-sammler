@@ -10,11 +10,176 @@
    "p": 75,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#RV99LU2R",
+   "ath": 19,
+   "d": "#CV9LC02",
+   "dth": 19,
+   "dur": 111,
+   "o": 2,
+   "p": 56,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#GQ20YG0LG",
+   "ath": 18,
+   "d": "#YYP0VQGC0",
+   "dth": 18,
+   "dur": 57,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#P2V8YJ0P",
+   "ath": 19,
+   "d": "#2CQQ20JV",
+   "dth": 19,
+   "dur": 180,
+   "o": 4,
+   "p": 82,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#P8YJ2P92V",
+   "ath": 19,
+   "d": "#Q2Q98YVP",
+   "dth": 19,
+   "dur": 150,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#P0QRCQQ2",
+   "ath": 19,
+   "d": "#GUG989P2V",
+   "dth": 19,
+   "dur": 97,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#P0QRCQQ2",
+   "ath": 19,
+   "d": "#2CV0JU2R",
+   "dth": 19,
+   "dur": 72,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2V00CYVQP",
+   "ath": 19,
+   "d": "#J0U9RQRQ",
+   "dth": 19,
+   "dur": 102,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#92YRGJ8",
+   "ath": 19,
+   "d": "#LRG20RVP0",
+   "dth": 19,
+   "dur": 176,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Q2Q98YVP",
+   "ath": 19,
+   "d": "#P2V8YJ0P",
+   "dth": 19,
+   "dur": 113,
+   "o": 10,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#VGJY082R",
+   "ath": 19,
+   "d": "#YGYYVC9J",
+   "dth": 19,
+   "dur": 153,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LCG8UUQC",
+   "ath": 19,
+   "d": "#RV99LU2R",
+   "dth": 19,
+   "dur": 84,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GPV9RCJV",
+   "ath": 19,
+   "d": "#92YRGJ8",
+   "dth": 19,
+   "dur": 141,
+   "o": 13,
+   "p": 66,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#L2J29LLP2",
+   "ath": 19,
+   "d": "#GUCLJ29J",
+   "dth": 19,
+   "dur": 68,
+   "o": 14,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LRJU9YJY9",
+   "ath": 19,
+   "d": "#GPV9RCJV",
+   "dth": 19,
+   "dur": 84,
+   "o": 15,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2V00CYVQP",
+   "ath": 19,
+   "d": "#YJUGLQLP",
+   "dth": 19,
+   "dur": 91,
+   "o": 16,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 66.666664,
   "members": [
    {
     "name": "Drust",
@@ -108,12 +273,12 @@
    }
   ],
   "name": "#Black Stone# 2",
-  "stars": 0,
+  "stars": 30,
   "tag": "#282PGVRRJ"
  },
  "end": "20261211T185901.000Z",
  "opponent": {
-  "destruction": 5.0,
+  "destruction": 31.933332,
   "members": [
    {
     "name": "✨✨NINO414✨✨",
@@ -207,7 +372,7 @@
    }
   ],
   "name": "Funky City",
-  "stars": 2,
+  "stars": 14,
   "tag": "#2JPP22GVU"
  },
  "start": "20261210T185901.000Z",

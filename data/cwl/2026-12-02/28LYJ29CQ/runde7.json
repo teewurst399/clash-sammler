@@ -274,11 +274,55 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#QGPLG8QR",
+   "ath": 19,
+   "d": "#9QYVG8LG2",
+   "dth": 19,
+   "dur": 117,
+   "o": 26,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LRUQ8Q90G",
+   "ath": 19,
+   "d": "#Q09U92PJ",
+   "dth": 19,
+   "dur": 147,
+   "o": 27,
+   "p": 96,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#9QYVG8LG2",
+   "ath": 19,
+   "d": "#PUVPC2V2C",
+   "dth": 19,
+   "dur": 168,
+   "o": 28,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PGQUP9GGL",
+   "ath": 19,
+   "d": "#QLUU2PJ22",
+   "dth": 19,
+   "dur": 152,
+   "o": 29,
+   "p": 93,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 78.4,
+  "destruction": 91.26666666666667,
   "members": [
    {
     "name": "DeModification",
@@ -372,12 +416,12 @@
    }
   ],
   "name": "FruchtLabor",
-  "stars": 34,
+  "stars": 39,
   "tag": "#28LYJ29CQ"
  },
  "end": "20261210T214252.000Z",
  "opponent": {
-  "destruction": 83.33333333333333,
+  "destruction": 96.4,
   "members": [
    {
     "name": "КОНУНГ РАГНАР'",
@@ -471,7 +515,7 @@
    }
   ],
   "name": "zoro",
-  "stars": 33,
+  "stars": 38,
   "tag": "#G20RQ2GQ"
  },
  "round": 7,
