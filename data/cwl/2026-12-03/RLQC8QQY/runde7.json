@@ -1,5 +1,28 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#2QG0GQP02",
+   "ath": 19,
+   "d": "#2PGVQV22U",
+   "dth": 19,
+   "dur": 180,
+   "o": 1,
+   "p": 99,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#P22PYRY0",
+   "ath": 19,
+   "d": "#2RCCY0V2P",
+   "dth": 19,
+   "dur": 126,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
   "destruction": 0.0,
@@ -101,7 +124,7 @@
  },
  "end": "20261211T084821.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 13.266666666666667,
   "members": [
    {
     "name": "IB_ZeNo",
@@ -195,7 +218,7 @@
    }
   ],
   "name": "Equipe 7.7.7",
-  "stars": 0,
+  "stars": 5,
   "tag": "#22RCYGPR9"
  },
  "round": 7,

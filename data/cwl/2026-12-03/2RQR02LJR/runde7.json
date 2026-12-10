@@ -1,5 +1,28 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#9P9P809R",
+   "ath": 19,
+   "d": "#2UJPCCL8C",
+   "dth": 19,
+   "dur": 121,
+   "o": 1,
+   "p": 91,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#8J8R98VPJ",
+   "ath": 19,
+   "d": "#9GCCGQ0G8",
+   "dth": 19,
+   "dur": 150,
+   "o": 2,
+   "p": 84,
+   "s": 1,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
   "destruction": 0.0,
@@ -101,7 +124,7 @@
  },
  "end": "20261211T083520.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 11.666666666666666,
   "members": [
    {
     "name": "♕بـوجــاسم♕༆",
@@ -195,7 +218,7 @@
    }
   ],
   "name": "LegeNds Of aRab",
-  "stars": 0,
+  "stars": 2,
   "tag": "#2P29JULRQ"
  },
  "round": 7,
