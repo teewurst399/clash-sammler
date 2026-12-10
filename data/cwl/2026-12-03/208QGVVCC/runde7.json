@@ -1,8 +1,64 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#8PUPPUJ9J",
+   "ath": 19,
+   "d": "#QJQ08V290",
+   "dth": 19,
+   "dur": 159,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2JRYP8VP",
+   "ath": 19,
+   "d": "#P00C2L099",
+   "dth": 19,
+   "dur": 147,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LUG8YQ8J2",
+   "ath": 19,
+   "d": "#9R8JRGQ",
+   "dth": 19,
+   "dur": 117,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9CV9GGVR2",
+   "ath": 19,
+   "d": "#LRULGQ9GC",
+   "dth": 19,
+   "dur": 127,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GL02RG92",
+   "ath": 19,
+   "d": "#8PUPPUJ9J",
+   "dth": 19,
+   "dur": 156,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 26.666666666666668,
   "members": [
    {
     "name": "K.K⚡️HIDO",
@@ -96,12 +152,12 @@
    }
   ],
   "name": "kurdish king",
-  "stars": 0,
+  "stars": 12,
   "tag": "#208QGVVCC"
  },
  "end": "20261211T041806.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 6.666666666666667,
   "members": [
    {
     "name": "كہآرثہهہ『❤』",
@@ -195,7 +251,7 @@
    }
   ],
   "name": "أبطال سورية",
-  "stars": 0,
+  "stars": 3,
   "tag": "#20QRLV8P9"
  },
  "round": 7,

@@ -1,8 +1,53 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#LYUCQRP8L",
+   "ath": 19,
+   "d": "#GUJQ0LYP",
+   "dth": 19,
+   "dur": 163,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GLU0JPY02",
+   "ath": 19,
+   "d": "#LPJVPJQCL",
+   "dth": 19,
+   "dur": 159,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YUJQU0QQG",
+   "ath": 19,
+   "d": "#2YRYLCGJ9",
+   "dth": 19,
+   "dur": 105,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#RPUGV8VV",
+   "ath": 19,
+   "d": "#GLU0JPY02",
+   "dth": 19,
+   "dur": 145,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 6.666666666666667,
   "members": [
    {
     "name": "༺LS༻",
@@ -96,13 +141,19 @@
    }
   ],
   "name": "Northfront",
-  "stars": 0,
+  "stars": 3,
   "tag": "#2GLJCLYPU"
  },
  "end": "20261211T084017.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 20.0,
   "members": [
+   {
+    "name": "LS ✧ Mr. 1 ⭐️",
+    "pos": 6,
+    "tag": "#9GPUU9L2",
+    "th": 19
+   },
    {
     "name": "義解•Kami",
     "pos": 3,
@@ -152,12 +203,6 @@
     "th": 19
    },
    {
-    "name": "urice",
-    "pos": 17,
-    "tag": "#9QR2QLLPL",
-    "th": 19
-   },
-   {
     "name": "Virus4™️",
     "pos": 12,
     "tag": "#LYUCQRP8L",
@@ -195,13 +240,13 @@
    }
   ],
   "name": "Tainted Souls",
-  "stars": 0,
+  "stars": 9,
   "tag": "#2C9002V98"
  },
  "round": 7,
  "season": "2026-12-03",
  "start": "20261210T084017.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8QJCYCLCP"

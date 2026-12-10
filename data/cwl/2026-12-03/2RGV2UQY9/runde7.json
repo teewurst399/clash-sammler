@@ -1,8 +1,64 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#8LQGYYVP",
+   "ath": 19,
+   "d": "#2LL8QYLLC",
+   "dth": 19,
+   "dur": 166,
+   "o": 1,
+   "p": 84,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#2Q8QC9P90",
+   "ath": 19,
+   "d": "#2JURVPRC",
+   "dth": 19,
+   "dur": 126,
+   "o": 2,
+   "p": 77,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2LPR9QUG",
+   "ath": 19,
+   "d": "#P2R8VJURL",
+   "dth": 19,
+   "dur": 103,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2CL2LCUV",
+   "ath": 19,
+   "d": "#8202GUVJ",
+   "dth": 19,
+   "dur": 180,
+   "o": 4,
+   "p": 88,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#G0RCVCC",
+   "ath": 19,
+   "d": "#2JGU29PYY",
+   "dth": 19,
+   "dur": 166,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 18.133333333333333,
   "members": [
    {
     "name": "pAx",
@@ -96,12 +152,12 @@
    }
   ],
   "name": "FruchtLabor III",
-  "stars": 0,
+  "stars": 7,
   "tag": "#2RGV2UQY9"
  },
  "end": "20261211T085549.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 11.8,
   "members": [
    {
     "name": "STKR ⚡️✰ STORM",
@@ -195,13 +251,13 @@
    }
   ],
   "name": "✨ BELLE ÂME ✨",
-  "stars": 0,
+  "stars": 5,
   "tag": "#2J2VL08CV"
  },
  "round": 7,
  "season": "2026-12-03",
  "start": "20261210T085549.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8QJRCQRJJ"

@@ -1,8 +1,42 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#C2GYYGQP",
+   "ath": 19,
+   "d": "#YP0UCU09",
+   "dth": 19,
+   "dur": 150,
+   "o": 1,
+   "p": 84,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#8JR282YGY",
+   "ath": 19,
+   "d": "#VLUPV2L2",
+   "dth": 19,
+   "dur": 115,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#22800PYCR",
+   "ath": 19,
+   "d": "#2PCR2RJQG",
+   "dth": 19,
+   "dur": 146,
+   "o": 3,
+   "p": 93,
+   "s": 2,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 12.866666666666667,
   "members": [
    {
     "name": "LOST☆stefan",
@@ -96,12 +130,12 @@
    }
   ],
   "name": "LOST 3",
-  "stars": 0,
+  "stars": 5,
   "tag": "#2YUPV0UYC"
  },
  "end": "20261211T084723.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 5.6,
   "members": [
    {
     "name": "ꪖꪶꫀ᥊",
@@ -195,13 +229,13 @@
    }
   ],
   "name": "Da Ongbays",
-  "stars": 0,
+  "stars": 2,
   "tag": "#2QJJRYJR2"
  },
  "round": 7,
  "season": "2026-12-03",
  "start": "20261210T084723.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8RG99URLC"

@@ -1,8 +1,64 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#2LGPVGY9",
+   "ath": 19,
+   "d": "#V0LV2L8Y",
+   "dth": 18,
+   "dur": 92,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QPUVUGCJ",
+   "ath": 19,
+   "d": "#PVJ2L82C",
+   "dth": 19,
+   "dur": 180,
+   "o": 2,
+   "p": 98,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#8R0CP99LL",
+   "ath": 19,
+   "d": "#GJGYCYYCP",
+   "dth": 19,
+   "dur": 159,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YQ922YRJR",
+   "ath": 19,
+   "d": "#Y89LQUJRU",
+   "dth": 16,
+   "dur": 137,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QYLLPUUR",
+   "ath": 19,
+   "d": "#20Y9CCQYC",
+   "dth": 19,
+   "dur": 171,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 16.6,
   "members": [
    {
     "name": "•KaAT Nait7•",
@@ -146,7 +202,7 @@
     "name": "ToG⚡️Davidᶟ⚡️",
     "pos": 33,
     "tag": "#YQ922YRJR",
-    "th": 18
+    "th": 19
    },
    {
     "name": "Tobro",
@@ -186,7 +242,7 @@
    }
   ],
   "name": "Throne_of_SRG",
-  "stars": 0,
+  "stars": 14,
   "tag": "#2CU98J0CU"
  },
  "end": "20261211T085940.000Z",
@@ -381,7 +437,7 @@
  "round": 7,
  "season": "2026-12-03",
  "start": "20261210T085940.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 30,
  "type": "cwl",
  "warTag": "#8JPGGQCYL"
