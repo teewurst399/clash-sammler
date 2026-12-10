@@ -318,6 +318,17 @@
    "p": 81,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#LCUY8LUY",
+   "ath": 19,
+   "d": "#G0P0G8L9",
+   "dth": 19,
+   "dur": 180,
+   "o": 30,
+   "p": 91,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -421,7 +432,7 @@
  },
  "end": "20261210T003539.000Z",
  "opponent": {
-  "destruction": 91.86666666666666,
+  "destruction": 97.93333333333334,
   "members": [
    {
     "name": "Ultimato two",
@@ -515,13 +526,13 @@
    }
   ],
   "name": "OLIMPIA AP",
-  "stars": 39,
+  "stars": 41,
   "tag": "#PPJ88V20"
  },
  "round": 7,
  "season": "2026-12-01",
  "start": "20261209T003539.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8RURJUL2L"

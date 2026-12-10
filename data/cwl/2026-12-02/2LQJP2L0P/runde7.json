@@ -582,6 +582,28 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#PCCR9Y88",
+   "ath": 19,
+   "d": "#PJP9QY9L8",
+   "dth": 19,
+   "dur": 88,
+   "o": 54,
+   "p": 52,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#YV0YRL00",
+   "ath": 19,
+   "d": "#L8QPY9QPV",
+   "dth": 19,
+   "dur": 70,
+   "o": 55,
+   "p": 48,
+   "s": 1,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -775,7 +797,7 @@
  },
  "end": "20261210T012130.000Z",
  "opponent": {
-  "destruction": 61.86666666666667,
+  "destruction": 65.2,
   "members": [
    {
     "name": "olex",
@@ -959,7 +981,7 @@
    }
   ],
   "name": "Romania",
-  "stars": 46,
+  "stars": 49,
   "tag": "#2Y9G9P9"
  },
  "round": 7,

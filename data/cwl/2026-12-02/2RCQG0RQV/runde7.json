@@ -318,6 +318,17 @@
    "p": 58,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#2CJ0RG8LV",
+   "ath": 19,
+   "d": "#CC222QVG",
+   "dth": 19,
+   "dur": 135,
+   "o": 30,
+   "p": 88,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -421,7 +432,7 @@
  },
  "end": "20261210T063332.000Z",
  "opponent": {
-  "destruction": 79.86666666666666,
+  "destruction": 85.73333333333333,
   "members": [
    {
     "name": "dsst",
@@ -515,7 +526,7 @@
    }
   ],
   "name": "Hero Down",
-  "stars": 32,
+  "stars": 34,
   "tag": "#Q8C08V80"
  },
  "round": 7,
