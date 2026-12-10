@@ -65,11 +65,77 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#2PGVQV22U",
+   "ath": 19,
+   "d": "#P8CP2R0J",
+   "dth": 19,
+   "dur": 180,
+   "o": 7,
+   "p": 88,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#Y9V0GLRV2",
+   "ath": 19,
+   "d": "#UCVRGQ9J",
+   "dth": 19,
+   "dur": 175,
+   "o": 8,
+   "p": 79,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#LJULJ2UJ",
+   "ath": 19,
+   "d": "#L9UQCC0V",
+   "dth": 19,
+   "dur": 150,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#UCVRGQ9J",
+   "ath": 19,
+   "d": "#9VUVUYJR",
+   "dth": 19,
+   "dur": 153,
+   "o": 10,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YVYJRVPCG",
+   "ath": 19,
+   "d": "#PLPGU",
+   "dth": 19,
+   "dur": 169,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#L9UQCC0V",
+   "ath": 19,
+   "d": "#U2VGY99G",
+   "dth": 19,
+   "dur": 180,
+   "o": 12,
+   "p": 83,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 24.466666666666665,
   "members": [
    {
     "name": "Tobias",
@@ -163,12 +229,12 @@
    }
   ],
   "name": "headstart",
-  "stars": 0,
+  "stars": 10,
   "tag": "#RLQC8QQY"
  },
  "end": "20261211T084821.000Z",
  "opponent": {
-  "destruction": 39.93333333333333,
+  "destruction": 52.13333333333333,
   "members": [
    {
     "name": "IB_ZeNo",
@@ -262,7 +328,7 @@
    }
   ],
   "name": "Equipe 7.7.7",
-  "stars": 17,
+  "stars": 22,
   "tag": "#22RCYGPR9"
  },
  "round": 7,
