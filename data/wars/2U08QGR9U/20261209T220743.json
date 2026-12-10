@@ -153,11 +153,209 @@
    "p": 94,
    "s": 2,
    "side": "clan"
+  },
+  {
+   "a": "#JCLGR2G2",
+   "ath": 19,
+   "d": "#GR9QCPVC",
+   "dth": 19,
+   "dur": 150,
+   "o": 15,
+   "p": 84,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#LR9JU8090",
+   "ath": 19,
+   "d": "#PG0C2UQG",
+   "dth": 19,
+   "dur": 141,
+   "o": 16,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9YJ9UQL8",
+   "ath": 19,
+   "d": "#2RRV98GYC",
+   "dth": 19,
+   "dur": 149,
+   "o": 17,
+   "p": 85,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#LR9JU8090",
+   "ath": 19,
+   "d": "#C9R02CVR",
+   "dth": 19,
+   "dur": 136,
+   "o": 18,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2RRV98GYC",
+   "ath": 19,
+   "d": "#RGG8LPV",
+   "dth": 19,
+   "dur": 99,
+   "o": 19,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LJ0VRG2J",
+   "ath": 19,
+   "d": "#GR9QCPVC",
+   "dth": 19,
+   "dur": 126,
+   "o": 20,
+   "p": 75,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#2RRV98GYC",
+   "ath": 19,
+   "d": "#82UQRVQU",
+   "dth": 19,
+   "dur": 105,
+   "o": 21,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LJ0VRG2J",
+   "ath": 19,
+   "d": "#G0JVP2G80",
+   "dth": 19,
+   "dur": 115,
+   "o": 22,
+   "p": 70,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#YUJVU2JL",
+   "ath": 19,
+   "d": "#J2RUY9LV",
+   "dth": 19,
+   "dur": 171,
+   "o": 23,
+   "p": 92,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#L9J8RQLQ2",
+   "ath": 19,
+   "d": "#P0RUGVUJ",
+   "dth": 18,
+   "dur": 109,
+   "o": 24,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8YVUC80UQ",
+   "ath": 19,
+   "d": "#U2V090P2",
+   "dth": 19,
+   "dur": 113,
+   "o": 25,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#808LPRY8",
+   "ath": 19,
+   "d": "#2QCYU8C2G",
+   "dth": 19,
+   "dur": 116,
+   "o": 26,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PVJ0LPCQ",
+   "ath": 18,
+   "d": "#QPVU09VYG",
+   "dth": 19,
+   "dur": 115,
+   "o": 27,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PVJ0LPCQ",
+   "ath": 18,
+   "d": "#8P8CPYVQL",
+   "dth": 19,
+   "dur": 108,
+   "o": 28,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8YVUC80UQ",
+   "ath": 19,
+   "d": "#22R2JPP0",
+   "dth": 19,
+   "dur": 102,
+   "o": 29,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9YJ9UQL8",
+   "ath": 19,
+   "d": "#GYU2Y00RC",
+   "dth": 19,
+   "dur": 141,
+   "o": 30,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9PLQG0PL",
+   "ath": 18,
+   "d": "#LCVJ0GGVL",
+   "dth": 19,
+   "dur": 103,
+   "o": 31,
+   "p": 75,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#9PLQG0PL",
+   "ath": 18,
+   "d": "#PQ900UC8",
+   "dth": 18,
+   "dur": 119,
+   "o": 32,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 27.6,
+  "destruction": 55.6,
   "members": [
    {
     "name": "jojo zombie",
@@ -311,12 +509,12 @@
    }
   ],
   "name": "Obstgarten",
-  "stars": 19,
+  "stars": 40,
   "tag": "#2U08QGR9U"
  },
  "end": "20261211T210743.000Z",
  "opponent": {
-  "destruction": 23.64,
+  "destruction": 49.2,
   "members": [
    {
     "name": "CandyJack",
@@ -470,7 +668,7 @@
    }
   ],
   "name": "Lux Aeterna",
-  "stars": 14,
+  "stars": 34,
   "tag": "#PQGQ0Q"
  },
  "start": "20261210T210743.000Z",
