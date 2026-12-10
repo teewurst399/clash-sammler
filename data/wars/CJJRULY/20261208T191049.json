@@ -208,11 +208,66 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#GUGPCGG9R",
+   "ath": 10,
+   "d": "#J98V2QVL",
+   "dth": 13,
+   "dur": 89,
+   "o": 20,
+   "p": 49,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#GUGPCGG9R",
+   "ath": 10,
+   "d": "#GQYC2P20G",
+   "dth": 13,
+   "dur": 54,
+   "o": 21,
+   "p": 36,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#9YV2YJJY",
+   "ath": 17,
+   "d": "#J98V2QVL",
+   "dth": 13,
+   "dur": 84,
+   "o": 22,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9YV2YJJY",
+   "ath": 17,
+   "d": "#GQYC2P20G",
+   "dth": 13,
+   "dur": 91,
+   "o": 23,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PL90UGPY",
+   "ath": 19,
+   "d": "#8R09YVQ2Q",
+   "dth": 15,
+   "dur": 91,
+   "o": 24,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 43.0,
+  "destruction": 53.0,
   "members": [
    {
     "name": "Lemmy",
@@ -276,12 +331,12 @@
    }
   ],
   "name": "the imperator",
-  "stars": 11,
+  "stars": 14,
   "tag": "#CJJRULY"
  },
  "end": "20261210T181049.000Z",
  "opponent": {
-  "destruction": 73.7,
+  "destruction": 78.7,
   "members": [
    {
     "name": "Xend3r",
@@ -345,11 +400,11 @@
    }
   ],
   "name": "RCLens",
-  "stars": 21,
+  "stars": 23,
   "tag": "#2QY00PCY2"
  },
  "start": "20261209T181049.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 10,
  "type": "krieg"
 }
