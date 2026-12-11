@@ -252,6 +252,28 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#2JRRC0U09",
+   "ath": 19,
+   "d": "#UGY9VV98",
+   "dth": 19,
+   "dur": 116,
+   "o": 24,
+   "p": 70,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2JRRC0U09",
+   "ath": 19,
+   "d": "#8PVGC8CP9",
+   "dth": 19,
+   "dur": 145,
+   "o": 25,
+   "p": 78,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -445,7 +467,7 @@
  },
  "end": "20261211T195524.000Z",
  "opponent": {
-  "destruction": 13.9,
+  "destruction": 18.833334,
   "members": [
    {
     "name": "tristan TPM",
@@ -629,7 +651,7 @@
    }
   ],
   "name": "TeamPlayVenus",
-  "stars": 11,
+  "stars": 15,
   "tag": "#YJL9YJJR"
  },
  "start": "20261210T195524.000Z",

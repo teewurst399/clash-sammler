@@ -362,6 +362,116 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#GGGLJURU8",
+   "ath": 15,
+   "d": "#G8CC8U2LC",
+   "dth": 15,
+   "dur": 165,
+   "o": 34,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GGGLJURU8",
+   "ath": 15,
+   "d": "#UL99JUL0",
+   "dth": 14,
+   "dur": 160,
+   "o": 35,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#G80GLG299",
+   "ath": 17,
+   "d": "#LL2YLLPCL",
+   "dth": 16,
+   "dur": 180,
+   "o": 36,
+   "p": 98,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#G80GLG299",
+   "ath": 17,
+   "d": "#G9V9JGLVV",
+   "dth": 16,
+   "dur": 137,
+   "o": 37,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QUGCUL0JP",
+   "ath": 19,
+   "d": "#G998CCYJR",
+   "dth": 19,
+   "dur": 179,
+   "o": 38,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QJUJU2CV",
+   "ath": 19,
+   "d": "#GJGPLQJJ",
+   "dth": 19,
+   "dur": 125,
+   "o": 39,
+   "p": 64,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#YU2UCCQRL",
+   "ath": 19,
+   "d": "#8V92JV0U",
+   "dth": 17,
+   "dur": 162,
+   "o": 40,
+   "p": 94,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#QUGCUL0JP",
+   "ath": 19,
+   "d": "#GJYPY80U0",
+   "dth": 19,
+   "dur": 147,
+   "o": 41,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QJUJU2CV",
+   "ath": 19,
+   "d": "#99YYRJ0Y8",
+   "dth": 19,
+   "dur": 153,
+   "o": 42,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YU2UCCQRL",
+   "ath": 19,
+   "d": "#LYPJJ89UL",
+   "dth": 17,
+   "dur": 102,
+   "o": 43,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -525,7 +635,7 @@
  },
  "end": "20261211T200933.000Z",
  "opponent": {
-  "destruction": 55.56,
+  "destruction": 91.24,
   "members": [
    {
     "name": "jman",
@@ -679,7 +789,7 @@
    }
   ],
   "name": "DASHING CLASH",
-  "stars": 41,
+  "stars": 66,
   "tag": "#2GLV9PJQL"
  },
  "start": "20261210T200933.000Z",

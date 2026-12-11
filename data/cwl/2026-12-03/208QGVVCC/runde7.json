@@ -318,6 +318,17 @@
    "p": 90,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#22JL988UP",
+   "ath": 19,
+   "d": "#RLUJUVC9",
+   "dth": 19,
+   "dur": 165,
+   "o": 30,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -421,7 +432,7 @@
  },
  "end": "20261211T041806.000Z",
  "opponent": {
-  "destruction": 92.2,
+  "destruction": 98.86666666666666,
   "members": [
    {
     "name": "كہآرثہهہ『❤』",
@@ -515,13 +526,13 @@
    }
   ],
   "name": "أبطال سورية",
-  "stars": 38,
+  "stars": 41,
   "tag": "#20QRLV8P9"
  },
  "round": 7,
  "season": "2026-12-03",
  "start": "20261210T041806.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8J0QR09L0"
