@@ -219,11 +219,44 @@
    "p": 98,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#2UYQRCLUG",
+   "ath": 19,
+   "d": "#280P0QUGL",
+   "dth": 19,
+   "dur": 159,
+   "o": 21,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GUVJ2JV0V",
+   "ath": 19,
+   "d": "#VR0C2RPL",
+   "dth": 19,
+   "dur": 143,
+   "o": 22,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GUVJ2JV0V",
+   "ath": 19,
+   "d": "#2PYJCVYG8",
+   "dth": 19,
+   "dur": 171,
+   "o": 23,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 40.0,
+  "destruction": 45.0,
   "members": [
    {
     "name": "Saheb",
@@ -467,12 +500,12 @@
    }
   ],
   "name": "Secondzone",
-  "stars": 48,
+  "stars": 54,
   "tag": "#2QQPYRRCU"
  },
  "end": "20261211T211506.000Z",
  "opponent": {
-  "destruction": 2.45,
+  "destruction": 4.95,
   "members": [
    {
     "name": "jeson",
@@ -716,7 +749,7 @@
    }
   ],
   "name": "K.A.L.M.A.D.O",
-  "stars": 2,
+  "stars": 5,
   "tag": "#2LJUVYGCV"
  },
  "start": "20261210T211506.000Z",

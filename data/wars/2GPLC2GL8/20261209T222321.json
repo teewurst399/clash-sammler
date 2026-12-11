@@ -65,6 +65,28 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#QV2292VV0",
+   "ath": 17,
+   "d": "#LJ2PVY9VU",
+   "dth": 19,
+   "dur": 172,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QV2292VV0",
+   "ath": 17,
+   "d": "#Q8RC2J8Q8",
+   "dth": 16,
+   "dur": 119,
+   "o": 8,
+   "p": 48,
+   "s": 1,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -138,7 +160,7 @@
  },
  "end": "20261211T212321.000Z",
  "opponent": {
-  "destruction": 29.8,
+  "destruction": 44.6,
   "members": [
    {
     "name": "Blade force)",
@@ -202,7 +224,7 @@
    }
   ],
   "name": "Polar Bear",
-  "stars": 8,
+  "stars": 12,
   "tag": "#2CLP9J90P"
  },
  "start": "20261210T212321.000Z",

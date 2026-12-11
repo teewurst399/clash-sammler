@@ -153,11 +153,110 @@
    "p": 76,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#P8GCGVRVC",
+   "ath": 19,
+   "d": "#8C8V0CCCG",
+   "dth": 19,
+   "dur": 180,
+   "o": 15,
+   "p": 92,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q22Q8GVJQ",
+   "ath": 19,
+   "d": "#8C8V0CCCG",
+   "dth": 19,
+   "dur": 144,
+   "o": 16,
+   "p": 80,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q22Q8GVJQ",
+   "ath": 19,
+   "d": "#G8RPVG9QU",
+   "dth": 18,
+   "dur": 155,
+   "o": 17,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#P8GCGVRVC",
+   "ath": 19,
+   "d": "#QL099JRLR",
+   "dth": 19,
+   "dur": 159,
+   "o": 18,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YRRL8YVLL",
+   "ath": 19,
+   "d": "#8C8V0CCCG",
+   "dth": 19,
+   "dur": 160,
+   "o": 19,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GVRRYYJ22",
+   "ath": 19,
+   "d": "#P08LVGR0U",
+   "dth": 19,
+   "dur": 180,
+   "o": 20,
+   "p": 89,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#Y0809C9QJ",
+   "ath": 18,
+   "d": "#YVGR9YCJU",
+   "dth": 17,
+   "dur": 102,
+   "o": 21,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YRRL8YVLL",
+   "ath": 19,
+   "d": "#P08LVGR0U",
+   "dth": 19,
+   "dur": 162,
+   "o": 22,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#L88J28P9V",
+   "ath": 17,
+   "d": "#82CVGVVVP",
+   "dth": 17,
+   "dur": 138,
+   "o": 23,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 46.36,
+  "destruction": 52.0,
   "members": [
    {
     "name": "Doxos_NM",
@@ -311,12 +410,12 @@
    }
   ],
   "name": "Alphazone",
-  "stars": 35,
+  "stars": 39,
   "tag": "#2YCUCPCC0"
  },
  "end": "20261211T211523.000Z",
  "opponent": {
-  "destruction": 7.04,
+  "destruction": 23.04,
   "members": [
    {
     "name": "[$]h3llo[$]",
@@ -470,7 +569,7 @@
    }
   ],
   "name": "King Boyss.",
-  "stars": 5,
+  "stars": 17,
   "tag": "#QGQRCCC9"
  },
  "start": "20261210T211523.000Z",
