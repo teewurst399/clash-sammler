@@ -318,6 +318,17 @@
    "p": 92,
    "s": 1,
    "side": "gegner"
+  },
+  {
+   "a": "#VLUPV2L2",
+   "ath": 19,
+   "d": "#L8CU829Q",
+   "dth": 19,
+   "dur": 154,
+   "o": 30,
+   "p": 86,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -421,7 +432,7 @@
  },
  "end": "20261211T093818.000Z",
  "opponent": {
-  "destruction": 87.06666666666666,
+  "destruction": 92.8,
   "members": [
    {
     "name": "ꪖꪶꫀ᥊",
@@ -515,13 +526,13 @@
    }
   ],
   "name": "Da Ongbays",
-  "stars": 31,
+  "stars": 33,
   "tag": "#2QJJRYJR2"
  },
  "round": 7,
  "season": "2026-12-03",
  "start": "20261210T084723.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8RG99URLC"
