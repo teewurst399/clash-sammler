@@ -263,11 +263,176 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#829JV9YYL",
+   "ath": 19,
+   "d": "#QJPGQP28",
+   "dth": 19,
+   "dur": 85,
+   "o": 25,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#UR0Y0VRV",
+   "ath": 19,
+   "d": "#P080Q2RQ",
+   "dth": 19,
+   "dur": 79,
+   "o": 26,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#JPJLGYYL",
+   "ath": 19,
+   "d": "#LJP2RGQL",
+   "dth": 19,
+   "dur": 87,
+   "o": 27,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#JPJLGYYL",
+   "ath": 19,
+   "d": "#YL8UVU0Y",
+   "dth": 19,
+   "dur": 106,
+   "o": 28,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9UQP99UQ",
+   "ath": 19,
+   "d": "#JPJLGYYL",
+   "dth": 19,
+   "dur": 145,
+   "o": 29,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9UQP99UQ",
+   "ath": 19,
+   "d": "#80QL0C89",
+   "dth": 19,
+   "dur": 150,
+   "o": 30,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#998R9VQQ9",
+   "ath": 19,
+   "d": "#YY0UJUQGL",
+   "dth": 19,
+   "dur": 145,
+   "o": 31,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#998R9VQQ9",
+   "ath": 19,
+   "d": "#UR0Y0VRV",
+   "dth": 19,
+   "dur": 145,
+   "o": 32,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QJPGQP28",
+   "ath": 19,
+   "d": "#Q0RJJCCV",
+   "dth": 19,
+   "dur": 150,
+   "o": 33,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Q8YU2828Y",
+   "ath": 19,
+   "d": "#GCLPGLQL",
+   "dth": 19,
+   "dur": 95,
+   "o": 34,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QJPGQP28",
+   "ath": 19,
+   "d": "#82UUGUJG9",
+   "dth": 19,
+   "dur": 127,
+   "o": 35,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#L0RQUUU82",
+   "ath": 19,
+   "d": "#GYRCCJL9J",
+   "dth": 19,
+   "dur": 135,
+   "o": 36,
+   "p": 84,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#88VVQLUG",
+   "ath": 19,
+   "d": "#GYRCCJL9J",
+   "dth": 19,
+   "dur": 108,
+   "o": 37,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#L0RQUUU82",
+   "ath": 19,
+   "d": "#GGCPLQ980",
+   "dth": 19,
+   "dur": 144,
+   "o": 38,
+   "p": 85,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#88VVQLUG",
+   "ath": 19,
+   "d": "#VQ2PURG",
+   "dth": 19,
+   "dur": 94,
+   "o": 39,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 13.971429,
+  "destruction": 33.971428,
   "members": [
    {
     "name": "flohazard",
@@ -481,12 +646,12 @@
    }
   ],
   "name": "Obstsalat",
-  "stars": 14,
+  "stars": 35,
   "tag": "#2Q8CL9Y20"
  },
  "end": "20261212T204715.000Z",
  "opponent": {
-  "destruction": 46.771427,
+  "destruction": 64.28571,
   "members": [
    {
     "name": "Nifty GoLifty",
@@ -700,7 +865,7 @@
    }
   ],
   "name": "Psycho Warriors",
-  "stars": 48,
+  "stars": 67,
   "tag": "#2P8LC8U8G"
  },
  "start": "20261211T204715.000Z",
