@@ -65,11 +65,66 @@
    "p": 75,
    "s": 1,
    "side": "gegner"
+  },
+  {
+   "a": "#YJ8PP2V2J",
+   "ath": 14,
+   "d": "#GRR88YQUQ",
+   "dth": 12,
+   "dur": 138,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#20J0LPYG0",
+   "ath": 17,
+   "d": "#QL89J9C02",
+   "dth": 17,
+   "dur": 180,
+   "o": 8,
+   "p": 97,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#R08LJPV22",
+   "ath": 16,
+   "d": "#98U9PC0PJ",
+   "dth": 15,
+   "dur": 92,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#20J0LPYG0",
+   "ath": 17,
+   "d": "#9CPG009PC",
+   "dth": 18,
+   "dur": 171,
+   "o": 10,
+   "p": 92,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#GG9QUVJRL",
+   "ath": 18,
+   "d": "#PPQR02UV8",
+   "dth": 19,
+   "dur": 100,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 15.56,
   "members": [
    {
     "name": "EZ⚡️Bulldog⚡️",
@@ -223,12 +278,12 @@
    }
   ],
   "name": "Sigmazone",
-  "stars": 0,
+  "stars": 10,
   "tag": "#2Q0UQQRUJ"
  },
  "end": "20261212T202648.000Z",
  "opponent": {
-  "destruction": 21.48,
+  "destruction": 25.48,
   "members": [
    {
     "name": "Danger ⚡",
@@ -382,7 +437,7 @@
    }
   ],
   "name": "Gryffindor",
-  "stars": 14,
+  "stars": 17,
   "tag": "#2GU2U8CCR"
  },
  "start": "20261211T202648.000Z",

@@ -98,11 +98,176 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#G0YQPCCYG",
+   "ath": 18,
+   "d": "#YRPPLY2C9",
+   "dth": 19,
+   "dur": 180,
+   "o": 10,
+   "p": 99,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#C9YPYYVQ",
+   "ath": 19,
+   "d": "#LLJ2LPU0",
+   "dth": 19,
+   "dur": 125,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QUQY2R0R2",
+   "ath": 19,
+   "d": "#908CGJ0YG",
+   "dth": 19,
+   "dur": 104,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#P22VQLRG",
+   "ath": 19,
+   "d": "#GQ0RGPVGJ",
+   "dth": 19,
+   "dur": 83,
+   "o": 13,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QUQY2R0R2",
+   "ath": 19,
+   "d": "#PJ988GLLC",
+   "dth": 19,
+   "dur": 159,
+   "o": 14,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#88089P0Q8",
+   "ath": 19,
+   "d": "#20JYR0QQ2",
+   "dth": 19,
+   "dur": 142,
+   "o": 15,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2P99GGUYP",
+   "ath": 19,
+   "d": "#UP9GCCJJ",
+   "dth": 19,
+   "dur": 180,
+   "o": 16,
+   "p": 95,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#908CGJ0YG",
+   "ath": 19,
+   "d": "#28U99CVLP",
+   "dth": 19,
+   "dur": 180,
+   "o": 17,
+   "p": 74,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#88089P0Q8",
+   "ath": 19,
+   "d": "#G09GJVPQQ",
+   "dth": 19,
+   "dur": 141,
+   "o": 18,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#908CGJ0YG",
+   "ath": 19,
+   "d": "#9CQLLYP8",
+   "dth": 19,
+   "dur": 146,
+   "o": 19,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8GG2PCUG",
+   "ath": 19,
+   "d": "#2QYJRRQLL",
+   "dth": 19,
+   "dur": 148,
+   "o": 20,
+   "p": 74,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#YRPPLY2C9",
+   "ath": 19,
+   "d": "#9QGCCQCVV",
+   "dth": 19,
+   "dur": 79,
+   "o": 21,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8GG2PCUG",
+   "ath": 19,
+   "d": "#2QRVC092",
+   "dth": 19,
+   "dur": 148,
+   "o": 22,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2R9QQLJLU",
+   "ath": 19,
+   "d": "#QR2JG8UQ",
+   "dth": 19,
+   "dur": 166,
+   "o": 23,
+   "p": 98,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#R08Q0G9R",
+   "ath": 19,
+   "d": "#PYVCRPYJ2",
+   "dth": 19,
+   "dur": 82,
+   "o": 24,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 19.5,
+  "destruction": 41.95,
   "members": [
    {
     "name": "Saitama",
@@ -346,12 +511,12 @@
    }
   ],
   "name": "Eiskalte Engel",
-  "stars": 23,
+  "stars": 49,
   "tag": "#9UCL90RP"
  },
  "end": "20261212T202852.000Z",
  "opponent": {
-  "destruction": 2.5,
+  "destruction": 16.05,
   "members": [
    {
     "name": "JournaCreaven",
@@ -595,7 +760,7 @@
    }
   ],
   "name": "HAYDUTLAR",
-  "stars": 3,
+  "stars": 14,
   "tag": "#9YYUGC0L"
  },
  "start": "20261211T202852.000Z",
