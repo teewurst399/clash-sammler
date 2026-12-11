@@ -406,11 +406,88 @@
    "p": 80,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#GR9QCPVC",
+   "ath": 19,
+   "d": "#JCLGR2G2",
+   "dth": 19,
+   "dur": 130,
+   "o": 38,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#22V0Q9GJC",
+   "ath": 19,
+   "d": "#8C0R0VVV",
+   "dth": 19,
+   "dur": 164,
+   "o": 39,
+   "p": 96,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#22V0Q9GJC",
+   "ath": 19,
+   "d": "#LGLL0LQJG",
+   "dth": 19,
+   "dur": 126,
+   "o": 40,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GR9QCPVC",
+   "ath": 19,
+   "d": "#YUJVU2JL",
+   "dth": 19,
+   "dur": 140,
+   "o": 41,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LGLL0LQJG",
+   "ath": 19,
+   "d": "#L92U2GG8C",
+   "dth": 19,
+   "dur": 151,
+   "o": 42,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LGLL0LQJG",
+   "ath": 19,
+   "d": "#GR9QCPVC",
+   "dth": 19,
+   "dur": 154,
+   "o": 43,
+   "p": 94,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#L9J8RQLQ2",
+   "ath": 19,
+   "d": "#Q29RCLU8",
+   "dth": 19,
+   "dur": 143,
+   "o": 44,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 55.6,
+  "destruction": 75.44,
   "members": [
    {
     "name": "jojo zombie",
@@ -564,12 +641,12 @@
    }
   ],
   "name": "Obstgarten",
-  "stars": 40,
+  "stars": 54,
   "tag": "#2U08QGR9U"
  },
- "end": "20261211T210743.000Z",
+ "end": "20261211T215856.000Z",
  "opponent": {
-  "destruction": 63.52,
+  "destruction": 67.92,
   "members": [
    {
     "name": "CandyJack",
@@ -723,7 +800,7 @@
    }
   ],
   "name": "Lux Aeterna",
-  "stars": 43,
+  "stars": 46,
   "tag": "#PQGQ0Q"
  },
  "start": "20261210T210743.000Z",
