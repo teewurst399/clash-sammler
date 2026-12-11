@@ -901,6 +901,83 @@
    "p": 64,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#UR89U2CU",
+   "ath": 19,
+   "d": "#GU2298VC2",
+   "dth": 17,
+   "dur": 180,
+   "o": 83,
+   "p": 97,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#20C89V2GJ",
+   "ath": 19,
+   "d": "#PQUYPJLQP",
+   "dth": 19,
+   "dur": 170,
+   "o": 84,
+   "p": 99,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#20C89V2GJ",
+   "ath": 19,
+   "d": "#2LPGR202",
+   "dth": 19,
+   "dur": 114,
+   "o": 85,
+   "p": 77,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#9P2QUGU29",
+   "ath": 18,
+   "d": "#GJGJ9Q8J2",
+   "dth": 18,
+   "dur": 83,
+   "o": 86,
+   "p": 60,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#9P2QUGU29",
+   "ath": 18,
+   "d": "#GU2298VC2",
+   "dth": 17,
+   "dur": 117,
+   "o": 87,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#JQQLYP8V",
+   "ath": 19,
+   "d": "#QR02Q2PCC",
+   "dth": 19,
+   "dur": 147,
+   "o": 88,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#JQQLYP8V",
+   "ath": 19,
+   "d": "#2JRRC0U09",
+   "dth": 19,
+   "dur": 169,
+   "o": 89,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
@@ -1094,7 +1171,7 @@
  },
  "end": "20261211T204551.000Z",
  "opponent": {
-  "destruction": 84.3,
+  "destruction": 90.2,
   "members": [
    {
     "name": "tristan TPM",
@@ -1278,7 +1355,7 @@
    }
   ],
   "name": "TeamPlayVenus",
-  "stars": 66,
+  "stars": 71,
   "tag": "#YJL9YJJR"
  },
  "start": "20261210T195524.000Z",

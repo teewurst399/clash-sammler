@@ -989,11 +989,66 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#9902CQR0",
+   "ath": 19,
+   "d": "#Y0CQ9VLQ",
+   "dth": 19,
+   "dur": 111,
+   "o": 91,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9902CQR0",
+   "ath": 19,
+   "d": "#8JYU92PCG",
+   "dth": 19,
+   "dur": 89,
+   "o": 92,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8LCJ89PL0",
+   "ath": 19,
+   "d": "#PGVLPPQR",
+   "dth": 19,
+   "dur": 125,
+   "o": 93,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QP2Q0GCGY",
+   "ath": 19,
+   "d": "#JCCRVY0R",
+   "dth": 19,
+   "dur": 118,
+   "o": 94,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YR9G8RVRV",
+   "ath": 19,
+   "d": "#8PLCQ0L8C",
+   "dth": 19,
+   "dur": 160,
+   "o": 95,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 97.02857,
+  "destruction": 100.0,
   "members": [
    {
     "name": "FL • ZΞЯБΞЯЦS³",
@@ -1207,12 +1262,12 @@
    }
   ],
   "name": "FruchtLabörchen",
-  "stars": 100,
+  "stars": 105,
   "tag": "#2RYP8PQRG"
  },
  "end": "20261211T215333.000Z",
  "opponent": {
-  "destruction": 95.85714,
+  "destruction": 96.314285,
   "members": [
    {
     "name": "danny",
@@ -1426,7 +1481,7 @@
    }
   ],
   "name": "Touch Grass Inc",
-  "stars": 96,
+  "stars": 98,
   "tag": "#2JJU0V220"
  },
  "start": "20261210T210148.000Z",
