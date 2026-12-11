@@ -274,6 +274,94 @@
    "p": 46,
    "s": 1,
    "side": "clan"
+  },
+  {
+   "a": "#LGJ992JQV",
+   "ath": 19,
+   "d": "#2GCCYLR9P",
+   "dth": 19,
+   "dur": 175,
+   "o": 26,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LGJ992JQV",
+   "ath": 19,
+   "d": "#G229JCVLU",
+   "dth": 19,
+   "dur": 180,
+   "o": 27,
+   "p": 80,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#P9QGU00P2",
+   "ath": 19,
+   "d": "#29UJPR2YC",
+   "dth": 19,
+   "dur": 134,
+   "o": 28,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#P9QGU00P2",
+   "ath": 19,
+   "d": "#L8V2L92UG",
+   "dth": 19,
+   "dur": 106,
+   "o": 29,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#L9RURRYPG",
+   "ath": 18,
+   "d": "#CL98GL8G",
+   "dth": 19,
+   "dur": 134,
+   "o": 30,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#L9RURRYPG",
+   "ath": 18,
+   "d": "#GJQLCJVPV",
+   "dth": 19,
+   "dur": 143,
+   "o": 31,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QQQ8P8YV2",
+   "ath": 19,
+   "d": "#G229JCVLU",
+   "dth": 19,
+   "dur": 110,
+   "o": 32,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QQQ8P8YV2",
+   "ath": 19,
+   "d": "#8QYCV8RP",
+   "dth": 19,
+   "dur": 100,
+   "o": 33,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -437,7 +525,7 @@
  },
  "end": "20261211T200933.000Z",
  "opponent": {
-  "destruction": 33.28,
+  "destruction": 55.56,
   "members": [
    {
     "name": "jman",
@@ -591,7 +679,7 @@
    }
   ],
   "name": "DASHING CLASH",
-  "stars": 24,
+  "stars": 41,
   "tag": "#2GLV9PJQL"
  },
  "start": "20261210T200933.000Z",
