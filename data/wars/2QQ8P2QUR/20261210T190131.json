@@ -1,0 +1,196 @@
+{
+ "attacks": [
+  {
+   "a": "#RRG8J2QR",
+   "ath": 19,
+   "d": "#22UUU0VCR",
+   "dth": 19,
+   "dur": 157,
+   "o": 1,
+   "p": 79,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#8998PGP22",
+   "ath": 19,
+   "d": "#8JU8YGJJY",
+   "dth": 19,
+   "dur": 180,
+   "o": 2,
+   "p": 73,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#8JU8YGJJY",
+   "ath": 19,
+   "d": "#RRG8J2QR",
+   "dth": 19,
+   "dur": 131,
+   "o": 3,
+   "p": 83,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#YJ2UYVGVP",
+   "ath": 19,
+   "d": "#Q08QVYL9",
+   "dth": 19,
+   "dur": 146,
+   "o": 4,
+   "p": 75,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q08QVYL9",
+   "ath": 19,
+   "d": "#9Y82P9YP",
+   "dth": 19,
+   "dur": 138,
+   "o": 5,
+   "p": 79,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#9Y82P9YP",
+   "ath": 19,
+   "d": "#82UVUYP0J",
+   "dth": 19,
+   "dur": 157,
+   "o": 6,
+   "p": 84,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#Y0CYRQC8Y",
+   "ath": 19,
+   "d": "#88LUR8JGV",
+   "dth": 19,
+   "dur": 180,
+   "o": 7,
+   "p": 77,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#88LUR8JGV",
+   "ath": 19,
+   "d": "#8998PGP22",
+   "dth": 19,
+   "dur": 143,
+   "o": 8,
+   "p": 78,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#82UVUYP0J",
+   "ath": 19,
+   "d": "#Y0CYRQC8Y",
+   "dth": 19,
+   "dur": 160,
+   "o": 9,
+   "p": 95,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#22UUU0VCR",
+   "ath": 19,
+   "d": "#YJ2UYVGVP",
+   "dth": 19,
+   "dur": 153,
+   "o": 10,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
+ "attacksPerMember": 1,
+ "clan": {
+  "destruction": 87.0,
+  "members": [
+   {
+    "name": "LUX Paul",
+    "pos": 1,
+    "tag": "#8JU8YGJJY",
+    "th": 19
+   },
+   {
+    "name": "LUX Vlad",
+    "pos": 5,
+    "tag": "#88LUR8JGV",
+    "th": 19
+   },
+   {
+    "name": "LUX itzzzhenri",
+    "pos": 3,
+    "tag": "#Q08QVYL9",
+    "th": 19
+   },
+   {
+    "name": "LUX Elias",
+    "pos": 2,
+    "tag": "#82UVUYP0J",
+    "th": 19
+   },
+   {
+    "name": "LUX Phryski",
+    "pos": 4,
+    "tag": "#22UUU0VCR",
+    "th": 19
+   }
+  ],
+  "name": "LuxA Esports",
+  "stars": 11,
+  "tag": "#2QQ8P2QUR"
+ },
+ "end": "20261210T195131.000Z",
+ "opponent": {
+  "destruction": 77.6,
+  "members": [
+   {
+    "name": "DaviPavi™",
+    "pos": 2,
+    "tag": "#9Y82P9YP",
+    "th": 19
+   },
+   {
+    "name": "Ontiͥneͣxͫﾂ",
+    "pos": 1,
+    "tag": "#8998PGP22",
+    "th": 19
+   },
+   {
+    "name": "LED ZEPPELIN",
+    "pos": 4,
+    "tag": "#RRG8J2QR",
+    "th": 19
+   },
+   {
+    "name": "GL™ Odium",
+    "pos": 5,
+    "tag": "#YJ2UYVGVP",
+    "th": 19
+   },
+   {
+    "name": "『Aria❤️ⓆⒸ❤️Ace』",
+    "pos": 3,
+    "tag": "#Y0CYRQC8Y",
+    "th": 19
+   }
+  ],
+  "name": "MiG Esports",
+  "stars": 9,
+  "tag": "#2J200GCUJ"
+ },
+ "start": "20261210T190631.000Z",
+ "state": "warEnded",
+ "teamSize": 5,
+ "type": "krieg"
+}
