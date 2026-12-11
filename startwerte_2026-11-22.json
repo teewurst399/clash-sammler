@@ -4,92 +4,108 @@
  "spieler": {
   "#20YVJUG0J": {
    "name": "Markus ;)",
-   "clan": "Wurstbude",
+   "clan": "Würstchenbude",
    "th": 19,
    "cs_kriege": [
-    "#2LCGGC22L|#22LCUV0P"
+    "#2JYURYLCL|#8PGU2PUU",
+    "#2JYURYLCL|#2LRU8YC82",
+    "#2JYURYLCL|#V2229YQV"
    ],
    "cw30": {
     "th": 19,
-    "hits": 8,
+    "hits": 6,
     "triples": 5,
-    "stars": 21,
-    "avg_stars": 2.625,
-    "triple_rate": 62.5,
+    "stars": 17,
+    "avg_stars": 2.833,
+    "triple_rate": 83.3,
     "by_th": {
-     "18": {
-      "hits": 6,
-      "triples": 4,
-      "stars": 16
-     },
      "19": {
-      "hits": 2,
-      "triples": 1,
-      "stars": 5
+      "hits": 6,
+      "triples": 5,
+      "stars": 17
      }
     }
    },
    "cw180": {
     "th": 19,
-    "hits": 52,
-    "triples": 38,
-    "stars": 140,
-    "avg_stars": 2.692,
-    "triple_rate": 73.1,
+    "hits": 48,
+    "triples": 36,
+    "stars": 130,
+    "avg_stars": 2.708,
+    "triple_rate": 75,
     "by_th": {
      "18": {
-      "hits": 50,
-      "triples": 37,
-      "stars": 135
+      "hits": 42,
+      "triples": 31,
+      "stars": 113
      },
      "19": {
-      "hits": 2,
-      "triples": 1,
-      "stars": 5
+      "hits": 6,
+      "triples": 5,
+      "stars": 17
      }
     }
    },
    "cwl60": {
     "th": 19,
-    "hits": 14,
-    "triples": 12,
-    "stars": 40,
-    "avg_stars": 2.857,
-    "triple_rate": 85.7,
+    "hits": 13,
+    "triples": 10,
+    "stars": 36,
+    "avg_stars": 2.769,
+    "triple_rate": 76.9,
     "by_th": {
      "18": {
-      "hits": 14,
-      "triples": 12,
-      "stars": 40
+      "hits": 7,
+      "triples": 6,
+      "stars": 20
+     },
+     "19": {
+      "hits": 6,
+      "triples": 4,
+      "stars": 16
      }
     }
    },
    "cwl180": {
     "th": 19,
-    "hits": 40,
+    "hits": 42,
     "triples": 37,
-    "stars": 117,
-    "avg_stars": 2.925,
-    "triple_rate": 92.5,
+    "stars": 121,
+    "avg_stars": 2.881,
+    "triple_rate": 88.1,
     "by_th": {
      "18": {
-      "hits": 40,
-      "triples": 37,
-      "stars": 117
+      "hits": 36,
+      "triples": 33,
+      "stars": 105
+     },
+     "19": {
+      "hits": 6,
+      "triples": 4,
+      "stars": 16
      }
     }
    },
    "letzte_cwl": {
-    "saison": "2026-11",
-    "clan": "alpha plan",
-    "clantag": "#Y2JR2U0G",
-    "liga": "Master League I",
-    "kriege": 7,
-    "angriffe": 7,
-    "sterne": 20,
-    "dreier": 6
+    "saison": "2026-12",
+    "clan": "Würstchenbude",
+    "clantag": "#2JYURYLCL",
+    "liga": "Champion League III",
+    "kriege": 6,
+    "angriffe": 6,
+    "sterne": 16,
+    "dreier": 4
    },
    "cwl_saisons": [
+    {
+     "saison": "2026-12",
+     "clan": "Würstchenbude",
+     "clantag": "#2JYURYLCL",
+     "liga": "Champion 3",
+     "angriffe": 6,
+     "sterne": 16,
+     "dreier": 4
+    },
     {
      "saison": "2026-11",
      "clan": "alpha plan",
@@ -107,26 +123,21 @@
      "angriffe": 7,
      "sterne": 20,
      "dreier": 6
-    },
-    {
-     "saison": "2026-09",
-     "clan": "WAR IMPERIUM",
-     "clantag": "#2QG2RVUCL",
-     "liga": "Champion 2",
-     "angriffe": 7,
-     "sterne": 20,
-     "dreier": 6
     }
    ],
-   "stand_zeit": "2026-11-23T11:52:27Z"
+   "stand_zeit": "2026-12-11T19:26:55Z"
   },
   "#22VL22U80": {
    "name": "domi",
-   "clan": "Wurstbude",
-   "th": 18,
-   "cs_kriege": [],
+   "clan": "Get Clapped!",
+   "th": 19,
+   "cs_kriege": [
+    "#2GRY89U9U|#GQJCCJY8",
+    "#2GRY89U9U|#20CUUGQ90",
+    "#2GRY89U9U|#2CU0QL2"
+   ],
    "cw30": {
-    "th": 18,
+    "th": 19,
     "hits": 3,
     "triples": 1,
     "stars": 7,
@@ -134,68 +145,97 @@
     "triple_rate": 33.3,
     "by_th": {
      "18": {
-      "hits": 3,
+      "hits": 2,
       "triples": 1,
-      "stars": 7
+      "stars": 5
+     },
+     "19": {
+      "hits": 1,
+      "triples": 0,
+      "stars": 2
      }
     }
    },
    "cw180": {
-    "th": 18,
+    "th": 19,
     "hits": 29,
-    "triples": 22,
-    "stars": 77,
-    "avg_stars": 2.655,
-    "triple_rate": 75.9,
+    "triples": 21,
+    "stars": 76,
+    "avg_stars": 2.621,
+    "triple_rate": 72.4,
     "by_th": {
      "18": {
-      "hits": 29,
-      "triples": 22,
-      "stars": 77
+      "hits": 28,
+      "triples": 21,
+      "stars": 74
+     },
+     "19": {
+      "hits": 1,
+      "triples": 0,
+      "stars": 2
      }
     }
    },
    "cwl60": {
-    "th": 18,
-    "hits": 10,
-    "triples": 8,
-    "stars": 28,
-    "avg_stars": 2.8,
-    "triple_rate": 80,
+    "th": 19,
+    "hits": 9,
+    "triples": 5,
+    "stars": 23,
+    "avg_stars": 2.556,
+    "triple_rate": 55.6,
     "by_th": {
      "18": {
-      "hits": 10,
-      "triples": 8,
-      "stars": 28
+      "hits": 3,
+      "triples": 1,
+      "stars": 7
+     },
+     "19": {
+      "hits": 6,
+      "triples": 4,
+      "stars": 16
      }
     }
    },
    "cwl180": {
-    "th": 18,
-    "hits": 45,
-    "triples": 39,
-    "stars": 129,
-    "avg_stars": 2.867,
-    "triple_rate": 86.7,
+    "th": 19,
+    "hits": 44,
+    "triples": 36,
+    "stars": 124,
+    "avg_stars": 2.818,
+    "triple_rate": 81.8,
     "by_th": {
      "18": {
-      "hits": 45,
-      "triples": 39,
-      "stars": 129
+      "hits": 38,
+      "triples": 32,
+      "stars": 108
+     },
+     "19": {
+      "hits": 6,
+      "triples": 4,
+      "stars": 16
      }
     }
    },
    "letzte_cwl": {
-    "saison": "2026-11",
-    "clan": "Würstchenbude",
-    "clantag": "#2JYURYLCL",
-    "liga": "Champion League III",
-    "kriege": 4,
-    "angriffe": 4,
-    "sterne": 10,
-    "dreier": 2
+    "saison": "2026-12",
+    "clan": "Get Clapped!",
+    "clantag": "#2GRY89U9U",
+    "liga": "Master League I",
+    "kriege": 7,
+    "angriffe": 7,
+    "sterne": 19,
+    "dreier": 5
    },
    "cwl_saisons": [
+    {
+     "saison": "2026-12",
+     "clan": "Get Clapped!",
+     "clantag": "#2GRY89U9U",
+     "liga": "Meister 1",
+     "angriffe": 7,
+     "sterne": 19,
+     "dreier": 5
+    },
     {
      "saison": "2026-11",
      "clan": "Würstchenbude",
@@ -213,97 +253,115 @@
      "angriffe": 7,
      "sterne": 21,
      "dreier": 7
-    },
-    {
-     "saison": "2026-09",
-     "clan": "Wurstbude",
-     "clantag": "#2LCGGC22L",
-     "liga": "Champion 1",
-     "angriffe": 7,
-     "sterne": 20,
-     "dreier": 6
     }
    ],
-   "stand_zeit": "2026-11-23T11:52:27Z"
+   "stand_zeit": "2026-12-11T19:26:55Z"
   },
   "#28CVLRLU": {
    "name": "WB Teewurst₃",
    "clan": "Würstchenbude",
-   "th": 18,
+   "th": 19,
    "cs_kriege": [
-    "#2JYURYLCL|#2G0U2RJQ8"
+    "#2JYURYLCL|#8PGU2PUU",
+    "#2GCY99PGR|#8CQ9JY09",
+    "#2JYURYLCL|#2LRU8YC82",
+    "#2JYURYLCL|#V2229YQV"
    ],
    "cw30": {
-    "th": 18,
-    "hits": 2,
-    "triples": 2,
-    "stars": 6,
+    "th": 19,
+    "hits": 4,
+    "triples": 4,
+    "stars": 12,
     "avg_stars": 3,
     "triple_rate": 100,
     "by_th": {
-     "18": {
-      "hits": 2,
-      "triples": 2,
-      "stars": 6
+     "19": {
+      "hits": 4,
+      "triples": 4,
+      "stars": 12
      }
     }
    },
    "cw180": {
-    "th": 18,
-    "hits": 5,
-    "triples": 3,
-    "stars": 13,
-    "avg_stars": 2.6,
-    "triple_rate": 60,
+    "th": 19,
+    "hits": 7,
+    "triples": 7,
+    "stars": 21,
+    "avg_stars": 3,
+    "triple_rate": 100,
     "by_th": {
      "18": {
-      "hits": 5,
+      "hits": 3,
       "triples": 3,
-      "stars": 13
+      "stars": 9
+     },
+     "19": {
+      "hits": 4,
+      "triples": 4,
+      "stars": 12
      }
     }
    },
    "cwl60": {
-    "th": 18,
-    "hits": 13,
-    "triples": 12,
-    "stars": 38,
-    "avg_stars": 2.923,
-    "triple_rate": 92.3,
+    "th": 19,
+    "hits": 12,
+    "triples": 11,
+    "stars": 35,
+    "avg_stars": 2.917,
+    "triple_rate": 91.7,
     "by_th": {
      "18": {
-      "hits": 13,
-      "triples": 12,
-      "stars": 38
+      "hits": 6,
+      "triples": 5,
+      "stars": 17
+     },
+     "19": {
+      "hits": 6,
+      "triples": 6,
+      "stars": 18
      }
     }
    },
    "cwl180": {
-    "th": 18,
-    "hits": 25,
-    "triples": 23,
-    "stars": 73,
-    "avg_stars": 2.92,
-    "triple_rate": 92,
+    "th": 19,
+    "hits": 31,
+    "triples": 29,
+    "stars": 91,
+    "avg_stars": 2.935,
+    "triple_rate": 93.5,
     "by_th": {
      "18": {
       "hits": 25,
       "triples": 23,
       "stars": 73
+     },
+     "19": {
+      "hits": 6,
+      "triples": 6,
+      "stars": 18
      }
     }
    },
    "letzte_cwl": {
-    "saison": "2026-11",
+    "saison": "2026-12",
     "clan": "Würstchenbude",
     "clantag": "#2JYURYLCL",
     "liga": "Champion League III",
-    "kriege": 7,
-    "angriffe": 7,
-    "sterne": 20,
+    "kriege": 6,
+    "angriffe": 6,
+    "sterne": 18,
     "dreier": 6
    },
    "cwl_saisons": [
+    {
+     "saison": "2026-12",
+     "clan": "Würstchenbude",
+     "clantag": "#2JYURYLCL",
+     "liga": "Champion 3",
+     "angriffe": 6,
+     "sterne": 18,
+     "dreier": 6
+    },
     {
      "saison": "2026-11",
      "clan": "Würstchenbude",
@@ -321,38 +379,31 @@
      "angriffe": 7,
      "sterne": 21,
      "dreier": 7
-    },
-    {
-     "saison": "2026-09",
-     "clan": "Würstchenbude",
-     "clantag": "#2JYURYLCL",
-     "liga": "Meister 1",
-     "angriffe": 7,
-     "sterne": 21,
-     "dreier": 7
     }
    ],
-   "stand_zeit": "2026-11-23T11:52:27Z"
+   "stand_zeit": "2026-12-11T19:26:55Z"
   },
   "#28PLJ2RVR": {
    "name": "✘✞тšυиαмı✞✘ツ",
-   "clan": "Wurstbude",
+   "clan": "Würstchenbude",
    "th": 19,
    "cs_kriege": [
-    "#2LCGGC22L|#22LCUV0P"
+    "#2JYURYLCL|#8PGU2PUU",
+    "#2JYURYLCL|#2LRU8YC82",
+    "#2JYURYLCL|#V2229YQV"
    ],
    "cw30": {
     "th": 19,
-    "hits": 8,
-    "triples": 7,
-    "stars": 23,
-    "avg_stars": 2.875,
-    "triple_rate": 87.5,
+    "hits": 4,
+    "triples": 3,
+    "stars": 11,
+    "avg_stars": 2.75,
+    "triple_rate": 75,
     "by_th": {
      "18": {
-      "hits": 6,
-      "triples": 6,
-      "stars": 18
+      "hits": 2,
+      "triples": 2,
+      "stars": 6
      },
      "19": {
       "hits": 2,
@@ -363,16 +414,16 @@
    },
    "cw180": {
     "th": 19,
-    "hits": 83,
-    "triples": 69,
-    "stars": 234,
-    "avg_stars": 2.819,
-    "triple_rate": 83.1,
+    "hits": 74,
+    "triples": 62,
+    "stars": 209,
+    "avg_stars": 2.824,
+    "triple_rate": 83.8,
     "by_th": {
      "18": {
-      "hits": 81,
-      "triples": 68,
-      "stars": 229
+      "hits": 72,
+      "triples": 61,
+      "stars": 204
      },
      "19": {
       "hits": 2,
@@ -384,35 +435,45 @@
    "cwl60": {
     "th": 19,
     "hits": 14,
-    "triples": 12,
-    "stars": 40,
-    "avg_stars": 2.857,
-    "triple_rate": 85.7,
+    "triples": 14,
+    "stars": 42,
+    "avg_stars": 3,
+    "triple_rate": 100,
     "by_th": {
      "18": {
-      "hits": 14,
-      "triples": 12,
-      "stars": 40
+      "hits": 7,
+      "triples": 7,
+      "stars": 21
+     },
+     "19": {
+      "hits": 7,
+      "triples": 7,
+      "stars": 21
      }
     }
    },
    "cwl180": {
     "th": 19,
     "hits": 42,
-    "triples": 35,
-    "stars": 118,
-    "avg_stars": 2.81,
-    "triple_rate": 83.3,
+    "triples": 37,
+    "stars": 120,
+    "avg_stars": 2.857,
+    "triple_rate": 88.1,
     "by_th": {
      "18": {
-      "hits": 42,
-      "triples": 35,
-      "stars": 118
+      "hits": 35,
+      "triples": 30,
+      "stars": 99
+     },
+     "19": {
+      "hits": 7,
+      "triples": 7,
+      "stars": 21
      }
     }
    },
    "letzte_cwl": {
-    "saison": "2026-11",
+    "saison": "2026-12",
     "clan": "Würstchenbude",
     "clantag": "#2JYURYLCL",
     "liga": "Champion League III",
@@ -422,6 +483,15 @@
     "dreier": 7
    },
    "cwl_saisons": [
+    {
+     "saison": "2026-12",
+     "clan": "Würstchenbude",
+     "clantag": "#2JYURYLCL",
+     "liga": "Champion 3",
+     "angriffe": 7,
+     "sterne": 21,
+     "dreier": 7
+    },
     {
      "saison": "2026-11",
      "clan": "Würstchenbude",
@@ -439,18 +509,9 @@
      "angriffe": 7,
      "sterne": 19,
      "dreier": 5
-    },
-    {
-     "saison": "2026-09",
-     "clan": "German Monkeys",
-     "clantag": "#2GQJJ0RYQ",
-     "liga": "Champion 2",
-     "angriffe": 7,
-     "sterne": 18,
-     "dreier": 5
     }
    ],
-   "stand_zeit": "2026-11-23T11:52:27Z"
+   "stand_zeit": "2026-12-11T19:26:55Z"
   },
   "#28UGG2RY": {
    "name": "G!B$ascha",
@@ -543,38 +604,35 @@
   },
   "#29PPYVGQP": {
    "name": "WB™ NikolaySa✨️",
-   "clan": "Wurstbude",
+   "clan": "Get Clapped!",
    "th": 19,
    "cs_kriege": [
-    "#2LCGGC22L|#22LCUV0P"
+    "#2GRY89U9U|#GQJCCJY8",
+    "#2GRY89U9U|#20CUUGQ90",
+    "#2GRY89U9U|#2CU0QL2"
    ],
    "cw30": {
     "th": 19,
-    "hits": 6,
-    "triples": 3,
-    "stars": 15,
+    "hits": 4,
+    "triples": 2,
+    "stars": 10,
     "avg_stars": 2.5,
     "triple_rate": 50,
     "by_th": {
-     "18": {
+     "19": {
       "hits": 4,
       "triples": 2,
       "stars": 10
-     },
-     "19": {
-      "hits": 2,
-      "triples": 1,
-      "stars": 5
      }
     }
    },
    "cw180": {
     "th": 19,
-    "hits": 55,
-    "triples": 33,
-    "stars": 140,
-    "avg_stars": 2.545,
-    "triple_rate": 60,
+    "hits": 57,
+    "triples": 34,
+    "stars": 145,
+    "avg_stars": 2.544,
+    "triple_rate": 59.6,
     "by_th": {
      "18": {
       "hits": 53,
@@ -582,53 +640,72 @@
       "stars": 135
      },
      "19": {
-      "hits": 2,
-      "triples": 1,
-      "stars": 5
+      "hits": 4,
+      "triples": 2,
+      "stars": 10
      }
     }
    },
    "cwl60": {
     "th": 19,
     "hits": 13,
-    "triples": 8,
-    "stars": 33,
-    "avg_stars": 2.538,
-    "triple_rate": 61.5,
+    "triples": 9,
+    "stars": 34,
+    "avg_stars": 2.615,
+    "triple_rate": 69.2,
     "by_th": {
      "18": {
-      "hits": 13,
-      "triples": 8,
-      "stars": 33
+      "hits": 6,
+      "triples": 4,
+      "stars": 15
+     },
+     "19": {
+      "hits": 7,
+      "triples": 5,
+      "stars": 19
      }
     }
    },
    "cwl180": {
     "th": 19,
-    "hits": 33,
-    "triples": 21,
-    "stars": 86,
-    "avg_stars": 2.606,
-    "triple_rate": 63.6,
+    "hits": 40,
+    "triples": 26,
+    "stars": 105,
+    "avg_stars": 2.625,
+    "triple_rate": 65,
     "by_th": {
      "18": {
       "hits": 33,
       "triples": 21,
       "stars": 86
+     },
+     "19": {
+      "hits": 7,
+      "triples": 5,
+      "stars": 19
      }
     }
    },
    "letzte_cwl": {
-    "saison": "2026-11",
-    "clan": "Würstchenbude",
-    "clantag": "#2JYURYLCL",
-    "liga": "Champion League III",
-    "kriege": 6,
-    "angriffe": 6,
-    "sterne": 15,
-    "dreier": 4
+    "saison": "2026-12",
+    "clan": "Get Clapped!",
+    "clantag": "#2GRY89U9U",
+    "liga": "Master League I",
+    "kriege": 7,
+    "angriffe": 7,
+    "sterne": 19,
+    "dreier": 5
    },
    "cwl_saisons": [
+    {
+     "saison": "2026-12",
+     "clan": "Get Clapped!",
+     "clantag": "#2GRY89U9U",
+     "liga": "Meister 1",
+     "angriffe": 7,
+     "sterne": 19,
+     "dreier": 5
+    },
     {
      "saison": "2026-11",
      "clan": "Würstchenbude",
@@ -646,97 +723,118 @@
      "angriffe": 7,
      "sterne": 18,
      "dreier": 4
-    },
-    {
-     "saison": "2026-09",
-     "clan": "Würstchenbude",
-     "clantag": "#2JYURYLCL",
-     "liga": "Meister 1",
-     "angriffe": 7,
-     "sterne": 20,
-     "dreier": 6
     }
    ],
-   "stand_zeit": "2026-11-23T11:52:27Z"
+   "stand_zeit": "2026-12-11T19:26:55Z"
   },
   "#2UJ8RRGUP": {
    "name": "american",
-   "clan": "Wurstbude",
-   "th": 18,
+   "clan": "Get Clapped!",
+   "th": 19,
    "cs_kriege": [
-    "#2LCGGC22L|#22LCUV0P"
+    "#2GRY89U9U|#20CUUGQ90",
+    "#2GRY89U9U|#2CU0QL2"
    ],
    "cw30": {
-    "th": 18,
-    "hits": 8,
+    "th": 19,
+    "hits": 7,
     "triples": 4,
-    "stars": 20,
-    "avg_stars": 2.5,
-    "triple_rate": 50,
+    "stars": 18,
+    "avg_stars": 2.571,
+    "triple_rate": 57.1,
     "by_th": {
      "18": {
-      "hits": 8,
+      "hits": 5,
       "triples": 4,
-      "stars": 20
+      "stars": 14
+     },
+     "19": {
+      "hits": 2,
+      "triples": 0,
+      "stars": 4
      }
     }
    },
    "cw180": {
-    "th": 18,
-    "hits": 61,
-    "triples": 44,
-    "stars": 165,
-    "avg_stars": 2.705,
-    "triple_rate": 72.1,
+    "th": 19,
+    "hits": 59,
+    "triples": 40,
+    "stars": 157,
+    "avg_stars": 2.661,
+    "triple_rate": 67.8,
     "by_th": {
      "18": {
-      "hits": 61,
-      "triples": 44,
-      "stars": 165
+      "hits": 57,
+      "triples": 40,
+      "stars": 153
+     },
+     "19": {
+      "hits": 2,
+      "triples": 0,
+      "stars": 4
      }
     }
    },
    "cwl60": {
-    "th": 18,
-    "hits": 12,
-    "triples": 5,
-    "stars": 29,
-    "avg_stars": 2.417,
-    "triple_rate": 41.7,
+    "th": 19,
+    "hits": 8,
+    "triples": 3,
+    "stars": 18,
+    "avg_stars": 2.25,
+    "triple_rate": 37.5,
     "by_th": {
      "18": {
-      "hits": 12,
-      "triples": 5,
-      "stars": 29
+      "hits": 5,
+      "triples": 1,
+      "stars": 11
+     },
+     "19": {
+      "hits": 3,
+      "triples": 2,
+      "stars": 7
      }
     }
    },
    "cwl180": {
-    "th": 18,
-    "hits": 40,
-    "triples": 30,
-    "stars": 109,
-    "avg_stars": 2.725,
-    "triple_rate": 75,
+    "th": 19,
+    "hits": 38,
+    "triples": 28,
+    "stars": 102,
+    "avg_stars": 2.684,
+    "triple_rate": 73.7,
     "by_th": {
      "18": {
-      "hits": 40,
-      "triples": 30,
-      "stars": 109
+      "hits": 35,
+      "triples": 26,
+      "stars": 95
+     },
+     "19": {
+      "hits": 3,
+      "triples": 2,
+      "stars": 7
      }
     }
    },
    "letzte_cwl": {
-    "saison": "2026-11",
-    "clan": "Würstchenbude",
-    "clantag": "#2JYURYLCL",
-    "liga": "Champion League III",
-    "kriege": 5,
-    "angriffe": 5,
-    "sterne": 11,
-    "dreier": 1
+    "saison": "2026-12",
+    "clan": "Get Clapped!",
+    "clantag": "#2GRY89U9U",
+    "liga": "Master League I",
+    "kriege": 6,
+    "angriffe": 6,
+    "sterne": 16,
+    "dreier": 5
    },
    "cwl_saisons": [
+    {
+     "saison": "2026-12",
+     "clan": "Get Clapped!",
+     "clantag": "#2GRY89U9U",
+     "liga": "Meister 1",
+     "angriffe": 6,
+     "sterne": 16,
+     "dreier": 5
+    },
     {
      "saison": "2026-11",
      "clan": "Würstchenbude",
@@ -754,93 +852,84 @@
      "angriffe": 7,
      "sterne": 18,
      "dreier": 4
-    },
-    {
-     "saison": "2026-09",
-     "clan": "Würstchenbude",
-     "clantag": "#2JYURYLCL",
-     "liga": "Meister 1",
-     "angriffe": 7,
-     "sterne": 21,
-     "dreier": 7
     }
    ],
-   "stand_zeit": "2026-11-23T11:52:27Z"
+   "stand_zeit": "2026-12-11T19:26:55Z"
   },
   "#2UYG09GU2": {
    "name": "Yence",
-   "clan": "Wurstbude",
+   "clan": "Wurstfabrik",
    "th": 19,
    "cs_kriege": [
-    "#2LCGGC22L|#22LCUV0P"
+    "#2GCY99PGR|#8CQ9JY09"
    ],
    "cw30": {
     "th": 19,
-    "hits": 8,
+    "hits": 11,
     "triples": 6,
-    "stars": 22,
-    "avg_stars": 2.75,
-    "triple_rate": 75,
+    "stars": 27,
+    "avg_stars": 2.455,
+    "triple_rate": 54.5,
     "by_th": {
      "18": {
-      "hits": 6,
-      "triples": 5,
-      "stars": 17
+      "hits": 2,
+      "triples": 2,
+      "stars": 6
      },
      "19": {
-      "hits": 2,
-      "triples": 1,
-      "stars": 5
+      "hits": 9,
+      "triples": 4,
+      "stars": 21
      }
     }
    },
    "cw180": {
     "th": 19,
-    "hits": 43,
-    "triples": 23,
-    "stars": 106,
-    "avg_stars": 2.465,
-    "triple_rate": 53.5,
+    "hits": 47,
+    "triples": 24,
+    "stars": 114,
+    "avg_stars": 2.426,
+    "triple_rate": 51.1,
     "by_th": {
      "18": {
-      "hits": 41,
-      "triples": 22,
-      "stars": 101
+      "hits": 38,
+      "triples": 20,
+      "stars": 93
      },
      "19": {
-      "hits": 2,
-      "triples": 1,
-      "stars": 5
+      "hits": 9,
+      "triples": 4,
+      "stars": 21
      }
     }
    },
    "cwl60": {
     "th": 19,
-    "hits": 12,
-    "triples": 6,
-    "stars": 30,
-    "avg_stars": 2.5,
-    "triple_rate": 50,
+    "hits": 5,
+    "triples": 2,
+    "stars": 12,
+    "avg_stars": 2.4,
+    "triple_rate": 40,
     "by_th": {
      "18": {
-      "hits": 12,
-      "triples": 6,
-      "stars": 30
+      "hits": 5,
+      "triples": 2,
+      "stars": 12
      }
     }
    },
    "cwl180": {
     "th": 19,
-    "hits": 44,
-    "triples": 29,
-    "stars": 114,
-    "avg_stars": 2.591,
-    "triple_rate": 65.9,
+    "hits": 38,
+    "triples": 28,
+    "stars": 104,
+    "avg_stars": 2.737,
+    "triple_rate": 73.7,
     "by_th": {
      "18": {
-      "hits": 44,
-      "triples": 29,
-      "stars": 114
+      "hits": 38,
+      "triples": 28,
+      "stars": 104
      }
     }
    },
@@ -883,82 +972,80 @@
      "dreier": 6
     }
    ],
-   "stand_zeit": "2026-11-23T11:52:27Z"
+   "stand_zeit": "2026-12-11T19:26:55Z"
   },
   "#8GR0P9UQL": {
    "name": "Imker Thorsten",
    "clan": "Wurstbude",
    "th": 19,
-   "cs_kriege": [
-    "#2LCGGC22L|#22LCUV0P"
-   ],
+   "cs_kriege": [],
    "cw30": {
     "th": 19,
-    "hits": 7,
+    "hits": 9,
     "triples": 7,
-    "stars": 21,
-    "avg_stars": 3,
-    "triple_rate": 100,
+    "stars": 25,
+    "avg_stars": 2.778,
+    "triple_rate": 77.8,
     "by_th": {
      "18": {
-      "hits": 5,
-      "triples": 5,
-      "stars": 15
-     },
-     "19": {
       "hits": 2,
       "triples": 2,
       "stars": 6
+     },
+     "19": {
+      "hits": 7,
+      "triples": 5,
+      "stars": 19
      }
     }
    },
    "cw180": {
     "th": 19,
     "hits": 61,
-    "triples": 48,
-    "stars": 166,
-    "avg_stars": 2.721,
-    "triple_rate": 78.7,
+    "triples": 49,
+    "stars": 168,
+    "avg_stars": 2.754,
+    "triple_rate": 80.3,
     "by_th": {
      "18": {
-      "hits": 59,
-      "triples": 46,
-      "stars": 160
+      "hits": 54,
+      "triples": 44,
+      "stars": 149
      },
      "19": {
-      "hits": 2,
-      "triples": 2,
-      "stars": 6
+      "hits": 7,
+      "triples": 5,
+      "stars": 19
      }
     }
    },
    "cwl60": {
     "th": 19,
-    "hits": 9,
-    "triples": 9,
-    "stars": 27,
+    "hits": 6,
+    "triples": 6,
+    "stars": 18,
     "avg_stars": 3,
     "triple_rate": 100,
     "by_th": {
      "18": {
-      "hits": 9,
-      "triples": 9,
-      "stars": 27
+      "hits": 6,
+      "triples": 6,
+      "stars": 18
      }
     }
    },
    "cwl180": {
     "th": 19,
-    "hits": 37,
-    "triples": 33,
-    "stars": 105,
-    "avg_stars": 2.838,
-    "triple_rate": 89.2,
+    "hits": 33,
+    "triples": 29,
+    "stars": 93,
+    "avg_stars": 2.818,
+    "triple_rate": 87.9,
     "by_th": {
      "18": {
-      "hits": 37,
-      "triples": 33,
-      "stars": 105
+      "hits": 33,
+      "triples": 29,
+      "stars": 93
      }
     }
    },
@@ -1001,7 +1088,7 @@
      "dreier": 6
     }
    ],
-   "stand_zeit": "2026-11-23T11:52:27Z"
+   "stand_zeit": "2026-12-11T19:26:55Z"
   },
   "#8PCYJLLQ": {
    "name": "El Mundo",
@@ -1081,48 +1168,51 @@
   },
   "#90U88CR": {
    "name": "⚡️Ｊｕｌｉａｎ⚡️",
-   "clan": "Wurstbude",
+   "clan": "Würstchenbude",
    "th": 19,
    "cs_kriege": [
-    "#2LCGGC22L|#22LCUV0P"
+    "#2JYURYLCL|#8PGU2PUU",
+    "#2GCY99PGR|#8CQ9JY09",
+    "#2JYURYLCL|#2LRU8YC82",
+    "#2JYURYLCL|#V2229YQV"
    ],
    "cw30": {
     "th": 19,
     "hits": 14,
     "triples": 12,
-    "stars": 39,
-    "avg_stars": 2.786,
+    "stars": 40,
+    "avg_stars": 2.857,
     "triple_rate": 85.7,
     "by_th": {
      "18": {
-      "hits": 12,
-      "triples": 11,
-      "stars": 34
+      "hits": 2,
+      "triples": 2,
+      "stars": 6
      },
      "19": {
-      "hits": 2,
-      "triples": 1,
-      "stars": 5
+      "hits": 12,
+      "triples": 10,
+      "stars": 34
      }
     }
    },
    "cw180": {
     "th": 19,
-    "hits": 79,
-    "triples": 56,
-    "stars": 203,
-    "avg_stars": 2.57,
-    "triple_rate": 70.9,
+    "hits": 87,
+    "triples": 64,
+    "stars": 227,
+    "avg_stars": 2.609,
+    "triple_rate": 73.6,
     "by_th": {
      "18": {
-      "hits": 77,
-      "triples": 55,
-      "stars": 198
+      "hits": 75,
+      "triples": 54,
+      "stars": 193
      },
      "19": {
-      "hits": 2,
-      "triples": 1,
-      "stars": 5
+      "hits": 12,
+      "triples": 10,
+      "stars": 34
      }
     }
    },
@@ -1135,38 +1225,57 @@
     "triple_rate": 92.9,
     "by_th": {
      "18": {
-      "hits": 14,
-      "triples": 13,
-      "stars": 41
+      "hits": 7,
+      "triples": 7,
+      "stars": 21
+     },
+     "19": {
+      "hits": 7,
+      "triples": 6,
+      "stars": 20
      }
     }
    },
    "cwl180": {
     "th": 19,
-    "hits": 36,
-    "triples": 31,
-    "stars": 102,
+    "hits": 42,
+    "triples": 36,
+    "stars": 119,
     "avg_stars": 2.833,
-    "triple_rate": 86.1,
+    "triple_rate": 85.7,
     "by_th": {
      "18": {
-      "hits": 36,
-      "triples": 31,
-      "stars": 102
+      "hits": 35,
+      "triples": 30,
+      "stars": 99
+     },
+     "19": {
+      "hits": 7,
+      "triples": 6,
+      "stars": 20
      }
     }
    },
    "letzte_cwl": {
-    "saison": "2026-11",
-    "clan": "Wursttheke",
-    "clantag": "#2C09CPYU8",
-    "liga": "Master League II",
+    "saison": "2026-12",
+    "clan": "Würstchenbude",
+    "clantag": "#2JYURYLCL",
+    "liga": "Champion League III",
     "kriege": 7,
     "angriffe": 7,
-    "sterne": 21,
-    "dreier": 7
+    "sterne": 20,
+    "dreier": 6
    },
    "cwl_saisons": [
+    {
+     "saison": "2026-12",
+     "clan": "Würstchenbude",
+     "clantag": "#2JYURYLCL",
+     "liga": "Champion 3",
+     "angriffe": 7,
+     "sterne": 20,
+     "dreier": 6
+    },
     {
      "saison": "2026-11",
      "clan": "Wursttheke",
@@ -1184,78 +1293,77 @@
      "angriffe": 7,
      "sterne": 20,
      "dreier": 6
-    },
-    {
-     "saison": "2026-09",
-     "clan": "⚡️KRAFTWERK⚡️",
-     "clantag": "#GPQYGLQ8",
-     "liga": "Meister 1",
-     "angriffe": 7,
-     "sterne": 20,
-     "dreier": 6
     }
    ],
-   "stand_zeit": "2026-11-23T11:52:27Z"
+   "stand_zeit": "2026-12-11T19:26:55Z"
   },
   "#98GV90GCV": {
    "name": "WB Teewurst₂",
    "clan": "Wurstbude",
    "th": 19,
    "cs_kriege": [
-    "#2LCGGC22L|#22LCUV0P"
+    "#2LCGGC22L|#2CPG2Y9VJ",
+    "#2GCY99PGR|#8CQ9JY09",
+    "#2LCGGC22L|#PCGY9LL2",
+    "#2LCGGC22L|#298QPUCCC"
    ],
    "cw30": {
     "th": 19,
-    "hits": 6,
-    "triples": 6,
-    "stars": 18,
+    "hits": 9,
+    "triples": 9,
+    "stars": 27,
     "avg_stars": 3,
     "triple_rate": 100,
     "by_th": {
      "18": {
-      "hits": 4,
-      "triples": 4,
-      "stars": 12
-     },
-     "19": {
       "hits": 2,
       "triples": 2,
       "stars": 6
+     },
+     "19": {
+      "hits": 7,
+      "triples": 7,
+      "stars": 21
      }
     }
    },
    "cw180": {
     "th": 19,
-    "hits": 27,
-    "triples": 27,
-    "stars": 81,
+    "hits": 26,
+    "triples": 26,
+    "stars": 78,
     "avg_stars": 3,
     "triple_rate": 100,
     "by_th": {
      "18": {
-      "hits": 25,
-      "triples": 25,
-      "stars": 75
+      "hits": 19,
+      "triples": 19,
+      "stars": 57
      },
      "19": {
-      "hits": 2,
-      "triples": 2,
-      "stars": 6
+      "hits": 7,
+      "triples": 7,
+      "stars": 21
      }
     }
    },
    "cwl60": {
     "th": 19,
     "hits": 14,
-    "triples": 13,
-    "stars": 41,
-    "avg_stars": 2.929,
-    "triple_rate": 92.9,
+    "triples": 14,
+    "stars": 42,
+    "avg_stars": 3,
+    "triple_rate": 100,
     "by_th": {
      "18": {
-      "hits": 14,
-      "triples": 13,
-      "stars": 41
+      "hits": 7,
+      "triples": 7,
+      "stars": 21
+     },
+     "19": {
+      "hits": 7,
+      "triples": 7,
+      "stars": 21
      }
     }
    },
@@ -1268,14 +1376,19 @@
     "triple_rate": 91.8,
     "by_th": {
      "18": {
-      "hits": 49,
-      "triples": 45,
-      "stars": 143
+      "hits": 42,
+      "triples": 38,
+      "stars": 122
+     },
+     "19": {
+      "hits": 7,
+      "triples": 7,
+      "stars": 21
      }
     }
    },
    "letzte_cwl": {
-    "saison": "2026-11",
+    "saison": "2026-12",
     "clan": "Wurstbude",
     "clantag": "#2LCGGC22L",
     "liga": "Champion League I",
@@ -1285,6 +1398,15 @@
     "dreier": 7
    },
    "cwl_saisons": [
+    {
+     "saison": "2026-12",
+     "clan": "Wurstbude",
+     "clantag": "#2LCGGC22L",
+     "liga": "Champion 1",
+     "angriffe": 7,
+     "sterne": 21,
+     "dreier": 7
+    },
     {
      "saison": "2026-11",
      "clan": "Wurstbude",
@@ -1302,18 +1424,9 @@
      "angriffe": 7,
      "sterne": 20,
      "dreier": 6
-    },
-    {
-     "saison": "2026-09",
-     "clan": "Wurstbude",
-     "clantag": "#2LCGGC22L",
-     "liga": "Champion 1",
-     "angriffe": 7,
-     "sterne": 21,
-     "dreier": 7
     }
    ],
-   "stand_zeit": "2026-11-23T11:52:27Z"
+   "stand_zeit": "2026-12-11T19:26:55Z"
   },
   "#9L28CPJ29": {
    "name": "WB Henrik",
@@ -1399,89 +1512,104 @@
    "clan": "Wurstbude",
    "th": 19,
    "cs_kriege": [
-    "#2LCGGC22L|#22LCUV0P"
+    "#2LCGGC22L|#2CPG2Y9VJ",
+    "#2LCGGC22L|#298QPUCCC"
    ],
    "cw30": {
     "th": 19,
-    "hits": 6,
-    "triples": 6,
-    "stars": 18,
+    "hits": 8,
+    "triples": 8,
+    "stars": 24,
     "avg_stars": 3,
     "triple_rate": 100,
     "by_th": {
-     "18": {
-      "hits": 4,
-      "triples": 4,
-      "stars": 12
-     },
      "19": {
-      "hits": 2,
-      "triples": 2,
-      "stars": 6
+      "hits": 8,
+      "triples": 8,
+      "stars": 24
      }
     }
    },
    "cw180": {
     "th": 19,
-    "hits": 42,
-    "triples": 40,
-    "stars": 123,
-    "avg_stars": 2.929,
-    "triple_rate": 95.2,
+    "hits": 44,
+    "triples": 42,
+    "stars": 129,
+    "avg_stars": 2.932,
+    "triple_rate": 95.5,
     "by_th": {
      "18": {
-      "hits": 40,
-      "triples": 38,
-      "stars": 117
+      "hits": 36,
+      "triples": 34,
+      "stars": 105
      },
      "19": {
-      "hits": 2,
-      "triples": 2,
-      "stars": 6
+      "hits": 8,
+      "triples": 8,
+      "stars": 24
      }
     }
    },
    "cwl60": {
     "th": 19,
-    "hits": 14,
-    "triples": 12,
-    "stars": 40,
-    "avg_stars": 2.857,
-    "triple_rate": 85.7,
+    "hits": 13,
+    "triples": 11,
+    "stars": 37,
+    "avg_stars": 2.846,
+    "triple_rate": 84.6,
     "by_th": {
      "18": {
-      "hits": 14,
-      "triples": 12,
-      "stars": 40
+      "hits": 7,
+      "triples": 7,
+      "stars": 21
+     },
+     "19": {
+      "hits": 6,
+      "triples": 4,
+      "stars": 16
      }
     }
    },
    "cwl180": {
     "th": 19,
-    "hits": 49,
-    "triples": 39,
-    "stars": 136,
-    "avg_stars": 2.776,
-    "triple_rate": 79.6,
+    "hits": 48,
+    "triples": 37,
+    "stars": 132,
+    "avg_stars": 2.75,
+    "triple_rate": 77.1,
     "by_th": {
      "18": {
-      "hits": 49,
-      "triples": 39,
-      "stars": 136
+      "hits": 42,
+      "triples": 33,
+      "stars": 116
+     },
+     "19": {
+      "hits": 6,
+      "triples": 4,
+      "stars": 16
      }
     }
    },
    "letzte_cwl": {
-    "saison": "2026-11",
+    "saison": "2026-12",
     "clan": "Wurstbude",
     "clantag": "#2LCGGC22L",
     "liga": "Champion League I",
-    "kriege": 7,
-    "angriffe": 7,
-    "sterne": 21,
-    "dreier": 7
+    "kriege": 6,
+    "angriffe": 6,
+    "sterne": 16,
+    "dreier": 4
    },
    "cwl_saisons": [
+    {
+     "saison": "2026-12",
+     "clan": "Wurstbude",
+     "clantag": "#2LCGGC22L",
+     "liga": "Champion 1",
+     "angriffe": 6,
+     "sterne": 16,
+     "dreier": 4
+    },
     {
      "saison": "2026-11",
      "clan": "Wurstbude",
@@ -1499,18 +1627,9 @@
      "angriffe": 7,
      "sterne": 19,
      "dreier": 5
-    },
-    {
-     "saison": "2026-09",
-     "clan": "German Monkeys",
-     "clantag": "#2GQJJ0RYQ",
-     "liga": "Champion 2",
-     "angriffe": 7,
-     "sterne": 20,
-     "dreier": 6
     }
    ],
-   "stand_zeit": "2026-11-23T11:52:27Z"
+   "stand_zeit": "2026-12-11T19:26:55Z"
   },
   "#9RU2RLCQ": {
    "name": "WB AJI",
@@ -1663,38 +1782,50 @@
   },
   "#9V00PRGU": {
    "name": "WB Teewurst",
-   "clan": "Würstchenbude",
+   "clan": "Wurstbude",
    "th": 19,
    "cs_kriege": [
-    "#2JYURYLCL|#2J02CC209"
+    "#2LCGGC22L|#2CPG2Y9VJ",
+    "#2LCGGC22L|#PCGY9LL2",
+    "#2LCGGC22L|#298QPUCCC"
    ],
    "cw30": {
     "th": 19,
-    "hits": 6,
-    "triples": 5,
-    "stars": 17,
-    "avg_stars": 2.833,
-    "triple_rate": 83.3,
+    "hits": 8,
+    "triples": 8,
+    "stars": 24,
+    "avg_stars": 3,
+    "triple_rate": 100,
     "by_th": {
      "18": {
+      "hits": 2,
+      "triples": 2,
+      "stars": 6
+     },
+     "19": {
       "hits": 6,
-      "triples": 5,
-      "stars": 17
+      "triples": 6,
+      "stars": 18
      }
     }
    },
    "cw180": {
     "th": 19,
-    "hits": 38,
-    "triples": 35,
-    "stars": 111,
-    "avg_stars": 2.921,
-    "triple_rate": 92.1,
+    "hits": 41,
+    "triples": 39,
+    "stars": 121,
+    "avg_stars": 2.951,
+    "triple_rate": 95.1,
     "by_th": {
      "18": {
-      "hits": 38,
-      "triples": 35,
-      "stars": 111
+      "hits": 35,
+      "triples": 33,
+      "stars": 103
+     },
+     "19": {
+      "hits": 6,
+      "triples": 6,
+      "stars": 18
      }
     }
    },
@@ -1707,9 +1838,14 @@
     "triple_rate": 84.6,
     "by_th": {
      "18": {
-      "hits": 13,
-      "triples": 11,
-      "stars": 37
+      "hits": 6,
+      "triples": 4,
+      "stars": 16
+     },
+     "19": {
+      "hits": 7,
+      "triples": 7,
+      "stars": 21
      }
     }
    },
@@ -1722,23 +1858,37 @@
     "triple_rate": 89.6,
     "by_th": {
      "18": {
-      "hits": 48,
-      "triples": 43,
-      "stars": 139
+      "hits": 41,
+      "triples": 36,
+      "stars": 118
+     },
+     "19": {
+      "hits": 7,
+      "triples": 7,
+      "stars": 21
      }
     }
    },
    "letzte_cwl": {
-    "saison": "2026-11",
-    "clan": "Get Cooked!",
-    "clantag": "#2J922VYQ0",
-    "liga": "Titan League I",
-    "kriege": 6,
-    "angriffe": 6,
-    "sterne": 16,
-    "dreier": 4
+    "saison": "2026-12",
+    "clan": "Wurstbude",
+    "clantag": "#2LCGGC22L",
+    "liga": "Champion League I",
+    "kriege": 7,
+    "angriffe": 7,
+    "sterne": 21,
+    "dreier": 7
    },
    "cwl_saisons": [
+    {
+     "saison": "2026-12",
+     "clan": "Wurstbude",
+     "clantag": "#2LCGGC22L",
+     "liga": "Champion 1",
+     "angriffe": 7,
+     "sterne": 21,
+     "dreier": 7
+    },
     {
      "saison": "2026-11",
      "clan": "Get Cooked!",
@@ -1756,18 +1906,9 @@
      "angriffe": 7,
      "sterne": 21,
      "dreier": 7
-    },
-    {
-     "saison": "2026-09",
-     "clan": "Wurstbude",
-     "clantag": "#2LCGGC22L",
-     "liga": "Champion 1",
-     "angriffe": 7,
-     "sterne": 21,
-     "dreier": 7
     }
    ],
-   "stand_zeit": "2026-11-23T11:52:27Z"
+   "stand_zeit": "2026-12-11T19:26:55Z"
   },
   "#9VVPVLVL": {
    "name": "JoloPizzabäcker",
@@ -1889,67 +2030,109 @@
   },
   "#9YU2QR9GV": {
    "name": "Admiral Mudoo",
-   "clan": "Wurstbude",
+   "clan": "Wurstfabrik",
    "th": 19,
    "cs_kriege": [
-    "#2LCGGC22L|#22LCUV0P"
+    "#2GCY99PGR|#8CQ9JY09",
+    "#2GRY89U9U|#GQJCCJY8",
+    "#2GRY89U9U|#20CUUGQ90",
+    "#2GRY89U9U|#2CU0QL2"
    ],
    "cw30": {
     "th": 19,
-    "hits": 10,
-    "triples": 5,
-    "stars": 24,
-    "avg_stars": 2.4,
-    "triple_rate": 50,
+    "hits": 8,
+    "triples": 7,
+    "stars": 23,
+    "avg_stars": 2.875,
+    "triple_rate": 87.5,
     "by_th": {
      "18": {
-      "hits": 10,
-      "triples": 5,
-      "stars": 24
+      "hits": 2,
+      "triples": 1,
+      "stars": 5
+     },
+     "19": {
+      "hits": 6,
+      "triples": 6,
+      "stars": 18
      }
     }
    },
    "cw180": {
     "th": 19,
-    "hits": 18,
-    "triples": 11,
-    "stars": 44,
-    "avg_stars": 2.444,
-    "triple_rate": 61.1,
+    "hits": 20,
+    "triples": 13,
+    "stars": 50,
+    "avg_stars": 2.5,
+    "triple_rate": 65,
     "by_th": {
      "18": {
-      "hits": 18,
-      "triples": 11,
-      "stars": 44
+      "hits": 14,
+      "triples": 7,
+      "stars": 32
+     },
+     "19": {
+      "hits": 6,
+      "triples": 6,
+      "stars": 18
+     }
+    }
+   },
+   "cwl60": {
+    "th": 19,
+    "hits": 6,
+    "triples": 6,
+    "stars": 18,
+    "avg_stars": 3,
+    "triple_rate": 100,
+    "by_th": {
+     "19": {
+      "hits": 6,
+      "triples": 6,
+      "stars": 18
      }
     }
    },
    "cwl180": {
     "th": 19,
-    "hits": 31,
-    "triples": 29,
-    "stars": 91,
-    "avg_stars": 2.935,
-    "triple_rate": 93.5,
+    "hits": 30,
+    "triples": 28,
+    "stars": 88,
+    "avg_stars": 2.933,
+    "triple_rate": 93.3,
     "by_th": {
      "18": {
-      "hits": 31,
-      "triples": 29,
-      "stars": 91
+      "hits": 24,
+      "triples": 22,
+      "stars": 70
+     },
+     "19": {
+      "hits": 6,
+      "triples": 6,
+      "stars": 18
      }
     }
    },
    "letzte_cwl": {
-    "saison": "2026-09",
-    "clan": "Würstchenbude",
-    "clantag": "#2JYURYLCL",
+    "saison": "2026-12",
+    "clan": "Get Clapped!",
+    "clantag": "#2GRY89U9U",
     "liga": "Master League I",
-    "kriege": 4,
-    "angriffe": 4,
-    "sterne": 12,
-    "dreier": 4
+    "kriege": 7,
+    "angriffe": 7,
+    "sterne": 21,
+    "dreier": 7
    },
    "cwl_saisons": [
+    {
+     "saison": "2026-12",
+     "clan": "Get Clapped!",
+     "clantag": "#2GRY89U9U",
+     "liga": "Meister 1",
+     "angriffe": 7,
+     "sterne": 21,
+     "dreier": 7
+    },
     {
      "saison": "2026-09",
      "clan": "Würstchenbude",
@@ -1967,56 +2150,67 @@
      "angriffe": 7,
      "sterne": 21,
      "dreier": 7
-    },
-    {
-     "saison": "2026-07",
-     "clan": "Würstchenbude",
-     "clantag": "#2JYURYLCL",
-     "liga": "Champion 3",
-     "angriffe": 7,
-     "sterne": 21,
-     "dreier": 7
     }
    ],
-   "stand_zeit": "2026-11-23T11:52:27Z"
+   "stand_zeit": "2026-12-11T19:26:55Z"
   },
   "#C2PYPQLL": {
    "name": "WB Fabio",
-   "clan": "Würstchenbude",
-   "th": 18,
+   "clan": "Wurstbude",
+   "th": 19,
    "cs_kriege": [],
+   "cw30": {
+    "th": 19,
+    "hits": 3,
+    "triples": 3,
+    "stars": 9,
+    "avg_stars": 3,
+    "triple_rate": 100,
+    "by_th": {
+     "19": {
+      "hits": 3,
+      "triples": 3,
+      "stars": 9
+     }
+    }
+   },
    "cw180": {
-    "th": 18,
-    "hits": 29,
-    "triples": 23,
-    "stars": 78,
-    "avg_stars": 2.69,
-    "triple_rate": 79.3,
+    "th": 19,
+    "hits": 32,
+    "triples": 26,
+    "stars": 87,
+    "avg_stars": 2.719,
+    "triple_rate": 81.3,
     "by_th": {
      "18": {
       "hits": 29,
       "triples": 23,
       "stars": 78
+     },
+     "19": {
+      "hits": 3,
+      "triples": 3,
+      "stars": 9
      }
     }
    },
    "cwl60": {
-    "th": 18,
-    "hits": 13,
-    "triples": 12,
-    "stars": 38,
-    "avg_stars": 2.923,
-    "triple_rate": 92.3,
+    "th": 19,
+    "hits": 6,
+    "triples": 5,
+    "stars": 17,
+    "avg_stars": 2.833,
+    "triple_rate": 83.3,
     "by_th": {
      "18": {
-      "hits": 13,
-      "triples": 12,
-      "stars": 38
+      "hits": 6,
+      "triples": 5,
+      "stars": 17
      }
     }
    },
    "cwl180": {
-    "th": 18,
+    "th": 19,
     "hits": 36,
     "triples": 33,
     "stars": 105,
@@ -2069,96 +2263,116 @@
      "dreier": 6
     }
    ],
-   "stand_zeit": "2026-11-23T11:52:27Z"
+   "stand_zeit": "2026-12-11T19:26:55Z"
   },
   "#G00RYCJG": {
    "name": "BChvT23",
-   "clan": "Wurstbude",
+   "clan": "Würstchenbude",
    "th": 19,
    "cs_kriege": [
-    "#2LCGGC22L|#22LCUV0P"
+    "#2JYURYLCL|#8PGU2PUU",
+    "#2JYURYLCL|#2LRU8YC82"
    ],
    "cw30": {
     "th": 19,
-    "hits": 12,
-    "triples": 8,
-    "stars": 31,
-    "avg_stars": 2.583,
-    "triple_rate": 66.7,
+    "hits": 6,
+    "triples": 2,
+    "stars": 14,
+    "avg_stars": 2.333,
+    "triple_rate": 33.3,
     "by_th": {
      "18": {
-      "hits": 10,
-      "triples": 8,
-      "stars": 27
+      "hits": 2,
+      "triples": 2,
+      "stars": 6
      },
      "19": {
-      "hits": 2,
+      "hits": 4,
       "triples": 0,
-      "stars": 4
+      "stars": 8
      }
     }
    },
    "cw180": {
     "th": 19,
-    "hits": 56,
-    "triples": 41,
-    "stars": 149,
-    "avg_stars": 2.661,
-    "triple_rate": 73.2,
+    "hits": 54,
+    "triples": 39,
+    "stars": 143,
+    "avg_stars": 2.648,
+    "triple_rate": 72.2,
     "by_th": {
      "18": {
-      "hits": 54,
-      "triples": 41,
-      "stars": 145
+      "hits": 50,
+      "triples": 39,
+      "stars": 135
      },
      "19": {
-      "hits": 2,
+      "hits": 4,
       "triples": 0,
-      "stars": 4
+      "stars": 8
      }
     }
    },
    "cwl60": {
     "th": 19,
-    "hits": 6,
-    "triples": 5,
-    "stars": 17,
-    "avg_stars": 2.833,
-    "triple_rate": 83.3,
+    "hits": 10,
+    "triples": 8,
+    "stars": 27,
+    "avg_stars": 2.7,
+    "triple_rate": 80,
     "by_th": {
      "18": {
       "hits": 6,
       "triples": 5,
       "stars": 17
+     },
+     "19": {
+      "hits": 4,
+      "triples": 3,
+      "stars": 10
      }
     }
    },
    "cwl180": {
     "th": 19,
-    "hits": 39,
-    "triples": 31,
-    "stars": 106,
-    "avg_stars": 2.718,
-    "triple_rate": 79.5,
+    "hits": 36,
+    "triples": 29,
+    "stars": 99,
+    "avg_stars": 2.75,
+    "triple_rate": 80.6,
     "by_th": {
      "18": {
-      "hits": 39,
-      "triples": 31,
-      "stars": 106
+      "hits": 32,
+      "triples": 26,
+      "stars": 89
+     },
+     "19": {
+      "hits": 4,
+      "triples": 3,
+      "stars": 10
      }
     }
    },
    "letzte_cwl": {
-    "saison": "2026-11",
+    "saison": "2026-12",
     "clan": "Würstchenbude",
     "clantag": "#2JYURYLCL",
     "liga": "Champion League III",
-    "kriege": 7,
-    "angriffe": 7,
-    "sterne": 20,
-    "dreier": 6
+    "kriege": 4,
+    "angriffe": 4,
+    "sterne": 10,
+    "dreier": 3
    },
    "cwl_saisons": [
+    {
+     "saison": "2026-12",
+     "clan": "Würstchenbude",
+     "clantag": "#2JYURYLCL",
+     "liga": "Champion 3",
+     "angriffe": 4,
+     "sterne": 10,
+     "dreier": 3
+    },
     {
      "saison": "2026-11",
      "clan": "Würstchenbude",
@@ -2176,87 +2390,109 @@
      "angriffe": 6,
      "sterne": 16,
      "dreier": 5
-    },
-    {
-     "saison": "2026-08",
-     "clan": "Wurstbude",
-     "clantag": "#2LCGGC22L",
-     "liga": "Champion 2",
-     "angriffe": 7,
-     "sterne": 20,
-     "dreier": 6
     }
    ],
-   "stand_zeit": "2026-11-23T11:52:27Z"
+   "stand_zeit": "2026-12-11T19:26:55Z"
   },
   "#G0G00Q9VL": {
    "name": "Höhny",
-   "clan": "Wurstbude",
+   "clan": "Würstchenbude",
    "th": 19,
    "cs_kriege": [
-    "#2LCGGC22L|#22LCUV0P"
+    "#2JYURYLCL|#8PGU2PUU",
+    "#2JYURYLCL|#2LRU8YC82",
+    "#2JYURYLCL|#V2229YQV"
    ],
    "cw30": {
     "th": 19,
-    "hits": 2,
-    "triples": 1,
-    "stars": 5,
+    "hits": 8,
+    "triples": 5,
+    "stars": 20,
     "avg_stars": 2.5,
-    "triple_rate": 50,
+    "triple_rate": 62.5,
     "by_th": {
      "19": {
-      "hits": 2,
-      "triples": 1,
-      "stars": 5
+      "hits": 8,
+      "triples": 5,
+      "stars": 20
      }
     }
    },
    "cw180": {
     "th": 19,
-    "hits": 18,
-    "triples": 14,
-    "stars": 50,
-    "avg_stars": 2.778,
-    "triple_rate": 77.8,
+    "hits": 22,
+    "triples": 16,
+    "stars": 59,
+    "avg_stars": 2.682,
+    "triple_rate": 72.7,
     "by_th": {
      "18": {
-      "hits": 16,
-      "triples": 13,
-      "stars": 45
+      "hits": 14,
+      "triples": 11,
+      "stars": 39
      },
      "19": {
-      "hits": 2,
-      "triples": 1,
-      "stars": 5
+      "hits": 8,
+      "triples": 5,
+      "stars": 20
+     }
+    }
+   },
+   "cwl60": {
+    "th": 19,
+    "hits": 7,
+    "triples": 6,
+    "stars": 20,
+    "avg_stars": 2.857,
+    "triple_rate": 85.7,
+    "by_th": {
+     "19": {
+      "hits": 7,
+      "triples": 6,
+      "stars": 20
      }
     }
    },
    "cwl180": {
     "th": 19,
-    "hits": 7,
-    "triples": 2,
-    "stars": 16,
-    "avg_stars": 2.286,
-    "triple_rate": 28.6,
+    "hits": 14,
+    "triples": 8,
+    "stars": 36,
+    "avg_stars": 2.571,
+    "triple_rate": 57.1,
     "by_th": {
      "18": {
       "hits": 7,
       "triples": 2,
       "stars": 16
+     },
+     "19": {
+      "hits": 7,
+      "triples": 6,
+      "stars": 20
      }
     }
    },
    "letzte_cwl": {
-    "saison": "2026-08",
-    "clan": "Bergdrachen",
-    "clantag": "#29ULU2LPJ",
-    "liga": "Titan League III",
+    "saison": "2026-12",
+    "clan": "Würstchenbude",
+    "clantag": "#2JYURYLCL",
+    "liga": "Champion League III",
     "kriege": 7,
     "angriffe": 7,
-    "sterne": 16,
-    "dreier": 2
+    "sterne": 20,
+    "dreier": 6
    },
    "cwl_saisons": [
+    {
+     "saison": "2026-12",
+     "clan": "Würstchenbude",
+     "clantag": "#2JYURYLCL",
+     "liga": "Champion 3",
+     "angriffe": 7,
+     "sterne": 20,
+     "dreier": 6
+    },
     {
      "saison": "2026-08",
      "clan": "Bergdrachen",
@@ -2274,97 +2510,120 @@
      "angriffe": 7,
      "sterne": 20,
      "dreier": 6
-    },
-    {
-     "saison": "2026-04",
-     "clan": "Atrium™",
-     "clantag": "#2RC2LPCPV",
-     "liga": "Champion 3",
-     "angriffe": 6,
-     "sterne": 12,
-     "dreier": 2
     }
    ],
-   "stand_zeit": "2026-11-23T11:52:27Z"
+   "stand_zeit": "2026-12-11T19:26:55Z"
   },
   "#G0L9Q8P0P": {
    "name": "ApexFlex",
    "clan": "Wurstbude",
    "th": 19,
    "cs_kriege": [
-    "#2LCGGC22L|#22LCUV0P"
+    "#2LCGGC22L|#2CPG2Y9VJ",
+    "#2GCY99PGR|#8CQ9JY09",
+    "#2LCGGC22L|#PCGY9LL2",
+    "#2LCGGC22L|#298QPUCCC"
    ],
    "cw30": {
     "th": 19,
-    "hits": 10,
-    "triples": 5,
-    "stars": 25,
-    "avg_stars": 2.5,
-    "triple_rate": 50,
+    "hits": 7,
+    "triples": 6,
+    "stars": 20,
+    "avg_stars": 2.857,
+    "triple_rate": 85.7,
     "by_th": {
      "18": {
-      "hits": 10,
-      "triples": 5,
-      "stars": 25
+      "hits": 2,
+      "triples": 2,
+      "stars": 6
+     },
+     "19": {
+      "hits": 5,
+      "triples": 4,
+      "stars": 14
      }
     }
    },
    "cw180": {
     "th": 19,
-    "hits": 67,
-    "triples": 48,
-    "stars": 181,
-    "avg_stars": 2.701,
-    "triple_rate": 71.6,
+    "hits": 68,
+    "triples": 50,
+    "stars": 185,
+    "avg_stars": 2.721,
+    "triple_rate": 73.5,
     "by_th": {
      "18": {
-      "hits": 67,
-      "triples": 48,
-      "stars": 181
+      "hits": 63,
+      "triples": 46,
+      "stars": 171
+     },
+     "19": {
+      "hits": 5,
+      "triples": 4,
+      "stars": 14
      }
     }
    },
    "cwl60": {
     "th": 19,
     "hits": 14,
-    "triples": 14,
-    "stars": 42,
-    "avg_stars": 3,
-    "triple_rate": 100,
+    "triples": 12,
+    "stars": 39,
+    "avg_stars": 2.786,
+    "triple_rate": 85.7,
     "by_th": {
      "18": {
-      "hits": 14,
-      "triples": 14,
-      "stars": 42
+      "hits": 7,
+      "triples": 7,
+      "stars": 21
+     },
+     "19": {
+      "hits": 7,
+      "triples": 5,
+      "stars": 18
      }
     }
    },
    "cwl180": {
     "th": 19,
     "hits": 48,
-    "triples": 46,
-    "stars": 142,
-    "avg_stars": 2.958,
-    "triple_rate": 95.8,
+    "triples": 44,
+    "stars": 139,
+    "avg_stars": 2.896,
+    "triple_rate": 91.7,
     "by_th": {
      "18": {
-      "hits": 48,
-      "triples": 46,
-      "stars": 142
+      "hits": 41,
+      "triples": 39,
+      "stars": 121
+     },
+     "19": {
+      "hits": 7,
+      "triples": 5,
+      "stars": 18
      }
     }
    },
    "letzte_cwl": {
-    "saison": "2026-11",
+    "saison": "2026-12",
     "clan": "Wurstbude",
     "clantag": "#2LCGGC22L",
     "liga": "Champion League I",
     "kriege": 7,
     "angriffe": 7,
-    "sterne": 21,
-    "dreier": 7
+    "sterne": 18,
+    "dreier": 5
    },
    "cwl_saisons": [
+    {
+     "saison": "2026-12",
+     "clan": "Wurstbude",
+     "clantag": "#2LCGGC22L",
+     "liga": "Champion 1",
+     "angriffe": 7,
+     "sterne": 18,
+     "dreier": 5
+    },
     {
      "saison": "2026-11",
      "clan": "Wurstbude",
@@ -2382,63 +2641,56 @@
      "angriffe": 7,
      "sterne": 21,
      "dreier": 7
-    },
-    {
-     "saison": "2026-09",
-     "clan": "Wurstbude",
-     "clantag": "#2LCGGC22L",
-     "liga": "Champion 1",
-     "angriffe": 6,
-     "sterne": 17,
-     "dreier": 5
     }
    ],
-   "stand_zeit": "2026-11-23T11:52:27Z"
+   "stand_zeit": "2026-12-11T19:26:55Z"
   },
   "#G20RYP820": {
    "name": "Frank",
    "clan": "Wurstbude",
    "th": 19,
    "cs_kriege": [
-    "#2LCGGC22L|#22LCUV0P"
+    "#2LCGGC22L|#2CPG2Y9VJ",
+    "#2LCGGC22L|#PCGY9LL2",
+    "#2LCGGC22L|#298QPUCCC"
    ],
    "cw30": {
     "th": 19,
-    "hits": 6,
-    "triples": 6,
-    "stars": 18,
-    "avg_stars": 3,
-    "triple_rate": 100,
+    "hits": 10,
+    "triples": 8,
+    "stars": 27,
+    "avg_stars": 2.7,
+    "triple_rate": 80,
     "by_th": {
      "18": {
-      "hits": 4,
-      "triples": 4,
-      "stars": 12
-     },
-     "19": {
       "hits": 2,
       "triples": 2,
       "stars": 6
+     },
+     "19": {
+      "hits": 8,
+      "triples": 6,
+      "stars": 21
      }
     }
    },
    "cw180": {
     "th": 19,
-    "hits": 79,
-    "triples": 73,
-    "stars": 230,
-    "avg_stars": 2.911,
-    "triple_rate": 92.4,
+    "hits": 73,
+    "triples": 65,
+    "stars": 209,
+    "avg_stars": 2.863,
+    "triple_rate": 89,
     "by_th": {
      "18": {
-      "hits": 77,
-      "triples": 71,
-      "stars": 224
+      "hits": 65,
+      "triples": 59,
+      "stars": 188
      },
      "19": {
-      "hits": 2,
-      "triples": 2,
-      "stars": 6
+      "hits": 8,
+      "triples": 6,
+      "stars": 21
      }
     }
    },
@@ -2451,29 +2703,39 @@
     "triple_rate": 100,
     "by_th": {
      "18": {
-      "hits": 14,
-      "triples": 14,
-      "stars": 42
+      "hits": 7,
+      "triples": 7,
+      "stars": 21
+     },
+     "19": {
+      "hits": 7,
+      "triples": 7,
+      "stars": 21
      }
     }
    },
    "cwl180": {
     "th": 19,
-    "hits": 48,
-    "triples": 43,
-    "stars": 139,
-    "avg_stars": 2.896,
-    "triple_rate": 89.6,
+    "hits": 49,
+    "triples": 44,
+    "stars": 142,
+    "avg_stars": 2.898,
+    "triple_rate": 89.8,
     "by_th": {
      "18": {
-      "hits": 48,
-      "triples": 43,
-      "stars": 139
+      "hits": 42,
+      "triples": 37,
+      "stars": 121
+     },
+     "19": {
+      "hits": 7,
+      "triples": 7,
+      "stars": 21
      }
     }
    },
    "letzte_cwl": {
-    "saison": "2026-11",
+    "saison": "2026-12",
     "clan": "Wurstbude",
     "clantag": "#2LCGGC22L",
     "liga": "Champion League I",
@@ -2483,6 +2745,15 @@
     "dreier": 7
    },
    "cwl_saisons": [
+    {
+     "saison": "2026-12",
+     "clan": "Wurstbude",
+     "clantag": "#2LCGGC22L",
+     "liga": "Champion 1",
+     "angriffe": 7,
+     "sterne": 21,
+     "dreier": 7
+    },
     {
      "saison": "2026-11",
      "clan": "Wurstbude",
@@ -2500,25 +2771,18 @@
      "angriffe": 7,
      "sterne": 21,
      "dreier": 7
-    },
-    {
-     "saison": "2026-09",
-     "clan": "Wurstbude",
-     "clantag": "#2LCGGC22L",
-     "liga": "Champion 1",
-     "angriffe": 7,
-     "sterne": 20,
-     "dreier": 6
     }
    ],
-   "stand_zeit": "2026-11-23T11:52:27Z"
+   "stand_zeit": "2026-12-11T19:26:55Z"
   },
   "#G2RUYUGC": {
    "name": "Fietz",
    "clan": "Wurstbude",
    "th": 19,
    "cs_kriege": [
-    "#2LCGGC22L|#22LCUV0P"
+    "#2LCGGC22L|#2CPG2Y9VJ",
+    "#2LCGGC22L|#PCGY9LL2",
+    "#2LCGGC22L|#298QPUCCC"
    ],
    "cw30": {
     "th": 19,
@@ -2529,24 +2793,24 @@
     "triple_rate": 100,
     "by_th": {
      "18": {
-      "hits": 4,
-      "triples": 4,
-      "stars": 12
-     },
-     "19": {
       "hits": 2,
       "triples": 2,
       "stars": 6
+     },
+     "19": {
+      "hits": 4,
+      "triples": 4,
+      "stars": 12
      }
     }
    },
    "cw180": {
     "th": 19,
-    "hits": 58,
-    "triples": 54,
-    "stars": 168,
-    "avg_stars": 2.897,
-    "triple_rate": 93.1,
+    "hits": 60,
+    "triples": 56,
+    "stars": 174,
+    "avg_stars": 2.9,
+    "triple_rate": 93.3,
     "by_th": {
      "18": {
       "hits": 56,
@@ -2554,9 +2818,9 @@
       "stars": 162
      },
      "19": {
-      "hits": 2,
-      "triples": 2,
-      "stars": 6
+      "hits": 4,
+      "triples": 4,
+      "stars": 12
      }
     }
    },
@@ -2569,38 +2833,57 @@
     "triple_rate": 91.7,
     "by_th": {
      "18": {
-      "hits": 12,
-      "triples": 11,
-      "stars": 35
+      "hits": 5,
+      "triples": 4,
+      "stars": 14
+     },
+     "19": {
+      "hits": 7,
+      "triples": 7,
+      "stars": 21
      }
     }
    },
    "cwl180": {
     "th": 19,
-    "hits": 46,
-    "triples": 41,
-    "stars": 131,
-    "avg_stars": 2.848,
-    "triple_rate": 89.1,
+    "hits": 47,
+    "triples": 44,
+    "stars": 137,
+    "avg_stars": 2.915,
+    "triple_rate": 93.6,
     "by_th": {
      "18": {
-      "hits": 46,
-      "triples": 41,
-      "stars": 131
+      "hits": 40,
+      "triples": 37,
+      "stars": 116
+     },
+     "19": {
+      "hits": 7,
+      "triples": 7,
+      "stars": 21
      }
     }
    },
    "letzte_cwl": {
-    "saison": "2026-11",
+    "saison": "2026-12",
     "clan": "Wurstbude",
     "clantag": "#2LCGGC22L",
     "liga": "Champion League I",
-    "kriege": 5,
-    "angriffe": 5,
-    "sterne": 14,
-    "dreier": 4
+    "kriege": 7,
+    "angriffe": 7,
+    "sterne": 21,
+    "dreier": 7
    },
    "cwl_saisons": [
+    {
+     "saison": "2026-12",
+     "clan": "Wurstbude",
+     "clantag": "#2LCGGC22L",
+     "liga": "Champion 1",
+     "angriffe": 7,
+     "sterne": 21,
+     "dreier": 7
+    },
     {
      "saison": "2026-11",
      "clan": "Wurstbude",
@@ -2618,25 +2901,18 @@
      "angriffe": 7,
      "sterne": 21,
      "dreier": 7
-    },
-    {
-     "saison": "2026-09",
-     "clan": "German Monkeys",
-     "clantag": "#2GQJJ0RYQ",
-     "liga": "Champion 2",
-     "angriffe": 7,
-     "sterne": 21,
-     "dreier": 7
     }
    ],
-   "stand_zeit": "2026-11-23T11:52:27Z"
+   "stand_zeit": "2026-12-11T19:26:55Z"
   },
   "#G9R980C2U": {
    "name": "Cartman9001",
    "clan": "Wurstbude",
    "th": 19,
    "cs_kriege": [
-    "#2LCGGC22L|#22LCUV0P"
+    "#2LCGGC22L|#2CPG2Y9VJ",
+    "#2LCGGC22L|#PCGY9LL2",
+    "#2LCGGC22L|#298QPUCCC"
    ],
    "cw30": {
     "th": 19,
@@ -2647,14 +2923,14 @@
     "triple_rate": 100,
     "by_th": {
      "18": {
-      "hits": 8,
-      "triples": 8,
-      "stars": 24
-     },
-     "19": {
       "hits": 2,
       "triples": 2,
       "stars": 6
+     },
+     "19": {
+      "hits": 8,
+      "triples": 8,
+      "stars": 24
      }
     }
    },
@@ -2667,58 +2943,77 @@
     "triple_rate": 92.6,
     "by_th": {
      "18": {
-      "hits": 66,
-      "triples": 61,
-      "stars": 192
+      "hits": 60,
+      "triples": 55,
+      "stars": 174
      },
      "19": {
-      "hits": 2,
-      "triples": 2,
-      "stars": 6
+      "hits": 8,
+      "triples": 8,
+      "stars": 24
      }
     }
    },
    "cwl60": {
     "th": 19,
-    "hits": 14,
-    "triples": 13,
-    "stars": 41,
-    "avg_stars": 2.929,
-    "triple_rate": 92.9,
+    "hits": 13,
+    "triples": 12,
+    "stars": 38,
+    "avg_stars": 2.923,
+    "triple_rate": 92.3,
     "by_th": {
      "18": {
-      "hits": 14,
-      "triples": 13,
-      "stars": 41
+      "hits": 7,
+      "triples": 7,
+      "stars": 21
+     },
+     "19": {
+      "hits": 6,
+      "triples": 5,
+      "stars": 17
      }
     }
    },
    "cwl180": {
     "th": 19,
-    "hits": 49,
+    "hits": 48,
     "triples": 43,
-    "stars": 141,
-    "avg_stars": 2.878,
-    "triple_rate": 87.8,
+    "stars": 139,
+    "avg_stars": 2.896,
+    "triple_rate": 89.6,
     "by_th": {
      "18": {
-      "hits": 49,
-      "triples": 43,
-      "stars": 141
+      "hits": 42,
+      "triples": 38,
+      "stars": 122
+     },
+     "19": {
+      "hits": 6,
+      "triples": 5,
+      "stars": 17
      }
     }
    },
    "letzte_cwl": {
-    "saison": "2026-11",
+    "saison": "2026-12",
     "clan": "Wurstbude",
     "clantag": "#2LCGGC22L",
     "liga": "Champion League I",
-    "kriege": 7,
-    "angriffe": 7,
-    "sterne": 21,
-    "dreier": 7
+    "kriege": 6,
+    "angriffe": 6,
+    "sterne": 17,
+    "dreier": 5
    },
    "cwl_saisons": [
+    {
+     "saison": "2026-12",
+     "clan": "Wurstbude",
+     "clantag": "#2LCGGC22L",
+     "liga": "Champion 1",
+     "angriffe": 6,
+     "sterne": 17,
+     "dreier": 5
+    },
     {
      "saison": "2026-11",
      "clan": "Wurstbude",
@@ -2736,112 +3031,120 @@
      "angriffe": 7,
      "sterne": 20,
      "dreier": 6
-    },
-    {
-     "saison": "2026-09",
-     "clan": "Wurstbude",
-     "clantag": "#2LCGGC22L",
-     "liga": "Champion 1",
-     "angriffe": 7,
-     "sterne": 20,
-     "dreier": 6
     }
    ],
-   "stand_zeit": "2026-11-23T11:52:27Z"
+   "stand_zeit": "2026-12-11T19:26:55Z"
   },
   "#G9YGCC228": {
    "name": "Frischgezapftes",
-   "clan": "Wurstbude",
+   "clan": "Würstchenbude",
    "th": 19,
    "cs_kriege": [
-    "#2LCGGC22L|#22LCUV0P"
+    "#2JYURYLCL|#8PGU2PUU",
+    "#2GCY99PGR|#8CQ9JY09",
+    "#2JYURYLCL|#2LRU8YC82",
+    "#2JYURYLCL|#V2229YQV"
    ],
    "cw30": {
     "th": 19,
-    "hits": 8,
-    "triples": 3,
-    "stars": 18,
-    "avg_stars": 2.25,
-    "triple_rate": 37.5,
+    "hits": 14,
+    "triples": 7,
+    "stars": 34,
+    "avg_stars": 2.429,
+    "triple_rate": 50,
     "by_th": {
      "18": {
-      "hits": 6,
-      "triples": 2,
-      "stars": 13
+      "hits": 2,
+      "triples": 0,
+      "stars": 4
      },
      "19": {
-      "hits": 2,
-      "triples": 1,
-      "stars": 5
+      "hits": 12,
+      "triples": 7,
+      "stars": 30
      }
     }
    },
    "cw180": {
     "th": 19,
-    "hits": 40,
-    "triples": 27,
-    "stars": 105,
-    "avg_stars": 2.625,
-    "triple_rate": 67.5,
+    "hits": 46,
+    "triples": 29,
+    "stars": 118,
+    "avg_stars": 2.565,
+    "triple_rate": 63,
     "by_th": {
-     "17": {
-      "hits": 4,
-      "triples": 4,
-      "stars": 12
-     },
      "18": {
       "hits": 34,
       "triples": 22,
       "stars": 88
      },
      "19": {
-      "hits": 2,
-      "triples": 1,
-      "stars": 5
+      "hits": 12,
+      "triples": 7,
+      "stars": 30
      }
     }
    },
    "cwl60": {
     "th": 19,
     "hits": 13,
-    "triples": 11,
-    "stars": 37,
-    "avg_stars": 2.846,
-    "triple_rate": 84.6,
+    "triples": 10,
+    "stars": 36,
+    "avg_stars": 2.769,
+    "triple_rate": 76.9,
     "by_th": {
      "18": {
-      "hits": 13,
-      "triples": 11,
-      "stars": 37
+      "hits": 6,
+      "triples": 4,
+      "stars": 16
+     },
+     "19": {
+      "hits": 7,
+      "triples": 6,
+      "stars": 20
      }
     }
    },
    "cwl180": {
     "th": 19,
-    "hits": 13,
-    "triples": 11,
-    "stars": 37,
-    "avg_stars": 2.846,
-    "triple_rate": 84.6,
+    "hits": 20,
+    "triples": 17,
+    "stars": 57,
+    "avg_stars": 2.85,
+    "triple_rate": 85,
     "by_th": {
      "18": {
       "hits": 13,
       "triples": 11,
       "stars": 37
+     },
+     "19": {
+      "hits": 7,
+      "triples": 6,
+      "stars": 20
      }
     }
    },
    "letzte_cwl": {
-    "saison": "2026-11",
+    "saison": "2026-12",
     "clan": "Würstchenbude",
     "clantag": "#2JYURYLCL",
     "liga": "Champion League III",
-    "kriege": 6,
-    "angriffe": 6,
-    "sterne": 16,
-    "dreier": 4
+    "kriege": 7,
+    "angriffe": 7,
+    "sterne": 20,
+    "dreier": 6
    },
    "cwl_saisons": [
+    {
+     "saison": "2026-12",
+     "clan": "Würstchenbude",
+     "clantag": "#2JYURYLCL",
+     "liga": "Champion 3",
+     "angriffe": 7,
+     "sterne": 20,
+     "dreier": 6
+    },
     {
      "saison": "2026-11",
      "clan": "Würstchenbude",
@@ -2859,18 +3162,9 @@
      "angriffe": 7,
      "sterne": 21,
      "dreier": 7
-    },
-    {
-     "saison": "2026-02",
-     "clan": "Spätzle 2",
-     "clantag": "#29C8R0Q9V",
-     "liga": "Meister 1",
-     "angriffe": 7,
-     "sterne": 16,
-     "dreier": 2
     }
    ],
-   "stand_zeit": "2026-11-23T11:52:27Z"
+   "stand_zeit": "2026-12-11T19:26:55Z"
   },
   "#GC9UYCQVY": {
    "name": "Sintai",
@@ -3003,65 +3297,98 @@
   },
   "#GP9R0PUQ8": {
    "name": "domi2",
-   "clan": "Wursttheke",
+   "clan": "Get Clapped!",
    "th": 18,
-   "cs_kriege": [],
+   "cs_kriege": [
+    "#2GRY89U9U|#GQJCCJY8",
+    "#2GRY89U9U|#20CUUGQ90",
+    "#2GRY89U9U|#2CU0QL2"
+   ],
+   "cw30": {
+    "th": 18,
+    "hits": 5,
+    "triples": 4,
+    "stars": 14,
+    "avg_stars": 2.8,
+    "triple_rate": 80,
+    "by_th": {
+     "18": {
+      "hits": 5,
+      "triples": 4,
+      "stars": 14
+     }
+    }
+   },
+   "cw180": {
+    "th": 18,
+    "hits": 5,
+    "triples": 4,
+    "stars": 14,
+    "avg_stars": 2.8,
+    "triple_rate": 80,
+    "by_th": {
+     "18": {
+      "hits": 5,
+      "triples": 4,
+      "stars": 14
+     }
+    }
+   },
    "cwl60": {
     "th": 18,
-    "hits": 2,
-    "triples": 1,
-    "stars": 4,
-    "avg_stars": 2,
+    "hits": 4,
+    "triples": 2,
+    "stars": 9,
+    "avg_stars": 2.25,
     "triple_rate": 50,
     "by_th": {
-     "17": {
-      "hits": 1,
-      "triples": 1,
-      "stars": 3
-     },
      "18": {
-      "hits": 1,
-      "triples": 0,
-      "stars": 1
+      "hits": 4,
+      "triples": 2,
+      "stars": 9
      }
     }
    },
    "cwl180": {
     "th": 18,
     "hits": 8,
-    "triples": 7,
-    "stars": 22,
-    "avg_stars": 2.75,
-    "triple_rate": 87.5,
+    "triples": 6,
+    "stars": 21,
+    "avg_stars": 2.625,
+    "triple_rate": 75,
     "by_th": {
-     "16": {
-      "hits": 3,
-      "triples": 3,
-      "stars": 9
-     },
      "17": {
       "hits": 4,
       "triples": 4,
       "stars": 12
      },
      "18": {
-      "hits": 1,
-      "triples": 0,
-      "stars": 1
+      "hits": 4,
+      "triples": 2,
+      "stars": 9
      }
     }
    },
    "letzte_cwl": {
-    "saison": "2026-11",
-    "clan": "Wursttheke",
-    "clantag": "#2C09CPYU8",
-    "liga": "Master League II",
-    "kriege": 5,
-    "angriffe": 5,
-    "sterne": 11,
-    "dreier": 3
+    "saison": "2026-12",
+    "clan": "Get Clapped!",
+    "clantag": "#2GRY89U9U",
+    "liga": "Master League I",
+    "kriege": 7,
+    "angriffe": 7,
+    "sterne": 20,
+    "dreier": 6
    },
    "cwl_saisons": [
+    {
+     "saison": "2026-12",
+     "clan": "Get Clapped!",
+     "clantag": "#2GRY89U9U",
+     "liga": "Meister 1",
+     "angriffe": 7,
+     "sterne": 20,
+     "dreier": 6
+    },
     {
      "saison": "2026-11",
      "clan": "Wursttheke",
@@ -3079,103 +3406,115 @@
      "angriffe": 5,
      "sterne": 15,
      "dreier": 5
-    },
-    {
-     "saison": "2026-09",
-     "clan": "Wurststand",
-     "clantag": "#2GGQ29000",
-     "liga": "Kristall 3",
-     "angriffe": 7,
-     "sterne": 21,
-     "dreier": 7
     }
    ],
-   "stand_zeit": "2026-11-23T11:52:27Z"
+   "stand_zeit": "2026-12-11T19:26:55Z"
   },
   "#GPCQPUQ0Q": {
    "name": "WB Teewurst₄",
-   "clan": "Würstchenbude",
+   "clan": "Wurstbude",
    "th": 19,
    "cs_kriege": [
-    "#2JYURYLCL|#2G0U2RJQ8",
-    "#2JYURYLCL|#2J02CC209"
+    "#2LCGGC22L|#2CPG2Y9VJ",
+    "#2GCY99PGR|#8CQ9JY09",
+    "#2LCGGC22L|#PCGY9LL2",
+    "#2LCGGC22L|#298QPUCCC"
    ],
    "cw30": {
     "th": 19,
-    "hits": 1,
-    "triples": 1,
-    "stars": 3,
+    "hits": 5,
+    "triples": 5,
+    "stars": 15,
     "avg_stars": 3,
     "triple_rate": 100,
     "by_th": {
      "19": {
-      "hits": 1,
-      "triples": 1,
-      "stars": 3
+      "hits": 5,
+      "triples": 5,
+      "stars": 15
      }
     }
    },
    "cw180": {
     "th": 19,
     "hits": 15,
-    "triples": 11,
-    "stars": 39,
-    "avg_stars": 2.6,
-    "triple_rate": 73.3,
+    "triples": 12,
+    "stars": 40,
+    "avg_stars": 2.667,
+    "triple_rate": 80,
     "by_th": {
      "18": {
-      "hits": 14,
-      "triples": 10,
-      "stars": 36
+      "hits": 10,
+      "triples": 7,
+      "stars": 25
      },
      "19": {
-      "hits": 1,
-      "triples": 1,
-      "stars": 3
+      "hits": 5,
+      "triples": 5,
+      "stars": 15
      }
     }
    },
    "cwl60": {
     "th": 19,
-    "hits": 12,
-    "triples": 12,
-    "stars": 36,
+    "hits": 11,
+    "triples": 11,
+    "stars": 33,
     "avg_stars": 3,
     "triple_rate": 100,
     "by_th": {
      "18": {
-      "hits": 12,
-      "triples": 12,
-      "stars": 36
+      "hits": 5,
+      "triples": 5,
+      "stars": 15
+     },
+     "19": {
+      "hits": 6,
+      "triples": 6,
+      "stars": 18
      }
     }
    },
    "cwl180": {
     "th": 19,
-    "hits": 43,
-    "triples": 41,
-    "stars": 127,
-    "avg_stars": 2.953,
-    "triple_rate": 95.3,
+    "hits": 42,
+    "triples": 42,
+    "stars": 126,
+    "avg_stars": 3,
+    "triple_rate": 100,
     "by_th": {
      "18": {
-      "hits": 43,
-      "triples": 41,
-      "stars": 127
+      "hits": 36,
+      "triples": 36,
+      "stars": 108
+     },
+     "19": {
+      "hits": 6,
+      "triples": 6,
+      "stars": 18
      }
     }
    },
    "letzte_cwl": {
-    "saison": "2026-11",
+    "saison": "2026-12",
     "clan": "Wurstbude",
     "clantag": "#2LCGGC22L",
     "liga": "Champion League I",
-    "kriege": 5,
-    "angriffe": 5,
-    "sterne": 15,
-    "dreier": 5
+    "kriege": 6,
+    "angriffe": 6,
+    "sterne": 18,
+    "dreier": 6
    },
    "cwl_saisons": [
+    {
+     "saison": "2026-12",
+     "clan": "Wurstbude",
+     "clantag": "#2LCGGC22L",
+     "liga": "Champion 1",
+     "angriffe": 6,
+     "sterne": 18,
+     "dreier": 6
+    },
     {
      "saison": "2026-11",
      "clan": "Wurstbude",
@@ -3193,63 +3532,58 @@
      "angriffe": 7,
      "sterne": 21,
      "dreier": 7
-    },
-    {
-     "saison": "2026-09",
-     "clan": "Wurstbude",
-     "clantag": "#2LCGGC22L",
-     "liga": "Champion 1",
-     "angriffe": 3,
-     "sterne": 9,
-     "dreier": 3
     }
    ],
-   "stand_zeit": "2026-11-23T11:52:27Z"
+   "stand_zeit": "2026-12-11T19:26:55Z"
   },
   "#GQGQJR2RR": {
    "name": "e-gamer 427",
-   "clan": "Wursttheke",
+   "clan": "Wurstfabrik",
    "th": 13,
+   "cs_kriege": [
+    "#2GCY99PGR|#8CQ9JY09"
+   ],
    "cw30": {
     "th": 13,
-    "hits": 1,
-    "triples": 1,
-    "stars": 3,
-    "avg_stars": 3.0,
-    "triple_rate": 100.0,
+    "hits": 2,
+    "triples": 2,
+    "stars": 6,
+    "avg_stars": 3,
+    "triple_rate": 100,
     "by_th": {
      "13": {
-      "hits": 1,
-      "triples": 1,
-      "stars": 3
+      "hits": 2,
+      "triples": 2,
+      "stars": 6
      }
     }
    },
    "cw180": {
     "th": 13,
-    "hits": 1,
-    "triples": 1,
-    "stars": 3,
-    "avg_stars": 3.0,
-    "triple_rate": 100.0,
+    "hits": 2,
+    "triples": 2,
+    "stars": 6,
+    "avg_stars": 3,
+    "triple_rate": 100,
     "by_th": {
      "13": {
-      "hits": 1,
-      "triples": 1,
-      "stars": 3
+      "hits": 2,
+      "triples": 2,
+      "stars": 6
      }
     }
    },
+   "letzte_cwl": {
+    "saison": "2026-03",
+    "clan": "f2pfeuchtmüller",
+    "clantag": "#2JJ02CQQ8",
+    "liga": "Silver League I",
+    "kriege": 5,
+    "angriffe": 5,
+    "sterne": 14,
+    "dreier": 4
+   },
    "cwl_saisons": [
-    {
-     "saison": "2026-04",
-     "clan": "Eisernes Kreuz",
-     "clantag": "#2Q9UYJQGJ",
-     "liga": "Silber 2",
-     "angriffe": 0,
-     "sterne": 0,
-     "dreier": 0
-    },
     {
      "saison": "2026-03",
      "clan": "f2pfeuchtmüller",
@@ -3268,86 +3602,114 @@
      "sterne": 19,
      "dreier": 6
     }
-   ]
+   ],
+   "stand_zeit": "2026-12-11T19:26:55Z"
   },
   "#GURVV2R9L": {
    "name": "OmegaFlex",
-   "clan": "Wurstbude",
+   "clan": "Würstchenbude",
    "th": 19,
    "cs_kriege": [
-    "#2LCGGC22L|#22LCUV0P"
+    "#2JYURYLCL|#8PGU2PUU",
+    "#2GCY99PGR|#8CQ9JY09",
+    "#2JYURYLCL|#2LRU8YC82",
+    "#2JYURYLCL|#V2229YQV"
    ],
    "cw30": {
     "th": 19,
-    "hits": 5,
-    "triples": 2,
-    "stars": 12,
-    "avg_stars": 2.4,
-    "triple_rate": 40,
+    "hits": 4,
+    "triples": 3,
+    "stars": 11,
+    "avg_stars": 2.75,
+    "triple_rate": 75,
     "by_th": {
-     "18": {
-      "hits": 5,
-      "triples": 2,
-      "stars": 12
+     "19": {
+      "hits": 4,
+      "triples": 3,
+      "stars": 11
      }
     }
    },
    "cw180": {
     "th": 19,
-    "hits": 42,
-    "triples": 20,
-    "stars": 104,
-    "avg_stars": 2.476,
-    "triple_rate": 47.6,
+    "hits": 44,
+    "triples": 21,
+    "stars": 109,
+    "avg_stars": 2.477,
+    "triple_rate": 47.7,
     "by_th": {
      "18": {
-      "hits": 42,
-      "triples": 20,
-      "stars": 104
+      "hits": 40,
+      "triples": 18,
+      "stars": 98
+     },
+     "19": {
+      "hits": 4,
+      "triples": 3,
+      "stars": 11
      }
     }
    },
    "cwl60": {
     "th": 19,
-    "hits": 14,
-    "triples": 14,
-    "stars": 42,
-    "avg_stars": 3,
-    "triple_rate": 100,
+    "hits": 12,
+    "triples": 11,
+    "stars": 35,
+    "avg_stars": 2.917,
+    "triple_rate": 91.7,
     "by_th": {
      "18": {
-      "hits": 14,
-      "triples": 14,
-      "stars": 42
+      "hits": 7,
+      "triples": 7,
+      "stars": 21
+     },
+     "19": {
+      "hits": 5,
+      "triples": 4,
+      "stars": 14
      }
     }
    },
    "cwl180": {
     "th": 19,
-    "hits": 42,
-    "triples": 39,
-    "stars": 123,
-    "avg_stars": 2.929,
-    "triple_rate": 92.9,
+    "hits": 45,
+    "triples": 41,
+    "stars": 131,
+    "avg_stars": 2.911,
+    "triple_rate": 91.1,
     "by_th": {
      "18": {
-      "hits": 42,
-      "triples": 39,
-      "stars": 123
+      "hits": 40,
+      "triples": 37,
+      "stars": 117
+     },
+     "19": {
+      "hits": 5,
+      "triples": 4,
+      "stars": 14
      }
     }
    },
    "letzte_cwl": {
-    "saison": "2026-11",
+    "saison": "2026-12",
     "clan": "Würstchenbude",
     "clantag": "#2JYURYLCL",
     "liga": "Champion League III",
     "kriege": 7,
     "angriffe": 7,
-    "sterne": 21,
-    "dreier": 7
+    "sterne": 20,
+    "dreier": 6
    },
    "cwl_saisons": [
+    {
+     "saison": "2026-12",
+     "clan": "Würstchenbude",
+     "clantag": "#2JYURYLCL",
+     "liga": "Champion 3",
+     "angriffe": 7,
+     "sterne": 20,
+     "dreier": 6
+    },
     {
      "saison": "2026-11",
      "clan": "Würstchenbude",
@@ -3365,63 +3727,56 @@
      "angriffe": 7,
      "sterne": 21,
      "dreier": 7
-    },
-    {
-     "saison": "2026-09",
-     "clan": "Würstchenbude",
-     "clantag": "#2JYURYLCL",
-     "liga": "Meister 1",
-     "angriffe": 7,
-     "sterne": 21,
-     "dreier": 7
     }
    ],
-   "stand_zeit": "2026-11-23T11:52:27Z"
+   "stand_zeit": "2026-12-11T19:26:55Z"
   },
   "#GYPJPGR00": {
    "name": "Braynar",
    "clan": "Wurstbude",
    "th": 19,
    "cs_kriege": [
-    "#2LCGGC22L|#22LCUV0P"
+    "#2LCGGC22L|#2CPG2Y9VJ",
+    "#2LCGGC22L|#PCGY9LL2",
+    "#2LCGGC22L|#298QPUCCC"
    ],
    "cw30": {
     "th": 19,
-    "hits": 8,
-    "triples": 8,
-    "stars": 24,
-    "avg_stars": 3,
-    "triple_rate": 100,
+    "hits": 10,
+    "triples": 9,
+    "stars": 29,
+    "avg_stars": 2.9,
+    "triple_rate": 90,
     "by_th": {
      "18": {
-      "hits": 6,
-      "triples": 6,
-      "stars": 18
-     },
-     "19": {
       "hits": 2,
       "triples": 2,
       "stars": 6
+     },
+     "19": {
+      "hits": 8,
+      "triples": 7,
+      "stars": 23
      }
     }
    },
    "cw180": {
     "th": 19,
-    "hits": 59,
-    "triples": 50,
-    "stars": 167,
-    "avg_stars": 2.831,
-    "triple_rate": 84.7,
+    "hits": 61,
+    "triples": 53,
+    "stars": 174,
+    "avg_stars": 2.852,
+    "triple_rate": 86.9,
     "by_th": {
      "18": {
-      "hits": 57,
-      "triples": 48,
-      "stars": 161
+      "hits": 53,
+      "triples": 46,
+      "stars": 151
      },
      "19": {
-      "hits": 2,
-      "triples": 2,
-      "stars": 6
+      "hits": 8,
+      "triples": 7,
+      "stars": 23
      }
     }
    },
@@ -3429,43 +3784,62 @@
     "th": 19,
     "hits": 14,
     "triples": 13,
-    "stars": 41,
-    "avg_stars": 2.929,
+    "stars": 40,
+    "avg_stars": 2.857,
     "triple_rate": 92.9,
     "by_th": {
      "18": {
-      "hits": 14,
-      "triples": 13,
-      "stars": 41
+      "hits": 7,
+      "triples": 7,
+      "stars": 21
+     },
+     "19": {
+      "hits": 7,
+      "triples": 6,
+      "stars": 19
      }
     }
    },
    "cwl180": {
     "th": 19,
     "hits": 48,
-    "triples": 42,
-    "stars": 138,
-    "avg_stars": 2.875,
-    "triple_rate": 87.5,
+    "triples": 41,
+    "stars": 136,
+    "avg_stars": 2.833,
+    "triple_rate": 85.4,
     "by_th": {
      "18": {
-      "hits": 48,
-      "triples": 42,
-      "stars": 138
+      "hits": 41,
+      "triples": 35,
+      "stars": 117
+     },
+     "19": {
+      "hits": 7,
+      "triples": 6,
+      "stars": 19
      }
     }
    },
    "letzte_cwl": {
-    "saison": "2026-11",
+    "saison": "2026-12",
     "clan": "Wurstbude",
     "clantag": "#2LCGGC22L",
     "liga": "Champion League I",
     "kriege": 7,
     "angriffe": 7,
-    "sterne": 21,
-    "dreier": 7
+    "sterne": 19,
+    "dreier": 6
    },
    "cwl_saisons": [
+    {
+     "saison": "2026-12",
+     "clan": "Wurstbude",
+     "clantag": "#2LCGGC22L",
+     "liga": "Champion 1",
+     "angriffe": 7,
+     "sterne": 19,
+     "dreier": 6
+    },
     {
      "saison": "2026-11",
      "clan": "Wurstbude",
@@ -3483,63 +3857,56 @@
      "angriffe": 7,
      "sterne": 20,
      "dreier": 6
-    },
-    {
-     "saison": "2026-09",
-     "clan": "Würstchenbude",
-     "clantag": "#2JYURYLCL",
-     "liga": "Meister 1",
-     "angriffe": 7,
-     "sterne": 21,
-     "dreier": 7
     }
    ],
-   "stand_zeit": "2026-11-23T11:52:27Z"
+   "stand_zeit": "2026-12-11T19:26:55Z"
   },
   "#J90CCPC0": {
    "name": "WB Lukas",
-   "clan": "Wurstbude",
+   "clan": "Würstchenbude",
    "th": 19,
    "cs_kriege": [
-    "#2LCGGC22L|#22LCUV0P"
+    "#2JYURYLCL|#8PGU2PUU",
+    "#2JYURYLCL|#2LRU8YC82",
+    "#2JYURYLCL|#V2229YQV"
    ],
    "cw30": {
     "th": 19,
-    "hits": 5,
-    "triples": 1,
-    "stars": 9,
-    "avg_stars": 1.8,
-    "triple_rate": 20,
+    "hits": 9,
+    "triples": 3,
+    "stars": 19,
+    "avg_stars": 2.111,
+    "triple_rate": 33.3,
     "by_th": {
      "18": {
-      "hits": 4,
-      "triples": 1,
-      "stars": 8
+      "hits": 2,
+      "triples": 0,
+      "stars": 3
      },
      "19": {
-      "hits": 1,
-      "triples": 0,
-      "stars": 1
+      "hits": 7,
+      "triples": 3,
+      "stars": 16
      }
     }
    },
    "cw180": {
     "th": 19,
-    "hits": 50,
-    "triples": 32,
-    "stars": 126,
-    "avg_stars": 2.52,
-    "triple_rate": 64,
+    "hits": 52,
+    "triples": 33,
+    "stars": 132,
+    "avg_stars": 2.538,
+    "triple_rate": 63.5,
     "by_th": {
      "18": {
-      "hits": 49,
-      "triples": 32,
-      "stars": 125
+      "hits": 45,
+      "triples": 30,
+      "stars": 116
      },
      "19": {
-      "hits": 1,
-      "triples": 0,
-      "stars": 1
+      "hits": 7,
+      "triples": 3,
+      "stars": 16
      }
     }
    },
@@ -3552,9 +3919,14 @@
     "triple_rate": 85.7,
     "by_th": {
      "18": {
-      "hits": 14,
-      "triples": 12,
-      "stars": 40
+      "hits": 7,
+      "triples": 6,
+      "stars": 20
+     },
+     "19": {
+      "hits": 7,
+      "triples": 6,
+      "stars": 20
      }
     }
    },
@@ -3567,14 +3939,19 @@
     "triple_rate": 80.5,
     "by_th": {
      "18": {
-      "hits": 41,
-      "triples": 33,
-      "stars": 115
+      "hits": 34,
+      "triples": 27,
+      "stars": 95
+     },
+     "19": {
+      "hits": 7,
+      "triples": 6,
+      "stars": 20
      }
     }
    },
    "letzte_cwl": {
-    "saison": "2026-11",
+    "saison": "2026-12",
     "clan": "Würstchenbude",
     "clantag": "#2JYURYLCL",
     "liga": "Champion League III",
@@ -3584,6 +3961,15 @@
     "dreier": 6
    },
    "cwl_saisons": [
+    {
+     "saison": "2026-12",
+     "clan": "Würstchenbude",
+     "clantag": "#2JYURYLCL",
+     "liga": "Champion 3",
+     "angriffe": 7,
+     "sterne": 20,
+     "dreier": 6
+    },
     {
      "saison": "2026-11",
      "clan": "Würstchenbude",
@@ -3601,38 +3987,31 @@
      "angriffe": 7,
      "sterne": 20,
      "dreier": 6
-    },
-    {
-     "saison": "2026-09",
-     "clan": "Würstchenbude",
-     "clantag": "#2JYURYLCL",
-     "liga": "Meister 1",
-     "angriffe": 6,
-     "sterne": 16,
-     "dreier": 4
     }
    ],
-   "stand_zeit": "2026-11-23T11:52:27Z"
+   "stand_zeit": "2026-12-11T19:26:55Z"
   },
   "#L02YUGQL": {
    "name": "ッмεмεптσ мσяıッ",
-   "clan": "Wurstbude",
+   "clan": "Würstchenbude",
    "th": 19,
    "cs_kriege": [
-    "#2LCGGC22L|#22LCUV0P"
+    "#2JYURYLCL|#8PGU2PUU",
+    "#2JYURYLCL|#2LRU8YC82",
+    "#2JYURYLCL|#V2229YQV"
    ],
    "cw30": {
     "th": 19,
-    "hits": 7,
-    "triples": 4,
-    "stars": 18,
-    "avg_stars": 2.571,
-    "triple_rate": 57.1,
+    "hits": 3,
+    "triples": 2,
+    "stars": 8,
+    "avg_stars": 2.667,
+    "triple_rate": 66.7,
     "by_th": {
      "18": {
-      "hits": 6,
-      "triples": 3,
-      "stars": 15
+      "hits": 2,
+      "triples": 1,
+      "stars": 5
      },
      "19": {
       "hits": 1,
@@ -3643,16 +4022,16 @@
    },
    "cw180": {
     "th": 19,
-    "hits": 73,
-    "triples": 55,
-    "stars": 200,
-    "avg_stars": 2.74,
-    "triple_rate": 75.3,
+    "hits": 62,
+    "triples": 46,
+    "stars": 170,
+    "avg_stars": 2.742,
+    "triple_rate": 74.2,
     "by_th": {
      "18": {
-      "hits": 72,
-      "triples": 54,
-      "stars": 197
+      "hits": 61,
+      "triples": 45,
+      "stars": 167
      },
      "19": {
       "hits": 1,
@@ -3663,45 +4042,64 @@
    },
    "cwl60": {
     "th": 19,
-    "hits": 12,
-    "triples": 10,
-    "stars": 33,
-    "avg_stars": 2.75,
-    "triple_rate": 83.3,
+    "hits": 11,
+    "triples": 9,
+    "stars": 31,
+    "avg_stars": 2.818,
+    "triple_rate": 81.8,
     "by_th": {
      "18": {
-      "hits": 12,
-      "triples": 10,
-      "stars": 33
+      "hits": 5,
+      "triples": 4,
+      "stars": 14
+     },
+     "19": {
+      "hits": 6,
+      "triples": 5,
+      "stars": 17
      }
     }
    },
    "cwl180": {
     "th": 19,
-    "hits": 44,
-    "triples": 34,
-    "stars": 120,
-    "avg_stars": 2.727,
-    "triple_rate": 77.3,
+    "hits": 43,
+    "triples": 33,
+    "stars": 117,
+    "avg_stars": 2.721,
+    "triple_rate": 76.7,
     "by_th": {
      "18": {
-      "hits": 44,
-      "triples": 34,
-      "stars": 120
+      "hits": 37,
+      "triples": 28,
+      "stars": 100
+     },
+     "19": {
+      "hits": 6,
+      "triples": 5,
+      "stars": 17
      }
     }
    },
    "letzte_cwl": {
-    "saison": "2026-11",
+    "saison": "2026-12",
     "clan": "Würstchenbude",
     "clantag": "#2JYURYLCL",
     "liga": "Champion League III",
-    "kriege": 5,
-    "angriffe": 5,
-    "sterne": 14,
-    "dreier": 4
+    "kriege": 7,
+    "angriffe": 7,
+    "sterne": 20,
+    "dreier": 6
    },
    "cwl_saisons": [
+    {
+     "saison": "2026-12",
+     "clan": "Würstchenbude",
+     "clantag": "#2JYURYLCL",
+     "liga": "Champion 3",
+     "angriffe": 7,
+     "sterne": 20,
+     "dreier": 6
+    },
     {
      "saison": "2026-11",
      "clan": "Würstchenbude",
@@ -3719,18 +4117,9 @@
      "angriffe": 7,
      "sterne": 19,
      "dreier": 6
-    },
-    {
-     "saison": "2026-09",
-     "clan": "Würstchenbude",
-     "clantag": "#2JYURYLCL",
-     "liga": "Meister 1",
-     "angriffe": 7,
-     "sterne": 19,
-     "dreier": 5
     }
    ],
-   "stand_zeit": "2026-11-23T11:52:27Z"
+   "stand_zeit": "2026-12-11T19:26:55Z"
   },
   "#LC8890LGJ": {
    "name": "「BTR」TIMOLINO",
@@ -3838,37 +4227,20 @@
   },
   "#LC98P20YY": {
    "name": "WB™ NikolaySa❄️",
-   "clan": "Wursttheke",
-   "th": 18,
-   "cs_kriege": [],
-   "cw30": {
-    "th": 18,
-    "hits": 3,
-    "triples": 0,
-    "stars": 5,
-    "avg_stars": 1.667,
-    "triple_rate": 0,
-    "by_th": {
-     "18": {
-      "hits": 3,
-      "triples": 0,
-      "stars": 5
-     }
-    }
-   },
+   "clan": "Get Clapped!",
+   "th": 19,
+   "cs_kriege": [
+    "#2GRY89U9U|#GQJCCJY8",
+    "#2GRY89U9U|#20CUUGQ90"
+   ],
    "cw180": {
-    "th": 18,
-    "hits": 50,
-    "triples": 30,
-    "stars": 124,
-    "avg_stars": 2.48,
-    "triple_rate": 60,
+    "th": 19,
+    "hits": 49,
+    "triples": 29,
+    "stars": 121,
+    "avg_stars": 2.469,
+    "triple_rate": 59.2,
     "by_th": {
-     "17": {
-      "hits": 1,
-      "triples": 1,
-      "stars": 3
-     },
      "18": {
       "hits": 49,
       "triples": 29,
@@ -3877,7 +4249,7 @@
     }
    },
    "cwl60": {
-    "th": 18,
+    "th": 19,
     "hits": 11,
     "triples": 6,
     "stars": 28,
@@ -3885,38 +4257,57 @@
     "triple_rate": 54.5,
     "by_th": {
      "18": {
-      "hits": 11,
-      "triples": 6,
-      "stars": 28
+      "hits": 6,
+      "triples": 4,
+      "stars": 16
+     },
+     "19": {
+      "hits": 5,
+      "triples": 2,
+      "stars": 12
      }
     }
    },
    "cwl180": {
-    "th": 18,
-    "hits": 24,
-    "triples": 17,
-    "stars": 65,
-    "avg_stars": 2.708,
-    "triple_rate": 70.8,
+    "th": 19,
+    "hits": 29,
+    "triples": 19,
+    "stars": 77,
+    "avg_stars": 2.655,
+    "triple_rate": 65.5,
     "by_th": {
      "18": {
       "hits": 24,
       "triples": 17,
       "stars": 65
+     },
+     "19": {
+      "hits": 5,
+      "triples": 2,
+      "stars": 12
      }
     }
    },
    "letzte_cwl": {
-    "saison": "2026-11",
-    "clan": "Wursttheke",
-    "clantag": "#2C09CPYU8",
-    "liga": "Master League II",
+    "saison": "2026-12",
+    "clan": "Get Clapped!",
+    "clantag": "#2GRY89U9U",
+    "liga": "Master League I",
     "kriege": 6,
     "angriffe": 6,
-    "sterne": 16,
-    "dreier": 4
+    "sterne": 15,
+    "dreier": 3
    },
    "cwl_saisons": [
+    {
+     "saison": "2026-12",
+     "clan": "Get Clapped!",
+     "clantag": "#2GRY89U9U",
+     "liga": "Meister 1",
+     "angriffe": 6,
+     "sterne": 15,
+     "dreier": 3
+    },
     {
      "saison": "2026-11",
      "clan": "Wursttheke",
@@ -3934,58 +4325,61 @@
      "angriffe": 7,
      "sterne": 18,
      "dreier": 4
-    },
-    {
-     "saison": "2026-09",
-     "clan": "☢ᏴᎬᎪᏚᎢ ᎷᎾᎠᎬ ᎾƝ☢",
-     "clantag": "#U8CQPR9",
-     "liga": "Meister 1",
-     "angriffe": 4,
-     "sterne": 10,
-     "dreier": 2
     }
    ],
-   "stand_zeit": "2026-11-23T11:52:27Z"
+   "stand_zeit": "2026-12-11T19:26:55Z"
   },
   "#LGR90YRVQ": {
    "name": "Dragoran",
    "clan": "Wurstbude",
-   "th": 18,
+   "th": 19,
    "cs_kriege": [
-    "#2LCGGC22L|#22LCUV0P"
+    "#2LCGGC22L|#2CPG2Y9VJ",
+    "#2LCGGC22L|#PCGY9LL2",
+    "#2LCGGC22L|#298QPUCCC"
    ],
    "cw30": {
-    "th": 18,
-    "hits": 5,
-    "triples": 4,
-    "stars": 13,
-    "avg_stars": 2.6,
-    "triple_rate": 80,
+    "th": 19,
+    "hits": 6,
+    "triples": 6,
+    "stars": 18,
+    "avg_stars": 3,
+    "triple_rate": 100,
     "by_th": {
      "18": {
-      "hits": 5,
+      "hits": 2,
+      "triples": 2,
+      "stars": 6
+     },
+     "19": {
+      "hits": 4,
       "triples": 4,
-      "stars": 13
+      "stars": 12
      }
     }
    },
    "cw180": {
-    "th": 18,
-    "hits": 104,
-    "triples": 101,
-    "stars": 306,
-    "avg_stars": 2.942,
-    "triple_rate": 97.1,
+    "th": 19,
+    "hits": 94,
+    "triples": 91,
+    "stars": 276,
+    "avg_stars": 2.936,
+    "triple_rate": 96.8,
     "by_th": {
      "18": {
-      "hits": 104,
-      "triples": 101,
-      "stars": 306
+      "hits": 90,
+      "triples": 87,
+      "stars": 264
+     },
+     "19": {
+      "hits": 4,
+      "triples": 4,
+      "stars": 12
      }
     }
    },
    "cwl60": {
-    "th": 18,
+    "th": 19,
     "hits": 14,
     "triples": 14,
     "stars": 42,
@@ -3993,17 +4387,22 @@
     "triple_rate": 100,
     "by_th": {
      "18": {
-      "hits": 14,
-      "triples": 14,
-      "stars": 42
+      "hits": 7,
+      "triples": 7,
+      "stars": 21
+     },
+     "19": {
+      "hits": 7,
+      "triples": 7,
+      "stars": 21
      }
     }
    },
    "cwl180": {
-    "th": 18,
-    "hits": 14,
-    "triples": 14,
-    "stars": 42,
+    "th": 19,
+    "hits": 21,
+    "triples": 21,
+    "stars": 63,
     "avg_stars": 3,
     "triple_rate": 100,
     "by_th": {
@@ -4011,11 +4410,16 @@
       "hits": 14,
       "triples": 14,
       "stars": 42
+     },
+     "19": {
+      "hits": 7,
+      "triples": 7,
+      "stars": 21
      }
     }
    },
    "letzte_cwl": {
-    "saison": "2026-11",
+    "saison": "2026-12",
     "clan": "Wurstbude",
     "clantag": "#2LCGGC22L",
     "liga": "Champion League I",
@@ -4025,6 +4429,15 @@
     "dreier": 7
    },
    "cwl_saisons": [
+    {
+     "saison": "2026-12",
+     "clan": "Wurstbude",
+     "clantag": "#2LCGGC22L",
+     "liga": "Champion 1",
+     "angriffe": 7,
+     "sterne": 21,
+     "dreier": 7
+    },
     {
      "saison": "2026-11",
      "clan": "Wurstbude",
@@ -4042,18 +4455,9 @@
      "angriffe": 7,
      "sterne": 21,
      "dreier": 7
-    },
-    {
-     "saison": "2026-03",
-     "clan": "Anthrazit",
-     "clantag": "#2GPLC2GL8",
-     "liga": "Kristall 2",
-     "angriffe": 7,
-     "sterne": 21,
-     "dreier": 7
     }
    ],
-   "stand_zeit": "2026-11-23T11:52:27Z"
+   "stand_zeit": "2026-12-11T19:26:55Z"
   },
   "#LGUPGVJ8R": {
    "name": "Neymar Jr 10",
@@ -4179,7 +4583,9 @@
    "clan": "Wurstbude",
    "th": 19,
    "cs_kriege": [
-    "#2LCGGC22L|#22LCUV0P"
+    "#2LCGGC22L|#2CPG2Y9VJ",
+    "#2LCGGC22L|#PCGY9LL2",
+    "#2LCGGC22L|#298QPUCCC"
    ],
    "cw30": {
     "th": 19,
@@ -4190,78 +4596,97 @@
     "triple_rate": 90,
     "by_th": {
      "18": {
-      "hits": 8,
-      "triples": 7,
-      "stars": 23
-     },
-     "19": {
       "hits": 2,
       "triples": 2,
       "stars": 6
+     },
+     "19": {
+      "hits": 8,
+      "triples": 7,
+      "stars": 23
      }
     }
    },
    "cw180": {
     "th": 19,
-    "hits": 74,
-    "triples": 58,
-    "stars": 204,
-    "avg_stars": 2.757,
-    "triple_rate": 78.4,
+    "hits": 72,
+    "triples": 59,
+    "stars": 201,
+    "avg_stars": 2.792,
+    "triple_rate": 81.9,
     "by_th": {
      "18": {
-      "hits": 72,
-      "triples": 56,
-      "stars": 198
+      "hits": 64,
+      "triples": 52,
+      "stars": 178
      },
      "19": {
-      "hits": 2,
-      "triples": 2,
-      "stars": 6
+      "hits": 8,
+      "triples": 7,
+      "stars": 23
      }
     }
    },
    "cwl60": {
     "th": 19,
     "hits": 14,
-    "triples": 14,
-    "stars": 42,
-    "avg_stars": 3,
-    "triple_rate": 100,
+    "triples": 13,
+    "stars": 41,
+    "avg_stars": 2.929,
+    "triple_rate": 92.9,
     "by_th": {
      "18": {
-      "hits": 14,
-      "triples": 14,
-      "stars": 42
+      "hits": 7,
+      "triples": 7,
+      "stars": 21
+     },
+     "19": {
+      "hits": 7,
+      "triples": 6,
+      "stars": 20
      }
     }
    },
    "cwl180": {
     "th": 19,
-    "hits": 48,
-    "triples": 42,
-    "stars": 138,
-    "avg_stars": 2.875,
-    "triple_rate": 87.5,
+    "hits": 49,
+    "triples": 43,
+    "stars": 141,
+    "avg_stars": 2.878,
+    "triple_rate": 87.8,
     "by_th": {
      "18": {
-      "hits": 48,
-      "triples": 42,
-      "stars": 138
+      "hits": 42,
+      "triples": 37,
+      "stars": 121
+     },
+     "19": {
+      "hits": 7,
+      "triples": 6,
+      "stars": 20
      }
     }
    },
    "letzte_cwl": {
-    "saison": "2026-11",
+    "saison": "2026-12",
     "clan": "Wurstbude",
     "clantag": "#2LCGGC22L",
     "liga": "Champion League I",
     "kriege": 7,
     "angriffe": 7,
-    "sterne": 21,
-    "dreier": 7
+    "sterne": 20,
+    "dreier": 6
    },
    "cwl_saisons": [
+    {
+     "saison": "2026-12",
+     "clan": "Wurstbude",
+     "clantag": "#2LCGGC22L",
+     "liga": "Champion 1",
+     "angriffe": 7,
+     "sterne": 20,
+     "dreier": 6
+    },
     {
      "saison": "2026-11",
      "clan": "Wurstbude",
@@ -4279,39 +4704,23 @@
      "angriffe": 7,
      "sterne": 21,
      "dreier": 7
-    },
-    {
-     "saison": "2026-09",
-     "clan": "Wurstbude",
-     "clantag": "#2LCGGC22L",
-     "liga": "Champion 1",
-     "angriffe": 7,
-     "sterne": 20,
-     "dreier": 6
     }
    ],
-   "stand_zeit": "2026-11-23T11:52:27Z"
+   "stand_zeit": "2026-12-11T19:26:55Z"
   },
   "#LUL9YGJGP": {
    "name": "『VØID』",
    "clan": "Wurstbude",
    "th": 19,
-   "cs_kriege": [
-    "#2LCGGC22L|#22LCUV0P"
-   ],
+   "cs_kriege": [],
    "cw30": {
     "th": 19,
-    "hits": 4,
-    "triples": 1,
-    "stars": 7,
-    "avg_stars": 1.75,
-    "triple_rate": 25,
+    "hits": 2,
+    "triples": 0,
+    "stars": 2,
+    "avg_stars": 1,
+    "triple_rate": 0,
     "by_th": {
-     "18": {
-      "hits": 2,
-      "triples": 1,
-      "stars": 5
-     },
      "19": {
       "hits": 2,
       "triples": 0,
@@ -4321,16 +4730,16 @@
    },
    "cw180": {
     "th": 19,
-    "hits": 37,
-    "triples": 32,
-    "stars": 104,
-    "avg_stars": 2.811,
-    "triple_rate": 86.5,
+    "hits": 28,
+    "triples": 23,
+    "stars": 77,
+    "avg_stars": 2.75,
+    "triple_rate": 82.1,
     "by_th": {
      "18": {
-      "hits": 35,
-      "triples": 32,
-      "stars": 102
+      "hits": 26,
+      "triples": 23,
+      "stars": 75
      },
      "19": {
       "hits": 2,
@@ -4341,31 +4750,31 @@
    },
    "cwl60": {
     "th": 19,
-    "hits": 14,
-    "triples": 13,
-    "stars": 41,
-    "avg_stars": 2.929,
-    "triple_rate": 92.9,
+    "hits": 7,
+    "triples": 7,
+    "stars": 21,
+    "avg_stars": 3,
+    "triple_rate": 100,
     "by_th": {
      "18": {
-      "hits": 14,
-      "triples": 13,
-      "stars": 41
+      "hits": 7,
+      "triples": 7,
+      "stars": 21
      }
     }
    },
    "cwl180": {
     "th": 19,
-    "hits": 35,
-    "triples": 32,
-    "stars": 101,
-    "avg_stars": 2.886,
-    "triple_rate": 91.4,
+    "hits": 29,
+    "triples": 27,
+    "stars": 85,
+    "avg_stars": 2.931,
+    "triple_rate": 93.1,
     "by_th": {
      "18": {
-      "hits": 35,
-      "triples": 32,
-      "stars": 101
+      "hits": 29,
+      "triples": 27,
+      "stars": 85
      }
     }
    },
@@ -4408,84 +4817,112 @@
      "dreier": 5
     }
    ],
-   "stand_zeit": "2026-11-23T11:52:27Z"
+   "stand_zeit": "2026-12-11T19:26:55Z"
   },
   "#PG0JJ9U": {
    "name": "Alex",
-   "clan": "Würstchenbude",
-   "th": 18,
-   "cs_kriege": [],
+   "clan": "Get Clapped!",
+   "th": 19,
+   "cs_kriege": [
+    "#2GRY89U9U|#GQJCCJY8",
+    "#2GRY89U9U|#20CUUGQ90",
+    "#2GRY89U9U|#2CU0QL2"
+   ],
    "cw30": {
-    "th": 18,
-    "hits": 1,
-    "triples": 0,
-    "stars": 2,
-    "avg_stars": 2,
-    "triple_rate": 0,
+    "th": 19,
+    "hits": 2,
+    "triples": 1,
+    "stars": 5,
+    "avg_stars": 2.5,
+    "triple_rate": 50,
     "by_th": {
-     "18": {
-      "hits": 1,
-      "triples": 0,
-      "stars": 2
+     "19": {
+      "hits": 2,
+      "triples": 1,
+      "stars": 5
      }
     }
    },
    "cw180": {
-    "th": 18,
-    "hits": 28,
-    "triples": 17,
-    "stars": 68,
-    "avg_stars": 2.429,
-    "triple_rate": 60.7,
+    "th": 19,
+    "hits": 24,
+    "triples": 14,
+    "stars": 59,
+    "avg_stars": 2.458,
+    "triple_rate": 58.3,
     "by_th": {
      "18": {
-      "hits": 28,
-      "triples": 17,
-      "stars": 68
+      "hits": 22,
+      "triples": 13,
+      "stars": 54
+     },
+     "19": {
+      "hits": 2,
+      "triples": 1,
+      "stars": 5
      }
     }
    },
    "cwl60": {
-    "th": 18,
+    "th": 19,
     "hits": 11,
-    "triples": 7,
-    "stars": 29,
-    "avg_stars": 2.636,
-    "triple_rate": 63.6,
+    "triples": 8,
+    "stars": 30,
+    "avg_stars": 2.727,
+    "triple_rate": 72.7,
     "by_th": {
      "18": {
-      "hits": 11,
-      "triples": 7,
-      "stars": 29
+      "hits": 4,
+      "triples": 2,
+      "stars": 10
+     },
+     "19": {
+      "hits": 7,
+      "triples": 6,
+      "stars": 20
      }
     }
    },
    "cwl180": {
-    "th": 18,
+    "th": 19,
     "hits": 44,
     "triples": 34,
-    "stars": 121,
-    "avg_stars": 2.75,
+    "stars": 122,
+    "avg_stars": 2.773,
     "triple_rate": 77.3,
     "by_th": {
      "18": {
-      "hits": 44,
-      "triples": 34,
-      "stars": 121
+      "hits": 37,
+      "triples": 28,
+      "stars": 102
+     },
+     "19": {
+      "hits": 7,
+      "triples": 6,
+      "stars": 20
      }
     }
    },
    "letzte_cwl": {
-    "saison": "2026-11",
-    "clan": "Würstchenbude",
-    "clantag": "#2JYURYLCL",
-    "liga": "Champion League III",
-    "kriege": 5,
-    "angriffe": 5,
-    "sterne": 13,
-    "dreier": 3
+    "saison": "2026-12",
+    "clan": "Get Clapped!",
+    "clantag": "#2GRY89U9U",
+    "liga": "Master League I",
+    "kriege": 7,
+    "angriffe": 7,
+    "sterne": 20,
+    "dreier": 6
    },
    "cwl_saisons": [
+    {
+     "saison": "2026-12",
+     "clan": "Get Clapped!",
+     "clantag": "#2GRY89U9U",
+     "liga": "Meister 1",
+     "angriffe": 7,
+     "sterne": 20,
+     "dreier": 6
+    },
     {
      "saison": "2026-11",
      "clan": "Würstchenbude",
@@ -4503,98 +4940,102 @@
      "angriffe": 7,
      "sterne": 19,
      "dreier": 5
-    },
-    {
-     "saison": "2026-09",
-     "clan": "Würstchenbude",
-     "clantag": "#2JYURYLCL",
-     "liga": "Meister 1",
-     "angriffe": 5,
-     "sterne": 12,
-     "dreier": 2
     }
    ],
-   "stand_zeit": "2026-11-23T11:52:27Z"
+   "stand_zeit": "2026-12-11T19:26:55Z"
   },
   "#PJL2V290P": {
    "name": "Nasenelf",
    "clan": "Wurstbude",
    "th": 19,
    "cs_kriege": [
-    "#2LCGGC22L|#22LCUV0P"
+    "#2LCGGC22L|#2CPG2Y9VJ",
+    "#2GCY99PGR|#8CQ9JY09",
+    "#2LCGGC22L|#PCGY9LL2",
+    "#2LCGGC22L|#298QPUCCC"
    ],
    "cw30": {
     "th": 19,
-    "hits": 10,
-    "triples": 7,
-    "stars": 26,
-    "avg_stars": 2.6,
-    "triple_rate": 70,
+    "hits": 8,
+    "triples": 6,
+    "stars": 21,
+    "avg_stars": 2.625,
+    "triple_rate": 75,
     "by_th": {
      "18": {
-      "hits": 8,
-      "triples": 5,
-      "stars": 20
-     },
-     "19": {
       "hits": 2,
       "triples": 2,
       "stars": 6
+     },
+     "19": {
+      "hits": 6,
+      "triples": 4,
+      "stars": 15
      }
     }
    },
    "cw180": {
     "th": 19,
-    "hits": 55,
+    "hits": 57,
     "triples": 49,
-    "stars": 158,
-    "avg_stars": 2.873,
-    "triple_rate": 89.1,
+    "stars": 161,
+    "avg_stars": 2.825,
+    "triple_rate": 86,
     "by_th": {
      "18": {
-      "hits": 53,
-      "triples": 47,
-      "stars": 152
+      "hits": 51,
+      "triples": 45,
+      "stars": 146
      },
      "19": {
-      "hits": 2,
-      "triples": 2,
-      "stars": 6
+      "hits": 6,
+      "triples": 4,
+      "stars": 15
      }
     }
    },
    "cwl60": {
     "th": 19,
     "hits": 14,
-    "triples": 13,
-    "stars": 41,
-    "avg_stars": 2.929,
-    "triple_rate": 92.9,
+    "triples": 14,
+    "stars": 42,
+    "avg_stars": 3,
+    "triple_rate": 100,
     "by_th": {
      "18": {
-      "hits": 14,
-      "triples": 13,
-      "stars": 41
+      "hits": 7,
+      "triples": 7,
+      "stars": 21
+     },
+     "19": {
+      "hits": 7,
+      "triples": 7,
+      "stars": 21
      }
     }
    },
    "cwl180": {
     "th": 19,
-    "hits": 35,
-    "triples": 30,
-    "stars": 99,
-    "avg_stars": 2.829,
-    "triple_rate": 85.7,
+    "hits": 37,
+    "triples": 32,
+    "stars": 105,
+    "avg_stars": 2.838,
+    "triple_rate": 86.5,
     "by_th": {
      "18": {
-      "hits": 35,
-      "triples": 30,
-      "stars": 99
+      "hits": 30,
+      "triples": 25,
+      "stars": 84
+     },
+     "19": {
+      "hits": 7,
+      "triples": 7,
+      "stars": 21
      }
     }
    },
    "letzte_cwl": {
-    "saison": "2026-11",
+    "saison": "2026-12",
     "clan": "Wurstbude",
     "clantag": "#2LCGGC22L",
     "liga": "Champion League I",
@@ -4604,6 +5045,15 @@
     "dreier": 7
    },
    "cwl_saisons": [
+    {
+     "saison": "2026-12",
+     "clan": "Wurstbude",
+     "clantag": "#2LCGGC22L",
+     "liga": "Champion 1",
+     "angriffe": 7,
+     "sterne": 21,
+     "dreier": 7
+    },
     {
      "saison": "2026-11",
      "clan": "Wurstbude",
@@ -4621,38 +5071,31 @@
      "angriffe": 7,
      "sterne": 20,
      "dreier": 6
-    },
-    {
-     "saison": "2026-09",
-     "clan": "German Monkeys",
-     "clantag": "#2GQJJ0RYQ",
-     "liga": "Champion 2",
-     "angriffe": 7,
-     "sterne": 19,
-     "dreier": 5
     }
    ],
-   "stand_zeit": "2026-11-23T11:52:27Z"
+   "stand_zeit": "2026-12-11T19:26:55Z"
   },
   "#PRUPJL0Q9": {
    "name": "⛥ɱσʂƚɯαɳƚȥ⛥ッ",
-   "clan": "Wurstbude",
+   "clan": "Würstchenbude",
    "th": 19,
    "cs_kriege": [
-    "#2LCGGC22L|#22LCUV0P"
+    "#2JYURYLCL|#8PGU2PUU",
+    "#2JYURYLCL|#2LRU8YC82",
+    "#2JYURYLCL|#V2229YQV"
    ],
    "cw30": {
     "th": 19,
-    "hits": 8,
-    "triples": 5,
-    "stars": 21,
-    "avg_stars": 2.625,
-    "triple_rate": 62.5,
+    "hits": 4,
+    "triples": 2,
+    "stars": 10,
+    "avg_stars": 2.5,
+    "triple_rate": 50,
     "by_th": {
      "18": {
-      "hits": 6,
-      "triples": 4,
-      "stars": 16
+      "hits": 2,
+      "triples": 1,
+      "stars": 5
      },
      "19": {
       "hits": 2,
@@ -4683,45 +5126,64 @@
    },
    "cwl60": {
     "th": 19,
-    "hits": 14,
-    "triples": 13,
-    "stars": 41,
-    "avg_stars": 2.929,
-    "triple_rate": 92.9,
+    "hits": 13,
+    "triples": 12,
+    "stars": 38,
+    "avg_stars": 2.923,
+    "triple_rate": 92.3,
     "by_th": {
      "18": {
-      "hits": 14,
-      "triples": 13,
-      "stars": 41
+      "hits": 7,
+      "triples": 6,
+      "stars": 20
+     },
+     "19": {
+      "hits": 6,
+      "triples": 6,
+      "stars": 18
      }
     }
    },
    "cwl180": {
     "th": 19,
-    "hits": 31,
-    "triples": 22,
-    "stars": 82,
-    "avg_stars": 2.645,
-    "triple_rate": 71,
+    "hits": 37,
+    "triples": 28,
+    "stars": 100,
+    "avg_stars": 2.703,
+    "triple_rate": 75.7,
     "by_th": {
      "18": {
       "hits": 31,
       "triples": 22,
       "stars": 82
+     },
+     "19": {
+      "hits": 6,
+      "triples": 6,
+      "stars": 18
      }
     }
    },
    "letzte_cwl": {
-    "saison": "2026-11",
+    "saison": "2026-12",
     "clan": "Würstchenbude",
     "clantag": "#2JYURYLCL",
     "liga": "Champion League III",
     "kriege": 7,
     "angriffe": 7,
-    "sterne": 20,
-    "dreier": 6
+    "sterne": 21,
+    "dreier": 7
    },
    "cwl_saisons": [
+    {
+     "saison": "2026-12",
+     "clan": "Würstchenbude",
+     "clantag": "#2JYURYLCL",
+     "liga": "Champion 3",
+     "angriffe": 7,
+     "sterne": 21,
+     "dreier": 7
+    },
     {
      "saison": "2026-11",
      "clan": "Würstchenbude",
@@ -4739,38 +5201,35 @@
      "angriffe": 7,
      "sterne": 21,
      "dreier": 7
-    },
-    {
-     "saison": "2026-09",
-     "clan": "German Monkeys",
-     "clantag": "#2GQJJ0RYQ",
-     "liga": "Champion 2",
-     "angriffe": 7,
-     "sterne": 18,
-     "dreier": 4
     }
    ],
-   "stand_zeit": "2026-11-23T11:52:27Z"
+   "stand_zeit": "2026-12-11T19:26:55Z"
   },
   "#PVPJ0VUC": {
    "name": "WB Freddy",
    "clan": "Wurstbude",
    "th": 19,
    "cs_kriege": [
-    "#2LCGGC22L|#22LCUV0P"
+    "#2LCGGC22L|#2CPG2Y9VJ",
+    "#2LCGGC22L|#PCGY9LL2"
    ],
    "cw30": {
     "th": 19,
-    "hits": 2,
-    "triples": 1,
-    "stars": 4,
-    "avg_stars": 2,
+    "hits": 6,
+    "triples": 3,
+    "stars": 14,
+    "avg_stars": 2.333,
     "triple_rate": 50,
     "by_th": {
      "18": {
       "hits": 2,
       "triples": 1,
       "stars": 4
+     },
+     "19": {
+      "hits": 4,
+      "triples": 2,
+      "stars": 10
      }
     }
    },
@@ -4778,58 +5237,82 @@
     "th": 19,
     "hits": 43,
     "triples": 27,
-    "stars": 110,
-    "avg_stars": 2.558,
+    "stars": 111,
+    "avg_stars": 2.581,
     "triple_rate": 62.8,
     "by_th": {
      "18": {
-      "hits": 43,
-      "triples": 27,
-      "stars": 110
+      "hits": 39,
+      "triples": 25,
+      "stars": 101
+     },
+     "19": {
+      "hits": 4,
+      "triples": 2,
+      "stars": 10
      }
     }
    },
    "cwl60": {
     "th": 19,
-    "hits": 14,
-    "triples": 14,
-    "stars": 42,
-    "avg_stars": 3,
-    "triple_rate": 100,
+    "hits": 12,
+    "triples": 10,
+    "stars": 34,
+    "avg_stars": 2.833,
+    "triple_rate": 83.3,
     "by_th": {
      "18": {
-      "hits": 14,
-      "triples": 14,
-      "stars": 42
+      "hits": 7,
+      "triples": 7,
+      "stars": 21
+     },
+     "19": {
+      "hits": 5,
+      "triples": 3,
+      "stars": 13
      }
     }
    },
    "cwl180": {
     "th": 19,
-    "hits": 48,
-    "triples": 39,
-    "stars": 134,
-    "avg_stars": 2.792,
-    "triple_rate": 81.3,
+    "hits": 46,
+    "triples": 40,
+    "stars": 132,
+    "avg_stars": 2.87,
+    "triple_rate": 87,
     "by_th": {
      "18": {
-      "hits": 48,
-      "triples": 39,
-      "stars": 134
+      "hits": 41,
+      "triples": 37,
+      "stars": 119
+     },
+     "19": {
+      "hits": 5,
+      "triples": 3,
+      "stars": 13
      }
     }
    },
    "letzte_cwl": {
-    "saison": "2026-11",
+    "saison": "2026-12",
     "clan": "Wurstbude",
     "clantag": "#2LCGGC22L",
     "liga": "Champion League I",
-    "kriege": 7,
-    "angriffe": 7,
-    "sterne": 21,
-    "dreier": 7
+    "kriege": 5,
+    "angriffe": 5,
+    "sterne": 13,
+    "dreier": 3
    },
    "cwl_saisons": [
+    {
+     "saison": "2026-12",
+     "clan": "Wurstbude",
+     "clantag": "#2LCGGC22L",
+     "liga": "Champion 1",
+     "angriffe": 5,
+     "sterne": 13,
+     "dreier": 3
+    },
     {
      "saison": "2026-11",
      "clan": "Wurstbude",
@@ -4847,107 +5330,119 @@
      "angriffe": 7,
      "sterne": 21,
      "dreier": 7
-    },
-    {
-     "saison": "2026-09",
-     "clan": "Wurstbude",
-     "clantag": "#2LCGGC22L",
-     "liga": "Champion 1",
-     "angriffe": 7,
-     "sterne": 21,
-     "dreier": 7
     }
    ],
-   "stand_zeit": "2026-11-23T11:52:27Z"
+   "stand_zeit": "2026-12-11T19:26:55Z"
   },
   "#Q9G2JL0U": {
    "name": "Flashbang",
-   "clan": "Wurstbude",
+   "clan": "Würstchenbude",
    "th": 19,
    "cs_kriege": [
-    "#2LCGGC22L|#22LCUV0P"
+    "#2JYURYLCL|#8PGU2PUU",
+    "#2JYURYLCL|#2LRU8YC82",
+    "#2JYURYLCL|#V2229YQV"
    ],
    "cw30": {
     "th": 19,
-    "hits": 8,
+    "hits": 10,
     "triples": 7,
-    "stars": 23,
-    "avg_stars": 2.875,
-    "triple_rate": 87.5,
+    "stars": 26,
+    "avg_stars": 2.6,
+    "triple_rate": 70,
     "by_th": {
      "18": {
-      "hits": 6,
-      "triples": 6,
-      "stars": 18
+      "hits": 4,
+      "triples": 4,
+      "stars": 12
      },
      "19": {
-      "hits": 2,
-      "triples": 1,
-      "stars": 5
+      "hits": 6,
+      "triples": 3,
+      "stars": 14
      }
     }
    },
    "cw180": {
     "th": 19,
-    "hits": 39,
+    "hits": 38,
     "triples": 33,
-    "stars": 111,
-    "avg_stars": 2.846,
-    "triple_rate": 84.6,
+    "stars": 108,
+    "avg_stars": 2.842,
+    "triple_rate": 86.8,
     "by_th": {
      "18": {
-      "hits": 37,
-      "triples": 32,
-      "stars": 106
+      "hits": 32,
+      "triples": 30,
+      "stars": 94
      },
      "19": {
-      "hits": 2,
-      "triples": 1,
-      "stars": 5
+      "hits": 6,
+      "triples": 3,
+      "stars": 14
      }
     }
    },
    "cwl60": {
     "th": 19,
     "hits": 14,
-    "triples": 14,
-    "stars": 42,
-    "avg_stars": 3,
-    "triple_rate": 100,
+    "triples": 11,
+    "stars": 39,
+    "avg_stars": 2.786,
+    "triple_rate": 78.6,
     "by_th": {
      "18": {
-      "hits": 14,
-      "triples": 14,
-      "stars": 42
+      "hits": 7,
+      "triples": 7,
+      "stars": 21
+     },
+     "19": {
+      "hits": 7,
+      "triples": 4,
+      "stars": 18
      }
     }
    },
    "cwl180": {
     "th": 19,
     "hits": 45,
-    "triples": 42,
-    "stars": 131,
-    "avg_stars": 2.911,
-    "triple_rate": 93.3,
+    "triples": 39,
+    "stars": 128,
+    "avg_stars": 2.844,
+    "triple_rate": 86.7,
     "by_th": {
      "18": {
-      "hits": 45,
-      "triples": 42,
-      "stars": 131
+      "hits": 38,
+      "triples": 35,
+      "stars": 110
+     },
+     "19": {
+      "hits": 7,
+      "triples": 4,
+      "stars": 18
      }
     }
    },
    "letzte_cwl": {
-    "saison": "2026-11",
-    "clan": "! ELITE !",
-    "clantag": "#2QCVU28QV",
-    "liga": "Champion League II",
+    "saison": "2026-12",
+    "clan": "Würstchenbude",
+    "clantag": "#2JYURYLCL",
+    "liga": "Champion League III",
     "kriege": 7,
     "angriffe": 7,
-    "sterne": 21,
-    "dreier": 7
+    "sterne": 18,
+    "dreier": 4
    },
    "cwl_saisons": [
+    {
+     "saison": "2026-12",
+     "clan": "Würstchenbude",
+     "clantag": "#2JYURYLCL",
+     "liga": "Champion 3",
+     "angriffe": 7,
+     "sterne": 18,
+     "dreier": 4
+    },
     {
      "saison": "2026-11",
      "clan": "! ELITE !",
@@ -4965,18 +5460,9 @@
      "angriffe": 7,
      "sterne": 21,
      "dreier": 7
-    },
-    {
-     "saison": "2026-09",
-     "clan": "WAR IMPERIUM",
-     "clantag": "#2QG2RVUCL",
-     "liga": "Champion 2",
-     "angriffe": 7,
-     "sterne": 19,
-     "dreier": 6
     }
    ],
-   "stand_zeit": "2026-11-23T11:52:27Z"
+   "stand_zeit": "2026-12-11T19:26:55Z"
   },
   "#QGJ0J8CYR": {
    "name": "G!B Rivella",
@@ -5099,33 +5585,35 @@
   },
   "#QJV8UUGRJ": {
    "name": "aaadd",
-   "clan": "Wurstbude",
+   "clan": "Würstchenbude",
    "th": 19,
    "cs_kriege": [
-    "#2LCGGC22L|#22LCUV0P"
+    "#2JYURYLCL|#8PGU2PUU",
+    "#2GCY99PGR|#8CQ9JY09",
+    "#2JYURYLCL|#V2229YQV"
    ],
    "cw30": {
     "th": 19,
-    "hits": 6,
-    "triples": 5,
-    "stars": 17,
-    "avg_stars": 2.833,
-    "triple_rate": 83.3,
+    "hits": 5,
+    "triples": 4,
+    "stars": 14,
+    "avg_stars": 2.8,
+    "triple_rate": 80,
     "by_th": {
-     "18": {
-      "hits": 6,
-      "triples": 5,
-      "stars": 17
+     "19": {
+      "hits": 5,
+      "triples": 4,
+      "stars": 14
      }
     }
    },
    "cw180": {
     "th": 19,
-    "hits": 37,
-    "triples": 28,
-    "stars": 102,
-    "avg_stars": 2.757,
-    "triple_rate": 75.7,
+    "hits": 42,
+    "triples": 32,
+    "stars": 116,
+    "avg_stars": 2.762,
+    "triple_rate": 76.2,
     "by_th": {
      "17": {
       "hits": 4,
@@ -5136,31 +5624,41 @@
       "hits": 33,
       "triples": 25,
       "stars": 91
+     },
+     "19": {
+      "hits": 5,
+      "triples": 4,
+      "stars": 14
      }
     }
    },
    "cwl60": {
     "th": 19,
-    "hits": 14,
+    "hits": 12,
     "triples": 10,
-    "stars": 38,
-    "avg_stars": 2.714,
-    "triple_rate": 71.4,
+    "stars": 34,
+    "avg_stars": 2.833,
+    "triple_rate": 83.3,
     "by_th": {
      "18": {
-      "hits": 14,
-      "triples": 10,
-      "stars": 38
+      "hits": 7,
+      "triples": 6,
+      "stars": 20
+     },
+     "19": {
+      "hits": 5,
+      "triples": 4,
+      "stars": 14
      }
     }
    },
    "cwl180": {
     "th": 19,
-    "hits": 27,
-    "triples": 22,
-    "stars": 76,
-    "avg_stars": 2.815,
-    "triple_rate": 81.5,
+    "hits": 32,
+    "triples": 26,
+    "stars": 90,
+    "avg_stars": 2.813,
+    "triple_rate": 81.3,
     "by_th": {
      "17": {
       "hits": 2,
@@ -5171,20 +5669,34 @@
       "hits": 25,
       "triples": 20,
       "stars": 70
+     },
+     "19": {
+      "hits": 5,
+      "triples": 4,
+      "stars": 14
      }
     }
    },
    "letzte_cwl": {
-    "saison": "2026-11",
-    "clan": "Wursttheke",
-    "clantag": "#2C09CPYU8",
-    "liga": "Master League II",
-    "kriege": 7,
-    "angriffe": 7,
-    "sterne": 20,
-    "dreier": 6
+    "saison": "2026-12",
+    "clan": "Würstchenbude",
+    "clantag": "#2JYURYLCL",
+    "liga": "Champion League III",
+    "kriege": 6,
+    "angriffe": 6,
+    "sterne": 17,
+    "dreier": 5
    },
    "cwl_saisons": [
+    {
+     "saison": "2026-12",
+     "clan": "Würstchenbude",
+     "clantag": "#2JYURYLCL",
+     "liga": "Champion 3",
+     "angriffe": 6,
+     "sterne": 17,
+     "dreier": 5
+    },
     {
      "saison": "2026-11",
      "clan": "Wursttheke",
@@ -5202,78 +5714,47 @@
      "angriffe": 7,
      "sterne": 18,
      "dreier": 4
-    },
-    {
-     "saison": "2026-09",
-     "clan": "Würstchenbude",
-     "clantag": "#2JYURYLCL",
-     "liga": "Meister 1",
-     "angriffe": 7,
-     "sterne": 20,
-     "dreier": 6
     }
    ],
-   "stand_zeit": "2026-11-23T11:52:27Z"
+   "stand_zeit": "2026-12-11T19:26:55Z"
   },
   "#QL2LQCGR": {
    "name": "Daniel",
    "clan": "Wurstbude",
    "th": 19,
-   "cs_kriege": [
-    "#2LCGGC22L|#22LCUV0P"
-   ],
+   "cs_kriege": [],
    "cw30": {
     "th": 19,
     "hits": 7,
     "triples": 6,
-    "stars": 20,
-    "avg_stars": 2.857,
+    "stars": 19,
+    "avg_stars": 2.714,
     "triple_rate": 85.7,
     "by_th": {
-     "18": {
-      "hits": 5,
-      "triples": 4,
-      "stars": 14
-     },
      "19": {
-      "hits": 2,
-      "triples": 2,
-      "stars": 6
+      "hits": 7,
+      "triples": 6,
+      "stars": 19
      }
     }
    },
    "cw180": {
     "th": 19,
-    "hits": 53,
-    "triples": 44,
-    "stars": 148,
-    "avg_stars": 2.792,
-    "triple_rate": 83,
+    "hits": 55,
+    "triples": 45,
+    "stars": 152,
+    "avg_stars": 2.764,
+    "triple_rate": 81.8,
     "by_th": {
      "18": {
-      "hits": 51,
-      "triples": 42,
-      "stars": 142
+      "hits": 48,
+      "triples": 39,
+      "stars": 133
      },
      "19": {
-      "hits": 2,
-      "triples": 2,
-      "stars": 6
-     }
-    }
-   },
-   "cwl60": {
-    "th": 19,
-    "hits": 4,
-    "triples": 3,
-    "stars": 10,
-    "avg_stars": 2.5,
-    "triple_rate": 75,
-    "by_th": {
-     "18": {
-      "hits": 4,
-      "triples": 3,
-      "stars": 10
+      "hits": 7,
+      "triples": 6,
+      "stars": 19
      }
     }
    },
@@ -5331,47 +5812,64 @@
      "dreier": 6
     }
    ],
-   "stand_zeit": "2026-11-23T11:52:27Z"
+   "stand_zeit": "2026-12-11T19:26:55Z"
   },
   "#QRUU9QGU": {
    "name": "Philipp",
    "clan": "Wurstbude",
    "th": 19,
    "cs_kriege": [
-    "#2LCGGC22L|#22LCUV0P"
+    "#2LCGGC22L|#2CPG2Y9VJ",
+    "#2LCGGC22L|#PCGY9LL2",
+    "#2LCGGC22L|#298QPUCCC"
    ],
    "cw30": {
     "th": 19,
-    "hits": 2,
-    "triples": 2,
-    "stars": 6,
+    "hits": 10,
+    "triples": 10,
+    "stars": 30,
     "avg_stars": 3,
     "triple_rate": 100,
     "by_th": {
      "19": {
-      "hits": 2,
-      "triples": 2,
-      "stars": 6
+      "hits": 10,
+      "triples": 10,
+      "stars": 30
      }
     }
    },
    "cw180": {
     "th": 19,
-    "hits": 38,
-    "triples": 38,
-    "stars": 114,
+    "hits": 30,
+    "triples": 30,
+    "stars": 90,
     "avg_stars": 3,
     "triple_rate": 100,
     "by_th": {
      "18": {
-      "hits": 36,
-      "triples": 36,
-      "stars": 108
+      "hits": 20,
+      "triples": 20,
+      "stars": 60
      },
      "19": {
-      "hits": 2,
-      "triples": 2,
-      "stars": 6
+      "hits": 10,
+      "triples": 10,
+      "stars": 30
+     }
+    }
+   },
+   "cwl60": {
+    "th": 19,
+    "hits": 7,
+    "triples": 7,
+    "stars": 21,
+    "avg_stars": 3,
+    "triple_rate": 100,
+    "by_th": {
+     "19": {
+      "hits": 7,
+      "triples": 7,
+      "stars": 21
      }
     }
    },
@@ -5384,23 +5882,37 @@
     "triple_rate": 68,
     "by_th": {
      "18": {
-      "hits": 25,
-      "triples": 17,
-      "stars": 66
+      "hits": 18,
+      "triples": 10,
+      "stars": 45
+     },
+     "19": {
+      "hits": 7,
+      "triples": 7,
+      "stars": 21
      }
     }
    },
    "letzte_cwl": {
-    "saison": "2026-09",
-    "clan": "Crimson Sky",
-    "clantag": "#P0UJ09UR",
-    "liga": "Legend League",
-    "kriege": 5,
-    "angriffe": 5,
-    "sterne": 11,
-    "dreier": 1
+    "saison": "2026-12",
+    "clan": "Wurstbude",
+    "clantag": "#2LCGGC22L",
+    "liga": "Champion League I",
+    "kriege": 7,
+    "angriffe": 7,
+    "sterne": 21,
+    "dreier": 7
    },
    "cwl_saisons": [
+    {
+     "saison": "2026-12",
+     "clan": "Wurstbude",
+     "clantag": "#2LCGGC22L",
+     "liga": "Champion 1",
+     "angriffe": 7,
+     "sterne": 21,
+     "dreier": 7
+    },
     {
      "saison": "2026-09",
      "clan": "Crimson Sky",
@@ -5418,83 +5930,86 @@
      "angriffe": 5,
      "sterne": 13,
      "dreier": 4
-    },
-    {
-     "saison": "2026-07",
-     "clan": "Endzone CWL",
-     "clantag": "#2QYJV0CJ2",
-     "liga": "Titan 1",
-     "angriffe": 4,
-     "sterne": 11,
-     "dreier": 3
     }
    ],
-   "stand_zeit": "2026-11-23T11:52:27Z"
+   "stand_zeit": "2026-12-11T19:26:55Z"
   },
   "#QVYJ9C0U9": {
    "name": "big boi ben",
-   "clan": "Wurstbude",
-   "th": 18,
+   "clan": "Get Clapped!",
+   "th": 19,
    "cs_kriege": [
-    "#2LCGGC22L|#22LCUV0P"
+    "#2GRY89U9U|#GQJCCJY8",
+    "#2GRY89U9U|#20CUUGQ90",
+    "#2GRY89U9U|#2CU0QL2"
    ],
    "cw30": {
-    "th": 18,
-    "hits": 1,
-    "triples": 1,
-    "stars": 3,
-    "avg_stars": 3,
-    "triple_rate": 100,
+    "th": 19,
+    "hits": 5,
+    "triples": 2,
+    "stars": 12,
+    "avg_stars": 2.4,
+    "triple_rate": 40,
     "by_th": {
      "18": {
       "hits": 1,
       "triples": 1,
       "stars": 3
+     },
+     "19": {
+      "hits": 4,
+      "triples": 1,
+      "stars": 9
      }
     }
    },
    "cw180": {
-    "th": 18,
+    "th": 19,
     "hits": 31,
-    "triples": 21,
-    "stars": 80,
-    "avg_stars": 2.581,
-    "triple_rate": 67.7,
+    "triples": 19,
+    "stars": 78,
+    "avg_stars": 2.516,
+    "triple_rate": 61.3,
     "by_th": {
-     "17": {
-      "hits": 4,
-      "triples": 3,
-      "stars": 11
-     },
      "18": {
       "hits": 27,
       "triples": 18,
       "stars": 69
+     },
+     "19": {
+      "hits": 4,
+      "triples": 1,
+      "stars": 9
      }
     }
    },
    "cwl60": {
-    "th": 18,
-    "hits": 11,
+    "th": 19,
+    "hits": 12,
     "triples": 10,
-    "stars": 32,
-    "avg_stars": 2.909,
-    "triple_rate": 90.9,
+    "stars": 33,
+    "avg_stars": 2.75,
+    "triple_rate": 83.3,
     "by_th": {
      "18": {
-      "hits": 11,
-      "triples": 10,
-      "stars": 32
+      "hits": 7,
+      "triples": 6,
+      "stars": 20
+     },
+     "19": {
+      "hits": 5,
+      "triples": 4,
+      "stars": 13
      }
     }
    },
    "cwl180": {
-    "th": 18,
-    "hits": 28,
-    "triples": 24,
-    "stars": 79,
-    "avg_stars": 2.821,
-    "triple_rate": 85.7,
+    "th": 19,
+    "hits": 33,
+    "triples": 28,
+    "stars": 92,
+    "avg_stars": 2.788,
+    "triple_rate": 84.8,
     "by_th": {
      "17": {
       "hits": 5,
@@ -5505,20 +6020,34 @@
       "hits": 23,
       "triples": 20,
       "stars": 65
+     },
+     "19": {
+      "hits": 5,
+      "triples": 4,
+      "stars": 13
      }
     }
    },
    "letzte_cwl": {
-    "saison": "2026-11",
-    "clan": "Wursttheke",
-    "clantag": "#2C09CPYU8",
-    "liga": "Master League II",
+    "saison": "2026-12",
+    "clan": "Get Clapped!",
+    "clantag": "#2GRY89U9U",
+    "liga": "Master League I",
     "kriege": 7,
     "angriffe": 7,
-    "sterne": 20,
+    "sterne": 19,
     "dreier": 6
    },
    "cwl_saisons": [
+    {
+     "saison": "2026-12",
+     "clan": "Get Clapped!",
+     "clantag": "#2GRY89U9U",
+     "liga": "Meister 1",
+     "angriffe": 7,
+     "sterne": 19,
+     "dreier": 6
+    },
     {
      "saison": "2026-11",
      "clan": "Wursttheke",
@@ -5536,63 +6065,56 @@
      "angriffe": 7,
      "sterne": 21,
      "dreier": 7
-    },
-    {
-     "saison": "2026-09",
-     "clan": "Wurststand",
-     "clantag": "#2GGQ29000",
-     "liga": "Kristall 3",
-     "angriffe": 7,
-     "sterne": 21,
-     "dreier": 7
     }
    ],
-   "stand_zeit": "2026-11-23T11:52:27Z"
+   "stand_zeit": "2026-12-11T19:26:55Z"
   },
   "#R2Q8UU9U": {
    "name": "WB Timm",
-   "clan": "Wurstbude",
+   "clan": "Würstchenbude",
    "th": 19,
    "cs_kriege": [
-    "#2LCGGC22L|#22LCUV0P"
+    "#2JYURYLCL|#8PGU2PUU",
+    "#2JYURYLCL|#2LRU8YC82",
+    "#2JYURYLCL|#V2229YQV"
    ],
    "cw30": {
     "th": 19,
-    "hits": 6,
+    "hits": 9,
     "triples": 3,
-    "stars": 15,
-    "avg_stars": 2.5,
-    "triple_rate": 50,
+    "stars": 20,
+    "avg_stars": 2.222,
+    "triple_rate": 33.3,
     "by_th": {
      "18": {
-      "hits": 4,
-      "triples": 2,
-      "stars": 10
-     },
-     "19": {
       "hits": 2,
       "triples": 1,
       "stars": 5
+     },
+     "19": {
+      "hits": 7,
+      "triples": 2,
+      "stars": 15
      }
     }
    },
    "cw180": {
     "th": 19,
-    "hits": 61,
-    "triples": 45,
-    "stars": 167,
-    "avg_stars": 2.738,
-    "triple_rate": 73.8,
+    "hits": 58,
+    "triples": 40,
+    "stars": 155,
+    "avg_stars": 2.672,
+    "triple_rate": 69,
     "by_th": {
      "18": {
-      "hits": 59,
-      "triples": 44,
-      "stars": 162
+      "hits": 51,
+      "triples": 38,
+      "stars": 140
      },
      "19": {
-      "hits": 2,
-      "triples": 1,
-      "stars": 5
+      "hits": 7,
+      "triples": 2,
+      "stars": 15
      }
     }
    },
@@ -5605,38 +6127,57 @@
     "triple_rate": 69.2,
     "by_th": {
      "18": {
-      "hits": 13,
-      "triples": 9,
-      "stars": 35
+      "hits": 6,
+      "triples": 4,
+      "stars": 16
+     },
+     "19": {
+      "hits": 7,
+      "triples": 5,
+      "stars": 19
      }
     }
    },
    "cwl180": {
     "th": 19,
     "hits": 47,
-    "triples": 38,
-    "stars": 131,
-    "avg_stars": 2.787,
-    "triple_rate": 80.9,
+    "triples": 37,
+    "stars": 130,
+    "avg_stars": 2.766,
+    "triple_rate": 78.7,
     "by_th": {
      "18": {
-      "hits": 47,
-      "triples": 38,
-      "stars": 131
+      "hits": 40,
+      "triples": 32,
+      "stars": 111
+     },
+     "19": {
+      "hits": 7,
+      "triples": 5,
+      "stars": 19
      }
     }
    },
    "letzte_cwl": {
-    "saison": "2026-11",
-    "clan": "Wurstbude",
-    "clantag": "#2LCGGC22L",
-    "liga": "Champion League I",
-    "kriege": 6,
-    "angriffe": 6,
-    "sterne": 16,
-    "dreier": 4
+    "saison": "2026-12",
+    "clan": "Würstchenbude",
+    "clantag": "#2JYURYLCL",
+    "liga": "Champion League III",
+    "kriege": 7,
+    "angriffe": 7,
+    "sterne": 19,
+    "dreier": 5
    },
    "cwl_saisons": [
+    {
+     "saison": "2026-12",
+     "clan": "Würstchenbude",
+     "clantag": "#2JYURYLCL",
+     "liga": "Champion 3",
+     "angriffe": 7,
+     "sterne": 19,
+     "dreier": 5
+    },
     {
      "saison": "2026-11",
      "clan": "Wurstbude",
@@ -5654,53 +6195,46 @@
      "angriffe": 7,
      "sterne": 19,
      "dreier": 5
-    },
-    {
-     "saison": "2026-09",
-     "clan": "Wurstbude",
-     "clantag": "#2LCGGC22L",
-     "liga": "Champion 1",
-     "angriffe": 7,
-     "sterne": 20,
-     "dreier": 6
     }
    ],
-   "stand_zeit": "2026-11-23T11:52:27Z"
+   "stand_zeit": "2026-12-11T19:26:55Z"
   },
   "#RJPGC2JV": {
    "name": "メĐagobert Đuckジ",
-   "clan": "Wurstbude",
+   "clan": "Würstchenbude",
    "th": 19,
    "cs_kriege": [
-    "#2LCGGC22L|#22LCUV0P"
+    "#2JYURYLCL|#8PGU2PUU",
+    "#2JYURYLCL|#2LRU8YC82",
+    "#2JYURYLCL|#V2229YQV"
    ],
    "cw30": {
     "th": 19,
-    "hits": 5,
-    "triples": 5,
-    "stars": 15,
-    "avg_stars": 3,
-    "triple_rate": 100,
+    "hits": 9,
+    "triples": 8,
+    "stars": 26,
+    "avg_stars": 2.889,
+    "triple_rate": 88.9,
     "by_th": {
      "18": {
-      "hits": 4,
-      "triples": 4,
-      "stars": 12
+      "hits": 2,
+      "triples": 2,
+      "stars": 6
      },
      "19": {
-      "hits": 1,
-      "triples": 1,
-      "stars": 3
+      "hits": 7,
+      "triples": 6,
+      "stars": 20
      }
     }
    },
    "cw180": {
     "th": 19,
-    "hits": 11,
-    "triples": 11,
-    "stars": 33,
-    "avg_stars": 3,
-    "triple_rate": 100,
+    "hits": 17,
+    "triples": 16,
+    "stars": 50,
+    "avg_stars": 2.941,
+    "triple_rate": 94.1,
     "by_th": {
      "18": {
       "hits": 10,
@@ -5708,53 +6242,72 @@
       "stars": 30
      },
      "19": {
-      "hits": 1,
-      "triples": 1,
-      "stars": 3
+      "hits": 7,
+      "triples": 6,
+      "stars": 20
      }
     }
    },
    "cwl60": {
     "th": 19,
-    "hits": 10,
-    "triples": 6,
-    "stars": 25,
-    "avg_stars": 2.5,
-    "triple_rate": 60,
+    "hits": 13,
+    "triples": 10,
+    "stars": 35,
+    "avg_stars": 2.692,
+    "triple_rate": 76.9,
     "by_th": {
      "18": {
-      "hits": 10,
+      "hits": 6,
+      "triples": 4,
+      "stars": 15
+     },
+     "19": {
+      "hits": 7,
       "triples": 6,
-      "stars": 25
+      "stars": 20
      }
     }
    },
    "cwl180": {
     "th": 19,
     "hits": 40,
-    "triples": 30,
-    "stars": 108,
-    "avg_stars": 2.7,
-    "triple_rate": 75,
+    "triples": 29,
+    "stars": 107,
+    "avg_stars": 2.675,
+    "triple_rate": 72.5,
     "by_th": {
      "18": {
-      "hits": 40,
-      "triples": 30,
-      "stars": 108
+      "hits": 33,
+      "triples": 23,
+      "stars": 87
+     },
+     "19": {
+      "hits": 7,
+      "triples": 6,
+      "stars": 20
      }
     }
    },
    "letzte_cwl": {
-    "saison": "2026-11",
+    "saison": "2026-12",
     "clan": "Würstchenbude",
     "clantag": "#2JYURYLCL",
     "liga": "Champion League III",
-    "kriege": 6,
-    "angriffe": 6,
-    "sterne": 15,
-    "dreier": 4
+    "kriege": 7,
+    "angriffe": 7,
+    "sterne": 20,
+    "dreier": 6
    },
    "cwl_saisons": [
+    {
+     "saison": "2026-12",
+     "clan": "Würstchenbude",
+     "clantag": "#2JYURYLCL",
+     "liga": "Champion 3",
+     "angriffe": 7,
+     "sterne": 20,
+     "dreier": 6
+    },
     {
      "saison": "2026-11",
      "clan": "Würstchenbude",
@@ -5772,25 +6325,18 @@
      "angriffe": 4,
      "sterne": 10,
      "dreier": 2
-    },
-    {
-     "saison": "2026-09",
-     "clan": "German Monkeys",
-     "clantag": "#2GQJJ0RYQ",
-     "liga": "Champion 2",
-     "angriffe": 6,
-     "sterne": 18,
-     "dreier": 6
     }
    ],
-   "stand_zeit": "2026-11-23T11:52:27Z"
+   "stand_zeit": "2026-12-11T19:26:55Z"
   },
   "#UR8RL09": {
    "name": "三 ★★★ 三",
-   "clan": "3☆ on the ⓜⓞⓞⓝ",
+   "clan": "Wurstbude",
    "th": 19,
    "cs_kriege": [
-    "#9YQUP880|#29Q2RYLQL"
+    "#2LCGGC22L|#2CPG2Y9VJ",
+    "#2LCGGC22L|#PCGY9LL2",
+    "#2LCGGC22L|#298QPUCCC"
    ],
    "cw30": {
     "th": 19,
@@ -5824,45 +6370,64 @@
    },
    "cwl60": {
     "th": 19,
-    "hits": 14,
-    "triples": 12,
-    "stars": 40,
-    "avg_stars": 2.857,
-    "triple_rate": 85.7,
+    "hits": 13,
+    "triples": 10,
+    "stars": 35,
+    "avg_stars": 2.692,
+    "triple_rate": 76.9,
     "by_th": {
      "18": {
-      "hits": 14,
-      "triples": 12,
-      "stars": 40
+      "hits": 7,
+      "triples": 7,
+      "stars": 21
+     },
+     "19": {
+      "hits": 6,
+      "triples": 3,
+      "stars": 14
      }
     }
    },
    "cwl180": {
     "th": 19,
-    "hits": 46,
-    "triples": 39,
-    "stars": 131,
-    "avg_stars": 2.848,
-    "triple_rate": 84.8,
+    "hits": 45,
+    "triples": 37,
+    "stars": 126,
+    "avg_stars": 2.8,
+    "triple_rate": 82.2,
     "by_th": {
      "18": {
-      "hits": 46,
-      "triples": 39,
-      "stars": 131
+      "hits": 39,
+      "triples": 34,
+      "stars": 112
+     },
+     "19": {
+      "hits": 6,
+      "triples": 3,
+      "stars": 14
      }
     }
    },
    "letzte_cwl": {
-    "saison": "2026-11",
+    "saison": "2026-12",
     "clan": "Wurstbude",
     "clantag": "#2LCGGC22L",
     "liga": "Champion League I",
-    "kriege": 7,
-    "angriffe": 7,
-    "sterne": 21,
-    "dreier": 7
+    "kriege": 6,
+    "angriffe": 6,
+    "sterne": 14,
+    "dreier": 3
    },
    "cwl_saisons": [
+    {
+     "saison": "2026-12",
+     "clan": "Wurstbude",
+     "clantag": "#2LCGGC22L",
+     "liga": "Champion 1",
+     "angriffe": 6,
+     "sterne": 14,
+     "dreier": 3
+    },
     {
      "saison": "2026-11",
      "clan": "Wurstbude",
@@ -5880,107 +6445,119 @@
      "angriffe": 7,
      "sterne": 19,
      "dreier": 5
-    },
-    {
-     "saison": "2026-09",
-     "clan": "Wurstbude",
-     "clantag": "#2LCGGC22L",
-     "liga": "Champion 1",
-     "angriffe": 4,
-     "sterne": 10,
-     "dreier": 2
     }
    ],
-   "stand_zeit": "2026-11-26T01:10:49Z"
+   "stand_zeit": "2026-12-11T19:26:55Z"
   },
   "#UUV2R80": {
    "name": "Zerbrösler",
-   "clan": "Wurstbude",
+   "clan": "Get Clapped!",
    "th": 19,
    "cs_kriege": [
-    "#2LCGGC22L|#22LCUV0P"
+    "#2GRY89U9U|#GQJCCJY8",
+    "#2GRY89U9U|#20CUUGQ90",
+    "#2GRY89U9U|#2CU0QL2"
    ],
    "cw30": {
     "th": 19,
-    "hits": 8,
-    "triples": 1,
-    "stars": 17,
-    "avg_stars": 2.125,
-    "triple_rate": 12.5,
+    "hits": 10,
+    "triples": 5,
+    "stars": 25,
+    "avg_stars": 2.5,
+    "triple_rate": 50,
     "by_th": {
      "18": {
-      "hits": 6,
+      "hits": 2,
       "triples": 1,
-      "stars": 13
+      "stars": 5
      },
      "19": {
-      "hits": 2,
-      "triples": 0,
-      "stars": 4
+      "hits": 8,
+      "triples": 4,
+      "stars": 20
      }
     }
    },
    "cw180": {
     "th": 19,
-    "hits": 57,
-    "triples": 29,
-    "stars": 142,
-    "avg_stars": 2.491,
-    "triple_rate": 50.9,
+    "hits": 61,
+    "triples": 32,
+    "stars": 153,
+    "avg_stars": 2.508,
+    "triple_rate": 52.5,
     "by_th": {
      "18": {
-      "hits": 55,
-      "triples": 29,
-      "stars": 138
+      "hits": 53,
+      "triples": 28,
+      "stars": 133
      },
      "19": {
-      "hits": 2,
-      "triples": 0,
-      "stars": 4
+      "hits": 8,
+      "triples": 4,
+      "stars": 20
      }
     }
    },
    "cwl60": {
     "th": 19,
     "hits": 12,
-    "triples": 11,
-    "stars": 35,
-    "avg_stars": 2.917,
-    "triple_rate": 91.7,
+    "triples": 8,
+    "stars": 32,
+    "avg_stars": 2.667,
+    "triple_rate": 66.7,
     "by_th": {
      "18": {
-      "hits": 12,
-      "triples": 11,
-      "stars": 35
+      "hits": 5,
+      "triples": 4,
+      "stars": 14
+     },
+     "19": {
+      "hits": 7,
+      "triples": 4,
+      "stars": 18
      }
     }
    },
    "cwl180": {
     "th": 19,
     "hits": 46,
-    "triples": 35,
+    "triples": 34,
     "stars": 125,
     "avg_stars": 2.717,
-    "triple_rate": 76.1,
+    "triple_rate": 73.9,
     "by_th": {
      "18": {
-      "hits": 46,
-      "triples": 35,
-      "stars": 125
+      "hits": 39,
+      "triples": 30,
+      "stars": 107
+     },
+     "19": {
+      "hits": 7,
+      "triples": 4,
+      "stars": 18
      }
     }
    },
    "letzte_cwl": {
-    "saison": "2026-11",
-    "clan": "Würstchenbude",
-    "clantag": "#2JYURYLCL",
-    "liga": "Champion League III",
-    "kriege": 6,
-    "angriffe": 6,
-    "sterne": 17,
-    "dreier": 5
+    "saison": "2026-12",
+    "clan": "Get Clapped!",
+    "clantag": "#2GRY89U9U",
+    "liga": "Master League I",
+    "kriege": 7,
+    "angriffe": 7,
+    "sterne": 18,
+    "dreier": 4
    },
    "cwl_saisons": [
+    {
+     "saison": "2026-12",
+     "clan": "Get Clapped!",
+     "clantag": "#2GRY89U9U",
+     "liga": "Meister 1",
+     "angriffe": 7,
+     "sterne": 18,
+     "dreier": 4
+    },
     {
      "saison": "2026-11",
      "clan": "Würstchenbude",
@@ -5998,107 +6575,113 @@
      "angriffe": 7,
      "sterne": 21,
      "dreier": 7
-    },
-    {
-     "saison": "2026-09",
-     "clan": "Würstchenbude",
-     "clantag": "#2JYURYLCL",
-     "liga": "Meister 1",
-     "angriffe": 7,
-     "sterne": 20,
-     "dreier": 6
     }
    ],
-   "stand_zeit": "2026-11-23T11:52:27Z"
+   "stand_zeit": "2026-12-11T19:26:55Z"
   },
   "#V9GQYUCJ": {
    "name": "Ｇｙｕｕｋｉッ",
-   "clan": "Wurstbude",
+   "clan": "Würstchenbude",
    "th": 19,
    "cs_kriege": [
-    "#2LCGGC22L|#22LCUV0P"
+    "#2JYURYLCL|#2LRU8YC82",
+    "#2JYURYLCL|#V2229YQV"
    ],
    "cw30": {
     "th": 19,
-    "hits": 12,
-    "triples": 10,
-    "stars": 34,
-    "avg_stars": 2.833,
-    "triple_rate": 83.3,
+    "hits": 8,
+    "triples": 4,
+    "stars": 20,
+    "avg_stars": 2.5,
+    "triple_rate": 50,
     "by_th": {
-     "18": {
-      "hits": 10,
-      "triples": 9,
-      "stars": 29
-     },
      "19": {
-      "hits": 2,
-      "triples": 1,
-      "stars": 5
+      "hits": 8,
+      "triples": 4,
+      "stars": 20
      }
     }
    },
    "cw180": {
     "th": 19,
     "hits": 98,
-    "triples": 80,
-    "stars": 272,
-    "avg_stars": 2.776,
-    "triple_rate": 81.6,
+    "triples": 79,
+    "stars": 271,
+    "avg_stars": 2.765,
+    "triple_rate": 80.6,
     "by_th": {
      "18": {
-      "hits": 96,
-      "triples": 79,
-      "stars": 267
+      "hits": 90,
+      "triples": 75,
+      "stars": 251
      },
      "19": {
-      "hits": 2,
-      "triples": 1,
-      "stars": 5
+      "hits": 8,
+      "triples": 4,
+      "stars": 20
      }
     }
    },
    "cwl60": {
     "th": 19,
-    "hits": 14,
-    "triples": 14,
-    "stars": 42,
-    "avg_stars": 3,
-    "triple_rate": 100,
+    "hits": 12,
+    "triples": 8,
+    "stars": 32,
+    "avg_stars": 2.667,
+    "triple_rate": 66.7,
     "by_th": {
      "18": {
-      "hits": 14,
-      "triples": 14,
-      "stars": 42
+      "hits": 7,
+      "triples": 7,
+      "stars": 21
+     },
+     "19": {
+      "hits": 5,
+      "triples": 1,
+      "stars": 11
      }
     }
    },
    "cwl180": {
     "th": 19,
-    "hits": 46,
-    "triples": 42,
-    "stars": 133,
-    "avg_stars": 2.891,
-    "triple_rate": 91.3,
+    "hits": 44,
+    "triples": 36,
+    "stars": 123,
+    "avg_stars": 2.795,
+    "triple_rate": 81.8,
     "by_th": {
      "18": {
-      "hits": 46,
-      "triples": 42,
-      "stars": 133
+      "hits": 39,
+      "triples": 35,
+      "stars": 112
+     },
+     "19": {
+      "hits": 5,
+      "triples": 1,
+      "stars": 11
      }
     }
    },
    "letzte_cwl": {
-    "saison": "2026-11",
-    "clan": "Ruthless",
-    "clantag": "#2CJQYQGRL",
-    "liga": "Master League III",
-    "kriege": 7,
-    "angriffe": 7,
-    "sterne": 21,
-    "dreier": 7
+    "saison": "2026-12",
+    "clan": "Würstchenbude",
+    "clantag": "#2JYURYLCL",
+    "liga": "Champion League III",
+    "kriege": 6,
+    "angriffe": 6,
+    "sterne": 14,
+    "dreier": 2
    },
    "cwl_saisons": [
+    {
+     "saison": "2026-12",
+     "clan": "Würstchenbude",
+     "clantag": "#2JYURYLCL",
+     "liga": "Champion 3",
+     "angriffe": 6,
+     "sterne": 14,
+     "dreier": 2
+    },
     {
      "saison": "2026-11",
      "clan": "Ruthless",
@@ -6116,107 +6699,120 @@
      "angriffe": 7,
      "sterne": 21,
      "dreier": 7
-    },
-    {
-     "saison": "2026-09",
-     "clan": "German Monkeys",
-     "clantag": "#2GQJJ0RYQ",
-     "liga": "Champion 2",
-     "angriffe": 7,
-     "sterne": 19,
-     "dreier": 6
     }
    ],
-   "stand_zeit": "2026-11-23T11:52:27Z"
+   "stand_zeit": "2026-12-11T19:26:55Z"
   },
   "#Y9UQCC9VQ": {
    "name": "GetOnMy23kGGbag",
-   "clan": "Wurstbude",
+   "clan": "Wurstfabrik",
    "th": 19,
    "cs_kriege": [
-    "#2LCGGC22L|#22LCUV0P"
+    "#2GCY99PGR|#8CQ9JY09",
+    "#2GRY89U9U|#GQJCCJY8",
+    "#2GRY89U9U|#20CUUGQ90",
+    "#2GRY89U9U|#2CU0QL2"
    ],
    "cw30": {
     "th": 19,
-    "hits": 8,
-    "triples": 6,
-    "stars": 22,
-    "avg_stars": 2.75,
-    "triple_rate": 75,
+    "hits": 14,
+    "triples": 10,
+    "stars": 38,
+    "avg_stars": 2.714,
+    "triple_rate": 71.4,
     "by_th": {
      "18": {
-      "hits": 6,
-      "triples": 5,
-      "stars": 17
+      "hits": 2,
+      "triples": 2,
+      "stars": 6
      },
      "19": {
-      "hits": 2,
-      "triples": 1,
-      "stars": 5
+      "hits": 12,
+      "triples": 8,
+      "stars": 32
      }
     }
    },
    "cw180": {
     "th": 19,
-    "hits": 63,
-    "triples": 45,
-    "stars": 169,
-    "avg_stars": 2.683,
-    "triple_rate": 71.4,
+    "hits": 66,
+    "triples": 49,
+    "stars": 179,
+    "avg_stars": 2.712,
+    "triple_rate": 74.2,
     "by_th": {
      "18": {
-      "hits": 61,
-      "triples": 44,
-      "stars": 164
+      "hits": 54,
+      "triples": 41,
+      "stars": 147
      },
      "19": {
-      "hits": 2,
-      "triples": 1,
-      "stars": 5
+      "hits": 12,
+      "triples": 8,
+      "stars": 32
      }
     }
    },
    "cwl60": {
     "th": 19,
-    "hits": 11,
-    "triples": 10,
-    "stars": 31,
-    "avg_stars": 2.818,
-    "triple_rate": 90.9,
+    "hits": 12,
+    "triples": 11,
+    "stars": 34,
+    "avg_stars": 2.833,
+    "triple_rate": 91.7,
     "by_th": {
      "18": {
-      "hits": 11,
-      "triples": 10,
-      "stars": 31
+      "hits": 6,
+      "triples": 5,
+      "stars": 16
+     },
+     "19": {
+      "hits": 6,
+      "triples": 6,
+      "stars": 18
      }
     }
    },
    "cwl180": {
     "th": 19,
-    "hits": 39,
-    "triples": 27,
-    "stars": 102,
-    "avg_stars": 2.615,
-    "triple_rate": 69.2,
+    "hits": 38,
+    "triples": 28,
+    "stars": 101,
+    "avg_stars": 2.658,
+    "triple_rate": 73.7,
     "by_th": {
      "18": {
-      "hits": 39,
-      "triples": 27,
-      "stars": 102
+      "hits": 32,
+      "triples": 22,
+      "stars": 83
+     },
+     "19": {
+      "hits": 6,
+      "triples": 6,
+      "stars": 18
      }
     }
    },
    "letzte_cwl": {
-    "saison": "2026-11",
-    "clan": "Wursttheke",
-    "clantag": "#2C09CPYU8",
-    "liga": "Master League II",
-    "kriege": 6,
-    "angriffe": 6,
-    "sterne": 16,
-    "dreier": 5
+    "saison": "2026-12",
+    "clan": "Get Clapped!",
+    "clantag": "#2GRY89U9U",
+    "liga": "Master League I",
+    "kriege": 7,
+    "angriffe": 7,
+    "sterne": 21,
+    "dreier": 7
    },
    "cwl_saisons": [
+    {
+     "saison": "2026-12",
+     "clan": "Get Clapped!",
+     "clantag": "#2GRY89U9U",
+     "liga": "Meister 1",
+     "angriffe": 7,
+     "sterne": 21,
+     "dreier": 7
+    },
     {
      "saison": "2026-11",
      "clan": "Wursttheke",
@@ -6234,18 +6830,9 @@
      "angriffe": 7,
      "sterne": 21,
      "dreier": 7
-    },
-    {
-     "saison": "2026-09",
-     "clan": "Würstchenbude",
-     "clantag": "#2JYURYLCL",
-     "liga": "Meister 1",
-     "angriffe": 7,
-     "sterne": 21,
-     "dreier": 7
     }
    ],
-   "stand_zeit": "2026-11-23T11:52:27Z"
+   "stand_zeit": "2026-12-11T19:26:55Z"
   },
   "#YC0VCJQPQ": {
    "name": "WB Fabse",
@@ -6339,79 +6926,112 @@
   "#YRRCCQLR8": {
    "name": "KillerBunny",
    "clan": "RAMMBOCK",
-   "th": 18,
-   "cs_kriege": [],
+   "th": 19,
+   "cs_kriege": [
+    "#2JU0YJUQP|#JY8LQL2",
+    "#2JU0YJUQP|#2QRPRRGV",
+    "#2JU0YJUQP|#22LQCQYR2"
+   ],
    "cw30": {
-    "th": 18,
-    "hits": 4,
-    "triples": 4,
-    "stars": 12,
+    "th": 19,
+    "hits": 8,
+    "triples": 8,
+    "stars": 24,
     "avg_stars": 3,
     "triple_rate": 100,
     "by_th": {
      "18": {
-      "hits": 4,
-      "triples": 4,
-      "stars": 12
+      "hits": 2,
+      "triples": 2,
+      "stars": 6
+     },
+     "19": {
+      "hits": 6,
+      "triples": 6,
+      "stars": 18
      }
     }
    },
    "cw180": {
-    "th": 18,
-    "hits": 54,
-    "triples": 48,
-    "stars": 155,
-    "avg_stars": 2.87,
-    "triple_rate": 88.9,
+    "th": 19,
+    "hits": 56,
+    "triples": 50,
+    "stars": 161,
+    "avg_stars": 2.875,
+    "triple_rate": 89.3,
     "by_th": {
      "18": {
-      "hits": 54,
-      "triples": 48,
-      "stars": 155
+      "hits": 50,
+      "triples": 44,
+      "stars": 143
+     },
+     "19": {
+      "hits": 6,
+      "triples": 6,
+      "stars": 18
      }
     }
    },
    "cwl60": {
-    "th": 18,
+    "th": 19,
     "hits": 14,
     "triples": 13,
-    "stars": 40,
-    "avg_stars": 2.857,
+    "stars": 41,
+    "avg_stars": 2.929,
     "triple_rate": 92.9,
     "by_th": {
      "18": {
-      "hits": 14,
-      "triples": 13,
-      "stars": 40
+      "hits": 7,
+      "triples": 7,
+      "stars": 21
+     },
+     "19": {
+      "hits": 7,
+      "triples": 6,
+      "stars": 20
      }
     }
    },
    "cwl180": {
-    "th": 18,
+    "th": 19,
     "hits": 46,
-    "triples": 40,
-    "stars": 130,
-    "avg_stars": 2.826,
-    "triple_rate": 87,
+    "triples": 39,
+    "stars": 129,
+    "avg_stars": 2.804,
+    "triple_rate": 84.8,
     "by_th": {
      "18": {
-      "hits": 46,
-      "triples": 40,
-      "stars": 130
+      "hits": 39,
+      "triples": 33,
+      "stars": 109
+     },
+     "19": {
+      "hits": 7,
+      "triples": 6,
+      "stars": 20
      }
     }
    },
    "letzte_cwl": {
-    "saison": "2026-11",
+    "saison": "2026-12",
     "clan": "RAMMBOCK",
     "clantag": "#2JU0YJUQP",
-    "liga": "Champion League III",
+    "liga": "Master League I",
     "kriege": 7,
     "angriffe": 7,
-    "sterne": 21,
-    "dreier": 7
+    "sterne": 20,
+    "dreier": 6
    },
    "cwl_saisons": [
+    {
+     "saison": "2026-12",
+     "clan": "RAMMBOCK",
+     "clantag": "#2JU0YJUQP",
+     "liga": "Meister 1",
+     "angriffe": 7,
+     "sterne": 20,
+     "dreier": 6
+    },
     {
      "saison": "2026-11",
      "clan": "RAMMBOCK",
@@ -6429,43 +7049,34 @@
      "angriffe": 7,
      "sterne": 19,
      "dreier": 6
-    },
-    {
-     "saison": "2026-09",
-     "clan": "Wurstbude",
-     "clantag": "#2LCGGC22L",
-     "liga": "Champion 1",
-     "angriffe": 5,
-     "sterne": 12,
-     "dreier": 3
     }
    ],
-   "stand_zeit": "2026-11-23T11:52:27Z"
+   "stand_zeit": "2026-12-11T19:26:55Z"
   },
   "#YVUUVCVG8": {
    "name": "Joker",
-   "clan": "Wurstbude",
+   "clan": "Get Clapped!",
    "th": 19,
    "cs_kriege": [
-    "#2LCGGC22L|#22LCUV0P"
+    "#2GRY89U9U|#2CU0QL2"
    ],
    "cw30": {
     "th": 19,
-    "hits": 8,
-    "triples": 5,
-    "stars": 21,
-    "avg_stars": 2.625,
-    "triple_rate": 62.5,
+    "hits": 10,
+    "triples": 6,
+    "stars": 25,
+    "avg_stars": 2.5,
+    "triple_rate": 60,
     "by_th": {
      "18": {
-      "hits": 6,
-      "triples": 4,
-      "stars": 16
+      "hits": 2,
+      "triples": 2,
+      "stars": 6
      },
      "19": {
-      "hits": 2,
-      "triples": 1,
-      "stars": 5
+      "hits": 8,
+      "triples": 4,
+      "stars": 19
      }
     }
    },
@@ -6478,58 +7089,77 @@
     "triple_rate": 74.7,
     "by_th": {
      "18": {
-      "hits": 73,
-      "triples": 55,
-      "stars": 195
+      "hits": 67,
+      "triples": 52,
+      "stars": 181
      },
      "19": {
-      "hits": 2,
-      "triples": 1,
-      "stars": 5
+      "hits": 8,
+      "triples": 4,
+      "stars": 19
      }
     }
    },
    "cwl60": {
     "th": 19,
-    "hits": 13,
-    "triples": 12,
-    "stars": 38,
-    "avg_stars": 2.923,
-    "triple_rate": 92.3,
+    "hits": 12,
+    "triples": 9,
+    "stars": 32,
+    "avg_stars": 2.667,
+    "triple_rate": 75,
     "by_th": {
      "18": {
-      "hits": 13,
-      "triples": 12,
-      "stars": 38
+      "hits": 7,
+      "triples": 6,
+      "stars": 20
+     },
+     "19": {
+      "hits": 5,
+      "triples": 3,
+      "stars": 12
      }
     }
    },
    "cwl180": {
     "th": 19,
-    "hits": 44,
-    "triples": 31,
-    "stars": 118,
-    "avg_stars": 2.682,
-    "triple_rate": 70.5,
+    "hits": 42,
+    "triples": 32,
+    "stars": 114,
+    "avg_stars": 2.714,
+    "triple_rate": 76.2,
     "by_th": {
      "18": {
-      "hits": 44,
-      "triples": 31,
-      "stars": 118
+      "hits": 37,
+      "triples": 29,
+      "stars": 102
+     },
+     "19": {
+      "hits": 5,
+      "triples": 3,
+      "stars": 12
      }
     }
    },
    "letzte_cwl": {
-    "saison": "2026-11",
-    "clan": "Wursttheke",
-    "clantag": "#2C09CPYU8",
-    "liga": "Master League II",
-    "kriege": 7,
-    "angriffe": 7,
-    "sterne": 20,
-    "dreier": 6
+    "saison": "2026-12",
+    "clan": "Get Clapped!",
+    "clantag": "#2GRY89U9U",
+    "liga": "Master League I",
+    "kriege": 5,
+    "angriffe": 5,
+    "sterne": 12,
+    "dreier": 3
    },
    "cwl_saisons": [
+    {
+     "saison": "2026-12",
+     "clan": "Get Clapped!",
+     "clantag": "#2GRY89U9U",
+     "liga": "Meister 1",
+     "angriffe": 5,
+     "sterne": 12,
+     "dreier": 3
+    },
     {
      "saison": "2026-11",
      "clan": "Wursttheke",
@@ -6547,109 +7177,43 @@
      "angriffe": 7,
      "sterne": 21,
      "dreier": 7
-    },
-    {
-     "saison": "2026-09",
-     "clan": "die Aktiven",
-     "clantag": "#2L0RYGLVP",
-     "liga": "Meister 1",
-     "angriffe": 6,
-     "sterne": 18,
-     "dreier": 6
     }
    ],
-   "stand_zeit": "2026-11-23T11:52:27Z"
+   "stand_zeit": "2026-12-11T19:26:55Z"
   },
   "#GRV9C8VU": {
    "name": "Bockwurst",
    "clan": "Wurstfabrik",
    "th": 14,
    "cs_kriege": [],
-   "letzte_cwl": {
-    "saison": "2025-12",
-    "clan": "Wurststand",
-    "clantag": "#2GGQ29000",
-    "liga": "Gold League II",
-    "kriege": 7,
-    "angriffe": 7,
-    "sterne": 18,
-    "dreier": 5
-   },
-   "cwl_saisons": [
-    {
-     "saison": "2025-12",
-     "clan": "Wurststand",
-     "clantag": "#2GGQ29000",
-     "liga": "Gold 2",
-     "angriffe": 7,
-     "sterne": 18,
-     "dreier": 5
-    }
-   ],
-   "stand_zeit": "2026-11-23T11:52:27Z"
+   "stand_zeit": "2026-12-11T19:26:55Z"
   },
   "#QCUGC9JL": {
    "name": "Emma",
    "clan": "Wurstfabrik",
    "th": 13,
    "cs_kriege": [],
-   "letzte_cwl": {
-    "saison": "2025-12",
-    "clan": "Wurststand",
-    "clantag": "#2GGQ29000",
-    "liga": "Gold League II",
-    "kriege": 7,
-    "angriffe": 7,
-    "sterne": 18,
-    "dreier": 5
-   },
-   "cwl_saisons": [
-    {
-     "saison": "2025-12",
-     "clan": "Wurststand",
-     "clantag": "#2GGQ29000",
-     "liga": "Gold 2",
-     "angriffe": 7,
-     "sterne": 18,
-     "dreier": 5
-    }
-   ],
-   "stand_zeit": "2026-11-23T11:52:27Z"
+   "stand_zeit": "2026-12-11T19:26:55Z"
   },
   "#QUVQPJYJ8": {
    "name": "Fabio VI",
    "clan": "Wurstbude",
    "th": 9,
    "cs_kriege": [],
-   "stand_zeit": "2026-11-23T11:52:27Z"
+   "stand_zeit": "2026-12-11T19:26:55Z"
   },
   "#QUL8VL88C": {
    "name": "Lucario",
    "clan": "Anthrazit III",
    "th": 9,
    "cs_kriege": [],
-   "stand_zeit": "2026-11-23T11:52:27Z"
+   "stand_zeit": "2026-12-11T19:26:55Z"
   },
   "#L0VQG08V9": {
    "name": "Mewtu",
    "clan": "Anthrazit",
    "th": 9,
    "cs_kriege": [],
-   "cw30": {
-    "th": 9,
-    "hits": 3,
-    "triples": 1,
-    "stars": 7,
-    "avg_stars": 2.333,
-    "triple_rate": 33.3,
-    "by_th": {
-     "9": {
-      "hits": 3,
-      "triples": 1,
-      "stars": 7
-     }
-    }
-   },
    "cw180": {
     "th": 9,
     "hits": 5,
@@ -6665,18 +7229,19 @@
      }
     }
    },
-   "stand_zeit": "2026-11-23T11:52:27Z"
+   "stand_zeit": "2026-12-11T19:26:55Z"
   },
   "#GV2GJLRVG": {
    "name": "Pr3d4tor:97",
-   "clan": "Würstchenbude",
-   "th": 18,
+   "clan": "Get Clapped!",
+   "th": 19,
    "cs_kriege": [
-    "#2JYURYLCL|#2G0U2RJQ8",
-    "#2JYURYLCL|#2J02CC209"
+    "#2GRY89U9U|#GQJCCJY8",
+    "#2GRY89U9U|#20CUUGQ90",
+    "#2GRY89U9U|#2CU0QL2"
    ],
    "cw30": {
-    "th": 18,
+    "th": 19,
     "hits": 6,
     "triples": 6,
     "stars": 18,
@@ -6684,57 +7249,62 @@
     "triple_rate": 100,
     "by_th": {
      "18": {
-      "hits": 6,
-      "triples": 6,
-      "stars": 18
+      "hits": 5,
+      "triples": 5,
+      "stars": 15
+     },
+     "19": {
+      "hits": 1,
+      "triples": 1,
+      "stars": 3
      }
     }
    },
    "cw180": {
-    "th": 18,
+    "th": 19,
     "hits": 34,
-    "triples": 26,
-    "stars": 93,
-    "avg_stars": 2.735,
-    "triple_rate": 76.5,
+    "triples": 27,
+    "stars": 94,
+    "avg_stars": 2.765,
+    "triple_rate": 79.4,
     "by_th": {
-     "16": {
-      "hits": 2,
-      "triples": 1,
-      "stars": 5
-     },
      "17": {
       "hits": 24,
       "triples": 17,
       "stars": 64
      },
      "18": {
-      "hits": 8,
-      "triples": 8,
-      "stars": 24
+      "hits": 9,
+      "triples": 9,
+      "stars": 27
+     },
+     "19": {
+      "hits": 1,
+      "triples": 1,
+      "stars": 3
      }
     }
    },
    "cwl60": {
-    "th": 18,
-    "hits": 7,
-    "triples": 7,
-    "stars": 21,
+    "th": 19,
+    "hits": 5,
+    "triples": 5,
+    "stars": 15,
     "avg_stars": 3,
     "triple_rate": 100,
     "by_th": {
-     "18": {
-      "hits": 7,
-      "triples": 7,
-      "stars": 21
+     "19": {
+      "hits": 5,
+      "triples": 5,
+      "stars": 15
      }
     }
    },
    "cwl180": {
-    "th": 18,
-    "hits": 9,
-    "triples": 9,
-    "stars": 27,
+    "th": 19,
+    "hits": 14,
+    "triples": 14,
+    "stars": 42,
     "avg_stars": 3,
     "triple_rate": 100,
     "by_th": {
@@ -6747,20 +7317,34 @@
       "hits": 7,
       "triples": 7,
       "stars": 21
+     },
+     "19": {
+      "hits": 5,
+      "triples": 5,
+      "stars": 15
      }
     }
    },
    "letzte_cwl": {
-    "saison": "2026-10",
-    "clan": "riesenAal",
-    "clantag": "#2Q8URJ8QR",
-    "liga": "Master League III",
+    "saison": "2026-12",
+    "clan": "Get Clapped!",
+    "clantag": "#2GRY89U9U",
+    "liga": "Master League I",
     "kriege": 7,
     "angriffe": 7,
     "sterne": 21,
     "dreier": 7
    },
    "cwl_saisons": [
+    {
+     "saison": "2026-12",
+     "clan": "Get Clapped!",
+     "clantag": "#2GRY89U9U",
+     "liga": "Meister 1",
+     "angriffe": 7,
+     "sterne": 21,
+     "dreier": 7
+    },
     {
      "saison": "2026-10",
      "clan": "riesenAal",
@@ -6778,34 +7362,22 @@
      "angriffe": 7,
      "sterne": 18,
      "dreier": 5
-    },
-    {
-     "saison": "2026-06",
-     "clan": "riesenAal",
-     "clantag": "#2Q8URJ8QR",
-     "liga": "Meister 2",
-     "angriffe": 7,
-     "sterne": 15,
-     "dreier": 2
     }
    ],
-   "stand_zeit": "2026-11-23T11:52:27Z"
+   "stand_zeit": "2026-12-11T19:26:55Z"
   },
   "#Y888CRLL": {
    "name": "Y888CRLL",
    "clan": "",
    "th": null,
    "cs_kriege": [],
-   "stand_zeit": "2026-11-23T11:52:27Z"
+   "stand_zeit": "2026-12-11T19:26:55Z"
   },
   "#G08G0RR98": {
    "name": "vFietz",
    "clan": "Würstchenbude",
    "th": 11,
-   "cs_kriege": [
-    "#2JYURYLCL|#2G0U2RJQ8",
-    "#2JYURYLCL|#2J02CC209"
-   ],
+   "cs_kriege": [],
    "cw30": {
     "th": 11,
     "hits": 2,
@@ -6836,35 +7408,35 @@
      }
     }
    },
-   "stand_zeit": "2026-11-23T11:52:27Z"
+   "stand_zeit": "2026-12-11T19:26:55Z"
   },
   "#GJYULVCY9": {
    "name": "GJYULVCY9",
    "clan": "",
    "th": null,
    "cs_kriege": [],
-   "stand_zeit": "2026-11-23T11:52:27Z"
+   "stand_zeit": "2026-12-11T19:26:55Z"
   },
   "#L8GVLR8Y0": {
    "name": "L8GVLR8Y0",
    "clan": "",
    "th": null,
    "cs_kriege": [],
-   "stand_zeit": "2026-11-23T11:52:27Z"
+   "stand_zeit": "2026-12-11T19:26:55Z"
   },
   "#Q0Q8JG0QP": {
    "name": "WB Helene",
    "clan": "Würstchenbude",
    "th": 9,
    "cs_kriege": [],
-   "stand_zeit": "2026-11-23T11:52:27Z"
+   "stand_zeit": "2026-12-11T19:26:55Z"
   },
   "#G889V8Y89": {
    "name": "G889V8Y89",
    "clan": "",
    "th": null,
    "cs_kriege": [],
-   "stand_zeit": "2026-11-23T11:52:27Z"
+   "stand_zeit": "2026-12-11T19:26:55Z"
   },
   "#LCY2C20YR": {
    "name": "WB Teewurst₅",
@@ -7073,7 +7645,7 @@
    "clan": "",
    "th": null,
    "cs_kriege": [],
-   "stand_zeit": "2026-11-23T11:52:27Z"
+   "stand_zeit": "2026-12-11T19:26:55Z"
   },
   "#LLC9YR8GR": {
    "name": "Fleischwürstle",
@@ -7852,9 +8424,11 @@
   },
   "#GPCC8PUJY": {
    "name": "e-gamer 428",
-   "clan": "HeroDynasty",
+   "clan": "Wurstfabrik",
    "th": 18,
-   "cs_kriege": [],
+   "cs_kriege": [
+    "#2GCY99PGR|#8CQ9JY09"
+   ],
    "letzte_cwl": {
     "saison": "2026-03",
     "clan": "f2pfeuchtmüller",
@@ -7894,7 +8468,7 @@
      "dreier": 6
     }
    ],
-   "stand_zeit": "2026-12-01T16:46:38Z"
+   "stand_zeit": "2026-12-11T19:26:55Z"
   },
   "#2QV0QG8CU": {
    "name": "Milotic",
@@ -8135,7 +8709,7 @@
      "dreier": 7
     }
    ],
-   "stand_zeit": "2026-12-11T19:25:08Z"
+   "stand_zeit": "2026-12-11T19:26:55Z"
   },
   "#JGGY88VG": {
    "name": "R82",
@@ -8261,7 +8835,7 @@
      "dreier": 6
     }
    ],
-   "stand_zeit": "2026-12-11T19:25:08Z"
+   "stand_zeit": "2026-12-11T19:26:55Z"
   },
   "#2RVRQPQ8": {
    "name": "Sascha",
@@ -8355,7 +8929,7 @@
      "dreier": 2
     }
    ],
-   "stand_zeit": "2026-12-11T19:25:08Z"
+   "stand_zeit": "2026-12-11T19:26:55Z"
   },
   "#LR9GJVJQ2": {
    "name": "Seimen",
@@ -8398,7 +8972,7 @@
      "dreier": 2
     }
    ],
-   "stand_zeit": "2026-12-11T19:25:08Z"
+   "stand_zeit": "2026-12-11T19:26:55Z"
   },
   "#8LJ088U0V": {
    "name": "vergs",
@@ -8529,7 +9103,7 @@
      "dreier": 6
     }
    ],
-   "stand_zeit": "2026-12-11T19:25:08Z"
+   "stand_zeit": "2026-12-11T19:26:55Z"
   },
   "#VYY02GYR": {
    "name": "武Luax⚜",
@@ -8630,7 +9204,7 @@
      "dreier": 4
     }
    ],
-   "stand_zeit": "2026-12-11T19:25:08Z"
+   "stand_zeit": "2026-12-11T19:26:55Z"
   }
  },
  "stand_zeit": "2026-11-22T22:30:00Z"
