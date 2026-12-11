@@ -76,11 +76,88 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#22GVU220",
+   "ath": 19,
+   "d": "#Q9CPYRC2C",
+   "dth": 19,
+   "dur": 128,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2CP8P2R8U",
+   "ath": 19,
+   "d": "#PUV2RGUGJ",
+   "dth": 19,
+   "dur": 133,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#229PLCU0L",
+   "ath": 19,
+   "d": "#LP9QC8JUY",
+   "dth": 19,
+   "dur": 131,
+   "o": 10,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#22GVU220",
+   "ath": 19,
+   "d": "#GP9P2UL",
+   "dth": 19,
+   "dur": 111,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#229PLCU0L",
+   "ath": 19,
+   "d": "#JRVPR0VP",
+   "dth": 19,
+   "dur": 138,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2CRVJQJY",
+   "ath": 19,
+   "d": "#PVV2JPQR",
+   "dth": 19,
+   "dur": 82,
+   "o": 13,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2CRVJQJY",
+   "ath": 19,
+   "d": "#R0Q08JLV",
+   "dth": 19,
+   "dur": 141,
+   "o": 14,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 16.266666,
+  "destruction": 26.266666,
   "members": [
    {
     "name": "Der Checker",
@@ -264,12 +341,12 @@
    }
   ],
   "name": "GhostZone",
-  "stars": 13,
+  "stars": 22,
   "tag": "#JPLG8V2C"
  },
  "end": "20261212T222653.000Z",
  "opponent": {
-  "destruction": 6.6666665,
+  "destruction": 20.0,
   "members": [
    {
     "name": "⚡️#RN⚡️WINGS",
@@ -453,7 +530,7 @@
    }
   ],
   "name": "RoCk NaTiOn",
-  "stars": 6,
+  "stars": 18,
   "tag": "#VP8C2GJ9"
  },
  "start": "20261211T222653.000Z",

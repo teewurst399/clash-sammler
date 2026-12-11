@@ -351,11 +351,55 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#U9PVJ9UY",
+   "ath": 19,
+   "d": "#L9LVVUU0Y",
+   "dth": 19,
+   "dur": 140,
+   "o": 33,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#28028PVYC",
+   "ath": 19,
+   "d": "#9GJJUR0JP",
+   "dth": 19,
+   "dur": 152,
+   "o": 34,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#28028PVYC",
+   "ath": 19,
+   "d": "#JU8UYCRL",
+   "dth": 19,
+   "dur": 146,
+   "o": 35,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#U9PVJ9UY",
+   "ath": 19,
+   "d": "#2P8V2RL2V",
+   "dth": 19,
+   "dur": 112,
+   "o": 36,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 50.0,
+  "destruction": 60.0,
   "members": [
    {
     "name": "Saitama",
@@ -599,7 +643,7 @@
    }
   ],
   "name": "Eiskalte Engel",
-  "stars": 60,
+  "stars": 72,
   "tag": "#9UCL90RP"
  },
  "end": "20261212T202852.000Z",

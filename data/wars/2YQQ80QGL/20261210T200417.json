@@ -681,6 +681,39 @@
    "p": 74,
    "s": 2,
    "side": "clan"
+  },
+  {
+   "a": "#28CR8LRLG",
+   "ath": 19,
+   "d": "#LPYYY2VUL",
+   "dth": 19,
+   "dur": 110,
+   "o": 63,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2RUPRGV28",
+   "ath": 19,
+   "d": "#9R2GCULGP",
+   "dth": 19,
+   "dur": 119,
+   "o": 64,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2RUPRGV28",
+   "ath": 19,
+   "d": "#JJRC0CRC",
+   "dth": 19,
+   "dur": 146,
+   "o": 65,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -934,7 +967,7 @@
  },
  "end": "20261212T195454.000Z",
  "opponent": {
-  "destruction": 92.5,
+  "destruction": 100.0,
   "members": [
    {
     "name": "MjolniR",
@@ -1178,7 +1211,7 @@
    }
   ],
   "name": "ATATÜRK",
-  "stars": 111,
+  "stars": 120,
   "tag": "#2P9LV098Y"
  },
  "start": "20261211T195454.000Z",

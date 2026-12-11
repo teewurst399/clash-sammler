@@ -527,11 +527,33 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#222VGRV2Y",
+   "ath": 19,
+   "d": "#9JGRY9J0",
+   "dth": 19,
+   "dur": 108,
+   "o": 49,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8CCLQJ8RU",
+   "ath": 19,
+   "d": "#222VGRV2Y",
+   "dth": 19,
+   "dur": 122,
+   "o": 50,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 59.885715,
+  "destruction": 60.0,
   "members": [
    {
     "name": "THRON",
@@ -745,12 +767,12 @@
    }
   ],
   "name": "SteinFrucht",
-  "stars": 62,
+  "stars": 63,
   "tag": "#2JU9URU2L"
  },
  "end": "20261212T192617.000Z",
  "opponent": {
-  "destruction": 56.17143,
+  "destruction": 59.028572,
   "members": [
    {
     "name": "Mew⭐️",
@@ -964,7 +986,7 @@
    }
   ],
   "name": "✨NeverLand ✨",
-  "stars": 51,
+  "stars": 54,
   "tag": "#2LGVRP802"
  },
  "start": "20261211T192617.000Z",

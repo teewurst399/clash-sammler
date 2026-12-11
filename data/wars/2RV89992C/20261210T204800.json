@@ -186,6 +186,72 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#LRQY0VLC2",
+   "ath": 16,
+   "d": "#UV2L88J0",
+   "dth": 17,
+   "dur": 148,
+   "o": 18,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LCRL8CYL0",
+   "ath": 19,
+   "d": "#LCVJJJCRJ",
+   "dth": 19,
+   "dur": 160,
+   "o": 19,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LRQY0VLC2",
+   "ath": 16,
+   "d": "#9JPJ0Q8UU",
+   "dth": 17,
+   "dur": 130,
+   "o": 20,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LCRL8CYL0",
+   "ath": 19,
+   "d": "#208LURYQ9",
+   "dth": 19,
+   "dur": 127,
+   "o": 21,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8RC8Q2CVL",
+   "ath": 17,
+   "d": "#900P029R9",
+   "dth": 17,
+   "dur": 115,
+   "o": 22,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8RC8Q2CVL",
+   "ath": 17,
+   "d": "#YRYQ2V8R8",
+   "dth": 17,
+   "dur": 176,
+   "o": 23,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -409,7 +475,7 @@
  },
  "end": "20261212T203922.000Z",
  "opponent": {
-  "destruction": 5.714286,
+  "destruction": 22.857143,
   "members": [
    {
     "name": "mohammad",
@@ -623,7 +689,7 @@
    }
   ],
   "name": "عمر الفاروق",
-  "stars": 6,
+  "stars": 24,
   "tag": "#R8LRPYUJ"
  },
  "start": "20261211T203922.000Z",
