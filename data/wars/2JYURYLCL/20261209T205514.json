@@ -98,6 +98,83 @@
    "p": 10,
    "s": 1,
    "side": "clan"
+  },
+  {
+   "a": "#9CUVR9QQP",
+   "ath": 19,
+   "d": "#Q9G2JL0U",
+   "dth": 19,
+   "dur": 173,
+   "o": 10,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LJP9V8JJP",
+   "ath": 19,
+   "d": "#GPCQPUQ0Q",
+   "dth": 19,
+   "dur": 139,
+   "o": 11,
+   "p": 63,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#9CUVR9QQP",
+   "ath": 19,
+   "d": "#GPCQPUQ0Q",
+   "dth": 19,
+   "dur": 138,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QQLVUUVYJ",
+   "ath": 19,
+   "d": "#RJPGC2JV",
+   "dth": 19,
+   "dur": 180,
+   "o": 13,
+   "p": 99,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#QQLVUUVYJ",
+   "ath": 19,
+   "d": "#28CVLRLU",
+   "dth": 19,
+   "dur": 146,
+   "o": 14,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LJP9V8JJP",
+   "ath": 19,
+   "d": "#RJPGC2JV",
+   "dth": 19,
+   "dur": 149,
+   "o": 15,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q9G2JL0U",
+   "ath": 19,
+   "d": "#LJP9V8JJP",
+   "dth": 19,
+   "dur": 10,
+   "o": 16,
+   "p": 5,
+   "s": 1,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
@@ -141,7 +218,7 @@
  },
  "end": "20261211T204627.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 80.0,
   "members": [
    {
     "name": "⚡KING YUSEF⚡",
@@ -175,7 +252,7 @@
    }
   ],
   "name": "ستارگان سرخ",
-  "stars": 0,
+  "stars": 12,
   "tag": "#YPJCQU09"
  },
  "start": "20261210T195514.000Z",
