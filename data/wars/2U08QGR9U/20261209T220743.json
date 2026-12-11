@@ -373,6 +373,39 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#22R2JPP0",
+   "ath": 19,
+   "d": "#9YVLPYCVC",
+   "dth": 18,
+   "dur": 180,
+   "o": 35,
+   "p": 87,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#22R2JPP0",
+   "ath": 19,
+   "d": "#9UJRVYRCV",
+   "dth": 19,
+   "dur": 180,
+   "o": 36,
+   "p": 91,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#8R8JJ2QJ",
+   "ath": 19,
+   "d": "#2L0LYU22Q",
+   "dth": 19,
+   "dur": 114,
+   "o": 37,
+   "p": 80,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -536,7 +569,7 @@
  },
  "end": "20261211T210743.000Z",
  "opponent": {
-  "destruction": 56.8,
+  "destruction": 63.52,
   "members": [
    {
     "name": "CandyJack",
@@ -690,7 +723,7 @@
    }
   ],
   "name": "Lux Aeterna",
-  "stars": 38,
+  "stars": 43,
   "tag": "#PQGQ0Q"
  },
  "start": "20261210T210743.000Z",

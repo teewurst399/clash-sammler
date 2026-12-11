@@ -406,11 +406,99 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#28J08YV0Y",
+   "ath": 19,
+   "d": "#22GURJP9C",
+   "dth": 19,
+   "dur": 141,
+   "o": 38,
+   "p": 89,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#JQGGRPGQ",
+   "ath": 18,
+   "d": "#8LC0YUQYC",
+   "dth": 19,
+   "dur": 180,
+   "o": 39,
+   "p": 88,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#PRPQR99R",
+   "ath": 19,
+   "d": "#22R8UGGP0",
+   "dth": 19,
+   "dur": 180,
+   "o": 40,
+   "p": 97,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#JQGGRPGQ",
+   "ath": 18,
+   "d": "#C9C0GC2J",
+   "dth": 19,
+   "dur": 178,
+   "o": 41,
+   "p": 86,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#PRPQR99R",
+   "ath": 19,
+   "d": "#LJCUG80J",
+   "dth": 19,
+   "dur": 159,
+   "o": 42,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#L9PY0PLVC",
+   "ath": 19,
+   "d": "#9LLQV222Q",
+   "dth": 19,
+   "dur": 155,
+   "o": 43,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#G98LV9LR0",
+   "ath": 18,
+   "d": "#C9C0GC2J",
+   "dth": 19,
+   "dur": 146,
+   "o": 44,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9LLQV222Q",
+   "ath": 19,
+   "d": "#LUU28VY2",
+   "dth": 19,
+   "dur": 125,
+   "o": 45,
+   "p": 96,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 50.0,
+  "destruction": 64.35,
   "members": [
    {
     "name": "Saheb",
@@ -654,12 +742,12 @@
    }
   ],
   "name": "Secondzone",
-  "stars": 60,
+  "stars": 75,
   "tag": "#2QQPYRRCU"
  },
  "end": "20261211T211506.000Z",
  "opponent": {
-  "destruction": 32.45,
+  "destruction": 34.85,
   "members": [
    {
     "name": "jeson",
@@ -903,7 +991,7 @@
    }
   ],
   "name": "K.A.L.M.A.D.O",
-  "stars": 38,
+  "stars": 40,
   "tag": "#2LJUVYGCV"
  },
  "start": "20261210T211506.000Z",
