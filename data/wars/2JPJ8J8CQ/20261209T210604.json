@@ -637,11 +637,143 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#GQJ0YJ20R",
+   "ath": 19,
+   "d": "#PVPJ0VUC",
+   "dth": 19,
+   "dur": 180,
+   "o": 59,
+   "p": 75,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#GQJ0YJ20R",
+   "ath": 19,
+   "d": "#PG0JJ9U",
+   "dth": 19,
+   "dur": 140,
+   "o": 60,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#JU0QC0U0",
+   "ath": 19,
+   "d": "#PJL2V290P",
+   "dth": 19,
+   "dur": 96,
+   "o": 61,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#JU0QC0U0",
+   "ath": 19,
+   "d": "#G0L9Q8P0P",
+   "dth": 19,
+   "dur": 162,
+   "o": 62,
+   "p": 99,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#9V00PRGU",
+   "ath": 19,
+   "d": "#29VL00R8P",
+   "dth": 19,
+   "dur": 163,
+   "o": 63,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Y9UQCC9VQ",
+   "ath": 19,
+   "d": "#9UC9GL8Q8",
+   "dth": 19,
+   "dur": 138,
+   "o": 64,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Y9UQCC9VQ",
+   "ath": 19,
+   "d": "#QJL9L0CLR",
+   "dth": 19,
+   "dur": 167,
+   "o": 65,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#L82CYVRVG",
+   "ath": 19,
+   "d": "#G0L9Q8P0P",
+   "dth": 19,
+   "dur": 105,
+   "o": 66,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#L82CYVRVG",
+   "ath": 19,
+   "d": "#QL2LQCGR",
+   "dth": 19,
+   "dur": 106,
+   "o": 67,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PVPJ0VUC",
+   "ath": 19,
+   "d": "#8JRJP8JV",
+   "dth": 19,
+   "dur": 180,
+   "o": 68,
+   "p": 97,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#PVPJ0VUC",
+   "ath": 19,
+   "d": "#P9PC0R99",
+   "dth": 19,
+   "dur": 127,
+   "o": 69,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8PRV0Q0RU",
+   "ath": 19,
+   "d": "#G0G00Q9VL",
+   "dth": 19,
+   "dur": 150,
+   "o": 70,
+   "p": 79,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 71.4,
+  "destruction": 83.433334,
   "members": [
    {
     "name": "Louis",
@@ -825,12 +957,12 @@
    }
   ],
   "name": "Pokerzone",
-  "stars": 60,
+  "stars": 72,
   "tag": "#2JPJ8J8CQ"
  },
  "end": "20261211T205659.000Z",
  "opponent": {
-  "destruction": 87.666664,
+  "destruction": 97.933334,
   "members": [
    {
     "name": "WB Teewurst",
@@ -1014,7 +1146,7 @@
    }
   ],
   "name": "Wurstbude",
-  "stars": 73,
+  "stars": 83,
   "tag": "#2LCGGC22L"
  },
  "start": "20261210T200604.000Z",

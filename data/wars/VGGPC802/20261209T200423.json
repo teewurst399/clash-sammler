@@ -538,6 +538,61 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#J2R0V9P",
+   "ath": 19,
+   "d": "#Y2YLVU9CL",
+   "dth": 19,
+   "dur": 93,
+   "o": 50,
+   "p": 76,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#92LGR22YY",
+   "ath": 19,
+   "d": "#28UGQ09LG",
+   "dth": 19,
+   "dur": 160,
+   "o": 51,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PRYJU0GCJ",
+   "ath": 19,
+   "d": "#GC0L2VP20",
+   "dth": 19,
+   "dur": 178,
+   "o": 52,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#P28J002",
+   "ath": 19,
+   "d": "#C8QU99UJ",
+   "dth": 19,
+   "dur": 180,
+   "o": 53,
+   "p": 98,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#P28J002",
+   "ath": 19,
+   "d": "#QPRGLUVU",
+   "dth": 19,
+   "dur": 175,
+   "o": 54,
+   "p": 93,
+   "s": 1,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -701,7 +756,7 @@
  },
  "end": "20261211T195616.000Z",
  "opponent": {
-  "destruction": 50.4,
+  "destruction": 62.24,
   "members": [
    {
     "name": "JIGNIL",
@@ -855,7 +910,7 @@
    }
   ],
   "name": "THUNDER BEAST",
-  "stars": 34,
+  "stars": 41,
   "tag": "#20Q2R0P0G"
  },
  "start": "20261210T190423.000Z",

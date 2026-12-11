@@ -1209,11 +1209,99 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#22L02GG8V",
+   "ath": 19,
+   "d": "#RYYCU889",
+   "dth": 19,
+   "dur": 59,
+   "o": 111,
+   "p": 21,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#22L02GG8V",
+   "ath": 19,
+   "d": "#909C2PCQG",
+   "dth": 19,
+   "dur": 52,
+   "o": 112,
+   "p": 30,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#RYYCU889",
+   "ath": 19,
+   "d": "#9RVCRLJLG",
+   "dth": 19,
+   "dur": 162,
+   "o": 113,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#RYYCU889",
+   "ath": 19,
+   "d": "#2PLLGVGQY",
+   "dth": 19,
+   "dur": 158,
+   "o": 114,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YRLLRLV",
+   "ath": 19,
+   "d": "#2G2YLG0YY",
+   "dth": 18,
+   "dur": 138,
+   "o": 115,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YRLLRLV",
+   "ath": 19,
+   "d": "#GU2PV9GL2",
+   "dth": 15,
+   "dur": 104,
+   "o": 116,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2PJJPRVL8",
+   "ath": 19,
+   "d": "#G0Y88PR8U",
+   "dth": 19,
+   "dur": 170,
+   "o": 117,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8LVUR0JPQ",
+   "ath": 19,
+   "d": "#2G2YLG0YY",
+   "dth": 18,
+   "dur": 174,
+   "o": 118,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 94.5,
+  "destruction": 100.0,
   "members": [
    {
     "name": "DTA Insomniac",
@@ -1457,7 +1545,7 @@
    }
   ],
   "name": "Beerenbrüder",
-  "stars": 112,
+  "stars": 120,
   "tag": "#2YGLUYJPR"
  },
  "end": "20261211T204919.000Z",
