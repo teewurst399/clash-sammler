@@ -802,11 +802,121 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#U9VY2QV9",
+   "ath": 19,
+   "d": "#JPQUUYUQ",
+   "dth": 19,
+   "dur": 180,
+   "o": 74,
+   "p": 99,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#QYQYC09RJ",
+   "ath": 19,
+   "d": "#QGQLJR9CJ",
+   "dth": 19,
+   "dur": 95,
+   "o": 75,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#U9VY2QV9",
+   "ath": 19,
+   "d": "#8JGVU2JC8",
+   "dth": 19,
+   "dur": 180,
+   "o": 76,
+   "p": 80,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#PU9VG808Q",
+   "ath": 19,
+   "d": "#8CJ2YCGU",
+   "dth": 19,
+   "dur": 131,
+   "o": 77,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PU9VG808Q",
+   "ath": 19,
+   "d": "#2UYQRCLUG",
+   "dth": 19,
+   "dur": 138,
+   "o": 78,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8QU98PCRG",
+   "ath": 19,
+   "d": "#QLVLUJQ9V",
+   "dth": 19,
+   "dur": 150,
+   "o": 79,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#RQCGRYCP",
+   "ath": 17,
+   "d": "#G98LV9LR0",
+   "dth": 18,
+   "dur": 177,
+   "o": 80,
+   "p": 83,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#RQCGRYCP",
+   "ath": 17,
+   "d": "#GLUVJCP2P",
+   "dth": 18,
+   "dur": 113,
+   "o": 81,
+   "p": 66,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2QY0GUJC9",
+   "ath": 19,
+   "d": "#QYQYC09RJ",
+   "dth": 19,
+   "dur": 176,
+   "o": 82,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#28J08YV0Y",
+   "ath": 19,
+   "d": "#8028QYLJJ",
+   "dth": 19,
+   "dur": 130,
+   "o": 83,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 71.7,
+  "destruction": 84.2,
   "members": [
    {
     "name": "Saheb",
@@ -1050,12 +1160,12 @@
    }
   ],
   "name": "Secondzone",
-  "stars": 84,
+  "stars": 99,
   "tag": "#2QQPYRRCU"
  },
  "end": "20261211T220651.000Z",
  "opponent": {
-  "destruction": 91.2,
+  "destruction": 91.575,
   "members": [
    {
     "name": "jeson",
@@ -1299,7 +1409,7 @@
    }
   ],
   "name": "K.A.L.M.A.D.O",
-  "stars": 103,
+  "stars": 105,
   "tag": "#2LJUVYGCV"
  },
  "start": "20261210T211506.000Z",

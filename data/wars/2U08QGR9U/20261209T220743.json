@@ -604,11 +604,110 @@
    "p": 81,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#2L0LYU22Q",
+   "ath": 19,
+   "d": "#8C0R0VVV",
+   "dth": 19,
+   "dur": 122,
+   "o": 56,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2L0LYU22Q",
+   "ath": 19,
+   "d": "#PCYV2U2RP",
+   "dth": 19,
+   "dur": 132,
+   "o": 57,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PG0C2UQG",
+   "ath": 19,
+   "d": "#9JG0L89R",
+   "dth": 19,
+   "dur": 130,
+   "o": 58,
+   "p": 93,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#RJYQ2VJ0",
+   "ath": 19,
+   "d": "#G0JVP2G80",
+   "dth": 19,
+   "dur": 136,
+   "o": 59,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#200RVU88V",
+   "ath": 18,
+   "d": "#8R8JJ2QJ",
+   "dth": 19,
+   "dur": 165,
+   "o": 60,
+   "p": 75,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#RJYQ2VJ0",
+   "ath": 19,
+   "d": "#2RRV98GYC",
+   "dth": 19,
+   "dur": 170,
+   "o": 61,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#200RVU88V",
+   "ath": 18,
+   "d": "#PVJ0LPCQ",
+   "dth": 18,
+   "dur": 122,
+   "o": 62,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QP8CRC9L",
+   "ath": 19,
+   "d": "#8R8JJ2QJ",
+   "dth": 19,
+   "dur": 106,
+   "o": 63,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QP8CRC9L",
+   "ath": 19,
+   "d": "#9YJ9UQL8",
+   "dth": 19,
+   "dur": 119,
+   "o": 64,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 83.68,
+  "destruction": 96.0,
   "members": [
    {
     "name": "jojo zombie",
@@ -762,12 +861,12 @@
    }
   ],
   "name": "Obstgarten",
-  "stars": 61,
+  "stars": 72,
   "tag": "#2U08QGR9U"
  },
  "end": "20261211T215856.000Z",
  "opponent": {
-  "destruction": 90.88,
+  "destruction": 93.0,
   "members": [
    {
     "name": "CandyJack",
@@ -921,7 +1020,7 @@
    }
   ],
   "name": "Lux Aeterna",
-  "stars": 61,
+  "stars": 63,
   "tag": "#PQGQ0Q"
  },
  "start": "20261210T210743.000Z",

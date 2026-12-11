@@ -725,11 +725,154 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#P9PRCC90C",
+   "ath": 19,
+   "d": "#99RUQU9UP",
+   "dth": 19,
+   "dur": 129,
+   "o": 67,
+   "p": 71,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#YY80UPVRG",
+   "ath": 19,
+   "d": "#P9PRCC90C",
+   "dth": 19,
+   "dur": 180,
+   "o": 68,
+   "p": 99,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#YY80UPVRG",
+   "ath": 19,
+   "d": "#8UR2LJ8G",
+   "dth": 19,
+   "dur": 98,
+   "o": 69,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GGU0RJYVR",
+   "ath": 19,
+   "d": "#99RUQU9UP",
+   "dth": 19,
+   "dur": 133,
+   "o": 70,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GGU0RJYVR",
+   "ath": 19,
+   "d": "#P9QGU00P2",
+   "dth": 19,
+   "dur": 24,
+   "o": 71,
+   "p": 12,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#YJYUU0GGQ",
+   "ath": 19,
+   "d": "#P9PRCC90C",
+   "dth": 19,
+   "dur": 155,
+   "o": 72,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#L8V2L92UG",
+   "ath": 19,
+   "d": "#P9QGU00P2",
+   "dth": 19,
+   "dur": 20,
+   "o": 73,
+   "p": 16,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#L8V2L92UG",
+   "ath": 19,
+   "d": "#LGJ992JQV",
+   "dth": 19,
+   "dur": 8,
+   "o": 74,
+   "p": 6,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#YJYUU0GGQ",
+   "ath": 19,
+   "d": "#8UR2LJ8G",
+   "dth": 19,
+   "dur": 107,
+   "o": 75,
+   "p": 65,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#209JPQ0P",
+   "ath": 14,
+   "d": "#QL8UYQ22V",
+   "dth": 19,
+   "dur": 6,
+   "o": 76,
+   "p": 2,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#209JPQ0P",
+   "ath": 14,
+   "d": "#8QYCV8RP",
+   "dth": 19,
+   "dur": 20,
+   "o": 77,
+   "p": 3,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#2GJYLLPCG",
+   "ath": 19,
+   "d": "#P9QGU00P2",
+   "dth": 19,
+   "dur": 47,
+   "o": 78,
+   "p": 18,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#2GJYLLPCG",
+   "ath": 19,
+   "d": "#YY80UPVRG",
+   "dth": 19,
+   "dur": 120,
+   "o": 79,
+   "p": 73,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 98.0,
+  "destruction": 100.0,
   "members": [
    {
     "name": "༺༒Jσκεr༒༻",
@@ -883,12 +1026,12 @@
    }
   ],
   "name": "KiwiKartell",
-  "stars": 74,
+  "stars": 75,
   "tag": "#2CQ9JG29C"
  },
  "end": "20261211T210126.000Z",
  "opponent": {
-  "destruction": 99.68,
+  "destruction": 100.0,
   "members": [
    {
     "name": "jman",
@@ -1042,7 +1185,7 @@
    }
   ],
   "name": "DASHING CLASH",
-  "stars": 74,
+  "stars": 75,
   "tag": "#2GLV9PJQL"
  },
  "start": "20261210T200933.000Z",
