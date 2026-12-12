@@ -648,11 +648,187 @@
    "p": 84,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#9R0Y82L0J",
+   "ath": 19,
+   "d": "#GLCVJJP8G",
+   "dth": 19,
+   "dur": 126,
+   "o": 60,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9R0Y82L0J",
+   "ath": 19,
+   "d": "#2RY9JRC9",
+   "dth": 19,
+   "dur": 120,
+   "o": 61,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PPQR02UV8",
+   "ath": 19,
+   "d": "#GG9QUVJRL",
+   "dth": 18,
+   "dur": 164,
+   "o": 62,
+   "p": 69,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#2Y2L82RRU",
+   "ath": 19,
+   "d": "#QVV9VPQC2",
+   "dth": 19,
+   "dur": 161,
+   "o": 63,
+   "p": 93,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#822Y88988",
+   "ath": 19,
+   "d": "#GG9QUVJRL",
+   "dth": 18,
+   "dur": 180,
+   "o": 64,
+   "p": 99,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#2Y2L82RRU",
+   "ath": 19,
+   "d": "#QLJ98C8JY",
+   "dth": 19,
+   "dur": 180,
+   "o": 65,
+   "p": 99,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#822Y88988",
+   "ath": 19,
+   "d": "#G2L9R98LL",
+   "dth": 19,
+   "dur": 180,
+   "o": 66,
+   "p": 86,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#QVV9VPQC2",
+   "ath": 19,
+   "d": "#L2QL28JRG",
+   "dth": 14,
+   "dur": 84,
+   "o": 67,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QVV9VPQC2",
+   "ath": 19,
+   "d": "#L9U0C8GJL",
+   "dth": 13,
+   "dur": 65,
+   "o": 68,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#G2L9R98LL",
+   "ath": 19,
+   "d": "#9R0Y82L0J",
+   "dth": 19,
+   "dur": 9,
+   "o": 69,
+   "p": 10,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#QLJ98C8JY",
+   "ath": 19,
+   "d": "#8Q8JRQP9",
+   "dth": 19,
+   "dur": 157,
+   "o": 70,
+   "p": 86,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#G2L9R98LL",
+   "ath": 19,
+   "d": "#QQP80L9QJ",
+   "dth": 19,
+   "dur": 12,
+   "o": 71,
+   "p": 16,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#8YGYJ8Q0C",
+   "ath": 19,
+   "d": "#GY28UUUY9",
+   "dth": 19,
+   "dur": 180,
+   "o": 72,
+   "p": 89,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2C0RC290U",
+   "ath": 17,
+   "d": "#9RPR2V9Y9",
+   "dth": 17,
+   "dur": 123,
+   "o": 73,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2C0RC290U",
+   "ath": 17,
+   "d": "#98U9PC0PJ",
+   "dth": 15,
+   "dur": 165,
+   "o": 74,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#80PLUGU2Y",
+   "ath": 19,
+   "d": "#GY28UUUY9",
+   "dth": 19,
+   "dur": 163,
+   "o": 75,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 92.0,
+  "destruction": 100.0,
   "members": [
    {
     "name": "EZ⚡️Bulldog⚡️",
@@ -806,12 +982,12 @@
    }
   ],
   "name": "Sigmazone",
-  "stars": 69,
+  "stars": 75,
   "tag": "#2Q0UQQRUJ"
  },
  "end": "20261212T202648.000Z",
  "opponent": {
-  "destruction": 75.52,
+  "destruction": 98.64,
   "members": [
    {
     "name": "Danger ⚡",
@@ -965,7 +1141,7 @@
    }
   ],
   "name": "Gryffindor",
-  "stars": 56,
+  "stars": 71,
   "tag": "#2GU2U8CCR"
  },
  "start": "20261211T202648.000Z",
