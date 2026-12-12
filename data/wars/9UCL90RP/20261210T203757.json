@@ -978,6 +978,127 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#CCPPLQRY",
+   "ath": 19,
+   "d": "#2YVGGYYG8",
+   "dth": 19,
+   "dur": 126,
+   "o": 90,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9RYVQCY02",
+   "ath": 19,
+   "d": "#LLCL2VCLG",
+   "dth": 19,
+   "dur": 180,
+   "o": 91,
+   "p": 96,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#9RYVQCY02",
+   "ath": 19,
+   "d": "#20L0PVGP",
+   "dth": 19,
+   "dur": 152,
+   "o": 92,
+   "p": 71,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#2P8V2RL2V",
+   "ath": 19,
+   "d": "#2R9QQLJLU",
+   "dth": 19,
+   "dur": 121,
+   "o": 93,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GQ0RGPVGJ",
+   "ath": 19,
+   "d": "#P8R0G28Q",
+   "dth": 19,
+   "dur": 77,
+   "o": 94,
+   "p": 71,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#RL09L0UQ",
+   "ath": 19,
+   "d": "#20L0PVGP",
+   "dth": 19,
+   "dur": 16,
+   "o": 95,
+   "p": 8,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#RL09L0UQ",
+   "ath": 19,
+   "d": "#GQ0RGPVGJ",
+   "dth": 19,
+   "dur": 15,
+   "o": 96,
+   "p": 13,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#GP9J8Q828",
+   "ath": 19,
+   "d": "#YRPPLY2C9",
+   "dth": 19,
+   "dur": 170,
+   "o": 97,
+   "p": 94,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#8229JGC2Q",
+   "ath": 19,
+   "d": "#8CVRGCR8",
+   "dth": 19,
+   "dur": 144,
+   "o": 98,
+   "p": 77,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#GP9J8Q828",
+   "ath": 19,
+   "d": "#9YQ0RQYGG",
+   "dth": 19,
+   "dur": 180,
+   "o": 99,
+   "p": 93,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#YCUC8P2C",
+   "ath": 19,
+   "d": "#908CGJ0YG",
+   "dth": 19,
+   "dur": 147,
+   "o": 100,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
@@ -1231,7 +1352,7 @@
  },
  "end": "20261212T202852.000Z",
  "opponent": {
-  "destruction": 78.4,
+  "destruction": 85.475,
   "members": [
    {
     "name": "JournaCreaven",
@@ -1475,7 +1596,7 @@
    }
   ],
   "name": "HAYDUTLAR",
-  "stars": 85,
+  "stars": 94,
   "tag": "#9YYUGC0L"
  },
  "start": "20261211T202852.000Z",
