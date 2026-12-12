@@ -912,11 +912,143 @@
    "p": 31,
    "s": 1,
    "side": "gegner"
+  },
+  {
+   "a": "#Q9U2GRGRC",
+   "ath": 19,
+   "d": "#GGUJG0UVV",
+   "dth": 19,
+   "dur": 141,
+   "o": 84,
+   "p": 97,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#882CYGRLC",
+   "ath": 19,
+   "d": "#GGUJG0UVV",
+   "dth": 19,
+   "dur": 144,
+   "o": 85,
+   "p": 92,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#882CYGRLC",
+   "ath": 19,
+   "d": "#GRRPC0P99",
+   "dth": 19,
+   "dur": 130,
+   "o": 86,
+   "p": 80,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#G8PVYLJGP",
+   "ath": 19,
+   "d": "#GR8YPVCVV",
+   "dth": 19,
+   "dur": 129,
+   "o": 87,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#G8RRPJ0UP",
+   "ath": 19,
+   "d": "#GRRPC0P99",
+   "dth": 19,
+   "dur": 138,
+   "o": 88,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#G8RRPJ0UP",
+   "ath": 19,
+   "d": "#GGUJG0UVV",
+   "dth": 19,
+   "dur": 95,
+   "o": 89,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2V90G99",
+   "ath": 18,
+   "d": "#QJYVGLCYV",
+   "dth": 19,
+   "dur": 11,
+   "o": 90,
+   "p": 6,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#2V90G99",
+   "ath": 18,
+   "d": "#8CCLLCYRQ",
+   "dth": 19,
+   "dur": 36,
+   "o": 91,
+   "p": 23,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#GUPURRQLJ",
+   "ath": 16,
+   "d": "#R9LRP8J2",
+   "dth": 19,
+   "dur": 20,
+   "o": 92,
+   "p": 10,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#GUPURRQLJ",
+   "ath": 16,
+   "d": "#98PC0JYY",
+   "dth": 19,
+   "dur": 16,
+   "o": 93,
+   "p": 8,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#QJYURJJ90",
+   "ath": 19,
+   "d": "#YR0QCLGY",
+   "dth": 19,
+   "dur": 88,
+   "o": 94,
+   "p": 57,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#QJYURJJ90",
+   "ath": 19,
+   "d": "#QJYVGLCYV",
+   "dth": 19,
+   "dur": 63,
+   "o": 95,
+   "p": 24,
+   "s": 1,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 98.96,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Clash Joni",
@@ -1070,7 +1202,7 @@
    }
   ],
   "name": "Gammazone",
-  "stars": 72,
+  "stars": 75,
   "tag": "#YG20CR0U"
  },
  "end": "20261212T185630.000Z",
@@ -1233,7 +1365,7 @@
   "tag": "#28R2LJQ2L"
  },
  "start": "20261211T185630.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 25,
  "type": "krieg"
 }
