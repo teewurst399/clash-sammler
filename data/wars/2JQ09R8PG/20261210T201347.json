@@ -1506,6 +1506,94 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#RPQURLUQ",
+   "ath": 19,
+   "d": "#29V9QV8LC",
+   "dth": 19,
+   "dur": 144,
+   "o": 138,
+   "p": 78,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#RPQURLUQ",
+   "ath": 19,
+   "d": "#LQU0UJGG8",
+   "dth": 19,
+   "dur": 89,
+   "o": 139,
+   "p": 62,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2R80CYY2G",
+   "ath": 19,
+   "d": "#Q0R0L82G0",
+   "dth": 19,
+   "dur": 124,
+   "o": 140,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#VC920V90",
+   "ath": 19,
+   "d": "#LQC2PPR2V",
+   "dth": 19,
+   "dur": 177,
+   "o": 141,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LVPVQPY8G",
+   "ath": 19,
+   "d": "#822LJ229U",
+   "dth": 19,
+   "dur": 74,
+   "o": 142,
+   "p": 62,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#VPQ99RP2",
+   "ath": 19,
+   "d": "#QRLVLCV9",
+   "dth": 19,
+   "dur": 95,
+   "o": 143,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#VPQ99RP2",
+   "ath": 19,
+   "d": "#29LJ8YPCJ",
+   "dth": 19,
+   "dur": 116,
+   "o": 144,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9PYVP8LQ0",
+   "ath": 19,
+   "d": "#822LJ229U",
+   "dth": 19,
+   "dur": 107,
+   "o": 145,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
@@ -1759,7 +1847,7 @@
  },
  "end": "20261212T200424.000Z",
  "opponent": {
-  "destruction": 98.05,
+  "destruction": 98.2,
   "members": [
    {
     "name": "Clasher",
@@ -2003,11 +2091,11 @@
    }
   ],
   "name": "# U.K ALL STARS",
-  "stars": 113,
+  "stars": 114,
   "tag": "#29P8VRPCG"
  },
  "start": "20261211T200424.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 40,
  "type": "krieg"
 }

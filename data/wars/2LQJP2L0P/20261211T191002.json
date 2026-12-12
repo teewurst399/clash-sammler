@@ -21,11 +21,110 @@
    "p": 36,
    "s": 1,
    "side": "gegner"
+  },
+  {
+   "a": "#L9GYJUG2C",
+   "ath": 18,
+   "d": "#8CUUVR8P8",
+   "dth": 18,
+   "dur": 164,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GYRYJQYQQ",
+   "ath": 17,
+   "d": "#G9VJ2CCQ9",
+   "dth": 17,
+   "dur": 145,
+   "o": 4,
+   "p": 93,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#L9GYJUG2C",
+   "ath": 18,
+   "d": "#QUVUY9JL2",
+   "dth": 19,
+   "dur": 180,
+   "o": 5,
+   "p": 96,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#9RUG98QRR",
+   "ath": 16,
+   "d": "#LYRG9P99V",
+   "dth": 16,
+   "dur": 124,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GYRYJQYQQ",
+   "ath": 17,
+   "d": "#LGVY0VLV",
+   "dth": 17,
+   "dur": 86,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Q2G9RC0GY",
+   "ath": 19,
+   "d": "#LGUC8PCPJ",
+   "dth": 18,
+   "dur": 106,
+   "o": 8,
+   "p": 72,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q2G9RC0GY",
+   "ath": 19,
+   "d": "#2Y9U8PQ22",
+   "dth": 17,
+   "dur": 180,
+   "o": 9,
+   "p": 98,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#QUVUY9JL2",
+   "ath": 19,
+   "d": "#Q2G9RC0GY",
+   "dth": 19,
+   "dur": 135,
+   "o": 10,
+   "p": 78,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#QUVUY9JL2",
+   "ath": 19,
+   "d": "#LLGQ9Y92Q",
+   "dth": 19,
+   "dur": 98,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 23.55,
   "members": [
    {
     "name": "Rediza2",
@@ -149,12 +248,12 @@
    }
   ],
   "name": "Beta-Beeren",
-  "stars": 0,
+  "stars": 13,
   "tag": "#2LQJP2L0P"
  },
  "end": "20261213T181002.000Z",
  "opponent": {
-  "destruction": 5.3,
+  "destruction": 23.6,
   "members": [
    {
     "name": "keshav",
@@ -278,7 +377,7 @@
    }
   ],
   "name": "DOGHOUSE",
-  "stars": 2,
+  "stars": 10,
   "tag": "#CY2UYCR"
  },
  "start": "20261212T181002.000Z",
