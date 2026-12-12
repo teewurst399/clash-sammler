@@ -76,11 +76,77 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#GV0JGVCUP",
+   "ath": 18,
+   "d": "#8928Q2CPV",
+   "dth": 19,
+   "dur": 151,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#92YUPVVGG",
+   "ath": 19,
+   "d": "#2CRP0P2Q8",
+   "dth": 19,
+   "dur": 133,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#92YUPVVGG",
+   "ath": 19,
+   "d": "#2UCVU9YY9",
+   "dth": 19,
+   "dur": 162,
+   "o": 10,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#R92GGGC8",
+   "ath": 19,
+   "d": "#2J8LLGPQJ",
+   "dth": 19,
+   "dur": 112,
+   "o": 11,
+   "p": 84,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2PQ9PQGQ2",
+   "ath": 19,
+   "d": "#YR09QJQ2",
+   "dth": 19,
+   "dur": 170,
+   "o": 12,
+   "p": 86,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2PQ9PQGQ2",
+   "ath": 19,
+   "d": "#LJP8JL880",
+   "dth": 19,
+   "dur": 180,
+   "o": 13,
+   "p": 83,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 17.142857,
+  "destruction": 20.0,
   "members": [
    {
     "name": "vllo",
@@ -294,12 +360,12 @@
    }
   ],
   "name": "Rising Phoenix",
-  "stars": 18,
+  "stars": 21,
   "tag": "#Y9VU09JL"
  },
  "end": "20261213T092214.000Z",
  "opponent": {
-  "destruction": 2.057143,
+  "destruction": 15.0,
   "members": [
    {
     "name": "Aryan",
@@ -513,7 +579,7 @@
    }
   ],
   "name": "Elitist...",
-  "stars": 2,
+  "stars": 14,
   "tag": "#UY2PYGPC"
  },
  "start": "20261212T092214.000Z",

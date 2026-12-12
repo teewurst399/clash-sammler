@@ -65,11 +65,121 @@
    "p": 93,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#LVL8LYUQU",
+   "ath": 19,
+   "d": "#88V980VY8",
+   "dth": 19,
+   "dur": 109,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LVL8LYUQU",
+   "ath": 19,
+   "d": "#YCPR9C92",
+   "dth": 19,
+   "dur": 126,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8VUGYV2L8",
+   "ath": 19,
+   "d": "#2G02080V2",
+   "dth": 19,
+   "dur": 110,
+   "o": 9,
+   "p": 75,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#C2VJGGLU",
+   "ath": 19,
+   "d": "#8VPP22U2",
+   "dth": 19,
+   "dur": 169,
+   "o": 10,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#C2VJGGLU",
+   "ath": 19,
+   "d": "#JCUJJ2P0",
+   "dth": 19,
+   "dur": 87,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#L2Q292LUJ",
+   "ath": 19,
+   "d": "#JUJ9QCUR",
+   "dth": 19,
+   "dur": 105,
+   "o": 12,
+   "p": 50,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#20G09PR20",
+   "ath": 19,
+   "d": "#P92VRLYRC",
+   "dth": 19,
+   "dur": 115,
+   "o": 13,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2PVGYRY9J",
+   "ath": 19,
+   "d": "#2YVQ90GL",
+   "dth": 19,
+   "dur": 180,
+   "o": 14,
+   "p": 92,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2PVGYRY9J",
+   "ath": 19,
+   "d": "#G9RLGJJU",
+   "dth": 19,
+   "dur": 161,
+   "o": 15,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#R9JCLCVP",
+   "ath": 19,
+   "d": "#2V0LR890C",
+   "dth": 19,
+   "dur": 166,
+   "o": 16,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 10.0,
+  "destruction": 20.0,
   "members": [
    {
     "name": "FL • SKINNYJIMM",
@@ -253,12 +363,12 @@
    }
   ],
   "name": "FruchtLabor",
-  "stars": 9,
+  "stars": 18,
   "tag": "#28LYJ29CQ"
  },
  "end": "20261213T092806.000Z",
  "opponent": {
-  "destruction": 8.766666,
+  "destruction": 29.333334,
   "members": [
    {
     "name": "Vì Sao Em Buồn",
@@ -442,7 +552,7 @@
    }
   ],
   "name": "HA NOI",
-  "stars": 6,
+  "stars": 23,
   "tag": "#U0CUGJR"
  },
  "start": "20261212T092806.000Z",
