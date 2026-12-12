@@ -538,11 +538,110 @@
    "p": 98,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#GG0QY2QRQ",
+   "ath": 18,
+   "d": "#8CJRP0Y28",
+   "dth": 19,
+   "dur": 121,
+   "o": 50,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GG0QY2QRQ",
+   "ath": 18,
+   "d": "#LCRL8CYL0",
+   "dth": 19,
+   "dur": 144,
+   "o": 51,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PPYGCLUCU",
+   "ath": 19,
+   "d": "#9J8L08222",
+   "dth": 19,
+   "dur": 37,
+   "o": 52,
+   "p": 48,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#PPYGCLUCU",
+   "ath": 19,
+   "d": "#9VL0LJVJ2",
+   "dth": 19,
+   "dur": 38,
+   "o": 53,
+   "p": 42,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#9J220P8UV",
+   "ath": 19,
+   "d": "#9J8L08222",
+   "dth": 19,
+   "dur": 128,
+   "o": 54,
+   "p": 74,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#JVUQRUP",
+   "ath": 19,
+   "d": "#8CJRP0Y28",
+   "dth": 19,
+   "dur": 137,
+   "o": 55,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#JVUQRUP",
+   "ath": 19,
+   "d": "#9J8L08222",
+   "dth": 19,
+   "dur": 141,
+   "o": 56,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Q0VCYPP0J",
+   "ath": 18,
+   "d": "#GUY0JLJLR",
+   "dth": 19,
+   "dur": 132,
+   "o": 57,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q0VCYPP0J",
+   "ath": 18,
+   "d": "#CUCCQJRC",
+   "dth": 19,
+   "dur": 95,
+   "o": 58,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 97.14286,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Dschini -L-",
@@ -756,12 +855,12 @@
    }
   ],
   "name": "FruchtLabor V",
-  "stars": 102,
+  "stars": 105,
   "tag": "#2RV89992C"
  },
  "end": "20261212T203922.000Z",
  "opponent": {
-  "destruction": 33.2,
+  "destruction": 38.914288,
   "members": [
    {
     "name": "mohammad",
@@ -975,7 +1074,7 @@
    }
   ],
   "name": "عمر الفاروق",
-  "stars": 31,
+  "stars": 37,
   "tag": "#R8LRPYUJ"
  },
  "start": "20261211T203922.000Z",
