@@ -87,11 +87,165 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#QU2GCVJYJ",
+   "ath": 19,
+   "d": "#YQYGCQGRL",
+   "dth": 19,
+   "dur": 173,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QG8CP09L",
+   "ath": 19,
+   "d": "#8P298Q9J",
+   "dth": 19,
+   "dur": 119,
+   "o": 10,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QLCR20YJ",
+   "ath": 19,
+   "d": "#P2UGGUU9L",
+   "dth": 19,
+   "dur": 153,
+   "o": 11,
+   "p": 79,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#229VJ020G",
+   "ath": 19,
+   "d": "#8JRRJLV0U",
+   "dth": 19,
+   "dur": 165,
+   "o": 12,
+   "p": 99,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#9CY0P0VYJ",
+   "ath": 19,
+   "d": "#UJG9PL28",
+   "dth": 19,
+   "dur": 130,
+   "o": 13,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9CY0P0VYJ",
+   "ath": 19,
+   "d": "#LQJ09U8U",
+   "dth": 19,
+   "dur": 94,
+   "o": 14,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QG8CP09L",
+   "ath": 19,
+   "d": "#QU2GCVJYJ",
+   "dth": 19,
+   "dur": 140,
+   "o": 15,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Q0RUJC9J2",
+   "ath": 19,
+   "d": "#C0V92U89",
+   "dth": 19,
+   "dur": 98,
+   "o": 16,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Q0RUJC9J2",
+   "ath": 19,
+   "d": "#Q2UY8VYL",
+   "dth": 19,
+   "dur": 106,
+   "o": 17,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QVR098PJQ",
+   "ath": 19,
+   "d": "#RVJQPP9C",
+   "dth": 19,
+   "dur": 138,
+   "o": 18,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QVR098PJQ",
+   "ath": 19,
+   "d": "#9R2JC8GJ",
+   "dth": 19,
+   "dur": 100,
+   "o": 19,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#U2QYL8GJ",
+   "ath": 19,
+   "d": "#PCLLQJ80",
+   "dth": 19,
+   "dur": 154,
+   "o": 20,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#U2QYL8GJ",
+   "ath": 19,
+   "d": "#8RJG0RUG",
+   "dth": 19,
+   "dur": 166,
+   "o": 21,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#RULCCL2R",
+   "ath": 19,
+   "d": "#LP29Y0CL",
+   "dth": 19,
+   "dur": 156,
+   "o": 22,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 12.5,
+  "destruction": 37.5,
   "members": [
    {
     "name": "EG⚡️KING",
@@ -335,12 +489,12 @@
    }
   ],
   "name": "Get Cooked!",
-  "stars": 15,
+  "stars": 45,
   "tag": "#2J922VYQ0"
  },
  "end": "20261213T194326.000Z",
  "opponent": {
-  "destruction": 5.0,
+  "destruction": 14.45,
   "members": [
    {
     "name": "vendinois",
@@ -584,7 +738,7 @@
    }
   ],
   "name": "LES FINES LAMES",
-  "stars": 6,
+  "stars": 15,
   "tag": "#LRCPYQU"
  },
  "start": "20261212T194326.000Z",

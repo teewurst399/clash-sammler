@@ -890,6 +890,193 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#JQVUGYJ9",
+   "ath": 19,
+   "d": "#Q8G8V82R",
+   "dth": 19,
+   "dur": 108,
+   "o": 82,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QCRUQPVRP",
+   "ath": 19,
+   "d": "#PLU0RJ0G2",
+   "dth": 19,
+   "dur": 139,
+   "o": 83,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QCRUQPVRP",
+   "ath": 19,
+   "d": "#Q8VPLC2RJ",
+   "dth": 19,
+   "dur": 93,
+   "o": 84,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#P9UYPU2U0",
+   "ath": 19,
+   "d": "#Q9CPYRC2C",
+   "dth": 19,
+   "dur": 18,
+   "o": 85,
+   "p": 57,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#P9UYPU2U0",
+   "ath": 19,
+   "d": "#2UVGVRQP",
+   "dth": 19,
+   "dur": 11,
+   "o": 86,
+   "p": 54,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#YRCGQ9GLG",
+   "ath": 19,
+   "d": "#L0R92VLY",
+   "dth": 19,
+   "dur": 18,
+   "o": 87,
+   "p": 31,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#YRCGQ9GLG",
+   "ath": 19,
+   "d": "#Y92J8YCRL",
+   "dth": 19,
+   "dur": 10,
+   "o": 88,
+   "p": 16,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#2UVGVRQP",
+   "ath": 19,
+   "d": "#L0R92VLY",
+   "dth": 19,
+   "dur": 11,
+   "o": 89,
+   "p": 5,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#2UVGVRQP",
+   "ath": 19,
+   "d": "#Y92J8YCRL",
+   "dth": 19,
+   "dur": 5,
+   "o": 90,
+   "p": 4,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#2YRYUVR99",
+   "ath": 19,
+   "d": "#L0R92VLY",
+   "dth": 19,
+   "dur": 13,
+   "o": 91,
+   "p": 6,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#2YRYUVR99",
+   "ath": 19,
+   "d": "#Y92J8YCRL",
+   "dth": 19,
+   "dur": 6,
+   "o": 92,
+   "p": 6,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#GPP28JUV8",
+   "ath": 19,
+   "d": "#2UVGVRQP",
+   "dth": 19,
+   "dur": 22,
+   "o": 93,
+   "p": 59,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#GPP28JUV8",
+   "ath": 19,
+   "d": "#Q9CPYRC2C",
+   "dth": 19,
+   "dur": 14,
+   "o": 94,
+   "p": 53,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#GP9P2UL",
+   "ath": 19,
+   "d": "#PUV2RGUGJ",
+   "dth": 19,
+   "dur": 61,
+   "o": 95,
+   "p": 69,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#GP9P2UL",
+   "ath": 19,
+   "d": "#Y92J8YCRL",
+   "dth": 19,
+   "dur": 47,
+   "o": 96,
+   "p": 72,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#22YVUY8P2",
+   "ath": 19,
+   "d": "#L0R92VLY",
+   "dth": 19,
+   "dur": 16,
+   "o": 97,
+   "p": 12,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#22YVUY8P2",
+   "ath": 19,
+   "d": "#Y92J8YCRL",
+   "dth": 19,
+   "dur": 8,
+   "o": 98,
+   "p": 11,
+   "s": 1,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
@@ -1083,7 +1270,7 @@
  },
  "end": "20261212T222653.000Z",
  "opponent": {
-  "destruction": 90.0,
+  "destruction": 100.0,
   "members": [
    {
     "name": "⚡️#RN⚡️WINGS",
@@ -1267,7 +1454,7 @@
    }
   ],
   "name": "RoCk NaTiOn",
-  "stars": 81,
+  "stars": 90,
   "tag": "#VP8C2GJ9"
  },
  "start": "20261211T222653.000Z",

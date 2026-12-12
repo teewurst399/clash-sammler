@@ -10,11 +10,88 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#9VVPVLVL",
+   "ath": 19,
+   "d": "#2PJP0UQ89",
+   "dth": 19,
+   "dur": 109,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9J9C880YR",
+   "ath": 16,
+   "d": "#G9CL0VU92",
+   "dth": 16,
+   "dur": 150,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#J20PLG28",
+   "ath": 19,
+   "d": "#YCPUQLU2G",
+   "dth": 19,
+   "dur": 168,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9J9C880YR",
+   "ath": 16,
+   "d": "#9QU2Y0VGJ",
+   "dth": 16,
+   "dur": 158,
+   "o": 5,
+   "p": 90,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#9U9R2LU0U",
+   "ath": 11,
+   "d": "#RPQRCVQ9L",
+   "dth": 8,
+   "dur": 57,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9U9R2LU0U",
+   "ath": 11,
+   "d": "#GYRRRUP8R",
+   "dth": 12,
+   "dur": 105,
+   "o": 7,
+   "p": 70,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#PL90UGPY",
+   "ath": 19,
+   "d": "#J20PLG28",
+   "dth": 19,
+   "dur": 109,
+   "o": 8,
+   "p": 83,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 10.0,
+  "destruction": 45.3,
   "members": [
    {
     "name": "Lemmy",
@@ -78,12 +155,12 @@
    }
   ],
   "name": "the imperator",
-  "stars": 3,
+  "stars": 12,
   "tag": "#CJJRULY"
  },
  "end": "20261213T195031.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 29.0,
   "members": [
    {
     "name": "jeremie62",
@@ -147,7 +224,7 @@
    }
   ],
   "name": "OvErDoSe",
-  "stars": 0,
+  "stars": 7,
   "tag": "#9UR9UR99"
  },
  "start": "20261212T195031.000Z",
