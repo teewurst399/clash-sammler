@@ -406,6 +406,50 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#2229UPJG2",
+   "ath": 18,
+   "d": "#QQC929CVU",
+   "dth": 18,
+   "dur": 139,
+   "o": 38,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2229UPJG2",
+   "ath": 18,
+   "d": "#8LC80LU8Y",
+   "dth": 19,
+   "dur": 164,
+   "o": 39,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QG0PCC9Y",
+   "ath": 19,
+   "d": "#Q92PJYPUU",
+   "dth": 16,
+   "dur": 111,
+   "o": 40,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QG0PCC9Y",
+   "ath": 19,
+   "d": "#Q9UL92QP9",
+   "dth": 19,
+   "dur": 113,
+   "o": 41,
+   "p": 77,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -569,7 +613,7 @@
  },
  "end": "20261212T204913.000Z",
  "opponent": {
-  "destruction": 67.32,
+  "destruction": 82.4,
   "members": [
    {
     "name": "Applesclarke",
@@ -723,7 +767,7 @@
    }
   ],
   "name": "#AWSOME",
-  "stars": 48,
+  "stars": 59,
   "tag": "#9CCLRVLU"
  },
  "start": "20261211T204913.000Z",

@@ -747,11 +747,33 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#J98VJQPL",
+   "ath": 19,
+   "d": "#RULYG9Y",
+   "dth": 19,
+   "dur": 180,
+   "o": 69,
+   "p": 91,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#J98VJQPL",
+   "ath": 19,
+   "d": "#GJ0PG229",
+   "dth": 19,
+   "dur": 155,
+   "o": 70,
+   "p": 63,
+   "s": 1,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 38.4,
+  "destruction": 42.8,
   "members": [
    {
     "name": "flohazard",
@@ -965,7 +987,7 @@
    }
   ],
   "name": "Obstsalat",
-  "stars": 38,
+  "stars": 41,
   "tag": "#2Q8CL9Y20"
  },
  "end": "20261212T204715.000Z",
