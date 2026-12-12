@@ -219,6 +219,61 @@
    "p": 38,
    "s": 1,
    "side": "gegner"
+  },
+  {
+   "a": "#8U00U8CCQ",
+   "ath": 19,
+   "d": "#Y2RQL9GR",
+   "dth": 19,
+   "dur": 139,
+   "o": 21,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9JCCG280U",
+   "ath": 19,
+   "d": "#GCRGG08L",
+   "dth": 19,
+   "dur": 135,
+   "o": 22,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8U00U8CCQ",
+   "ath": 19,
+   "d": "#Q0V9QV8L",
+   "dth": 19,
+   "dur": 180,
+   "o": 23,
+   "p": 65,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#9JCCG280U",
+   "ath": 19,
+   "d": "#9PYLJUUY2",
+   "dth": 19,
+   "dur": 180,
+   "o": 24,
+   "p": 88,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#P02PC8UPU",
+   "ath": 19,
+   "d": "#VQGUJ98",
+   "dth": 19,
+   "dur": 180,
+   "o": 25,
+   "p": 79,
+   "s": 1,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
@@ -412,7 +467,7 @@
  },
  "end": "20261212T200807.000Z",
  "opponent": {
-  "destruction": 32.433334,
+  "destruction": 38.2,
   "members": [
    {
     "name": "Koksbaron",
@@ -596,7 +651,7 @@
    }
   ],
   "name": "么ＯＬＹＭＰＵＳ",
-  "stars": 24,
+  "stars": 30,
   "tag": "#2LGURJ8JQ"
  },
  "start": "20261211T200807.000Z",
