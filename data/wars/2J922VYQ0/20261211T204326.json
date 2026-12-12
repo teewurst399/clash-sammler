@@ -384,11 +384,66 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#Q0CY90L8Q",
+   "ath": 19,
+   "d": "#220YGP9CC",
+   "dth": 19,
+   "dur": 127,
+   "o": 36,
+   "p": 87,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#8VRPGQCL",
+   "ath": 19,
+   "d": "#GLJ0YLQ",
+   "dth": 19,
+   "dur": 105,
+   "o": 37,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8VRPGQCL",
+   "ath": 19,
+   "d": "#229VJ020G",
+   "dth": 19,
+   "dur": 127,
+   "o": 38,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2RCCJRPPG",
+   "ath": 19,
+   "d": "#L2C9GGJPJ",
+   "dth": 19,
+   "dur": 180,
+   "o": 39,
+   "p": 98,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#YGYLRVRL",
+   "ath": 19,
+   "d": "#89P99RGG8",
+   "dth": 19,
+   "dur": 130,
+   "o": 40,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 40.0,
+  "destruction": 47.5,
   "members": [
    {
     "name": "EG⚡️KING",
@@ -632,12 +687,12 @@
    }
   ],
   "name": "Get Cooked!",
-  "stars": 48,
+  "stars": 57,
   "tag": "#2J922VYQ0"
  },
  "end": "20261213T194326.000Z",
  "opponent": {
-  "destruction": 33.45,
+  "destruction": 38.075,
   "members": [
    {
     "name": "vendinois",
@@ -881,7 +936,7 @@
    }
   ],
   "name": "LES FINES LAMES",
-  "stars": 37,
+  "stars": 41,
   "tag": "#LRCPYQU"
  },
  "start": "20261212T194326.000Z",

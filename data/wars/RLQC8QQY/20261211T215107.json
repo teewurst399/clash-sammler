@@ -230,11 +230,55 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#29QQ9C9QJ",
+   "ath": 19,
+   "d": "#PYP02PGR2",
+   "dth": 19,
+   "dur": 141,
+   "o": 22,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#29QQ9C9QJ",
+   "ath": 19,
+   "d": "#P0QRCQGCQ",
+   "dth": 19,
+   "dur": 171,
+   "o": 23,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#20QCQGRJ",
+   "ath": 19,
+   "d": "#29YVGY28C",
+   "dth": 19,
+   "dur": 173,
+   "o": 24,
+   "p": 82,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#20QCQGRJ",
+   "ath": 19,
+   "d": "#G8LCCPQPY",
+   "dth": 19,
+   "dur": 180,
+   "o": 25,
+   "p": 97,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 23.95,
+  "destruction": 28.425,
   "members": [
    {
     "name": "Gsälzbrot",
@@ -478,12 +522,12 @@
    }
   ],
   "name": "headstart",
-  "stars": 27,
+  "stars": 31,
   "tag": "#RLQC8QQY"
  },
  "end": "20261213T205107.000Z",
  "opponent": {
-  "destruction": 27.5,
+  "destruction": 32.5,
   "members": [
    {
     "name": "Majekodunmi",
@@ -727,7 +771,7 @@
    }
   ],
   "name": "Chief’d Up",
-  "stars": 33,
+  "stars": 39,
   "tag": "#2JQ8QRGCQ"
  },
  "start": "20261212T205107.000Z",

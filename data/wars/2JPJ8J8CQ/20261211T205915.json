@@ -274,11 +274,55 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#LYLL0J9G8",
+   "ath": 19,
+   "d": "#9CJGGGVJ",
+   "dth": 19,
+   "dur": 180,
+   "o": 26,
+   "p": 98,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#LYLL0J9G8",
+   "ath": 19,
+   "d": "#20GR9QCRG",
+   "dth": 19,
+   "dur": 180,
+   "o": 27,
+   "p": 91,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#8J0VUYPR9",
+   "ath": 19,
+   "d": "#RG0CJPUR",
+   "dth": 19,
+   "dur": 94,
+   "o": 28,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PVJLPPVV",
+   "ath": 19,
+   "d": "#LYYU8G8LP",
+   "dth": 19,
+   "dur": 180,
+   "o": 29,
+   "p": 82,
+   "s": 1,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 41.314285,
+  "destruction": 49.57143,
   "members": [
    {
     "name": "Louis",
@@ -492,12 +536,12 @@
    }
   ],
   "name": "Pokerzone",
-  "stars": 40,
+  "stars": 47,
   "tag": "#2JPJ8J8CQ"
  },
  "end": "20261213T195915.000Z",
  "opponent": {
-  "destruction": 27.77143,
+  "destruction": 30.114286,
   "members": [
    {
     "name": "belzebuth",
@@ -711,7 +755,7 @@
    }
   ],
   "name": "TT flingueurs",
-  "stars": 28,
+  "stars": 29,
   "tag": "#QVJPGPR"
  },
  "start": "20261212T195915.000Z",

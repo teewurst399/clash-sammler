@@ -65,11 +65,132 @@
    "p": 78,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#Q0CR0VCUL",
+   "ath": 19,
+   "d": "#22V0Q9GJC",
+   "dth": 19,
+   "dur": 116,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#20UQLQRC8",
+   "ath": 19,
+   "d": "#L8LG8R02L",
+   "dth": 19,
+   "dur": 118,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2RRV98GYC",
+   "ath": 19,
+   "d": "#QUC8PP99C",
+   "dth": 19,
+   "dur": 139,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2RRV98GYC",
+   "ath": 19,
+   "d": "#Q0CR0VCUL",
+   "dth": 19,
+   "dur": 116,
+   "o": 10,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LR9JU8090",
+   "ath": 19,
+   "d": "#8V2JCQY8C",
+   "dth": 19,
+   "dur": 119,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LR9JU8090",
+   "ath": 19,
+   "d": "#PUCQPPV82",
+   "dth": 19,
+   "dur": 125,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8V2JCQY8C",
+   "ath": 19,
+   "d": "#2RRV98GYC",
+   "dth": 19,
+   "dur": 153,
+   "o": 13,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8V2JCQY8C",
+   "ath": 19,
+   "d": "#J2RUY9LV",
+   "dth": 19,
+   "dur": 164,
+   "o": 14,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2U9PPU2P9",
+   "ath": 19,
+   "d": "#98GCQYGU",
+   "dth": 19,
+   "dur": 136,
+   "o": 15,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8C8G00LQU",
+   "ath": 19,
+   "d": "#8VJ2VGJ02",
+   "dth": 19,
+   "dur": 127,
+   "o": 16,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8C8G00LQU",
+   "ath": 19,
+   "d": "#JU9YGUYC",
+   "dth": 19,
+   "dur": 135,
+   "o": 17,
+   "p": 90,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 8.666667,
+  "destruction": 20.0,
   "members": [
    {
     "name": "jojo zombie",
@@ -343,12 +464,12 @@
    }
   ],
   "name": "Obstgarten",
-  "stars": 11,
+  "stars": 27,
   "tag": "#2U08QGR9U"
  },
  "end": "20261213T220539.000Z",
  "opponent": {
-  "destruction": 3.9555554,
+  "destruction": 14.844444,
   "members": [
    {
     "name": "❤️Min_Yang_Ho❤️",
@@ -622,7 +743,7 @@
    }
   ],
   "name": "Mỹ thành hội tụ",
-  "stars": 5,
+  "stars": 19,
   "tag": "#2Y29R9UV"
  },
  "start": "20261212T220539.000Z",
