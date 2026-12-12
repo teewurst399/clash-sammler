@@ -318,6 +318,61 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#8PL0Y2C92",
+   "ath": 19,
+   "d": "#98PC0JYY",
+   "dth": 19,
+   "dur": 180,
+   "o": 30,
+   "p": 98,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#8CCLLCYRQ",
+   "ath": 19,
+   "d": "#89J0JUL9",
+   "dth": 19,
+   "dur": 128,
+   "o": 31,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QGUJRQCJY",
+   "ath": 19,
+   "d": "#Q2LG0PGC",
+   "dth": 19,
+   "dur": 129,
+   "o": 32,
+   "p": 88,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#GRRPC0P99",
+   "ath": 19,
+   "d": "#LLGPQ9CVU",
+   "dth": 19,
+   "dur": 120,
+   "o": 33,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QYYY2V9PQ",
+   "ath": 19,
+   "d": "#QJYURJJ90",
+   "dth": 19,
+   "dur": 153,
+   "o": 34,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -481,7 +536,7 @@
  },
  "end": "20261212T185630.000Z",
  "opponent": {
-  "destruction": 51.52,
+  "destruction": 70.96,
   "members": [
    {
     "name": "ropez",
@@ -635,7 +690,7 @@
    }
   ],
   "name": "WELCOME",
-  "stars": 38,
+  "stars": 51,
   "tag": "#28R2LJQ2L"
  },
  "start": "20261211T185630.000Z",

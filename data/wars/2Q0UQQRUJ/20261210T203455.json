@@ -164,6 +164,28 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#Y8LY0GRC8",
+   "ath": 15,
+   "d": "#G282GL0C0",
+   "dth": 17,
+   "dur": 154,
+   "o": 16,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Y8LY0GRC8",
+   "ath": 15,
+   "d": "#PLLLG2YRY",
+   "dth": 19,
+   "dur": 180,
+   "o": 17,
+   "p": 99,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -327,7 +349,7 @@
  },
  "end": "20261212T202648.000Z",
  "opponent": {
-  "destruction": 25.48,
+  "destruction": 33.44,
   "members": [
    {
     "name": "Danger ⚡",
@@ -481,7 +503,7 @@
    }
   ],
   "name": "Gryffindor",
-  "stars": 17,
+  "stars": 22,
   "tag": "#2GU2U8CCR"
  },
  "start": "20261211T202648.000Z",
