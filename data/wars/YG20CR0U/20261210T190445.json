@@ -219,11 +219,44 @@
    "p": 79,
    "s": 2,
    "side": "clan"
+  },
+  {
+   "a": "#89J0JUL9",
+   "ath": 19,
+   "d": "#QQJR8LLYG",
+   "dth": 19,
+   "dur": 153,
+   "o": 21,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#L992VPJJ2",
+   "ath": 19,
+   "d": "#G9VR0CPGU",
+   "dth": 19,
+   "dur": 171,
+   "o": 22,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#L992VPJJ2",
+   "ath": 19,
+   "d": "#QJLJU2UYY",
+   "dth": 19,
+   "dur": 162,
+   "o": 23,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 37.36,
+  "destruction": 41.36,
   "members": [
    {
     "name": "Clash Joni",
@@ -377,12 +410,12 @@
    }
   ],
   "name": "Gammazone",
-  "stars": 24,
+  "stars": 27,
   "tag": "#YG20CR0U"
  },
  "end": "20261212T185630.000Z",
  "opponent": {
-  "destruction": 31.88,
+  "destruction": 36.0,
   "members": [
    {
     "name": "ropez",
@@ -536,7 +569,7 @@
    }
   ],
   "name": "WELCOME",
-  "stars": 22,
+  "stars": 27,
   "tag": "#28R2LJQ2L"
  },
  "start": "20261211T185630.000Z",
