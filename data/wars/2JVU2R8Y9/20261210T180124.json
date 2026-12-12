@@ -637,11 +637,77 @@
    "p": 80,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#PPVQVRPQY",
+   "ath": 19,
+   "d": "#C0VPJJ2U",
+   "dth": 19,
+   "dur": 117,
+   "o": 59,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PPVQVRPQY",
+   "ath": 19,
+   "d": "#9J2GYUP2C",
+   "dth": 19,
+   "dur": 170,
+   "o": 60,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#L8QQ9J9GL",
+   "ath": 19,
+   "d": "#2RLVU9QC",
+   "dth": 19,
+   "dur": 178,
+   "o": 61,
+   "p": 97,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#C0VPJJ2U",
+   "ath": 19,
+   "d": "#2U20C2VQU",
+   "dth": 19,
+   "dur": 180,
+   "o": 62,
+   "p": 96,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#9YRUL8U",
+   "ath": 19,
+   "d": "#2U20C2VQU",
+   "dth": 19,
+   "dur": 92,
+   "o": 63,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9YRUL8U",
+   "ath": 19,
+   "d": "#YU908JR9C",
+   "dth": 19,
+   "dur": 102,
+   "o": 64,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 66.16,
+  "destruction": 75.84,
   "members": [
    {
     "name": "R A B B I",
@@ -795,7 +861,7 @@
    }
   ],
   "name": "HolzFrucht",
-  "stars": 46,
+  "stars": 53,
   "tag": "#2JVU2R8Y9"
  },
  "end": "20261212T175151.000Z",
