@@ -1143,6 +1143,105 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#YP20PVLCU",
+   "ath": 19,
+   "d": "#20L0PVGP",
+   "dth": 19,
+   "dur": 144,
+   "o": 105,
+   "p": 98,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#2Q8P0VU8G",
+   "ath": 19,
+   "d": "#YJVPGVYC9",
+   "dth": 19,
+   "dur": 106,
+   "o": 106,
+   "p": 75,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#G0YQPCCYG",
+   "ath": 18,
+   "d": "#9YQ0RQYGG",
+   "dth": 19,
+   "dur": 180,
+   "o": 107,
+   "p": 95,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#9CQLLYP8",
+   "ath": 19,
+   "d": "#LLCL2VCLG",
+   "dth": 19,
+   "dur": 141,
+   "o": 108,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9CQLLYP8",
+   "ath": 19,
+   "d": "#20L0PVGP",
+   "dth": 19,
+   "dur": 140,
+   "o": 109,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QR2JG8UQ",
+   "ath": 19,
+   "d": "#9LJPJQQPQ",
+   "dth": 19,
+   "dur": 180,
+   "o": 110,
+   "p": 95,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#QR2JG8UQ",
+   "ath": 19,
+   "d": "#88089P0Q8",
+   "dth": 19,
+   "dur": 148,
+   "o": 111,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#G09GJVPQQ",
+   "ath": 19,
+   "d": "#9LJPJQQPQ",
+   "dth": 19,
+   "dur": 125,
+   "o": 112,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#G09GJVPQQ",
+   "ath": 19,
+   "d": "#P8R0G28Q",
+   "dth": 19,
+   "dur": 127,
+   "o": 113,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1396,7 +1495,7 @@
  },
  "end": "20261212T202852.000Z",
  "opponent": {
-  "destruction": 88.1,
+  "destruction": 93.625,
   "members": [
    {
     "name": "JournaCreaven",
@@ -1640,7 +1739,7 @@
    }
   ],
   "name": "HAYDUTLAR",
-  "stars": 97,
+  "stars": 104,
   "tag": "#9YYUGC0L"
  },
  "start": "20261211T202852.000Z",

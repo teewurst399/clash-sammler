@@ -538,6 +538,116 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#228LVGLCP",
+   "ath": 19,
+   "d": "#GRCLGPPG",
+   "dth": 19,
+   "dur": 176,
+   "o": 50,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#228LVGLCP",
+   "ath": 19,
+   "d": "#GG9QUVJRL",
+   "dth": 18,
+   "dur": 180,
+   "o": 51,
+   "p": 86,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#GPG0JU8Q8",
+   "ath": 16,
+   "d": "#PLLLG2YRY",
+   "dth": 19,
+   "dur": 180,
+   "o": 52,
+   "p": 96,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#GPG0JU8Q8",
+   "ath": 16,
+   "d": "#R08LJPV22",
+   "dth": 16,
+   "dur": 137,
+   "o": 53,
+   "p": 59,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#9RPR2V9Y9",
+   "ath": 17,
+   "d": "#PLLLG2YRY",
+   "dth": 19,
+   "dur": 119,
+   "o": 54,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9RPR2V9Y9",
+   "ath": 17,
+   "d": "#R08LJPV22",
+   "dth": 16,
+   "dur": 180,
+   "o": 55,
+   "p": 92,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#PU999Y8CP",
+   "ath": 17,
+   "d": "#8U8CLC0L",
+   "dth": 18,
+   "dur": 134,
+   "o": 56,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PU999Y8CP",
+   "ath": 17,
+   "d": "#GJ2CR2VV",
+   "dth": 17,
+   "dur": 123,
+   "o": 57,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#RJUUQ8GP",
+   "ath": 17,
+   "d": "#R08LJPV22",
+   "dth": 16,
+   "dur": 174,
+   "o": 58,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#RJUUQ8GP",
+   "ath": 17,
+   "d": "#GG9QUVJRL",
+   "dth": 18,
+   "dur": 180,
+   "o": 59,
+   "p": 84,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -701,7 +811,7 @@
  },
  "end": "20261212T202648.000Z",
  "opponent": {
-  "destruction": 72.88,
+  "destruction": 75.52,
   "members": [
    {
     "name": "Danger ⚡",
@@ -855,7 +965,7 @@
    }
   ],
   "name": "Gryffindor",
-  "stars": 48,
+  "stars": 56,
   "tag": "#2GU2U8CCR"
  },
  "start": "20261211T202648.000Z",

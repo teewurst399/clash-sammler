@@ -318,11 +318,198 @@
    "p": 72,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#20GCPRV0R",
+   "ath": 19,
+   "d": "#YJV8VRYP",
+   "dth": 19,
+   "dur": 100,
+   "o": 30,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#20G09PR20",
+   "ath": 19,
+   "d": "#9LQ9V0LC",
+   "dth": 19,
+   "dur": 131,
+   "o": 31,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#G9RLGJJU",
+   "ath": 19,
+   "d": "#QV9LP2CL",
+   "dth": 19,
+   "dur": 120,
+   "o": 32,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#G9RLGJJU",
+   "ath": 19,
+   "d": "#2PVGYRY9J",
+   "dth": 19,
+   "dur": 112,
+   "o": 33,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#JCUJJ2P0",
+   "ath": 19,
+   "d": "#V09PPUC8",
+   "dth": 19,
+   "dur": 113,
+   "o": 34,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#20092U8YJ",
+   "ath": 19,
+   "d": "#8L0LJ9YQL",
+   "dth": 19,
+   "dur": 112,
+   "o": 35,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#JCUJJ2P0",
+   "ath": 19,
+   "d": "#Q8G822QL",
+   "dth": 19,
+   "dur": 121,
+   "o": 36,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#20092U8YJ",
+   "ath": 19,
+   "d": "#PGQUP9GGL",
+   "dth": 19,
+   "dur": 132,
+   "o": 37,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PQ9GVJ9GJ",
+   "ath": 19,
+   "d": "#Q9V8V8R0",
+   "dth": 19,
+   "dur": 93,
+   "o": 38,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2YVQ90GL",
+   "ath": 19,
+   "d": "#UQ0LV9YG",
+   "dth": 19,
+   "dur": 142,
+   "o": 39,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PQ9GVJ9GJ",
+   "ath": 19,
+   "d": "#Q9PL22202",
+   "dth": 19,
+   "dur": 79,
+   "o": 40,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2YVQ90GL",
+   "ath": 19,
+   "d": "#988G8UGY",
+   "dth": 19,
+   "dur": 130,
+   "o": 41,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#CCJVGPVY",
+   "ath": 19,
+   "d": "#PUVPC2V2C",
+   "dth": 19,
+   "dur": 172,
+   "o": 42,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#CCJVGPVY",
+   "ath": 19,
+   "d": "#JUJ9QCUR",
+   "dth": 19,
+   "dur": 146,
+   "o": 43,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#V09PPUC8",
+   "ath": 19,
+   "d": "#8UC9C280U",
+   "dth": 19,
+   "dur": 145,
+   "o": 44,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#JUJ9QCUR",
+   "ath": 19,
+   "d": "#8VUGYV2L8",
+   "dth": 19,
+   "dur": 123,
+   "o": 45,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#JUJ9QCUR",
+   "ath": 19,
+   "d": "#GY9LJ9Q2",
+   "dth": 19,
+   "dur": 123,
+   "o": 46,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 33.333332,
+  "destruction": 70.0,
   "members": [
    {
     "name": "FL • SKINNYJIMM",
@@ -506,12 +693,12 @@
    }
   ],
   "name": "FruchtLabor",
-  "stars": 30,
+  "stars": 63,
   "tag": "#28LYJ29CQ"
  },
  "end": "20261213T092806.000Z",
  "opponent": {
-  "destruction": 56.933334,
+  "destruction": 75.26667,
   "members": [
    {
     "name": "Vì Sao Em Buồn",
@@ -695,7 +882,7 @@
    }
   ],
   "name": "HA NOI",
-  "stars": 47,
+  "stars": 64,
   "tag": "#U0CUGJR"
  },
  "start": "20261212T092806.000Z",
