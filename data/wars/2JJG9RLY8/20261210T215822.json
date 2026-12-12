@@ -494,6 +494,28 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#8CV0VC9YP",
+   "ath": 19,
+   "d": "#PQR08CRJR",
+   "dth": 19,
+   "dur": 108,
+   "o": 46,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8CV0VC9YP",
+   "ath": 19,
+   "d": "#9YUVGG89",
+   "dth": 19,
+   "dur": 100,
+   "o": 47,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -807,7 +829,7 @@
  },
  "end": "20261212T215015.000Z",
  "opponent": {
-  "destruction": 40.0,
+  "destruction": 44.0,
   "members": [
    {
     "name": "alexis LK",
@@ -1111,7 +1133,7 @@
    }
   ],
   "name": "L€GION'S KINGS",
-  "stars": 60,
+  "stars": 66,
   "tag": "#8Y90PGP2"
  },
  "start": "20261211T215015.000Z",
