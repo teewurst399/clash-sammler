@@ -890,6 +890,28 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#9RRRYUCYP",
+   "ath": 19,
+   "d": "#PV9J2J9UG",
+   "dth": 19,
+   "dur": 123,
+   "o": 82,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9RRRYUCYP",
+   "ath": 19,
+   "d": "#GLP0PCUV",
+   "dth": 19,
+   "dur": 111,
+   "o": 83,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1173,7 +1195,7 @@
  },
  "end": "20261212T195531.000Z",
  "opponent": {
-  "destruction": 96.666664,
+  "destruction": 100.0,
   "members": [
    {
     "name": "F͛a͛i͛s͛a͛l͛",
@@ -1447,7 +1469,7 @@
    }
   ],
   "name": "KSA",
-  "stars": 131,
+  "stars": 135,
   "tag": "#29QPVJJUY"
  },
  "start": "20261211T195531.000Z",
