@@ -32,11 +32,88 @@
    "p": 79,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#9VYLRCVR",
+   "ath": 19,
+   "d": "#G0R2VGUQ2",
+   "dth": 19,
+   "dur": 180,
+   "o": 4,
+   "p": 99,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#2C0R2PLL8",
+   "ath": 19,
+   "d": "#200QPYJJ",
+   "dth": 19,
+   "dur": 151,
+   "o": 5,
+   "p": 76,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#PQCRQU0J",
+   "ath": 19,
+   "d": "#P08LVGR0U",
+   "dth": 19,
+   "dur": 180,
+   "o": 6,
+   "p": 98,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2C0R2PLL8",
+   "ath": 19,
+   "d": "#PQCRQU0J",
+   "dth": 19,
+   "dur": 122,
+   "o": 7,
+   "p": 84,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#YJL0PR8QQ",
+   "ath": 18,
+   "d": "#PQGCP9QP",
+   "dth": 18,
+   "dur": 147,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9LPLPY2LU",
+   "ath": 19,
+   "d": "#8C8V0CCCG",
+   "dth": 19,
+   "dur": 180,
+   "o": 9,
+   "p": 89,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#9LPLPY2LU",
+   "ath": 19,
+   "d": "#P08LVGR0U",
+   "dth": 19,
+   "dur": 160,
+   "o": 10,
+   "p": 80,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 3.1666667,
+  "destruction": 11.8,
   "members": [
    {
     "name": "Doxos_NM",
@@ -220,12 +297,12 @@
    }
   ],
   "name": "Alphazone",
-  "stars": 2,
+  "stars": 8,
   "tag": "#2YCUCPCC0"
  },
  "end": "20261213T212156.000Z",
  "opponent": {
-  "destruction": 5.9666667,
+  "destruction": 12.9,
   "members": [
    {
     "name": "Mohammad sajadi",
@@ -409,7 +486,7 @@
    }
   ],
   "name": "just war",
-  "stars": 5,
+  "stars": 10,
   "tag": "#2GRYJJVV"
  },
  "start": "20261212T212156.000Z",

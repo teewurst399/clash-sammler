@@ -846,6 +846,28 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#9CGVQ8VGL",
+   "ath": 19,
+   "d": "#2C2PLQUGL",
+   "dth": 19,
+   "dur": 170,
+   "o": 78,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9CGVQ8VGL",
+   "ath": 19,
+   "d": "#9UGGUQ0C",
+   "dth": 19,
+   "dur": 141,
+   "o": 79,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1069,7 +1091,7 @@
  },
  "end": "20261213T092214.000Z",
  "opponent": {
-  "destruction": 63.914288,
+  "destruction": 69.62857,
   "members": [
    {
     "name": "Aryan",
@@ -1283,7 +1305,7 @@
    }
   ],
   "name": "Elitist...",
-  "stars": 61,
+  "stars": 67,
   "tag": "#UY2PYGPC"
  },
  "start": "20261212T092214.000Z",

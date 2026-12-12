@@ -175,11 +175,110 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#U0CUU08Y",
+   "ath": 19,
+   "d": "#L82CYVRVG",
+   "dth": 19,
+   "dur": 140,
+   "o": 17,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#L2U0PJP9G",
+   "ath": 19,
+   "d": "#LUP90GP9",
+   "dth": 19,
+   "dur": 111,
+   "o": 18,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#L2U0PJP9G",
+   "ath": 19,
+   "d": "#9CYRGRG9",
+   "dth": 19,
+   "dur": 133,
+   "o": 19,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#89RR0RCCV",
+   "ath": 19,
+   "d": "#2RVCV9CV",
+   "dth": 19,
+   "dur": 106,
+   "o": 20,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#C9J89CGU",
+   "ath": 19,
+   "d": "#L8V9GRQL",
+   "dth": 19,
+   "dur": 150,
+   "o": 21,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#L8RLYLP8",
+   "ath": 19,
+   "d": "#L8R08U8UQ",
+   "dth": 19,
+   "dur": 114,
+   "o": 22,
+   "p": 95,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#U0CUU08Y",
+   "ath": 19,
+   "d": "#8JCUCLLPG",
+   "dth": 19,
+   "dur": 166,
+   "o": 23,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#L8RLYLP8",
+   "ath": 19,
+   "d": "#G2P02PC8",
+   "dth": 19,
+   "dur": 124,
+   "o": 24,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2C8PP9JRV",
+   "ath": 19,
+   "d": "#L8RLYLP8",
+   "dth": 19,
+   "dur": 141,
+   "o": 25,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 30.028572,
+  "destruction": 41.314285,
   "members": [
    {
     "name": "Louis",
@@ -393,12 +492,12 @@
    }
   ],
   "name": "Pokerzone",
-  "stars": 30,
+  "stars": 40,
   "tag": "#2JPJ8J8CQ"
  },
  "end": "20261213T195915.000Z",
  "opponent": {
-  "destruction": 13.485714,
+  "destruction": 27.77143,
   "members": [
    {
     "name": "belzebuth",
@@ -612,7 +711,7 @@
    }
   ],
   "name": "TT flingueurs",
-  "stars": 13,
+  "stars": 28,
   "tag": "#QVJPGPR"
  },
  "start": "20261212T195915.000Z",
