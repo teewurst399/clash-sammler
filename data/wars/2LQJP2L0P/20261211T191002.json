@@ -615,11 +615,132 @@
    "p": 30,
    "s": 0,
    "side": "gegner"
+  },
+  {
+   "a": "#9V0PR8JUG",
+   "ath": 19,
+   "d": "#2RPGCQY2P",
+   "dth": 19,
+   "dur": 169,
+   "o": 57,
+   "p": 82,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#89VUG99U",
+   "ath": 19,
+   "d": "#PJP9QY9L8",
+   "dth": 19,
+   "dur": 160,
+   "o": 58,
+   "p": 90,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2RPGCQY2P",
+   "ath": 19,
+   "d": "#JV00PJPU",
+   "dth": 17,
+   "dur": 75,
+   "o": 59,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2Y9U8PQ22",
+   "ath": 17,
+   "d": "#2CYRP0VY8",
+   "dth": 19,
+   "dur": 158,
+   "o": 60,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#G9VJ2CCQ9",
+   "ath": 17,
+   "d": "#2Y9U8PQ22",
+   "dth": 17,
+   "dur": 165,
+   "o": 61,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2Y9U8PQ22",
+   "ath": 17,
+   "d": "#2RPGCQY2P",
+   "dth": 19,
+   "dur": 180,
+   "o": 62,
+   "p": 81,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#LGUC8PCPJ",
+   "ath": 18,
+   "d": "#9JP9VPLPJ",
+   "dth": 19,
+   "dur": 115,
+   "o": 63,
+   "p": 78,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#LGUC8PCPJ",
+   "ath": 18,
+   "d": "#2RPGCQY2P",
+   "dth": 19,
+   "dur": 113,
+   "o": 64,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#JV00PJPU",
+   "ath": 17,
+   "d": "#G9VJ2CCQ9",
+   "dth": 17,
+   "dur": 167,
+   "o": 65,
+   "p": 75,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#QQ9YY9YLU",
+   "ath": 17,
+   "d": "#9JP9VPLPJ",
+   "dth": 19,
+   "dur": 127,
+   "o": 66,
+   "p": 63,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#JV00PJPU",
+   "ath": 17,
+   "d": "#2GG0V0G9L",
+   "dth": 17,
+   "dur": 173,
+   "o": 67,
+   "p": 93,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 98.8,
+  "destruction": 99.3,
   "members": [
    {
     "name": "Rediza2",
@@ -743,12 +864,12 @@
    }
   ],
   "name": "Beta-Beeren",
-  "stars": 57,
+  "stars": 59,
   "tag": "#2LQJP2L0P"
  },
  "end": "20261213T181002.000Z",
  "opponent": {
-  "destruction": 89.95,
+  "destruction": 95.3,
   "members": [
    {
     "name": "keshav",
@@ -872,11 +993,11 @@
    }
   ],
   "name": "DOGHOUSE",
-  "stars": 50,
+  "stars": 54,
   "tag": "#CY2UYCR"
  },
  "start": "20261212T181002.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 20,
  "type": "krieg"
 }

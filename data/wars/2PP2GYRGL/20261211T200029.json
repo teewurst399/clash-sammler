@@ -1715,6 +1715,61 @@
    "p": 97,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#PUQJ0G8RY",
+   "ath": 19,
+   "d": "#GRQGPJUY",
+   "dth": 19,
+   "dur": 103,
+   "o": 157,
+   "p": 78,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#QPPLCLYY",
+   "ath": 19,
+   "d": "#QRU22CLYU",
+   "dth": 19,
+   "dur": 114,
+   "o": 158,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LCVP2VULU",
+   "ath": 19,
+   "d": "#GRQGPJUY",
+   "dth": 19,
+   "dur": 180,
+   "o": 159,
+   "p": 99,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q2V9LQPQ8",
+   "ath": 19,
+   "d": "#QQ8VCVQPJ",
+   "dth": 19,
+   "dur": 180,
+   "o": 160,
+   "p": 95,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#QPPLCLYY",
+   "ath": 19,
+   "d": "#GRQGPJUY",
+   "dth": 19,
+   "dur": 113,
+   "o": 161,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1998,7 +2053,7 @@
  },
  "end": "20261213T190029.000Z",
  "opponent": {
-  "destruction": 99.64445,
+  "destruction": 99.888885,
   "members": [
    {
     "name": "FL • Kaiser",
@@ -2272,7 +2327,7 @@
    }
   ],
   "name": "Der Obstorden",
-  "stars": 132,
+  "stars": 134,
   "tag": "#2Q8QPCUCU"
  },
  "start": "20261212T190029.000Z",
