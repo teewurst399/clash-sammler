@@ -593,6 +593,28 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#YPP28L00U",
+   "ath": 18,
+   "d": "#QGRCVJVGJ",
+   "dth": 18,
+   "dur": 143,
+   "o": 55,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YPP28L00U",
+   "ath": 18,
+   "d": "#VQYR0V9G",
+   "dth": 18,
+   "dur": 100,
+   "o": 56,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -846,7 +868,7 @@
  },
  "end": "20261213T195957.000Z",
  "opponent": {
-  "destruction": 67.45,
+  "destruction": 72.45,
   "members": [
    {
     "name": "DuDu",
@@ -1090,7 +1112,7 @@
    }
   ],
   "name": "French Roosters",
-  "stars": 80,
+  "stars": 86,
   "tag": "#RJP0LYU"
  },
  "start": "20261212T195957.000Z",

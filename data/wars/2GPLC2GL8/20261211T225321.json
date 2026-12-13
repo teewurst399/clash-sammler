@@ -43,11 +43,154 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#QUJLC9CY9",
+   "ath": 12,
+   "d": "#GY929QR0V",
+   "dth": 11,
+   "dur": 90,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QUJLC9CY9",
+   "ath": 12,
+   "d": "#QUJRPUJ8Q",
+   "dth": 12,
+   "dur": 81,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QLJPQJC2G",
+   "ath": 14,
+   "d": "#J99Y0VJG",
+   "dth": 13,
+   "dur": 88,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QLJPQJC2G",
+   "ath": 14,
+   "d": "#2QJVPP9YU",
+   "dth": 14,
+   "dur": 104,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#G8JY8Q8C8",
+   "ath": 15,
+   "d": "#QUVCR80GL",
+   "dth": 14,
+   "dur": 112,
+   "o": 9,
+   "p": 64,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#GY929QR0V",
+   "ath": 11,
+   "d": "#G9C2V89C8",
+   "dth": 6,
+   "dur": 48,
+   "o": 10,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#G8JY8Q8C8",
+   "ath": 15,
+   "d": "#QLJPQJC2G",
+   "dth": 14,
+   "dur": 107,
+   "o": 11,
+   "p": 82,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q8RC2J8Q8",
+   "ath": 16,
+   "d": "#2889C9G0Y",
+   "dth": 15,
+   "dur": 127,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2889C9G0Y",
+   "ath": 15,
+   "d": "#QUVCR80GL",
+   "dth": 14,
+   "dur": 118,
+   "o": 13,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q8RC2J8Q8",
+   "ath": 16,
+   "d": "#QV02UQQRG",
+   "dth": 15,
+   "dur": 150,
+   "o": 14,
+   "p": 98,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#2889C9G0Y",
+   "ath": 15,
+   "d": "#LGPQVL2L2",
+   "dth": 16,
+   "dur": 172,
+   "o": 15,
+   "p": 87,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#GY929QR0V",
+   "ath": 11,
+   "d": "#QLJPQJC2G",
+   "dth": 14,
+   "dur": 131,
+   "o": 16,
+   "p": 47,
+   "s": 0,
+   "side": "gegner"
+  },
+  {
+   "a": "#QV02UQQRG",
+   "ath": 15,
+   "d": "#LGPQVL2L2",
+   "dth": 16,
+   "dur": 138,
+   "o": 17,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 59.8,
   "members": [
    {
     "name": "Arktos",
@@ -111,12 +254,12 @@
    }
   ],
   "name": "Anthrazit",
-  "stars": 0,
+  "stars": 17,
   "tag": "#2GPLC2GL8"
  },
  "end": "20261213T215321.000Z",
  "opponent": {
-  "destruction": 37.9,
+  "destruction": 76.1,
   "members": [
    {
     "name": "baby",
@@ -180,7 +323,7 @@
    }
   ],
   "name": "GASBAR",
-  "stars": 11,
+  "stars": 21,
   "tag": "#2GJY909UP"
  },
  "start": "20261212T215321.000Z",
