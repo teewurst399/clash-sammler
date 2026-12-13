@@ -923,11 +923,33 @@
    "p": 87,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#2YPPPG2L0",
+   "ath": 19,
+   "d": "#29QQ9C9QJ",
+   "dth": 19,
+   "dur": 135,
+   "o": 85,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2YPPPG2L0",
+   "ath": 19,
+   "d": "#PCYJVJJ0Q",
+   "dth": 19,
+   "dur": 161,
+   "o": 86,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 56.875,
+  "destruction": 59.4,
   "members": [
    {
     "name": "Gsälzbrot",
@@ -1171,7 +1193,7 @@
    }
   ],
   "name": "headstart",
-  "stars": 66,
+  "stars": 70,
   "tag": "#RLQC8QQY"
  },
  "end": "20261213T205107.000Z",

@@ -1550,6 +1550,83 @@
    "p": 90,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#2YG8ULCC2",
+   "ath": 19,
+   "d": "#2Q899LL9",
+   "dth": 19,
+   "dur": 96,
+   "o": 142,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#R89RGV8C",
+   "ath": 19,
+   "d": "#PJJP8U0Q0",
+   "dth": 19,
+   "dur": 136,
+   "o": 143,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#L9JU28J8",
+   "ath": 19,
+   "d": "#RR0989RL",
+   "dth": 19,
+   "dur": 133,
+   "o": 144,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#L9JU28J8",
+   "ath": 19,
+   "d": "#9RRQ8P08J",
+   "dth": 19,
+   "dur": 119,
+   "o": 145,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QVVP2C8YY",
+   "ath": 19,
+   "d": "#L9JU28J8",
+   "dth": 19,
+   "dur": 134,
+   "o": 146,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LCVP2VULU",
+   "ath": 19,
+   "d": "#QJUYPUQUQ",
+   "dth": 19,
+   "dur": 156,
+   "o": 147,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#JCQRYJYJ",
+   "ath": 19,
+   "d": "#QUJY9UQ8Y",
+   "dth": 19,
+   "dur": 143,
+   "o": 148,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
@@ -1833,7 +1910,7 @@
  },
  "end": "20261213T190029.000Z",
  "opponent": {
-  "destruction": 98.48889,
+  "destruction": 99.64445,
   "members": [
    {
     "name": "FL • Kaiser",
@@ -2107,7 +2184,7 @@
    }
   ],
   "name": "Der Obstorden",
-  "stars": 128,
+  "stars": 132,
   "tag": "#2Q8QPCUCU"
  },
  "start": "20261212T190029.000Z",

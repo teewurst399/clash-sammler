@@ -1132,6 +1132,72 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#229GG8LLG",
+   "ath": 19,
+   "d": "#CQP0GGVP",
+   "dth": 19,
+   "dur": 180,
+   "o": 104,
+   "p": 95,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#229GG8LLG",
+   "ath": 19,
+   "d": "#P9UQJJR2",
+   "dth": 19,
+   "dur": 180,
+   "o": 105,
+   "p": 96,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#GP8L2G2Q",
+   "ath": 19,
+   "d": "#PPRC2CLU",
+   "dth": 19,
+   "dur": 138,
+   "o": 106,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#J0QQGL2J",
+   "ath": 19,
+   "d": "#LY9LU2QP",
+   "dth": 19,
+   "dur": 116,
+   "o": 107,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#J0QQGL2J",
+   "ath": 19,
+   "d": "#PJRYPRUU",
+   "dth": 19,
+   "dur": 154,
+   "o": 108,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9PCUV08VV",
+   "ath": 19,
+   "d": "#QRJVQVV0",
+   "dth": 19,
+   "dur": 142,
+   "o": 109,
+   "p": 82,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1355,7 +1421,7 @@
  },
  "end": "20261213T192435.000Z",
  "opponent": {
-  "destruction": 93.2,
+  "destruction": 93.457146,
   "members": [
    {
     "name": "FALCON",
@@ -1569,7 +1635,7 @@
    }
   ],
   "name": "Road Rag3",
-  "stars": 90,
+  "stars": 93,
   "tag": "#P208GR90"
  },
  "start": "20261212T192435.000Z",
