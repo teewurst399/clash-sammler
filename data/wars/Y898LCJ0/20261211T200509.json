@@ -1033,11 +1033,77 @@
    "p": 90,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#2UJCVPRLL",
+   "ath": 19,
+   "d": "#8VV8JYVJP",
+   "dth": 19,
+   "dur": 106,
+   "o": 95,
+   "p": 69,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q8U2L2LV8",
+   "ath": 19,
+   "d": "#8GR08QLPL",
+   "dth": 19,
+   "dur": 162,
+   "o": 96,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q8U2L2LV8",
+   "ath": 19,
+   "d": "#8VV8JYVJP",
+   "dth": 19,
+   "dur": 180,
+   "o": 97,
+   "p": 99,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#YCU9JJ0Y2",
+   "ath": 19,
+   "d": "#LR0C8CCCC",
+   "dth": 19,
+   "dur": 135,
+   "o": 98,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YCU9JJ0Y2",
+   "ath": 19,
+   "d": "#809PVUVR0",
+   "dth": 19,
+   "dur": 151,
+   "o": 99,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#809PVUVR0",
+   "ath": 19,
+   "d": "#GVV89RLC",
+   "dth": 19,
+   "dur": 180,
+   "o": 100,
+   "p": 18,
+   "s": 0,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 60.0,
+  "destruction": 64.44444,
   "members": [
    {
     "name": "Sinan |",
@@ -1311,12 +1377,12 @@
    }
   ],
   "name": "#Black Stone#",
-  "stars": 81,
+  "stars": 87,
   "tag": "#Y898LCJ0"
  },
  "end": "20261213T190509.000Z",
  "opponent": {
-  "destruction": 99.62222,
+  "destruction": 99.755554,
   "members": [
    {
     "name": "meisam.1364.av",
@@ -1590,7 +1656,7 @@
    }
   ],
   "name": "اهورا",
-  "stars": 132,
+  "stars": 133,
   "tag": "#LRV8LU80"
  },
  "start": "20261212T190509.000Z",

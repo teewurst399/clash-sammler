@@ -835,11 +835,44 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#R89R2VLG",
+   "ath": 19,
+   "d": "#Y898YJY",
+   "dth": 19,
+   "dur": 128,
+   "o": 77,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9PRY929LR",
+   "ath": 19,
+   "d": "#GCYGULRQP",
+   "dth": 18,
+   "dur": 128,
+   "o": 78,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9PRY929LR",
+   "ath": 19,
+   "d": "#CLUYR89L",
+   "dth": 19,
+   "dur": 167,
+   "o": 79,
+   "p": 88,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 97.77778,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Salih",
@@ -1113,12 +1146,12 @@
    }
   ],
   "name": "Hoher Geheimrat",
-  "stars": 132,
+  "stars": 135,
   "tag": "#2PP2GYRGL"
  },
  "end": "20261213T190029.000Z",
  "opponent": {
-  "destruction": 45.02222,
+  "destruction": 45.044445,
   "members": [
    {
     "name": "FL • Kaiser",
@@ -1392,7 +1425,7 @@
    }
   ],
   "name": "Der Obstorden",
-  "stars": 55,
+  "stars": 56,
   "tag": "#2Q8QPCUCU"
  },
  "start": "20261212T190029.000Z",

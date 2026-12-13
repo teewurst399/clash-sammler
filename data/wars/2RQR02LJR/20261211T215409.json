@@ -791,6 +791,61 @@
    "p": 76,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#8YR8RLR2J",
+   "ath": 19,
+   "d": "#9YY9L0GL",
+   "dth": 19,
+   "dur": 112,
+   "o": 73,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8YR8RLR2J",
+   "ath": 19,
+   "d": "#LL99G0RJR",
+   "dth": 19,
+   "dur": 141,
+   "o": 74,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8Y0YPPUL",
+   "ath": 19,
+   "d": "#Q2GYVL00",
+   "dth": 19,
+   "dur": 125,
+   "o": 75,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8Y0YPPUL",
+   "ath": 19,
+   "d": "#2YRCVQP0G",
+   "dth": 19,
+   "dur": 123,
+   "o": 76,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8C0YCUCGP",
+   "ath": 19,
+   "d": "#GPCV2QLQQ",
+   "dth": 19,
+   "dur": 132,
+   "o": 77,
+   "p": 93,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1074,7 +1129,7 @@
  },
  "end": "20261213T205409.000Z",
  "opponent": {
-  "destruction": 97.244446,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Fallen",
@@ -1348,7 +1403,7 @@
    }
   ],
   "name": "Undead & Angry",
-  "stars": 131,
+  "stars": 135,
   "tag": "#9LJL0R2C"
  },
  "start": "20261212T205409.000Z",

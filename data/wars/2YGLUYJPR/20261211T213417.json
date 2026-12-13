@@ -560,11 +560,55 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#22C8PCJP2",
+   "ath": 19,
+   "d": "#JLG0L9C",
+   "dth": 19,
+   "dur": 133,
+   "o": 52,
+   "p": 64,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#8RUJ9809C",
+   "ath": 19,
+   "d": "#9JCCPR2Y",
+   "dth": 19,
+   "dur": 123,
+   "o": 53,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#28J2V9CV",
+   "ath": 19,
+   "d": "#Q200V8JCG",
+   "dth": 19,
+   "dur": 119,
+   "o": 54,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#28J2V9CV",
+   "ath": 19,
+   "d": "#2P8QYG0RV",
+   "dth": 19,
+   "dur": 121,
+   "o": 55,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 39.125,
+  "destruction": 46.625,
   "members": [
    {
     "name": "DTA Insomniac",
@@ -808,12 +852,12 @@
    }
   ],
   "name": "Beerenbrüder",
-  "stars": 42,
+  "stars": 51,
   "tag": "#2YGLUYJPR"
  },
  "end": "20261213T203417.000Z",
  "opponent": {
-  "destruction": 67.075,
+  "destruction": 68.675,
   "members": [
    {
     "name": "Çağrı Mehmet",
@@ -1057,7 +1101,7 @@
    }
   ],
   "name": "TÜRKİYE",
-  "stars": 78,
+  "stars": 80,
   "tag": "#JUYV8GJR"
  },
  "start": "20261212T203417.000Z",

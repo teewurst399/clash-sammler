@@ -615,11 +615,55 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#2989R0R82",
+   "ath": 19,
+   "d": "#CUQC8RQQ",
+   "dth": 19,
+   "dur": 135,
+   "o": 57,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2989R0R82",
+   "ath": 19,
+   "d": "#8PLVV0C9",
+   "dth": 19,
+   "dur": 127,
+   "o": 58,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8LY98QJQ8",
+   "ath": 19,
+   "d": "#20LURGJPC",
+   "dth": 19,
+   "dur": 145,
+   "o": 59,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8LY98QJQ8",
+   "ath": 19,
+   "d": "#RGPY2YQL",
+   "dth": 19,
+   "dur": 180,
+   "o": 60,
+   "p": 95,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 66.666664,
+  "destruction": 73.333336,
   "members": [
    {
     "name": "Ben",
@@ -803,12 +847,12 @@
    }
   ],
   "name": "Confusion",
-  "stars": 60,
+  "stars": 66,
   "tag": "#2QU9JJYP"
  },
  "end": "20261213T213836.000Z",
  "opponent": {
-  "destruction": 97.2,
+  "destruction": 98.13333,
   "members": [
    {
     "name": "TOPESPARPACO",
@@ -992,7 +1036,7 @@
    }
   ],
   "name": "ERA ESPAÑOLA",
-  "stars": 83,
+  "stars": 84,
   "tag": "#L0800R8"
  },
  "start": "20261212T213836.000Z",
