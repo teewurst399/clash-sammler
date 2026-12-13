@@ -659,11 +659,77 @@
    "p": 81,
    "s": 2,
    "side": "clan"
+  },
+  {
+   "a": "#QVYJ9C0U9",
+   "ath": 19,
+   "d": "#999CCVCU",
+   "dth": 19,
+   "dur": 95,
+   "o": 61,
+   "p": 62,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#PY8VQJP9Q",
+   "ath": 19,
+   "d": "#PVPJ0VUC",
+   "dth": 19,
+   "dur": 173,
+   "o": 62,
+   "p": 85,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#8QQC0GC0J",
+   "ath": 19,
+   "d": "#QVYJ9C0U9",
+   "dth": 19,
+   "dur": 100,
+   "o": 63,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8QQC0GC0J",
+   "ath": 19,
+   "d": "#LGR90YRVQ",
+   "dth": 19,
+   "dur": 97,
+   "o": 64,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QVYJ9C0U9",
+   "ath": 19,
+   "d": "#8LJ802LC2",
+   "dth": 19,
+   "dur": 120,
+   "o": 65,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QJV8UUGRJ",
+   "ath": 19,
+   "d": "#999CCVCU",
+   "dth": 19,
+   "dur": 99,
+   "o": 66,
+   "p": 85,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 75.4,
+  "destruction": 77.875,
   "members": [
    {
     "name": "WB Teewurst",
@@ -907,12 +973,12 @@
    }
   ],
   "name": "Wurstbude",
-  "stars": 86,
+  "stars": 89,
   "tag": "#2LCGGC22L"
  },
  "end": "20261213T215117.000Z",
  "opponent": {
-  "destruction": 51.2,
+  "destruction": 58.325,
   "members": [
    {
     "name": "ÄBÕ MÓHÅMMÃD",
@@ -1156,7 +1222,7 @@
    }
   ],
   "name": "Al forsan",
-  "stars": 60,
+  "stars": 68,
   "tag": "#9UJ2VGGV"
  },
  "start": "20261212T215117.000Z",

@@ -1000,6 +1000,204 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#LCPG8GPUC",
+   "ath": 19,
+   "d": "#GY9VLQU0",
+   "dth": 19,
+   "dur": 180,
+   "o": 92,
+   "p": 99,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#G92RVCQL",
+   "ath": 19,
+   "d": "#8RQC20LUV",
+   "dth": 19,
+   "dur": 148,
+   "o": 93,
+   "p": 82,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#LCPG8GPUC",
+   "ath": 19,
+   "d": "#JUQC8UVR",
+   "dth": 19,
+   "dur": 123,
+   "o": 94,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9C990JRG",
+   "ath": 19,
+   "d": "#9YQYQJR2Q",
+   "dth": 19,
+   "dur": 46,
+   "o": 95,
+   "p": 18,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#9C990JRG",
+   "ath": 19,
+   "d": "#JUQC8UVR",
+   "dth": 19,
+   "dur": 34,
+   "o": 96,
+   "p": 15,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#2CVUVJGU8",
+   "ath": 19,
+   "d": "#JUQC8UVR",
+   "dth": 19,
+   "dur": 38,
+   "o": 97,
+   "p": 16,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#8RVL2Q29",
+   "ath": 19,
+   "d": "#GY9VLQU0",
+   "dth": 19,
+   "dur": 14,
+   "o": 98,
+   "p": 10,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#8RVL2Q29",
+   "ath": 19,
+   "d": "#JUQC8UVR",
+   "dth": 19,
+   "dur": 12,
+   "o": 99,
+   "p": 8,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#2CVUVJGU8",
+   "ath": 19,
+   "d": "#9YQYQJR2Q",
+   "dth": 19,
+   "dur": 29,
+   "o": 100,
+   "p": 18,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#JLPCQVQC",
+   "ath": 19,
+   "d": "#9YQYQJR2Q",
+   "dth": 19,
+   "dur": 28,
+   "o": 101,
+   "p": 23,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#898QL2V20",
+   "ath": 19,
+   "d": "#20YV2RR0R",
+   "dth": 19,
+   "dur": 140,
+   "o": 102,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GR98QLUPL",
+   "ath": 19,
+   "d": "#QCCLV0GU",
+   "dth": 19,
+   "dur": 113,
+   "o": 103,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2PGQ8GJJQ",
+   "ath": 19,
+   "d": "#2LQVJLCJP",
+   "dth": 19,
+   "dur": 146,
+   "o": 104,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#898QL2V20",
+   "ath": 19,
+   "d": "#GY9VLQU0",
+   "dth": 19,
+   "dur": 173,
+   "o": 105,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GR98QLUPL",
+   "ath": 19,
+   "d": "#YCG9PU2JY",
+   "dth": 19,
+   "dur": 139,
+   "o": 106,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2PGQ8GJJQ",
+   "ath": 19,
+   "d": "#2CVUVJGU8",
+   "dth": 19,
+   "dur": 139,
+   "o": 107,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2YJQL2LLQ",
+   "ath": 19,
+   "d": "#GY9VLQU0",
+   "dth": 19,
+   "dur": 157,
+   "o": 108,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#22GG00QYJ",
+   "ath": 19,
+   "d": "#209JG2RJQ",
+   "dth": 19,
+   "dur": 153,
+   "o": 109,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
@@ -1223,7 +1421,7 @@
  },
  "end": "20261213T201425.000Z",
  "opponent": {
-  "destruction": 99.314285,
+  "destruction": 99.97143,
   "members": [
    {
     "name": "Rayden",
@@ -1437,7 +1635,7 @@
    }
   ],
   "name": "ODISHA LEGENDS",
-  "stars": 102,
+  "stars": 104,
   "tag": "#82R9QLYQ"
  },
  "start": "20261212T201425.000Z",

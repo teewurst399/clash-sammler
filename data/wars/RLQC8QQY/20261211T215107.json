@@ -824,6 +824,72 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#V0YGP02V",
+   "ath": 19,
+   "d": "#Y9VRUCJLQ",
+   "dth": 19,
+   "dur": 96,
+   "o": 76,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#V0YGP02V",
+   "ath": 19,
+   "d": "#LJULJ2UJ",
+   "dth": 19,
+   "dur": 93,
+   "o": 77,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8989U9GR8",
+   "ath": 19,
+   "d": "#2PGVQV22U",
+   "dth": 19,
+   "dur": 22,
+   "o": 78,
+   "p": 18,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#8989U9GR8",
+   "ath": 19,
+   "d": "#LG8JJV20G",
+   "dth": 19,
+   "dur": 15,
+   "o": 79,
+   "p": 7,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#QVRV9RYQU",
+   "ath": 19,
+   "d": "#2PGVQV22U",
+   "dth": 19,
+   "dur": 12,
+   "o": 80,
+   "p": 11,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#QVRV9RYQU",
+   "ath": 19,
+   "d": "#LG8JJV20G",
+   "dth": 19,
+   "dur": 8,
+   "o": 81,
+   "p": 2,
+   "s": 1,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1077,7 +1143,7 @@
  },
  "end": "20261213T205107.000Z",
  "opponent": {
-  "destruction": 97.1,
+  "destruction": 97.375,
   "members": [
    {
     "name": "Majekodunmi",
@@ -1321,7 +1387,7 @@
    }
   ],
   "name": "Chief’d Up",
-  "stars": 114,
+  "stars": 116,
   "tag": "#2JQ8QRGCQ"
  },
  "start": "20261212T205107.000Z",

@@ -1143,11 +1143,99 @@
    "p": 40,
    "s": 1,
    "side": "gegner"
+  },
+  {
+   "a": "#LCYU8JQQR",
+   "ath": 19,
+   "d": "#Y098QYQ9Y",
+   "dth": 19,
+   "dur": 75,
+   "o": 105,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LCYU8JQQR",
+   "ath": 19,
+   "d": "#Y20GVYVR2",
+   "dth": 19,
+   "dur": 91,
+   "o": 106,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#98GP08GG",
+   "ath": 19,
+   "d": "#20RPC2JY8",
+   "dth": 19,
+   "dur": 180,
+   "o": 107,
+   "p": 89,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#UGRJ92VL",
+   "ath": 19,
+   "d": "#90Q0VCPGU",
+   "dth": 18,
+   "dur": 126,
+   "o": 108,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#UGRJ92VL",
+   "ath": 19,
+   "d": "#9QULRJYUC",
+   "dth": 18,
+   "dur": 127,
+   "o": 109,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QGGPGGQY",
+   "ath": 19,
+   "d": "#G0Y0UP2L",
+   "dth": 19,
+   "dur": 124,
+   "o": 110,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Q0VQLGPV8",
+   "ath": 19,
+   "d": "#GR2YP9RJ",
+   "dth": 19,
+   "dur": 160,
+   "o": 111,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Q0VQLGPV8",
+   "ath": 19,
+   "d": "#9Q08088U",
+   "dth": 19,
+   "dur": 120,
+   "o": 112,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 75.45,
+  "destruction": 85.5,
   "members": [
    {
     "name": "Jerry",
@@ -1391,7 +1479,7 @@
    }
   ],
   "name": "Warriors!",
-  "stars": 85,
+  "stars": 100,
   "tag": "#8PGU2PUU"
  },
  "end": "20261213T200717.000Z",
