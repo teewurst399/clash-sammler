@@ -538,11 +538,176 @@
    "p": 76,
    "s": 1,
    "side": "clan"
+  },
+  {
+   "a": "#9U8GQYVU8",
+   "ath": 19,
+   "d": "#YU0L08UL2",
+   "dth": 19,
+   "dur": 93,
+   "o": 50,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2QLJC00JG",
+   "ath": 19,
+   "d": "#29YVGY28C",
+   "dth": 19,
+   "dur": 139,
+   "o": 51,
+   "p": 65,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#9U8GQYVU8",
+   "ath": 19,
+   "d": "#PG9R9UR2",
+   "dth": 19,
+   "dur": 104,
+   "o": 52,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2QLJC00JG",
+   "ath": 19,
+   "d": "#G8LCCPQPY",
+   "dth": 19,
+   "dur": 162,
+   "o": 53,
+   "p": 92,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#YU0L08UL2",
+   "ath": 19,
+   "d": "#G8LCCPQPY",
+   "dth": 19,
+   "dur": 168,
+   "o": 54,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YU0L08UL2",
+   "ath": 19,
+   "d": "#29YVGY28C",
+   "dth": 19,
+   "dur": 163,
+   "o": 55,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#UCRCCCGU",
+   "ath": 18,
+   "d": "#LV2V22G00",
+   "dth": 18,
+   "dur": 121,
+   "o": 56,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#L8YVQ0L2",
+   "ath": 19,
+   "d": "#YVYJRVPCG",
+   "dth": 19,
+   "dur": 148,
+   "o": 57,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#L8YVQ0L2",
+   "ath": 19,
+   "d": "#2QLJC00JG",
+   "dth": 19,
+   "dur": 165,
+   "o": 58,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#CLJGV0R2",
+   "ath": 19,
+   "d": "#QVRV9RYQU",
+   "dth": 19,
+   "dur": 171,
+   "o": 59,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#98YPGLPG2",
+   "ath": 19,
+   "d": "#PLC9GRCQL",
+   "dth": 19,
+   "dur": 167,
+   "o": 60,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#CLJGV0R2",
+   "ath": 19,
+   "d": "#2JUPPLP0L",
+   "dth": 19,
+   "dur": 149,
+   "o": 61,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#98YPGLPG2",
+   "ath": 19,
+   "d": "#9CC2YGGY",
+   "dth": 19,
+   "dur": 142,
+   "o": 62,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#L8RCRC2G",
+   "ath": 19,
+   "d": "#L8YVQ0L2",
+   "dth": 19,
+   "dur": 160,
+   "o": 63,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PCYJVJJ0Q",
+   "ath": 19,
+   "d": "#R9088VPG",
+   "dth": 19,
+   "dur": 143,
+   "o": 64,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 38.175,
+  "destruction": 48.7,
   "members": [
    {
     "name": "Gsälzbrot",
@@ -786,12 +951,12 @@
    }
   ],
   "name": "headstart",
-  "stars": 42,
+  "stars": 56,
   "tag": "#RLQC8QQY"
  },
  "end": "20261213T205107.000Z",
  "opponent": {
-  "destruction": 71.0,
+  "destruction": 84.575,
   "members": [
    {
     "name": "Majekodunmi",
@@ -1035,7 +1200,7 @@
    }
   ],
   "name": "Chief’d Up",
-  "stars": 82,
+  "stars": 99,
   "tag": "#2JQ8QRGCQ"
  },
  "start": "20261212T205107.000Z",
