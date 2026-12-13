@@ -54,11 +54,121 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#2CRVJQJY",
+   "ath": 19,
+   "d": "#PQRRUP9JC",
+   "dth": 19,
+   "dur": 107,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2CRVJQJY",
+   "ath": 19,
+   "d": "#RU2CGG2Y",
+   "dth": 19,
+   "dur": 110,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PLU0RJ0G2",
+   "ath": 19,
+   "d": "#22CURGG0J",
+   "dth": 19,
+   "dur": 54,
+   "o": 8,
+   "p": 68,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#29RL2VURJ",
+   "ath": 19,
+   "d": "#8QQ2GVU0Q",
+   "dth": 19,
+   "dur": 132,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2CP8P2R8U",
+   "ath": 19,
+   "d": "#9UGLCU0R",
+   "dth": 19,
+   "dur": 105,
+   "o": 10,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#29RL2VURJ",
+   "ath": 19,
+   "d": "#L9QRPUYRG",
+   "dth": 19,
+   "dur": 180,
+   "o": 11,
+   "p": 92,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#2CP8P2R8U",
+   "ath": 19,
+   "d": "#20CLU0YUU",
+   "dth": 19,
+   "dur": 139,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YPVGJ8QQ0",
+   "ath": 19,
+   "d": "#L9QRPUYRG",
+   "dth": 19,
+   "dur": 168,
+   "o": 13,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YPVGJ8QQ0",
+   "ath": 19,
+   "d": "#YL02UPY0Q",
+   "dth": 19,
+   "dur": 152,
+   "o": 14,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PLU0RJ0G2",
+   "ath": 19,
+   "d": "#LV90ULLPP",
+   "dth": 19,
+   "dur": 115,
+   "o": 15,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 5.714286,
+  "destruction": 30.514286,
   "members": [
    {
     "name": "Der Checker",
@@ -272,7 +382,7 @@
    }
   ],
   "name": "GhostZone",
-  "stars": 6,
+  "stars": 31,
   "tag": "#JPLG8V2C"
  },
  "end": "20261214T215756.000Z",

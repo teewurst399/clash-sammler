@@ -1110,11 +1110,66 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#P0P8CGGJ",
+   "ath": 19,
+   "d": "#9J9GP2R0",
+   "dth": 19,
+   "dur": 123,
+   "o": 102,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Q2QJ00G9Q",
+   "ath": 19,
+   "d": "#90QJRP8RV",
+   "dth": 19,
+   "dur": 109,
+   "o": 103,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q2QJ00G9Q",
+   "ath": 19,
+   "d": "#YCCRCGUJJ",
+   "dth": 19,
+   "dur": 75,
+   "o": 104,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#P0P8CGGJ",
+   "ath": 19,
+   "d": "#LCGC8YU2P",
+   "dth": 19,
+   "dur": 144,
+   "o": 105,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YG8GUVGYV",
+   "ath": 19,
+   "d": "#JCGRCLGU",
+   "dth": 19,
+   "dur": 89,
+   "o": 106,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 92.666664,
+  "destruction": 95.422226,
   "members": [
    {
     "name": "Chiko",
@@ -1388,12 +1443,12 @@
    }
   ],
   "name": "GermanGladiator",
-  "stars": 123,
+  "stars": 128,
   "tag": "#2Y2L0J20V"
  },
  "end": "20261214T180150.000Z",
  "opponent": {
-  "destruction": 93.0,
+  "destruction": 97.44444,
   "members": [
    {
     "name": "RH⚡Venus⚡98",
@@ -1667,7 +1722,7 @@
    }
   ],
   "name": "UNITED STATES",
-  "stars": 125,
+  "stars": 131,
   "tag": "#PQCVY90L"
  },
  "start": "20261213T180150.000Z",
