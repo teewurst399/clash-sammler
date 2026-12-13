@@ -1308,11 +1308,121 @@
    "p": 2,
    "s": 1,
    "side": "gegner"
+  },
+  {
+   "a": "#LGV8UVV2Y",
+   "ath": 19,
+   "d": "#GR9QCPVC",
+   "dth": 19,
+   "dur": 11,
+   "o": 120,
+   "p": 3,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#LGV8UVV2Y",
+   "ath": 19,
+   "d": "#PVCQ2QCC",
+   "dth": 19,
+   "dur": 22,
+   "o": 121,
+   "p": 7,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#CP02PPCY",
+   "ath": 19,
+   "d": "#QVYQPYGP2",
+   "dth": 19,
+   "dur": 111,
+   "o": 122,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#CP02PPCY",
+   "ath": 19,
+   "d": "#QYLL222J2",
+   "dth": 19,
+   "dur": 132,
+   "o": 123,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YVP8QPQLC",
+   "ath": 19,
+   "d": "#22VV098YR",
+   "dth": 19,
+   "dur": 108,
+   "o": 124,
+   "p": 61,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#YVP8QPQLC",
+   "ath": 19,
+   "d": "#GR9QCPVC",
+   "dth": 19,
+   "dur": 177,
+   "o": 125,
+   "p": 89,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#YQ8QGLPC",
+   "ath": 19,
+   "d": "#GCCGYRG22",
+   "dth": 19,
+   "dur": 70,
+   "o": 126,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YQ8QGLPC",
+   "ath": 19,
+   "d": "#GQJPPCUP9",
+   "dth": 19,
+   "dur": 93,
+   "o": 127,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PURRGQ0G2",
+   "ath": 19,
+   "d": "#CYY22JGV",
+   "dth": 19,
+   "dur": 180,
+   "o": 128,
+   "p": 82,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#GUV0GGL8Q",
+   "ath": 19,
+   "d": "#22VV098YR",
+   "dth": 19,
+   "dur": 51,
+   "o": 129,
+   "p": 50,
+   "s": 1,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 91.111115,
+  "destruction": 100.0,
   "members": [
    {
     "name": "jojo zombie",
@@ -1586,7 +1696,7 @@
    }
   ],
   "name": "Obstgarten",
-  "stars": 123,
+  "stars": 135,
   "tag": "#2U08QGR9U"
  },
  "end": "20261213T220539.000Z",

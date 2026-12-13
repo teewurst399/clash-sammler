@@ -1198,6 +1198,61 @@
    "p": 82,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#Q90VGVPG",
+   "ath": 19,
+   "d": "#PQRYCYG",
+   "dth": 19,
+   "dur": 90,
+   "o": 110,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#82RYQ9RV9",
+   "ath": 19,
+   "d": "#92JJCLVU2",
+   "dth": 19,
+   "dur": 145,
+   "o": 111,
+   "p": 83,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#28RR8LUP",
+   "ath": 19,
+   "d": "#GP9CLQ98L",
+   "dth": 19,
+   "dur": 152,
+   "o": 112,
+   "p": 90,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#28RR8LUP",
+   "ath": 19,
+   "d": "#290G8VLRP",
+   "dth": 19,
+   "dur": 180,
+   "o": 113,
+   "p": 93,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q90VGVPG",
+   "ath": 19,
+   "d": "#QRJVQVV0",
+   "dth": 19,
+   "dur": 113,
+   "o": 114,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1421,7 +1476,7 @@
  },
  "end": "20261213T192435.000Z",
  "opponent": {
-  "destruction": 93.457146,
+  "destruction": 95.28571,
   "members": [
    {
     "name": "FALCON",
@@ -1635,7 +1690,7 @@
    }
   ],
   "name": "Road Rag3",
-  "stars": 93,
+  "stars": 95,
   "tag": "#P208GR90"
  },
  "start": "20261212T192435.000Z",

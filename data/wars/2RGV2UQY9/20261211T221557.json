@@ -1242,11 +1242,121 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#PQGP98RJC",
+   "ath": 19,
+   "d": "#8R2JUVCPP",
+   "dth": 19,
+   "dur": 148,
+   "o": 114,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PQGP98RJC",
+   "ath": 19,
+   "d": "#80C0PQY2",
+   "dth": 19,
+   "dur": 148,
+   "o": 115,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2Q2JPC2V",
+   "ath": 19,
+   "d": "#LU9UGJ2G8",
+   "dth": 19,
+   "dur": 149,
+   "o": 116,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YP2JCPYVL",
+   "ath": 19,
+   "d": "#RJJVU2LP",
+   "dth": 19,
+   "dur": 165,
+   "o": 117,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YP2JCPYVL",
+   "ath": 19,
+   "d": "#L202VGU22",
+   "dth": 19,
+   "dur": 168,
+   "o": 118,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GCCPPVU8",
+   "ath": 19,
+   "d": "#2QG0GQP02",
+   "dth": 19,
+   "dur": 19,
+   "o": 119,
+   "p": 12,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#GCCPPVU8",
+   "ath": 19,
+   "d": "#2YQR92CJ",
+   "dth": 19,
+   "dur": 7,
+   "o": 120,
+   "p": 2,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#VRJ2VYLG",
+   "ath": 19,
+   "d": "#8VCJRY9J",
+   "dth": 19,
+   "dur": 126,
+   "o": 121,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9L9C09UP",
+   "ath": 19,
+   "d": "#PQQ90JLP",
+   "dth": 19,
+   "dur": 100,
+   "o": 122,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2R9GC8QG8",
+   "ath": 19,
+   "d": "#P2R8VJURL",
+   "dth": 19,
+   "dur": 180,
+   "o": 123,
+   "p": 93,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 99.875,
+  "destruction": 100.0,
   "members": [
    {
     "name": "pAx",
@@ -1490,7 +1600,7 @@
    }
   ],
   "name": "FruchtLabor III",
-  "stars": 119,
+  "stars": 120,
   "tag": "#2RGV2UQY9"
  },
  "end": "20261213T211557.000Z",

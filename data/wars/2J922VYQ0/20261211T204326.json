@@ -1286,6 +1286,83 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#LQJ09U8U",
+   "ath": 19,
+   "d": "#QJLL9JLYU",
+   "dth": 19,
+   "dur": 162,
+   "o": 118,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8JC8CGV8",
+   "ath": 19,
+   "d": "#2G82V992",
+   "dth": 19,
+   "dur": 169,
+   "o": 119,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LP29Y0CL",
+   "ath": 19,
+   "d": "#2G82V992",
+   "dth": 19,
+   "dur": 148,
+   "o": 120,
+   "p": 77,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#8JC8CGV8",
+   "ath": 19,
+   "d": "#GVGL8JQC",
+   "dth": 19,
+   "dur": 155,
+   "o": 121,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LP29Y0CL",
+   "ath": 19,
+   "d": "#9QJYUR99",
+   "dth": 19,
+   "dur": 120,
+   "o": 122,
+   "p": 63,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#QJUYR9VV",
+   "ath": 19,
+   "d": "#2G82V992",
+   "dth": 19,
+   "dur": 20,
+   "o": 123,
+   "p": 9,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#QJUYR9VV",
+   "ath": 19,
+   "d": "#RVJQPP9C",
+   "dth": 19,
+   "dur": 18,
+   "o": 124,
+   "p": 4,
+   "s": 1,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
@@ -1539,7 +1616,7 @@
  },
  "end": "20261213T194326.000Z",
  "opponent": {
-  "destruction": 96.4,
+  "destruction": 97.0,
   "members": [
    {
     "name": "vendinois",
@@ -1783,7 +1860,7 @@
    }
   ],
   "name": "LES FINES LAMES",
-  "stars": 112,
+  "stars": 113,
   "tag": "#LRCPYQU"
  },
  "start": "20261212T194326.000Z",

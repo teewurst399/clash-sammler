@@ -1231,6 +1231,72 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#8C2UL99G",
+   "ath": 19,
+   "d": "#GY9VLQU0",
+   "dth": 19,
+   "dur": 3,
+   "o": 113,
+   "p": 9,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#8C2UL99G",
+   "ath": 19,
+   "d": "#JUQC8UVR",
+   "dth": 19,
+   "dur": 3,
+   "o": 114,
+   "p": 10,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#2R9Q082GC",
+   "ath": 19,
+   "d": "#YQL8UJQP0",
+   "dth": 19,
+   "dur": 139,
+   "o": 115,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#U0YQGCQ",
+   "ath": 19,
+   "d": "#GQLGLGV2C",
+   "dth": 19,
+   "dur": 157,
+   "o": 116,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2R9Q082GC",
+   "ath": 19,
+   "d": "#GQLGLGV2C",
+   "dth": 19,
+   "dur": 172,
+   "o": 117,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#U0YQGCQ",
+   "ath": 19,
+   "d": "#G0QLC29JR",
+   "dth": 19,
+   "dur": 162,
+   "o": 118,
+   "p": 98,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1454,7 +1520,7 @@
  },
  "end": "20261213T201425.000Z",
  "opponent": {
-  "destruction": 99.97143,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Rayden",
@@ -1668,7 +1734,7 @@
    }
   ],
   "name": "ODISHA LEGENDS",
-  "stars": 104,
+  "stars": 105,
   "tag": "#82R9QLYQ"
  },
  "start": "20261212T201425.000Z",
