@@ -1176,6 +1176,83 @@
    "p": 57,
    "s": 1,
    "side": "clan"
+  },
+  {
+   "a": "#YCLGPG2V",
+   "ath": 19,
+   "d": "#20GLCQRYP",
+   "dth": 19,
+   "dur": 147,
+   "o": 108,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YCLGPG2V",
+   "ath": 19,
+   "d": "#GURPGV98",
+   "dth": 19,
+   "dur": 180,
+   "o": 109,
+   "p": 99,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#L8UGUGPCG",
+   "ath": 19,
+   "d": "#20GLCQRYP",
+   "dth": 19,
+   "dur": 180,
+   "o": 110,
+   "p": 79,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#L8UGUGPCG",
+   "ath": 19,
+   "d": "#GURPGV98",
+   "dth": 19,
+   "dur": 180,
+   "o": 111,
+   "p": 75,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#QV829Q0P",
+   "ath": 19,
+   "d": "#20GLCQRYP",
+   "dth": 19,
+   "dur": 35,
+   "o": 112,
+   "p": 11,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#QV829Q0P",
+   "ath": 19,
+   "d": "#GURPGV98",
+   "dth": 19,
+   "dur": 14,
+   "o": 113,
+   "p": 13,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#YCV2R8L2",
+   "ath": 19,
+   "d": "#20GLCQRYP",
+   "dth": 19,
+   "dur": 135,
+   "o": 114,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
@@ -1557,7 +1634,7 @@
   "tag": "#L0800R8"
  },
  "start": "20261212T213836.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 30,
  "type": "krieg"
 }

@@ -142,11 +142,132 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#VG9PPGUR",
+   "ath": 19,
+   "d": "#QV2YJ9G0C",
+   "dth": 19,
+   "dur": 137,
+   "o": 14,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#RQ8LY8VP",
+   "ath": 19,
+   "d": "#Q0V9QV8L",
+   "dth": 19,
+   "dur": 100,
+   "o": 15,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#VG9PPGUR",
+   "ath": 19,
+   "d": "#RQ8LY8VP",
+   "dth": 19,
+   "dur": 149,
+   "o": 16,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#P8028UQPP",
+   "ath": 19,
+   "d": "#J2YQRQQ",
+   "dth": 19,
+   "dur": 104,
+   "o": 17,
+   "p": 92,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#P02PC8UPU",
+   "ath": 19,
+   "d": "#VGJ0UV9U",
+   "dth": 19,
+   "dur": 165,
+   "o": 18,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#U9YJCGQU",
+   "ath": 19,
+   "d": "#PVJR2UYVL",
+   "dth": 19,
+   "dur": 139,
+   "o": 19,
+   "p": 79,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2UYCY8UGV",
+   "ath": 19,
+   "d": "#9PJJ80JYQ",
+   "dth": 19,
+   "dur": 132,
+   "o": 20,
+   "p": 98,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#P02PC8UPU",
+   "ath": 19,
+   "d": "#8YLVJULR",
+   "dth": 19,
+   "dur": 154,
+   "o": 21,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8YLVJULR",
+   "ath": 19,
+   "d": "#2G8RVJ9R2",
+   "dth": 19,
+   "dur": 91,
+   "o": 22,
+   "p": 78,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#QV2YJ9G0C",
+   "ath": 19,
+   "d": "#9PYLJUUY2",
+   "dth": 19,
+   "dur": 112,
+   "o": 23,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8YLVJULR",
+   "ath": 19,
+   "d": "#P02PC8UPU",
+   "dth": 19,
+   "dur": 95,
+   "o": 24,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 19.666666,
+  "destruction": 30.0,
   "members": [
    {
     "name": "×ºkͥyuͣuͫº×",
@@ -330,12 +451,12 @@
    }
   ],
   "name": "Thirdzone",
-  "stars": 17,
+  "stars": 27,
   "tag": "#2GCQLVPR9"
  },
  "end": "20261214T195208.000Z",
  "opponent": {
-  "destruction": 20.766666,
+  "destruction": 39.733334,
   "members": [
    {
     "name": "SeLaHaTTiN 2",
@@ -519,7 +640,7 @@
    }
   ],
   "name": "tsk özel kuvvet",
-  "stars": 18,
+  "stars": 33,
   "tag": "#U28VGGCG"
  },
  "start": "20261213T195208.000Z",
