@@ -1077,6 +1077,39 @@
    "p": 83,
    "s": 2,
    "side": "clan"
+  },
+  {
+   "a": "#9VYJ92Q9",
+   "ath": 19,
+   "d": "#QGR8JVQUJ",
+   "dth": 19,
+   "dur": 178,
+   "o": 99,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2UP280JJR",
+   "ath": 19,
+   "d": "#2LYYCVC8R",
+   "dth": 19,
+   "dur": 150,
+   "o": 100,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2UP280JJR",
+   "ath": 19,
+   "d": "#22V9GUQ9Y",
+   "dth": 19,
+   "dur": 132,
+   "o": 101,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1300,7 +1333,7 @@
  },
  "end": "20261213T195915.000Z",
  "opponent": {
-  "destruction": 98.42857,
+  "destruction": 99.057144,
   "members": [
    {
     "name": "belzebuth",
@@ -1514,7 +1547,7 @@
    }
   ],
   "name": "TT flingueurs",
-  "stars": 100,
+  "stars": 103,
   "tag": "#QVJPGPR"
  },
  "start": "20261212T195915.000Z",
