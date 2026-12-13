@@ -186,11 +186,110 @@
    "p": 90,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#PVCQ2QCC",
+   "ath": 19,
+   "d": "#28UVQJP82",
+   "dth": 19,
+   "dur": 149,
+   "o": 18,
+   "p": 92,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#PVCQ2QCC",
+   "ath": 19,
+   "d": "#PRGVCQPQ9",
+   "dth": 19,
+   "dur": 103,
+   "o": 19,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#889J008P0",
+   "ath": 19,
+   "d": "#28UVQJP82",
+   "dth": 19,
+   "dur": 118,
+   "o": 20,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Q0CR0VCUL",
+   "ath": 19,
+   "d": "#CYY22JGV",
+   "dth": 19,
+   "dur": 97,
+   "o": 21,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#889J008P0",
+   "ath": 19,
+   "d": "#P9RRYJ8UP",
+   "dth": 19,
+   "dur": 144,
+   "o": 22,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#L28JYCU0J",
+   "ath": 19,
+   "d": "#20UQLQRC8",
+   "dth": 19,
+   "dur": 160,
+   "o": 23,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PUCQPPV82",
+   "ath": 19,
+   "d": "#L92U2GG8C",
+   "dth": 19,
+   "dur": 133,
+   "o": 24,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#L28JYCU0J",
+   "ath": 19,
+   "d": "#LGGQL82LG",
+   "dth": 19,
+   "dur": 139,
+   "o": 25,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PUCQPPV82",
+   "ath": 19,
+   "d": "#G0JVP2G80",
+   "dth": 19,
+   "dur": 131,
+   "o": 26,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 20.0,
+  "destruction": 26.666666,
   "members": [
    {
     "name": "jojo zombie",
@@ -464,12 +563,12 @@
    }
   ],
   "name": "Obstgarten",
-  "stars": 27,
+  "stars": 36,
   "tag": "#2U08QGR9U"
  },
  "end": "20261213T220539.000Z",
  "opponent": {
-  "destruction": 14.844444,
+  "destruction": 25.955555,
   "members": [
    {
     "name": "❤️Min_Yang_Ho❤️",
@@ -743,7 +842,7 @@
    }
   ],
   "name": "Mỹ thành hội tụ",
-  "stars": 19,
+  "stars": 34,
   "tag": "#2Y29R9UV"
  },
  "start": "20261212T220539.000Z",

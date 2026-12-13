@@ -1,5 +1,50 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#2Y8UUY8VQ",
+   "ath": 17,
+   "d": "#LJ2PVY9VU",
+   "dth": 19,
+   "dur": 133,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QV02UQQRG",
+   "ath": 15,
+   "d": "#QPYL0UQRG",
+   "dth": 18,
+   "dur": 156,
+   "o": 2,
+   "p": 79,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#J99Y0VJG",
+   "ath": 13,
+   "d": "#QRCUJG09J",
+   "dth": 16,
+   "dur": 102,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#J99Y0VJG",
+   "ath": 13,
+   "d": "#QUJLC9CY9",
+   "dth": 12,
+   "dur": 119,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": 2,
  "clan": {
   "destruction": 0.0,
@@ -71,7 +116,7 @@
  },
  "end": "20261213T215321.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 37.9,
   "members": [
    {
     "name": "baby",
@@ -135,7 +180,7 @@
    }
   ],
   "name": "GASBAR",
-  "stars": 0,
+  "stars": 11,
   "tag": "#2GJY909UP"
  },
  "start": "20261212T215321.000Z",

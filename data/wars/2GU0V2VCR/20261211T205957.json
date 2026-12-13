@@ -560,11 +560,44 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#29V8YJJQ9",
+   "ath": 19,
+   "d": "#PQUYPJLQP",
+   "dth": 19,
+   "dur": 120,
+   "o": 52,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8QQ280V28",
+   "ath": 19,
+   "d": "#8UP88RYQ",
+   "dth": 19,
+   "dur": 131,
+   "o": 53,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8QQ280V28",
+   "ath": 19,
+   "d": "#8908U8CY0",
+   "dth": 19,
+   "dur": 131,
+   "o": 54,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 48.45,
+  "destruction": 53.45,
   "members": [
    {
     "name": "Monkey D. Luffy",
@@ -808,12 +841,12 @@
    }
   ],
   "name": "Fourthzone",
-  "stars": 56,
+  "stars": 62,
   "tag": "#2GU0V2VCR"
  },
  "end": "20261213T195957.000Z",
  "opponent": {
-  "destruction": 64.95,
+  "destruction": 67.45,
   "members": [
    {
     "name": "DuDu",
@@ -1057,7 +1090,7 @@
    }
   ],
   "name": "French Roosters",
-  "stars": 77,
+  "stars": 80,
   "tag": "#RJP0LYU"
  },
  "start": "20261212T195957.000Z",
