@@ -1770,11 +1770,44 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#Q9YYULY9G",
+   "ath": 19,
+   "d": "#QQ8VCVQPJ",
+   "dth": 19,
+   "dur": 135,
+   "o": 162,
+   "p": 60,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#2YG8ULCC2",
+   "ath": 19,
+   "d": "#QQ8VCVQPJ",
+   "dth": 19,
+   "dur": 98,
+   "o": 163,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#R89RGV8C",
+   "ath": 19,
+   "d": "#CLUYR89L",
+   "dth": 19,
+   "dur": 131,
+   "o": 164,
+   "p": 91,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 99.888885,
+  "destruction": 100.0,
   "members": [
    {
     "name": "FL • Kaiser",
@@ -2048,7 +2081,7 @@
    }
   ],
   "name": "Der Obstorden",
-  "stars": 134,
+  "stars": 135,
   "tag": "#2Q8QPCUCU"
  },
  "end": "20261213T190029.000Z",
@@ -2331,7 +2364,7 @@
   "tag": "#2PP2GYRGL"
  },
  "start": "20261212T190029.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 45,
  "type": "krieg"
 }
