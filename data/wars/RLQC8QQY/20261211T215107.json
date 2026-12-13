@@ -1198,11 +1198,176 @@
    "p": 2,
    "s": 1,
    "side": "clan"
+  },
+  {
+   "a": "#QCGJCCPQG",
+   "ath": 19,
+   "d": "#2PGVQV22U",
+   "dth": 19,
+   "dur": 10,
+   "o": 110,
+   "p": 22,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#QCGJCCPQG",
+   "ath": 19,
+   "d": "#LG8JJV20G",
+   "dth": 19,
+   "dur": 17,
+   "o": 111,
+   "p": 19,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#P9GYGLGRJ",
+   "ath": 19,
+   "d": "#GC8J9U9LG",
+   "dth": 19,
+   "dur": 157,
+   "o": 112,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#P9GYGLGRJ",
+   "ath": 19,
+   "d": "#9YVYLYG0",
+   "dth": 19,
+   "dur": 142,
+   "o": 113,
+   "p": 93,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#G8LCCPQPY",
+   "ath": 19,
+   "d": "#2PGVQV22U",
+   "dth": 19,
+   "dur": 7,
+   "o": 114,
+   "p": 13,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#G8LCCPQPY",
+   "ath": 19,
+   "d": "#LG8JJV20G",
+   "dth": 19,
+   "dur": 7,
+   "o": 115,
+   "p": 8,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#9YVYLYG0",
+   "ath": 19,
+   "d": "#Y9V0GLRV2",
+   "dth": 19,
+   "dur": 91,
+   "o": 116,
+   "p": 60,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#YYJV99UQC",
+   "ath": 19,
+   "d": "#2PGVQV22U",
+   "dth": 19,
+   "dur": 180,
+   "o": 117,
+   "p": 96,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#PLC9GRCQL",
+   "ath": 19,
+   "d": "#9YVYLYG0",
+   "dth": 19,
+   "dur": 170,
+   "o": 118,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#U2VGY99G",
+   "ath": 19,
+   "d": "#9UU2GV0GC",
+   "dth": 19,
+   "dur": 145,
+   "o": 119,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#U2VGY99G",
+   "ath": 19,
+   "d": "#88YPCJG8",
+   "dth": 19,
+   "dur": 8,
+   "o": 120,
+   "p": 10,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#2RCCY0V2P",
+   "ath": 19,
+   "d": "#9JLL88GJ",
+   "dth": 19,
+   "dur": 9,
+   "o": 121,
+   "p": 11,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#2RCCY0V2P",
+   "ath": 19,
+   "d": "#88YPCJG8",
+   "dth": 19,
+   "dur": 9,
+   "o": 122,
+   "p": 11,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#LQLU98P2Y",
+   "ath": 19,
+   "d": "#9JLL88GJ",
+   "dth": 19,
+   "dur": 8,
+   "o": 123,
+   "p": 10,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#LQLU98P2Y",
+   "ath": 19,
+   "d": "#88YPCJG8",
+   "dth": 19,
+   "dur": 8,
+   "o": 124,
+   "p": 11,
+   "s": 1,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 96.75,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Gsälzbrot",
@@ -1446,7 +1611,7 @@
    }
   ],
   "name": "headstart",
-  "stars": 115,
+  "stars": 120,
   "tag": "#RLQC8QQY"
  },
  "end": "20261213T205107.000Z",

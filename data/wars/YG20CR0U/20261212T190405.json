@@ -65,11 +65,121 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#PYUYUQ92C",
+   "ath": 18,
+   "d": "#2LUV2P00",
+   "dth": 19,
+   "dur": 99,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2YRGJ208L",
+   "ath": 19,
+   "d": "#20J2CPLRQ",
+   "dth": 19,
+   "dur": 113,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2YRGJ208L",
+   "ath": 19,
+   "d": "#J8YU0RVC",
+   "dth": 19,
+   "dur": 148,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2PVPG89LP",
+   "ath": 19,
+   "d": "#G9VR0CPGU",
+   "dth": 19,
+   "dur": 137,
+   "o": 10,
+   "p": 83,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#98PC0JYY",
+   "ath": 19,
+   "d": "#QR0YLURRU",
+   "dth": 19,
+   "dur": 122,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#G9VR0CPGU",
+   "ath": 19,
+   "d": "#8YC2RPJ2",
+   "dth": 19,
+   "dur": 180,
+   "o": 12,
+   "p": 91,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#G9VR0CPGU",
+   "ath": 19,
+   "d": "#L9YQUU9UJ",
+   "dth": 19,
+   "dur": 112,
+   "o": 13,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#98PC0JYY",
+   "ath": 19,
+   "d": "#UPGGGCLU",
+   "dth": 19,
+   "dur": 147,
+   "o": 14,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GRVY0YC2R",
+   "ath": 19,
+   "d": "#G2RRJ2RQ",
+   "dth": 19,
+   "dur": 117,
+   "o": 15,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GRVY0YC2R",
+   "ath": 19,
+   "d": "#PQLUJVL28",
+   "dth": 19,
+   "dur": 118,
+   "o": 16,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 4.0,
+  "destruction": 35.64,
   "members": [
    {
     "name": "Clash Joni",
@@ -223,12 +333,12 @@
    }
   ],
   "name": "Gammazone",
-  "stars": 3,
+  "stars": 26,
   "tag": "#YG20CR0U"
  },
  "end": "20261214T180405.000Z",
  "opponent": {
-  "destruction": 20.0,
+  "destruction": 27.32,
   "members": [
    {
     "name": "shlomi shemesh",
@@ -382,7 +492,7 @@
    }
   ],
   "name": "ישראל בדם",
-  "stars": 15,
+  "stars": 20,
   "tag": "#CCVPJV8R"
  },
  "start": "20261213T180405.000Z",
