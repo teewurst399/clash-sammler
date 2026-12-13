@@ -428,11 +428,77 @@
    "p": 64,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#2GY0QC80R",
+   "ath": 18,
+   "d": "#9RPC29GC0",
+   "dth": 18,
+   "dur": 109,
+   "o": 40,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Q2GUJ2Y88",
+   "ath": 17,
+   "d": "#9R0PGRLJP",
+   "dth": 17,
+   "dur": 104,
+   "o": 41,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#JVUQRUP",
+   "ath": 19,
+   "d": "#GJ9GJ2JRG",
+   "dth": 19,
+   "dur": 138,
+   "o": 42,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2GY0QC80R",
+   "ath": 18,
+   "d": "#GJ8LGVQPC",
+   "dth": 18,
+   "dur": 123,
+   "o": 43,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#L08YLR0L0",
+   "ath": 19,
+   "d": "#9J220P8UV",
+   "dth": 19,
+   "dur": 142,
+   "o": 44,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GPL0J9GV9",
+   "ath": 18,
+   "d": "#CUCCQJRC",
+   "dth": 19,
+   "dur": 180,
+   "o": 45,
+   "p": 56,
+   "s": 1,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 76.666664,
+  "destruction": 90.0,
   "members": [
    {
     "name": "Dschini -L-",
@@ -616,12 +682,12 @@
    }
   ],
   "name": "FruchtLabor V",
-  "stars": 69,
+  "stars": 81,
   "tag": "#2RV89992C"
  },
  "end": "20261214T195258.000Z",
  "opponent": {
-  "destruction": 38.433334,
+  "destruction": 43.633335,
   "members": [
    {
     "name": "oobie",
@@ -805,7 +871,7 @@
    }
   ],
   "name": "LOOT SEEKERS 4",
-  "stars": 32,
+  "stars": 36,
   "tag": "#2J8PLP22C"
  },
  "start": "20261213T195258.000Z",

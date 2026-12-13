@@ -263,11 +263,66 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#QV2YJ9G0C",
+   "ath": 19,
+   "d": "#GCRGG08L",
+   "dth": 19,
+   "dur": 85,
+   "o": 25,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8RVYPQCRG",
+   "ath": 19,
+   "d": "#RJJJJQ9G",
+   "dth": 19,
+   "dur": 169,
+   "o": 26,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8RVYPQCRG",
+   "ath": 19,
+   "d": "#8YRLJYVR",
+   "dth": 19,
+   "dur": 151,
+   "o": 27,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#RJJJJQ9G",
+   "ath": 19,
+   "d": "#8RVYPQCRG",
+   "dth": 19,
+   "dur": 115,
+   "o": 28,
+   "p": 71,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#RJJJJQ9G",
+   "ath": 19,
+   "d": "#QQV88C0U2",
+   "dth": 19,
+   "dur": 98,
+   "o": 29,
+   "p": 77,
+   "s": 1,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 30.0,
+  "destruction": 36.666668,
   "members": [
    {
     "name": "×ºkͥyuͣuͫº×",
@@ -451,12 +506,12 @@
    }
   ],
   "name": "Thirdzone",
-  "stars": 27,
+  "stars": 33,
   "tag": "#2GCQLVPR9"
  },
  "end": "20261214T195208.000Z",
  "opponent": {
-  "destruction": 39.733334,
+  "destruction": 48.0,
   "members": [
    {
     "name": "SeLaHaTTiN 2",
@@ -640,7 +695,7 @@
    }
   ],
   "name": "tsk özel kuvvet",
-  "stars": 33,
+  "stars": 39,
   "tag": "#U28VGGCG"
  },
  "start": "20261213T195208.000Z",
