@@ -461,6 +461,204 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#L88YVJYL0",
+   "ath": 17,
+   "d": "#8JL0VV0GL",
+   "dth": 16,
+   "dur": 113,
+   "o": 43,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#L88YVJYL0",
+   "ath": 17,
+   "d": "#R29VJQ28P",
+   "dth": 18,
+   "dur": 101,
+   "o": 44,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#P90CLJ0G2",
+   "ath": 17,
+   "d": "#GQLUYJ2RQ",
+   "dth": 17,
+   "dur": 77,
+   "o": 45,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PGLYGPCQL",
+   "ath": 19,
+   "d": "#Q82JCQU88",
+   "dth": 17,
+   "dur": 102,
+   "o": 46,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q8VVLGUQL",
+   "ath": 18,
+   "d": "#GLGV0LGQL",
+   "dth": 17,
+   "dur": 157,
+   "o": 47,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PGLYGPCQL",
+   "ath": 19,
+   "d": "#GQQLC8RUV",
+   "dth": 17,
+   "dur": 84,
+   "o": 48,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9Y2VJ9P0G",
+   "ath": 17,
+   "d": "#YC0P89CGJ",
+   "dth": 17,
+   "dur": 83,
+   "o": 49,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#P90CLJ0G2",
+   "ath": 17,
+   "d": "#CRG2JP0Y",
+   "dth": 16,
+   "dur": 80,
+   "o": 50,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q8VVLGUQL",
+   "ath": 18,
+   "d": "#GPRRQLRLJ",
+   "dth": 17,
+   "dur": 146,
+   "o": 51,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9Y2VJ9P0G",
+   "ath": 17,
+   "d": "#R9CP02GCY",
+   "dth": 17,
+   "dur": 67,
+   "o": 52,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GC9G2PLRQ",
+   "ath": 15,
+   "d": "#GUQRRUVL2",
+   "dth": 15,
+   "dur": 73,
+   "o": 53,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GC9G2PLRQ",
+   "ath": 15,
+   "d": "#98VPCLC9Q",
+   "dth": 14,
+   "dur": 68,
+   "o": 54,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GVUPL0CQ2",
+   "ath": 16,
+   "d": "#GUUV9Y09Y",
+   "dth": 3,
+   "dur": 9,
+   "o": 55,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GVUPL0CQ2",
+   "ath": 16,
+   "d": "#R8JCYPUVU",
+   "dth": 9,
+   "dur": 41,
+   "o": 56,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GVU9CP98Q",
+   "ath": 17,
+   "d": "#GV2YPJQPC",
+   "dth": 13,
+   "dur": 85,
+   "o": 57,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GVU9CP98Q",
+   "ath": 17,
+   "d": "#R9VUQV2GJ",
+   "dth": 11,
+   "dur": 67,
+   "o": 58,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GUCVC29YL",
+   "ath": 12,
+   "d": "#R82G2YU8L",
+   "dth": 10,
+   "dur": 63,
+   "o": 59,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GUCVC29YL",
+   "ath": 12,
+   "d": "#LQL9P0CVJ",
+   "dth": 10,
+   "dur": 55,
+   "o": 60,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -684,7 +882,7 @@
  },
  "end": "20261213T192515.000Z",
  "opponent": {
-  "destruction": 53.142857,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Its@RoCked",
@@ -898,7 +1096,7 @@
    }
   ],
   "name": "Pakistan Eagles",
-  "stars": 55,
+  "stars": 105,
   "tag": "#2JRQ9P9RQ"
  },
  "start": "20261212T192515.000Z",

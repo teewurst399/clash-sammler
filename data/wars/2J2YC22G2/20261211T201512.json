@@ -340,11 +340,33 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#LR09U0P29",
+   "ath": 19,
+   "d": "#Y02PQCJPV",
+   "dth": 19,
+   "dur": 132,
+   "o": 32,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LR09U0P29",
+   "ath": 19,
+   "d": "#PRPPJLV",
+   "dth": 19,
+   "dur": 124,
+   "o": 33,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 72.85,
+  "destruction": 78.15,
   "members": [
    {
     "name": "Jak2",
@@ -468,7 +490,7 @@
    }
   ],
   "name": "Get Oiled!",
-  "stars": 35,
+  "stars": 39,
   "tag": "#2J2YC22G2"
  },
  "end": "20261213T191512.000Z",

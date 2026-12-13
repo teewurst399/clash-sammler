@@ -582,6 +582,116 @@
    "p": 94,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#P9JLQ00RQ",
+   "ath": 19,
+   "d": "#PQRYCYG",
+   "dth": 19,
+   "dur": 104,
+   "o": 54,
+   "p": 59,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#P9JLQ00RQ",
+   "ath": 19,
+   "d": "#229GG8LLG",
+   "dth": 19,
+   "dur": 131,
+   "o": 55,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#G8V8ULCV0",
+   "ath": 19,
+   "d": "#Q2UUQJUPP",
+   "dth": 19,
+   "dur": 151,
+   "o": 56,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YL0CQV828",
+   "ath": 19,
+   "d": "#GP9CLQ98L",
+   "dth": 19,
+   "dur": 80,
+   "o": 57,
+   "p": 56,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#YL0CQV828",
+   "ath": 19,
+   "d": "#QC0CPVRJ9",
+   "dth": 19,
+   "dur": 110,
+   "o": 58,
+   "p": 64,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#8LV8YC9V",
+   "ath": 19,
+   "d": "#LLPJG2P9P",
+   "dth": 19,
+   "dur": 147,
+   "o": 59,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9PCUV08VV",
+   "ath": 19,
+   "d": "#LJJUU9LC2",
+   "dth": 19,
+   "dur": 168,
+   "o": 60,
+   "p": 86,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2YY8U22R2",
+   "ath": 19,
+   "d": "#LY9LU2QP",
+   "dth": 19,
+   "dur": 180,
+   "o": 61,
+   "p": 94,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#P9UQJJR2",
+   "ath": 19,
+   "d": "#PQRYCYG",
+   "dth": 19,
+   "dur": 99,
+   "o": 62,
+   "p": 61,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#P9UQJJR2",
+   "ath": 19,
+   "d": "#22CGV89YJ",
+   "dth": 19,
+   "dur": 115,
+   "o": 63,
+   "p": 66,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -805,7 +915,7 @@
  },
  "end": "20261213T192435.000Z",
  "opponent": {
-  "destruction": 35.057144,
+  "destruction": 55.82857,
   "members": [
    {
     "name": "FALCON",
@@ -1019,7 +1129,7 @@
    }
   ],
   "name": "Road Rag3",
-  "stars": 33,
+  "stars": 54,
   "tag": "#P208GR90"
  },
  "start": "20261212T192435.000Z",

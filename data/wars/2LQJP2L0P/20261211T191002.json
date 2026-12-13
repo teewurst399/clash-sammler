@@ -318,6 +318,50 @@
    "p": 82,
    "s": 1,
    "side": "gegner"
+  },
+  {
+   "a": "#9V8GLPV2J",
+   "ath": 19,
+   "d": "#8PCG2PY9",
+   "dth": 19,
+   "dur": 180,
+   "o": 30,
+   "p": 80,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#LLGQ9Y92Q",
+   "ath": 19,
+   "d": "#L8QPY9QPV",
+   "dth": 19,
+   "dur": 153,
+   "o": 31,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#80G0R0QQY",
+   "ath": 19,
+   "d": "#8YYYV28C",
+   "dth": 19,
+   "dur": 145,
+   "o": 32,
+   "p": 84,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#80G0R0QQY",
+   "ath": 19,
+   "d": "#PJP9QY9L8",
+   "dth": 19,
+   "dur": 115,
+   "o": 33,
+   "p": 85,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -451,7 +495,7 @@
  },
  "end": "20261213T181002.000Z",
  "opponent": {
-  "destruction": 62.55,
+  "destruction": 80.0,
   "members": [
    {
     "name": "keshav",
@@ -575,7 +619,7 @@
    }
   ],
   "name": "DOGHOUSE",
-  "stars": 33,
+  "stars": 41,
   "tag": "#CY2UYCR"
  },
  "start": "20261212T181002.000Z",
