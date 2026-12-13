@@ -725,11 +725,110 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#GURPGV98",
+   "ath": 19,
+   "d": "#2Q2GY8GG8",
+   "dth": 19,
+   "dur": 115,
+   "o": 67,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#CUQC8RQQ",
+   "ath": 19,
+   "d": "#8VL0C0YRQ",
+   "dth": 19,
+   "dur": 180,
+   "o": 68,
+   "p": 97,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2C9Y0CRV9",
+   "ath": 19,
+   "d": "#8VL0C0YRQ",
+   "dth": 19,
+   "dur": 101,
+   "o": 69,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2C9Y0CRV9",
+   "ath": 19,
+   "d": "#RGPY2YQL",
+   "dth": 19,
+   "dur": 108,
+   "o": 70,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GURPGV98",
+   "ath": 19,
+   "d": "#QQUVV0PQP",
+   "dth": 19,
+   "dur": 152,
+   "o": 71,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LJ9PVVLQ",
+   "ath": 19,
+   "d": "#L8UGUGPCG",
+   "dth": 19,
+   "dur": 142,
+   "o": 72,
+   "p": 74,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#8R8C2RVV",
+   "ath": 19,
+   "d": "#9RYY8P2Q",
+   "dth": 19,
+   "dur": 142,
+   "o": 73,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LQVGRULVU",
+   "ath": 19,
+   "d": "#PVVPGUJ0R",
+   "dth": 19,
+   "dur": 134,
+   "o": 74,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YQ2VL0VJ9",
+   "ath": 19,
+   "d": "#98Q00UUCQ",
+   "dth": 19,
+   "dur": 135,
+   "o": 75,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 86.666664,
+  "destruction": 93.333336,
   "members": [
    {
     "name": "Ben",
@@ -913,12 +1012,12 @@
    }
   ],
   "name": "Confusion",
-  "stars": 78,
+  "stars": 84,
   "tag": "#2QU9JJYP"
  },
  "end": "20261213T213836.000Z",
  "opponent": {
-  "destruction": 99.26667,
+  "destruction": 100.0,
   "members": [
    {
     "name": "TOPESPARPACO",
@@ -1102,7 +1201,7 @@
    }
   ],
   "name": "ERA ESPAÑOLA",
-  "stars": 86,
+  "stars": 90,
   "tag": "#L0800R8"
  },
  "start": "20261212T213836.000Z",

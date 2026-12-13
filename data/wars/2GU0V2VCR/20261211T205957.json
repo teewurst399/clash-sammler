@@ -813,11 +813,187 @@
    "p": 95,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#9G9CYCC2L",
+   "ath": 19,
+   "d": "#PPYGLJRRV",
+   "dth": 19,
+   "dur": 180,
+   "o": 75,
+   "p": 96,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#U8C2JPUV",
+   "ath": 19,
+   "d": "#QGJP82VRQ",
+   "dth": 19,
+   "dur": 180,
+   "o": 76,
+   "p": 91,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#9G9CYCC2L",
+   "ath": 19,
+   "d": "#QY29929J9",
+   "dth": 19,
+   "dur": 111,
+   "o": 77,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YUY9CLYRJ",
+   "ath": 19,
+   "d": "#9QPJVL89J",
+   "dth": 19,
+   "dur": 84,
+   "o": 78,
+   "p": 53,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#89JUQJYR",
+   "ath": 18,
+   "d": "#2QV2YCLVG",
+   "dth": 18,
+   "dur": 158,
+   "o": 79,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9VJUP8LL",
+   "ath": 19,
+   "d": "#PPYGLJRRV",
+   "dth": 19,
+   "dur": 165,
+   "o": 80,
+   "p": 89,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#89JUQJYR",
+   "ath": 18,
+   "d": "#PPYGLJRRV",
+   "dth": 19,
+   "dur": 173,
+   "o": 81,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GYCLYGYVP",
+   "ath": 17,
+   "d": "#2JY88QCGV",
+   "dth": 17,
+   "dur": 178,
+   "o": 82,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GYCLYGYVP",
+   "ath": 17,
+   "d": "#L2RU8890J",
+   "dth": 17,
+   "dur": 137,
+   "o": 83,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#20JYVPGGV",
+   "ath": 19,
+   "d": "#9QPJVL89J",
+   "dth": 19,
+   "dur": 135,
+   "o": 84,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#20JYVPGGV",
+   "ath": 19,
+   "d": "#L8P0LPCQG",
+   "dth": 19,
+   "dur": 125,
+   "o": 85,
+   "p": 71,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#VL9PJ8CL",
+   "ath": 19,
+   "d": "#9QPJVL89J",
+   "dth": 19,
+   "dur": 131,
+   "o": 86,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#VL9PJ8CL",
+   "ath": 19,
+   "d": "#L8P0LPCQG",
+   "dth": 19,
+   "dur": 159,
+   "o": 87,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2L22YVPYR",
+   "ath": 19,
+   "d": "#L8P0LPCQG",
+   "dth": 19,
+   "dur": 170,
+   "o": 88,
+   "p": 99,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#JYUC2QJC",
+   "ath": 18,
+   "d": "#YPP28L00U",
+   "dth": 18,
+   "dur": 133,
+   "o": 89,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#JYUC2QJC",
+   "ath": 18,
+   "d": "#QRQJYJCP8",
+   "dth": 18,
+   "dur": 113,
+   "o": 90,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 60.725,
+  "destruction": 73.0,
   "members": [
    {
     "name": "Monkey D. Luffy",
@@ -1061,12 +1237,12 @@
    }
   ],
   "name": "Fourthzone",
-  "stars": 68,
+  "stars": 82,
   "tag": "#2GU0V2VCR"
  },
  "end": "20261213T195957.000Z",
  "opponent": {
-  "destruction": 98.975,
+  "destruction": 100.0,
   "members": [
    {
     "name": "DuDu",
@@ -1310,7 +1486,7 @@
    }
   ],
   "name": "French Roosters",
-  "stars": 114,
+  "stars": 120,
   "tag": "#RJP0LYU"
  },
  "start": "20261212T195957.000Z",

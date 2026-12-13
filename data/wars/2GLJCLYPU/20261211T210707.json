@@ -1088,11 +1088,121 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#QU9R8R02",
+   "ath": 19,
+   "d": "#LJGQLCLR",
+   "dth": 19,
+   "dur": 180,
+   "o": 100,
+   "p": 94,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#PVRPQQPLJ",
+   "ath": 19,
+   "d": "#LJGQLCLR",
+   "dth": 19,
+   "dur": 175,
+   "o": 101,
+   "p": 92,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#99880VJYV",
+   "ath": 19,
+   "d": "#PVRPQQPLJ",
+   "dth": 19,
+   "dur": 125,
+   "o": 102,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#99880VJYV",
+   "ath": 19,
+   "d": "#GYV89L2RR",
+   "dth": 19,
+   "dur": 173,
+   "o": 103,
+   "p": 97,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#PPG2QJ0RJ",
+   "ath": 19,
+   "d": "#LJGQLCLR",
+   "dth": 19,
+   "dur": 164,
+   "o": 104,
+   "p": 69,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#GG0R2JPU",
+   "ath": 19,
+   "d": "#RPUGV8VV",
+   "dth": 19,
+   "dur": 123,
+   "o": 105,
+   "p": 88,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#UJ028R80",
+   "ath": 19,
+   "d": "#GYV89L2RR",
+   "dth": 19,
+   "dur": 146,
+   "o": 106,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#UJ028R80",
+   "ath": 19,
+   "d": "#PPG2QJ0RJ",
+   "dth": 19,
+   "dur": 126,
+   "o": 107,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2QUGY8LLQ",
+   "ath": 19,
+   "d": "#CLU0PG0",
+   "dth": 19,
+   "dur": 151,
+   "o": 108,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2QUGY8LLQ",
+   "ath": 19,
+   "d": "#L8LLUURY8",
+   "dth": 17,
+   "dur": 114,
+   "o": 109,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 89.475,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Nils^_^",
@@ -1336,7 +1446,7 @@
    }
   ],
   "name": "Northfront",
-  "stars": 106,
+  "stars": 120,
   "tag": "#2GLJCLYPU"
  },
  "end": "20261213T200707.000Z",
