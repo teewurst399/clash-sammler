@@ -516,11 +516,121 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#9C990JRG",
+   "ath": 19,
+   "d": "#8G0URGQ89",
+   "dth": 19,
+   "dur": 114,
+   "o": 48,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GQJRVV2GR",
+   "ath": 19,
+   "d": "#PG80U0UU",
+   "dth": 19,
+   "dur": 101,
+   "o": 49,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9GY9JR28",
+   "ath": 19,
+   "d": "#LCPG8GPUC",
+   "dth": 19,
+   "dur": 167,
+   "o": 50,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GQJRVV2GR",
+   "ath": 19,
+   "d": "#LYP2Q9VL2",
+   "dth": 19,
+   "dur": 125,
+   "o": 51,
+   "p": 83,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#9C990JRG",
+   "ath": 19,
+   "d": "#8Q8L2V880",
+   "dth": 19,
+   "dur": 130,
+   "o": 52,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8Q8L2V880",
+   "ath": 19,
+   "d": "#8C2UL99G",
+   "dth": 19,
+   "dur": 129,
+   "o": 53,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PG80U0UU",
+   "ath": 19,
+   "d": "#U0GQRG29",
+   "dth": 19,
+   "dur": 150,
+   "o": 54,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PG80U0UU",
+   "ath": 19,
+   "d": "#88YJQU0Y8",
+   "dth": 19,
+   "dur": 133,
+   "o": 55,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8Q8L2V880",
+   "ath": 19,
+   "d": "#U2Y0UCL",
+   "dth": 19,
+   "dur": 167,
+   "o": 56,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#200CGQ8Q2",
+   "ath": 19,
+   "d": "#2QGCPVJV2",
+   "dth": 19,
+   "dur": 177,
+   "o": 57,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 61.825,
+  "destruction": 71.4,
   "members": [
    {
     "name": "Agent Hulk",
@@ -764,12 +874,12 @@
    }
   ],
   "name": "FruchtLabor II",
-  "stars": 73,
+  "stars": 83,
   "tag": "#2GQ929RRR"
  },
  "end": "20261215T201610.000Z",
  "opponent": {
-  "destruction": 48.525,
+  "destruction": 61.375,
   "members": [
    {
     "name": "lustucru",
@@ -1013,7 +1123,7 @@
    }
   ],
   "name": "WestLife",
-  "stars": 55,
+  "stars": 71,
   "tag": "#QR8RQJGV"
  },
  "start": "20261214T201610.000Z",

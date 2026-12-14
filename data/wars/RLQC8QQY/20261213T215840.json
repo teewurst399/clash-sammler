@@ -285,11 +285,154 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#YCL0GUJ",
+   "ath": 19,
+   "d": "#LY909YPL",
+   "dth": 19,
+   "dur": 125,
+   "o": 27,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#G9LQVP92",
+   "ath": 19,
+   "d": "#P0QRCQGCQ",
+   "dth": 19,
+   "dur": 118,
+   "o": 28,
+   "p": 74,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#QLCQJ8RQ8",
+   "ath": 19,
+   "d": "#LJULJ2UJ",
+   "dth": 19,
+   "dur": 112,
+   "o": 29,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#P0QRCQGCQ",
+   "ath": 19,
+   "d": "#2RV80LPR",
+   "dth": 19,
+   "dur": 164,
+   "o": 30,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QLCQJ8RQ8",
+   "ath": 19,
+   "d": "#CGV0902L",
+   "dth": 19,
+   "dur": 94,
+   "o": 31,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#P0QRCQGCQ",
+   "ath": 19,
+   "d": "#GG2V8G28",
+   "dth": 19,
+   "dur": 146,
+   "o": 32,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#G9LQVP92",
+   "ath": 19,
+   "d": "#R8RLRU98",
+   "dth": 19,
+   "dur": 137,
+   "o": 33,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QUR20CLG",
+   "ath": 19,
+   "d": "#P0QRCQGCQ",
+   "dth": 19,
+   "dur": 169,
+   "o": 34,
+   "p": 92,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#GC0LCUQVJ",
+   "ath": 19,
+   "d": "#U2VGY99G",
+   "dth": 19,
+   "dur": 142,
+   "o": 35,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GC0LCUQVJ",
+   "ath": 19,
+   "d": "#L8RCRC2G",
+   "dth": 19,
+   "dur": 180,
+   "o": 36,
+   "p": 95,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2LQ9ULCLG",
+   "ath": 19,
+   "d": "#CLJGV0R2",
+   "dth": 19,
+   "dur": 167,
+   "o": 37,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LQ2JP9JJJ",
+   "ath": 19,
+   "d": "#Y9VRUCJLQ",
+   "dth": 19,
+   "dur": 180,
+   "o": 38,
+   "p": 98,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#LQ2JP9JJJ",
+   "ath": 19,
+   "d": "#R9088VPG",
+   "dth": 19,
+   "dur": 130,
+   "o": 39,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 13.95,
+  "destruction": 18.95,
   "members": [
    {
     "name": "Gsälzbrot",
@@ -533,12 +676,12 @@
    }
   ],
   "name": "headstart",
-  "stars": 12,
+  "stars": 18,
   "tag": "#RLQC8QQY"
  },
  "end": "20261215T205840.000Z",
  "opponent": {
-  "destruction": 37.5,
+  "destruction": 62.125,
   "members": [
    {
     "name": ".:raket6:.",
@@ -782,7 +925,7 @@
    }
   ],
   "name": "RoyalGhosts",
-  "stars": 45,
+  "stars": 71,
   "tag": "#22YLV90LJ"
  },
  "start": "20261214T205840.000Z",

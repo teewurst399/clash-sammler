@@ -131,11 +131,77 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#88CVVGJU",
+   "ath": 19,
+   "d": "#GJGPLQJJ",
+   "dth": 19,
+   "dur": 180,
+   "o": 13,
+   "p": 81,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#VQ8GUYQ0",
+   "ath": 19,
+   "d": "#GJGPLQJJ",
+   "dth": 19,
+   "dur": 125,
+   "o": 14,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#UJPCPRUP",
+   "ath": 19,
+   "d": "#GGU0RJYVR",
+   "dth": 19,
+   "dur": 180,
+   "o": 15,
+   "p": 84,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#LV0LP89QU",
+   "ath": 19,
+   "d": "#GJRJY898Q",
+   "dth": 19,
+   "dur": 159,
+   "o": 16,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8V92JV0U",
+   "ath": 17,
+   "d": "#YGPGLU2PQ",
+   "dth": 18,
+   "dur": 127,
+   "o": 17,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GJGPLQJJ",
+   "ath": 19,
+   "d": "#L9UVR99L",
+   "dth": 19,
+   "dur": 116,
+   "o": 18,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 25.0,
+  "destruction": 31.666666,
   "members": [
    {
     "name": "༺༒Jσκεr༒༻",
@@ -319,12 +385,12 @@
    }
   ],
   "name": "KiwiKartell",
-  "stars": 17,
+  "stars": 23,
   "tag": "#2CQ9JG29C"
  },
  "end": "20261215T203111.000Z",
  "opponent": {
-  "destruction": 10.0,
+  "destruction": 19.466667,
   "members": [
    {
     "name": "Matheus",
@@ -508,7 +574,7 @@
    }
   ],
   "name": "WAR RIDERSHORSE",
-  "stars": 9,
+  "stars": 17,
   "tag": "#9LL98YLG"
  },
  "start": "20261214T203111.000Z",

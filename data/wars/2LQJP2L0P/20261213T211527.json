@@ -76,11 +76,66 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#99GQ8LGY",
+   "ath": 16,
+   "d": "#R0C0L9QGP",
+   "dth": 19,
+   "dur": 116,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#99GQ8LGY",
+   "ath": 16,
+   "d": "#9CCGCV282",
+   "dth": 16,
+   "dur": 139,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#JVVLQ9V0",
+   "ath": 19,
+   "d": "#2ULGL9LJQ",
+   "dth": 19,
+   "dur": 118,
+   "o": 10,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#JVVLQ9V0",
+   "ath": 19,
+   "d": "#8J089VGJ",
+   "dth": 19,
+   "dur": 126,
+   "o": 11,
+   "p": 94,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#YCYC8LRL2",
+   "ath": 19,
+   "d": "#CYQC0GJC",
+   "dth": 19,
+   "dur": 154,
+   "o": 12,
+   "p": 81,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 24.1,
+  "destruction": 33.8,
   "members": [
    {
     "name": "Ravioli",
@@ -204,12 +259,12 @@
    }
   ],
   "name": "Beta-Beeren",
-  "stars": 12,
+  "stars": 17,
   "tag": "#2LQJP2L0P"
  },
  "end": "20261215T201527.000Z",
  "opponent": {
-  "destruction": 10.0,
+  "destruction": 24.05,
   "members": [
    {
     "name": "zoro",
@@ -333,7 +388,7 @@
    }
   ],
   "name": "فریاد زیر آب",
-  "stars": 6,
+  "stars": 14,
   "tag": "#G20QGUJJ"
  },
  "start": "20261214T201527.000Z",

@@ -329,11 +329,99 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#28L02V8CC",
+   "ath": 19,
+   "d": "#9CY0P0VYJ",
+   "dth": 19,
+   "dur": 155,
+   "o": 31,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#28L02V8CC",
+   "ath": 19,
+   "d": "#2RRR0LV8C",
+   "dth": 19,
+   "dur": 139,
+   "o": 32,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8YL89PLVR",
+   "ath": 19,
+   "d": "#8LRQL00R8",
+   "dth": 19,
+   "dur": 158,
+   "o": 33,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PPRQPJ8V",
+   "ath": 19,
+   "d": "#YPLPQGY2L",
+   "dth": 19,
+   "dur": 144,
+   "o": 34,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#CR208JGJ",
+   "ath": 19,
+   "d": "#2QY0CL0G0",
+   "dth": 19,
+   "dur": 121,
+   "o": 35,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#G0Q2008J",
+   "ath": 19,
+   "d": "#P89Q90YYC",
+   "dth": 19,
+   "dur": 163,
+   "o": 36,
+   "p": 98,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#8UYRVJ88",
+   "ath": 19,
+   "d": "#9V0229Q8",
+   "dth": 19,
+   "dur": 144,
+   "o": 37,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8UYRVJ88",
+   "ath": 19,
+   "d": "#R2V9J9GC",
+   "dth": 19,
+   "dur": 131,
+   "o": 38,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 55.8,
+  "destruction": 67.8,
   "members": [
    {
     "name": "Sensei Wu",
@@ -487,12 +575,12 @@
    }
   ],
   "name": "Get Oiled!",
-  "stars": 40,
+  "stars": 49,
   "tag": "#2J2YC22G2"
  },
  "end": "20261215T190238.000Z",
  "opponent": {
-  "destruction": 44.0,
+  "destruction": 63.92,
   "members": [
    {
     "name": "Ulisse",
@@ -646,7 +734,7 @@
    }
   ],
   "name": "ParaBellum",
-  "stars": 33,
+  "stars": 47,
   "tag": "#2PV9RCJLY"
  },
  "start": "20261214T190238.000Z",

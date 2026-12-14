@@ -54,11 +54,121 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#L88J28P9V",
+   "ath": 17,
+   "d": "#JJ0RRL0R",
+   "dth": 17,
+   "dur": 136,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PGYYJ89Y9",
+   "ath": 19,
+   "d": "#220QCYVL0",
+   "dth": 19,
+   "dur": 141,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LGCPRQYJ",
+   "ath": 19,
+   "d": "#QCY0L2RRV",
+   "dth": 19,
+   "dur": 138,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LGCPRQYJ",
+   "ath": 19,
+   "d": "#8Q9P0VLGJ",
+   "dth": 19,
+   "dur": 173,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PL9G00PL0",
+   "ath": 19,
+   "d": "#GVLCRRVGV",
+   "dth": 16,
+   "dur": 101,
+   "o": 10,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GGQ8UL9GY",
+   "ath": 19,
+   "d": "#28UY2LVRQ",
+   "dth": 19,
+   "dur": 140,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PL9G00PL0",
+   "ath": 19,
+   "d": "#QJVPJP00R",
+   "dth": 17,
+   "dur": 119,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GGQ8UL9GY",
+   "ath": 19,
+   "d": "#LUUVP0VGV",
+   "dth": 19,
+   "dur": 128,
+   "o": 13,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8CGCGQC2Y",
+   "ath": 19,
+   "d": "#8C8V0CCCG",
+   "dth": 19,
+   "dur": 170,
+   "o": 14,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8CGCGQC2Y",
+   "ath": 19,
+   "d": "#9PRPRP2Y",
+   "dth": 19,
+   "dur": 180,
+   "o": 15,
+   "p": 99,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 9.542857,
+  "destruction": 24.342857,
   "members": [
    {
     "name": "Engelmacher",
@@ -272,12 +382,12 @@
    }
   ],
   "name": "Alphazone",
-  "stars": 10,
+  "stars": 26,
   "tag": "#2YCUCPCC0"
  },
  "end": "20261215T203859.000Z",
  "opponent": {
-  "destruction": 2.857143,
+  "destruction": 14.257143,
   "members": [
    {
     "name": "سرايا العرين",
@@ -491,7 +601,7 @@
    }
   ],
   "name": "OMAN CROWN",
-  "stars": 3,
+  "stars": 14,
   "tag": "#2R0PCRCC0"
  },
  "start": "20261214T203859.000Z",

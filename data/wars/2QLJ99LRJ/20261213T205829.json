@@ -1,8 +1,64 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#U9890RJQ",
+   "ath": 19,
+   "d": "#2JYYP0R9",
+   "dth": 19,
+   "dur": 171,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#U9890RJQ",
+   "ath": 19,
+   "d": "#L8V9JLRLJ",
+   "dth": 19,
+   "dur": 131,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QUQGLPG2J",
+   "ath": 9,
+   "d": "#GL2QPU8G9",
+   "dth": 3,
+   "dur": 16,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QUQGLPG2J",
+   "ath": 9,
+   "d": "#G9YR8GGGJ",
+   "dth": 7,
+   "dur": 45,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QP9Y8V98R",
+   "ath": 9,
+   "d": "#G0JRU2YQP",
+   "dth": 8,
+   "dur": 49,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 20.0,
   "members": [
    {
     "name": "❗️B༏g BaསG❗️",
@@ -156,7 +212,7 @@
    }
   ],
   "name": "Betazone",
-  "stars": 0,
+  "stars": 15,
   "tag": "#2QLJ99LRJ"
  },
  "end": "20261215T195829.000Z",
