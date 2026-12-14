@@ -1209,6 +1209,83 @@
    "p": 98,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#2YCC2P99",
+   "ath": 19,
+   "d": "#2GCL8LRP",
+   "dth": 19,
+   "dur": 160,
+   "o": 111,
+   "p": 99,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#RCYCUP0R",
+   "ath": 19,
+   "d": "#2GCL8LRP",
+   "dth": 19,
+   "dur": 148,
+   "o": 112,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2PY2V009L",
+   "ath": 19,
+   "d": "#2QYJRRQLL",
+   "dth": 19,
+   "dur": 8,
+   "o": 113,
+   "p": 6,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#2PY2V009L",
+   "ath": 19,
+   "d": "#88089P0Q8",
+   "dth": 19,
+   "dur": 14,
+   "o": 114,
+   "p": 9,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#L2VG8QLVV",
+   "ath": 19,
+   "d": "#88089P0Q8",
+   "dth": 19,
+   "dur": 16,
+   "o": 115,
+   "p": 54,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#L2VG8QLVV",
+   "ath": 19,
+   "d": "#L2UP0GPLJ",
+   "dth": 19,
+   "dur": 23,
+   "o": 116,
+   "p": 55,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#YCUC8P2C",
+   "ath": 19,
+   "d": "#QUPGYUVC",
+   "dth": 19,
+   "dur": 165,
+   "o": 117,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
@@ -1492,7 +1569,7 @@
  },
  "end": "20261214T193730.000Z",
  "opponent": {
-  "destruction": 99.95556,
+  "destruction": 100.0,
   "members": [
    {
     "name": "PHE0N1X COC",
@@ -1766,7 +1843,7 @@
    }
   ],
   "name": "Kai-Eclipse",
-  "stars": 134,
+  "stars": 135,
   "tag": "#2CPRQ2899"
  },
  "start": "20261213T193730.000Z",

@@ -758,11 +758,99 @@
    "p": 85,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#P9V8289VR",
+   "ath": 19,
+   "d": "#G0UGVPCV",
+   "dth": 19,
+   "dur": 180,
+   "o": 70,
+   "p": 95,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#P9V8289VR",
+   "ath": 19,
+   "d": "#Q9LYQGL2J",
+   "dth": 19,
+   "dur": 141,
+   "o": 71,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2YGV29JGR",
+   "ath": 19,
+   "d": "#L00QUQ90Q",
+   "dth": 19,
+   "dur": 105,
+   "o": 72,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2YGV29JGR",
+   "ath": 19,
+   "d": "#LQLVJY8",
+   "dth": 19,
+   "dur": 95,
+   "o": 73,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2Y8Q8GR8",
+   "ath": 19,
+   "d": "#22YYQRQV9",
+   "dth": 19,
+   "dur": 150,
+   "o": 74,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2Y8Q8GR8",
+   "ath": 19,
+   "d": "#UGUP0YG2",
+   "dth": 19,
+   "dur": 144,
+   "o": 75,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9UVJJRG9",
+   "ath": 19,
+   "d": "#8L2GJJCL",
+   "dth": 19,
+   "dur": 137,
+   "o": 76,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9UVJJRG9",
+   "ath": 19,
+   "d": "#9QLYQPP2",
+   "dth": 19,
+   "dur": 127,
+   "o": 77,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 75.55556,
+  "destruction": 80.0,
   "members": [
    {
     "name": "xXStelioXx",
@@ -1036,12 +1124,12 @@
    }
   ],
   "name": "Endzone",
-  "stars": 102,
+  "stars": 108,
   "tag": "#2YPY9PLUU"
  },
  "end": "20261214T211711.000Z",
  "opponent": {
-  "destruction": 75.68889,
+  "destruction": 85.0,
   "members": [
    {
     "name": "MadsU",
@@ -1315,7 +1403,7 @@
    }
   ],
   "name": "DK 2nd Brigade",
-  "stars": 98,
+  "stars": 112,
   "tag": "#RGV2JCG"
  },
  "start": "20261213T211711.000Z",

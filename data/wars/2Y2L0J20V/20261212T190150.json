@@ -1429,11 +1429,99 @@
    "p": 10,
    "s": 1,
    "side": "gegner"
+  },
+  {
+   "a": "#GVQJYPG2",
+   "ath": 19,
+   "d": "#29P0YJV8C",
+   "dth": 19,
+   "dur": 172,
+   "o": 131,
+   "p": 82,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#J8QUP22Y",
+   "ath": 19,
+   "d": "#2L820QGRR",
+   "dth": 19,
+   "dur": 166,
+   "o": 132,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#J8QUP22Y",
+   "ath": 19,
+   "d": "#QYG2G9YG",
+   "dth": 19,
+   "dur": 153,
+   "o": 133,
+   "p": 94,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#2208VUYVY",
+   "ath": 19,
+   "d": "#29P0YJV8C",
+   "dth": 19,
+   "dur": 140,
+   "o": 134,
+   "p": 97,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#J8GJY0G9",
+   "ath": 19,
+   "d": "#J8QUP22Y",
+   "dth": 19,
+   "dur": 115,
+   "o": 135,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2208VUYVY",
+   "ath": 19,
+   "d": "#LURVUPJ2C",
+   "dth": 19,
+   "dur": 120,
+   "o": 136,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2YJCUP290",
+   "ath": 19,
+   "d": "#29P0YJV8C",
+   "dth": 19,
+   "dur": 24,
+   "o": 137,
+   "p": 15,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#2YJCUP290",
+   "ath": 19,
+   "d": "#LURVUPJ2C",
+   "dth": 19,
+   "dur": 13,
+   "o": 138,
+   "p": 6,
+   "s": 1,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 99.95556,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Chiko",
@@ -1707,7 +1795,7 @@
    }
   ],
   "name": "GermanGladiator",
-  "stars": 134,
+  "stars": 135,
   "tag": "#2Y2L0J20V"
  },
  "end": "20261214T180150.000Z",

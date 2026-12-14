@@ -384,11 +384,99 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#PC0J0PLJR",
+   "ath": 19,
+   "d": "#C0LGVRRL",
+   "dth": 19,
+   "dur": 148,
+   "o": 36,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PC0J0PLJR",
+   "ath": 19,
+   "d": "#QPL9P2CY",
+   "dth": 19,
+   "dur": 145,
+   "o": 37,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QPL9P2CY",
+   "ath": 19,
+   "d": "#L8JYR2QCQ",
+   "dth": 19,
+   "dur": 100,
+   "o": 38,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QPL9P2CY",
+   "ath": 19,
+   "d": "#V8U22V0V",
+   "dth": 19,
+   "dur": 180,
+   "o": 39,
+   "p": 86,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#LLL8J9LRL",
+   "ath": 19,
+   "d": "#2J8LLGPQJ",
+   "dth": 19,
+   "dur": 135,
+   "o": 40,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GJJVR892R",
+   "ath": 19,
+   "d": "#2GLQ2GLY9",
+   "dth": 19,
+   "dur": 133,
+   "o": 41,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#20VCJ0PRV",
+   "ath": 19,
+   "d": "#QY0QVYCJY",
+   "dth": 19,
+   "dur": 113,
+   "o": 42,
+   "p": 53,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#20VCJ0PRV",
+   "ath": 19,
+   "d": "#2088C2JVG",
+   "dth": 19,
+   "dur": 169,
+   "o": 43,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 54.0,
+  "destruction": 59.314285,
   "members": [
    {
     "name": "vllo",
@@ -602,12 +690,12 @@
    }
   ],
   "name": "Rising Phoenix",
-  "stars": 56,
+  "stars": 61,
   "tag": "#Y9VU09JL"
  },
  "end": "20261215T092308.000Z",
  "opponent": {
-  "destruction": 35.82857,
+  "destruction": 46.057144,
   "members": [
    {
     "name": "LW_KING OF WAR",
@@ -821,7 +909,7 @@
    }
   ],
   "name": "LEGENDARY WAR",
-  "stars": 33,
+  "stars": 46,
   "tag": "#2G9YPYJUC"
  },
  "start": "20261214T092308.000Z",
