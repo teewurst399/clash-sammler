@@ -505,11 +505,55 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#QR0YLURRU",
+   "ath": 19,
+   "d": "#8UQVGVVLY",
+   "dth": 19,
+   "dur": 163,
+   "o": 47,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#R9LRP8J2",
+   "ath": 19,
+   "d": "#LPPYVVC8V",
+   "dth": 19,
+   "dur": 170,
+   "o": 48,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#L8CVRL8C",
+   "ath": 19,
+   "d": "#G9LRGQCGG",
+   "dth": 19,
+   "dur": 137,
+   "o": 49,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QJLJU2UYY",
+   "ath": 19,
+   "d": "#UPGGGCLU",
+   "dth": 19,
+   "dur": 15,
+   "o": 50,
+   "p": 4,
+   "s": 1,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 92.0,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Clash Joni",
@@ -663,12 +707,12 @@
    }
   ],
   "name": "Gammazone",
-  "stars": 69,
+  "stars": 75,
   "tag": "#YG20CR0U"
  },
  "end": "20261214T180405.000Z",
  "opponent": {
-  "destruction": 64.52,
+  "destruction": 64.6,
   "members": [
    {
     "name": "shlomi shemesh",
@@ -822,7 +866,7 @@
    }
   ],
   "name": "ישראל בדם",
-  "stars": 47,
+  "stars": 48,
   "tag": "#CCVPJV8R"
  },
  "start": "20261213T180405.000Z",

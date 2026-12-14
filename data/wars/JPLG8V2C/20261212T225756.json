@@ -582,11 +582,110 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#Y9QG88VRR",
+   "ath": 19,
+   "d": "#2UCPPR8Q",
+   "dth": 19,
+   "dur": 107,
+   "o": 54,
+   "p": 75,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#9UGLCU0R",
+   "ath": 19,
+   "d": "#29RL2VURJ",
+   "dth": 19,
+   "dur": 129,
+   "o": 55,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Y9QG88VRR",
+   "ath": 19,
+   "d": "#YJ2VLJV88",
+   "dth": 19,
+   "dur": 114,
+   "o": 56,
+   "p": 82,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#L8CGJCQUV",
+   "ath": 19,
+   "d": "#Y9QG88VRR",
+   "dth": 19,
+   "dur": 174,
+   "o": 57,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#L8CGJCQUV",
+   "ath": 19,
+   "d": "#JCQ22UPG",
+   "dth": 19,
+   "dur": 133,
+   "o": 58,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#22CURGG0J",
+   "ath": 19,
+   "d": "#LP9QC8JUY",
+   "dth": 19,
+   "dur": 163,
+   "o": 59,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#22CURGG0J",
+   "ath": 19,
+   "d": "#RLCQCLCQ",
+   "dth": 19,
+   "dur": 165,
+   "o": 60,
+   "p": 86,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#9UGLCU0R",
+   "ath": 19,
+   "d": "#L8CGJCQUV",
+   "dth": 19,
+   "dur": 123,
+   "o": 61,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#RLCQCLCQ",
+   "ath": 19,
+   "d": "#YQQ2LRPPC",
+   "dth": 19,
+   "dur": 134,
+   "o": 62,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 71.42857,
+  "destruction": 80.0,
   "members": [
    {
     "name": "Der Checker",
@@ -800,12 +899,12 @@
    }
   ],
   "name": "GhostZone",
-  "stars": 75,
+  "stars": 84,
   "tag": "#JPLG8V2C"
  },
  "end": "20261214T215756.000Z",
  "opponent": {
-  "destruction": 58.54286,
+  "destruction": 74.057144,
   "members": [
    {
     "name": "~(fanesz)~",
@@ -1019,7 +1118,7 @@
    }
   ],
   "name": "#amc mini",
-  "stars": 54,
+  "stars": 68,
   "tag": "#2QCV2GYVV"
  },
  "start": "20261213T215756.000Z",
