@@ -1209,6 +1209,149 @@
    "p": 98,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#228J0RJ8Y",
+   "ath": 18,
+   "d": "#29VRQ0CJ2",
+   "dth": 19,
+   "dur": 139,
+   "o": 111,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#89Q0C9CC8",
+   "ath": 19,
+   "d": "#Q9UL92QP9",
+   "dth": 19,
+   "dur": 180,
+   "o": 112,
+   "p": 79,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#YVGPVGVCG",
+   "ath": 18,
+   "d": "#PGVPULU9J",
+   "dth": 19,
+   "dur": 15,
+   "o": 113,
+   "p": 13,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#QJU9U898",
+   "ath": 19,
+   "d": "#Q9UL92QP9",
+   "dth": 19,
+   "dur": 141,
+   "o": 114,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#89Q0C9CC8",
+   "ath": 19,
+   "d": "#QVJJVQGL",
+   "dth": 19,
+   "dur": 164,
+   "o": 115,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YVGPVGVCG",
+   "ath": 18,
+   "d": "#Y2Q0GC08",
+   "dth": 19,
+   "dur": 88,
+   "o": 116,
+   "p": 61,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#UPV89UY9",
+   "ath": 19,
+   "d": "#PUGU829Q",
+   "dth": 19,
+   "dur": 141,
+   "o": 117,
+   "p": 97,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#8LCL9QQJJ",
+   "ath": 19,
+   "d": "#UYV0QRVP",
+   "dth": 19,
+   "dur": 17,
+   "o": 118,
+   "p": 17,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#8LCL9QQJJ",
+   "ath": 19,
+   "d": "#22VGPJY9J",
+   "dth": 19,
+   "dur": 17,
+   "o": 119,
+   "p": 20,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#UPV89UY9",
+   "ath": 19,
+   "d": "#LVJ9UQLPV",
+   "dth": 19,
+   "dur": 124,
+   "o": 120,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QJU9U898",
+   "ath": 19,
+   "d": "#JVQCG09L",
+   "dth": 19,
+   "dur": 156,
+   "o": 121,
+   "p": 92,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#28RV0Y8LY",
+   "ath": 19,
+   "d": "#Y2Q0GC08",
+   "dth": 19,
+   "dur": 81,
+   "o": 122,
+   "p": 69,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#2PGLL0VGL",
+   "ath": 19,
+   "d": "#Y2Q0GC08",
+   "dth": 19,
+   "dur": 155,
+   "o": 123,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1432,7 +1575,7 @@
  },
  "end": "20261214T204906.000Z",
  "opponent": {
-  "destruction": 97.08572,
+  "destruction": 99.057144,
   "members": [
    {
     "name": "Climber109",
@@ -1646,7 +1789,7 @@
    }
   ],
   "name": "Darkness Squad",
-  "stars": 96,
+  "stars": 101,
   "tag": "#RQ2P2RPL"
  },
  "start": "20261213T204906.000Z",

@@ -1363,6 +1363,105 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#8RJ0VC2CY",
+   "ath": 19,
+   "d": "#2J9PQVV8G",
+   "dth": 19,
+   "dur": 131,
+   "o": 125,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PC9C9QGU",
+   "ath": 19,
+   "d": "#28QLYUJG9",
+   "dth": 19,
+   "dur": 151,
+   "o": 126,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LRQ29GYC",
+   "ath": 19,
+   "d": "#VQ2PURG",
+   "dth": 19,
+   "dur": 111,
+   "o": 127,
+   "p": 80,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q89GVJRV2",
+   "ath": 19,
+   "d": "#YL8UVU0Y",
+   "dth": 19,
+   "dur": 146,
+   "o": 128,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q89GVJRV2",
+   "ath": 19,
+   "d": "#VQ2PURG",
+   "dth": 19,
+   "dur": 84,
+   "o": 129,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8JYQUG0YU",
+   "ath": 19,
+   "d": "#G8Y8V92YP",
+   "dth": 19,
+   "dur": 136,
+   "o": 130,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8JYQUG0YU",
+   "ath": 19,
+   "d": "#L2CLCY8L",
+   "dth": 19,
+   "dur": 104,
+   "o": 131,
+   "p": 53,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#8VP98P2",
+   "ath": 19,
+   "d": "#82C98QPG",
+   "dth": 19,
+   "dur": 8,
+   "o": 132,
+   "p": 3,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#8VP98P2",
+   "ath": 19,
+   "d": "#QC0PRCJ28",
+   "dth": 19,
+   "dur": 19,
+   "o": 133,
+   "p": 12,
+   "s": 1,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
@@ -1586,7 +1685,7 @@
  },
  "end": "20261214T195456.000Z",
  "opponent": {
-  "destruction": 99.02857,
+  "destruction": 100.0,
   "members": [
    {
     "name": "ruben",
@@ -1800,11 +1899,11 @@
    }
   ],
   "name": "firesniperz",
-  "stars": 100,
+  "stars": 105,
   "tag": "#PY0L098P"
  },
  "start": "20261213T195456.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 35,
  "type": "krieg"
 }

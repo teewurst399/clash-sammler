@@ -1088,6 +1088,138 @@
    "p": 20,
    "s": 1,
    "side": "clan"
+  },
+  {
+   "a": "#2CLGGQCYL",
+   "ath": 19,
+   "d": "#QQJYRLJG2",
+   "dth": 19,
+   "dur": 109,
+   "o": 100,
+   "p": 88,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#20L8GGQ9",
+   "ath": 19,
+   "d": "#PG90QL9RQ",
+   "dth": 19,
+   "dur": 111,
+   "o": 101,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2CLGGQCYL",
+   "ath": 19,
+   "d": "#G0UGVPCV",
+   "dth": 19,
+   "dur": 100,
+   "o": 102,
+   "p": 62,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#YPYRQPL00",
+   "ath": 19,
+   "d": "#PVYQQG2LJ",
+   "dth": 19,
+   "dur": 136,
+   "o": 103,
+   "p": 82,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#20L8GGQ9",
+   "ath": 19,
+   "d": "#8C00YVVP",
+   "dth": 19,
+   "dur": 109,
+   "o": 104,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YPYRQPL00",
+   "ath": 19,
+   "d": "#G0UGVPCV",
+   "dth": 19,
+   "dur": 84,
+   "o": 105,
+   "p": 59,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#90RRGGVUJ",
+   "ath": 19,
+   "d": "#G0UGVPCV",
+   "dth": 19,
+   "dur": 12,
+   "o": 106,
+   "p": 3,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#90RRGGVUJ",
+   "ath": 19,
+   "d": "#Q9LYQGL2J",
+   "dth": 19,
+   "dur": 35,
+   "o": 107,
+   "p": 42,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#2QV0QG8CU",
+   "ath": 19,
+   "d": "#2QRP9UYL",
+   "dth": 19,
+   "dur": 16,
+   "o": 108,
+   "p": 64,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#2QV0QG8CU",
+   "ath": 19,
+   "d": "#9RLUPVCVL",
+   "dth": 19,
+   "dur": 12,
+   "o": 109,
+   "p": 61,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#PL292QGG",
+   "ath": 19,
+   "d": "#2QRP9UYL",
+   "dth": 19,
+   "dur": 11,
+   "o": 110,
+   "p": 58,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#PL292QGG",
+   "ath": 19,
+   "d": "#9RLUPVCVL",
+   "dth": 19,
+   "dur": 12,
+   "o": 111,
+   "p": 58,
+   "s": 1,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
@@ -1371,7 +1503,7 @@
  },
  "end": "20261214T211711.000Z",
  "opponent": {
-  "destruction": 97.17778,
+  "destruction": 99.48889,
   "members": [
    {
     "name": "MadsU",
@@ -1645,7 +1777,7 @@
    }
   ],
   "name": "DK 2nd Brigade",
-  "stars": 128,
+  "stars": 132,
   "tag": "#RGV2JCG"
  },
  "start": "20261213T211711.000Z",

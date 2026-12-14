@@ -1165,6 +1165,116 @@
    "p": 12,
    "s": 1,
    "side": "clan"
+  },
+  {
+   "a": "#V29090R0",
+   "ath": 19,
+   "d": "#8QQ2GVU0Q",
+   "dth": 19,
+   "dur": 180,
+   "o": 107,
+   "p": 71,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#V29090R0",
+   "ath": 19,
+   "d": "#988PCV0YL",
+   "dth": 19,
+   "dur": 180,
+   "o": 108,
+   "p": 72,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#2PPJR8QV",
+   "ath": 19,
+   "d": "#8QQ2GVU0Q",
+   "dth": 19,
+   "dur": 180,
+   "o": 109,
+   "p": 75,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#2PPJR8QV",
+   "ath": 19,
+   "d": "#988PCV0YL",
+   "dth": 19,
+   "dur": 180,
+   "o": 110,
+   "p": 75,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#QYLJC90G0",
+   "ath": 19,
+   "d": "#8JV2LVVRV",
+   "dth": 19,
+   "dur": 169,
+   "o": 111,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QYLJC90G0",
+   "ath": 19,
+   "d": "#2PGPUGJG9",
+   "dth": 19,
+   "dur": 156,
+   "o": 112,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#RU2CGG2Y",
+   "ath": 19,
+   "d": "#2CP8P2R8U",
+   "dth": 19,
+   "dur": 154,
+   "o": 113,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YL02UPY0Q",
+   "ath": 19,
+   "d": "#9UCVJCU8U",
+   "dth": 19,
+   "dur": 163,
+   "o": 114,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QJ02U0RU0",
+   "ath": 19,
+   "d": "#YJ2VLJV88",
+   "dth": 19,
+   "dur": 119,
+   "o": 115,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QJ02U0RU0",
+   "ath": 19,
+   "d": "#2UCPPR8Q",
+   "dth": 19,
+   "dur": 129,
+   "o": 116,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1388,7 +1498,7 @@
  },
  "end": "20261214T215756.000Z",
  "opponent": {
-  "destruction": 97.4,
+  "destruction": 99.65714,
   "members": [
    {
     "name": "~(fanesz)~",
@@ -1602,7 +1712,7 @@
    }
   ],
   "name": "#amc mini",
-  "stars": 97,
+  "stars": 103,
   "tag": "#2QCV2GYVV"
  },
  "start": "20261213T215756.000Z",
