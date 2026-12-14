@@ -219,11 +219,121 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#PG9QLYGPV",
+   "ath": 19,
+   "d": "#8Q0CYG9UQ",
+   "dth": 19,
+   "dur": 180,
+   "o": 21,
+   "p": 98,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#22CQRJ9R",
+   "ath": 19,
+   "d": "#80VJY0RQ",
+   "dth": 19,
+   "dur": 144,
+   "o": 22,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8GGY009QG",
+   "ath": 19,
+   "d": "#CR208JGJ",
+   "dth": 19,
+   "dur": 180,
+   "o": 23,
+   "p": 97,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#22RLURCLJ",
+   "ath": 19,
+   "d": "#8GGY009QG",
+   "dth": 19,
+   "dur": 113,
+   "o": 24,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#22CQRJ9R",
+   "ath": 19,
+   "d": "#20QCY98U2",
+   "dth": 19,
+   "dur": 150,
+   "o": 25,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8YL89PLVR",
+   "ath": 19,
+   "d": "#8YGVCQ82J",
+   "dth": 19,
+   "dur": 136,
+   "o": 26,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PVL2Y20PQ",
+   "ath": 19,
+   "d": "#RUJUYPGY",
+   "dth": 19,
+   "dur": 147,
+   "o": 27,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PVL2Y20PQ",
+   "ath": 19,
+   "d": "#PPRQPJ8V",
+   "dth": 19,
+   "dur": 110,
+   "o": 28,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#82VGUC280",
+   "ath": 19,
+   "d": "#2PR82PJCL",
+   "dth": 19,
+   "dur": 164,
+   "o": 29,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#82VGUC280",
+   "ath": 19,
+   "d": "#Y9JP9UR0V",
+   "dth": 19,
+   "dur": 174,
+   "o": 30,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 31.72,
+  "destruction": 55.8,
   "members": [
    {
     "name": "Sensei Wu",
@@ -377,12 +487,12 @@
    }
   ],
   "name": "Get Oiled!",
-  "stars": 23,
+  "stars": 40,
   "tag": "#2J2YC22G2"
  },
  "end": "20261215T190238.000Z",
  "opponent": {
-  "destruction": 35.68,
+  "destruction": 44.0,
   "members": [
    {
     "name": "Ulisse",
@@ -536,7 +646,7 @@
    }
   ],
   "name": "ParaBellum",
-  "stars": 26,
+  "stars": 33,
   "tag": "#2PV9RCJLY"
  },
  "start": "20261214T190238.000Z",

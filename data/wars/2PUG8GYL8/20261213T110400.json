@@ -945,6 +945,72 @@
    "p": 95,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#L0GL2GJYY",
+   "ath": 19,
+   "d": "#QVRUG800G",
+   "dth": 19,
+   "dur": 160,
+   "o": 87,
+   "p": 87,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#YP9U9V998",
+   "ath": 19,
+   "d": "#2G0JUVU0J",
+   "dth": 19,
+   "dur": 111,
+   "o": 88,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8P2Q2JLG",
+   "ath": 19,
+   "d": "#L09YY82C",
+   "dth": 19,
+   "dur": 180,
+   "o": 89,
+   "p": 98,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#8P2Q2JLG",
+   "ath": 19,
+   "d": "#P8CRL8J8",
+   "dth": 19,
+   "dur": 147,
+   "o": 90,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YRLU88U0U",
+   "ath": 19,
+   "d": "#Q2Q2VPJJJ",
+   "dth": 19,
+   "dur": 162,
+   "o": 91,
+   "p": 91,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#YRLU88U0U",
+   "ath": 19,
+   "d": "#G2VVR8Y2V",
+   "dth": 19,
+   "dur": 154,
+   "o": 92,
+   "p": 71,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
@@ -1138,7 +1204,7 @@
  },
  "end": "20261215T100400.000Z",
  "opponent": {
-  "destruction": 97.1,
+  "destruction": 97.73333,
   "members": [
    {
     "name": "牛津博士",
@@ -1322,7 +1388,7 @@
    }
   ],
   "name": "众神",
-  "stars": 81,
+  "stars": 82,
   "tag": "#2PGCURVRL"
  },
  "start": "20261214T100400.000Z",

@@ -32,11 +32,198 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#JCCJLUUL",
+   "ath": 19,
+   "d": "#GQ9RV0G8P",
+   "dth": 19,
+   "dur": 111,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LVC8C8VG",
+   "ath": 19,
+   "d": "#U0YUCQUQ",
+   "dth": 19,
+   "dur": 178,
+   "o": 5,
+   "p": 92,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#JCCJLUUL",
+   "ath": 19,
+   "d": "#2Y2YLJULL",
+   "dth": 19,
+   "dur": 154,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GJGJ9Q8J2",
+   "ath": 18,
+   "d": "#80QV2JVVR",
+   "dth": 19,
+   "dur": 173,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LVC8C8VG",
+   "ath": 19,
+   "d": "#G098J99GJ",
+   "dth": 19,
+   "dur": 158,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GJGJ9Q8J2",
+   "ath": 18,
+   "d": "#QQLRQPY2V",
+   "dth": 19,
+   "dur": 128,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2YV9VC022",
+   "ath": 19,
+   "d": "#28VCG2UP",
+   "dth": 19,
+   "dur": 169,
+   "o": 10,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2QV2YCLVG",
+   "ath": 18,
+   "d": "#9U0LRY2Q",
+   "dth": 19,
+   "dur": 180,
+   "o": 11,
+   "p": 98,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#QJL82YPC",
+   "ath": 19,
+   "d": "#9C92QY9U",
+   "dth": 19,
+   "dur": 106,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#U8C2JPUV",
+   "ath": 19,
+   "d": "#22G9Y2CU0",
+   "dth": 19,
+   "dur": 180,
+   "o": 13,
+   "p": 78,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#9Q8VP9G98",
+   "ath": 19,
+   "d": "#U0YUCQUQ",
+   "dth": 19,
+   "dur": 112,
+   "o": 14,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#G2LL2YJR",
+   "ath": 19,
+   "d": "#JQQLYP8V",
+   "dth": 19,
+   "dur": 121,
+   "o": 15,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2YV9VC022",
+   "ath": 19,
+   "d": "#PCLYY0RRU",
+   "dth": 19,
+   "dur": 152,
+   "o": 16,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#G2LL2YJR",
+   "ath": 19,
+   "d": "#20YYVGJQR",
+   "dth": 19,
+   "dur": 133,
+   "o": 17,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2UU0R92JP",
+   "ath": 19,
+   "d": "#QJL82YPC",
+   "dth": 19,
+   "dur": 165,
+   "o": 18,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#U0YUCQUQ",
+   "ath": 19,
+   "d": "#G2LL2YJR",
+   "dth": 19,
+   "dur": 180,
+   "o": 19,
+   "p": 98,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#2J8VQ8820",
+   "ath": 19,
+   "d": "#L8RLG0RP",
+   "dth": 19,
+   "dur": 113,
+   "o": 20,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 30.685715,
   "members": [
    {
     "name": "Monkey D. Luffy",
@@ -250,12 +437,12 @@
    }
   ],
   "name": "Fourthzone",
-  "stars": 0,
+  "stars": 29,
   "tag": "#2GU0V2VCR"
  },
  "end": "20261215T193128.000Z",
  "opponent": {
-  "destruction": 8.571428,
+  "destruction": 22.857143,
   "members": [
    {
     "name": "fStinK",
@@ -469,7 +656,7 @@
    }
   ],
   "name": "hog slayers b",
-  "stars": 9,
+  "stars": 24,
   "tag": "#Q0YYL0RU"
  },
  "start": "20261214T193128.000Z",

@@ -1275,6 +1275,138 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#20CLU0YUU",
+   "ath": 19,
+   "d": "#P8G2UPJ0G",
+   "dth": 19,
+   "dur": 148,
+   "o": 117,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q8VPLC2RJ",
+   "ath": 19,
+   "d": "#8QQ2GVU0Q",
+   "dth": 19,
+   "dur": 180,
+   "o": 118,
+   "p": 92,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#20CLU0YUU",
+   "ath": 19,
+   "d": "#Q8VPLC2RJ",
+   "dth": 19,
+   "dur": 130,
+   "o": 119,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LP9QC8JUY",
+   "ath": 19,
+   "d": "#988PCV0YL",
+   "dth": 19,
+   "dur": 110,
+   "o": 120,
+   "p": 66,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#Q8VPLC2RJ",
+   "ath": 19,
+   "d": "#22CURGG0J",
+   "dth": 19,
+   "dur": 151,
+   "o": 121,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LP9QC8JUY",
+   "ath": 19,
+   "d": "#R9R99ULU",
+   "dth": 19,
+   "dur": 110,
+   "o": 122,
+   "p": 64,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#QRRYQ2LU",
+   "ath": 19,
+   "d": "#Q9CPYRC2C",
+   "dth": 19,
+   "dur": 170,
+   "o": 123,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QRRYQ2LU",
+   "ath": 19,
+   "d": "#2UVGVRQP",
+   "dth": 19,
+   "dur": 150,
+   "o": 124,
+   "p": 91,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#22QCLLVJL",
+   "ath": 19,
+   "d": "#Q9CPYRC2C",
+   "dth": 19,
+   "dur": 180,
+   "o": 125,
+   "p": 75,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#22QCLLVJL",
+   "ath": 19,
+   "d": "#2UVGVRQP",
+   "dth": 19,
+   "dur": 114,
+   "o": 126,
+   "p": 89,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#QUUVCRU2",
+   "ath": 19,
+   "d": "#8QQ2GVU0Q",
+   "dth": 19,
+   "dur": 122,
+   "o": 127,
+   "p": 94,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#QUUVCRU2",
+   "ath": 19,
+   "d": "#988PCV0YL",
+   "dth": 19,
+   "dur": 102,
+   "o": 128,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
@@ -1498,7 +1630,7 @@
  },
  "end": "20261214T215756.000Z",
  "opponent": {
-  "destruction": 99.65714,
+  "destruction": 100.0,
   "members": [
    {
     "name": "~(fanesz)~",
@@ -1712,7 +1844,7 @@
    }
   ],
   "name": "#amc mini",
-  "stars": 103,
+  "stars": 105,
   "tag": "#2QCV2GYVV"
  },
  "start": "20261213T215756.000Z",

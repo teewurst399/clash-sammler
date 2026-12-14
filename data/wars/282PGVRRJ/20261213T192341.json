@@ -241,11 +241,110 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#2V80YQCLP",
+   "ath": 19,
+   "d": "#PLP0RUJ",
+   "dth": 19,
+   "dur": 126,
+   "o": 23,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#P0QRCQQ2",
+   "ath": 19,
+   "d": "#GR2VCLJPV",
+   "dth": 19,
+   "dur": 83,
+   "o": 24,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Y8LLLLURG",
+   "ath": 19,
+   "d": "#80LYLJPUU",
+   "dth": 19,
+   "dur": 176,
+   "o": 25,
+   "p": 96,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#Y8LLLLURG",
+   "ath": 19,
+   "d": "#PCGQGLGV",
+   "dth": 19,
+   "dur": 158,
+   "o": 26,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#V9VCG02G",
+   "ath": 19,
+   "d": "#28RR9UYPP",
+   "dth": 19,
+   "dur": 116,
+   "o": 27,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#V9VCG02G",
+   "ath": 19,
+   "d": "#8Y0PYR90Q",
+   "dth": 19,
+   "dur": 126,
+   "o": 28,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Q2Q98YVP",
+   "ath": 19,
+   "d": "#80LYLJPUU",
+   "dth": 19,
+   "dur": 102,
+   "o": 29,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9R099QJ2",
+   "ath": 19,
+   "d": "#Q2Q98YVP",
+   "dth": 19,
+   "dur": 146,
+   "o": 30,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#VGJY082R",
+   "ath": 19,
+   "d": "#299QV9L2P",
+   "dth": 19,
+   "dur": 144,
+   "o": 31,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 20.0,
+  "destruction": 40.0,
   "members": [
    {
     "name": "#BS# T,",
@@ -429,12 +528,12 @@
    }
   ],
   "name": "#Black Stone# 2",
-  "stars": 18,
+  "stars": 36,
   "tag": "#282PGVRRJ"
  },
  "end": "20261215T182341.000Z",
  "opponent": {
-  "destruction": 45.0,
+  "destruction": 51.666668,
   "members": [
    {
     "name": "neiltownwar",
@@ -618,7 +717,7 @@
    }
   ],
   "name": "Gold Bush",
-  "stars": 35,
+  "stars": 41,
   "tag": "#PCG2Y0UL"
  },
  "start": "20261214T182341.000Z",
