@@ -373,11 +373,143 @@
    "p": 75,
    "s": 1,
    "side": "clan"
+  },
+  {
+   "a": "#2Q2VVCRU",
+   "ath": 19,
+   "d": "#G9VR0CPGU",
+   "dth": 19,
+   "dur": 180,
+   "o": 35,
+   "p": 95,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#2Q2VVCRU",
+   "ath": 19,
+   "d": "#QJLJU2UYY",
+   "dth": 19,
+   "dur": 160,
+   "o": 36,
+   "p": 90,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#80VPQRVUV",
+   "ath": 19,
+   "d": "#G9VR0CPGU",
+   "dth": 19,
+   "dur": 146,
+   "o": 37,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#80VPQRVUV",
+   "ath": 19,
+   "d": "#QJLJU2UYY",
+   "dth": 19,
+   "dur": 166,
+   "o": 38,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QPRGYLLRV",
+   "ath": 19,
+   "d": "#LRGURGV2C",
+   "dth": 19,
+   "dur": 115,
+   "o": 39,
+   "p": 53,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q2LG0PGC",
+   "ath": 19,
+   "d": "#28QJ9LLJR",
+   "dth": 19,
+   "dur": 144,
+   "o": 40,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8UQVGVVLY",
+   "ath": 19,
+   "d": "#L9VRVR0QP",
+   "dth": 18,
+   "dur": 103,
+   "o": 41,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#R09Q2UUL",
+   "ath": 19,
+   "d": "#8UQVGVVLY",
+   "dth": 19,
+   "dur": 134,
+   "o": 42,
+   "p": 98,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#89J0JUL9",
+   "ath": 19,
+   "d": "#P9CGGYJ2L",
+   "dth": 19,
+   "dur": 168,
+   "o": 43,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#P9CGGYJ2L",
+   "ath": 19,
+   "d": "#YYRCJ2GR8",
+   "dth": 19,
+   "dur": 139,
+   "o": 44,
+   "p": 82,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#P9CGGYJ2L",
+   "ath": 19,
+   "d": "#Q9U2GRGRC",
+   "dth": 19,
+   "dur": 125,
+   "o": 45,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#89J0JUL9",
+   "ath": 19,
+   "d": "#8UQU98R9",
+   "dth": 19,
+   "dur": 170,
+   "o": 46,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 82.64,
+  "destruction": 92.0,
   "members": [
    {
     "name": "Clash Joni",
@@ -531,12 +663,12 @@
    }
   ],
   "name": "Gammazone",
-  "stars": 60,
+  "stars": 69,
   "tag": "#YG20CR0U"
  },
  "end": "20261214T180405.000Z",
  "opponent": {
-  "destruction": 46.52,
+  "destruction": 64.52,
   "members": [
    {
     "name": "shlomi shemesh",
@@ -690,7 +822,7 @@
    }
   ],
   "name": "ישראל בדם",
-  "stars": 34,
+  "stars": 47,
   "tag": "#CCVPJV8R"
  },
  "start": "20261213T180405.000Z",

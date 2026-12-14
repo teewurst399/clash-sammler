@@ -813,6 +813,138 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#29VYUVY9U",
+   "ath": 19,
+   "d": "#29VRQ0CJ2",
+   "dth": 19,
+   "dur": 180,
+   "o": 75,
+   "p": 72,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#29VYUVY9U",
+   "ath": 19,
+   "d": "#YPP0RRUC",
+   "dth": 18,
+   "dur": 146,
+   "o": 76,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#ULYVYGCV",
+   "ath": 19,
+   "d": "#2U20C8LPL",
+   "dth": 19,
+   "dur": 119,
+   "o": 77,
+   "p": 80,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#ULYVYGCV",
+   "ath": 19,
+   "d": "#UYV0QRVP",
+   "dth": 19,
+   "dur": 161,
+   "o": 78,
+   "p": 92,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#G0QY8GPYQ",
+   "ath": 16,
+   "d": "#Q92PJYPUU",
+   "dth": 16,
+   "dur": 109,
+   "o": 79,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#G0QY8GPYQ",
+   "ath": 16,
+   "d": "#2VRLRQULU",
+   "dth": 19,
+   "dur": 94,
+   "o": 80,
+   "p": 64,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q9UL92QP9",
+   "ath": 19,
+   "d": "#UYV0QRVP",
+   "dth": 19,
+   "dur": 4,
+   "o": 81,
+   "p": 9,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#Q9UL92QP9",
+   "ath": 19,
+   "d": "#22VGPJY9J",
+   "dth": 19,
+   "dur": 6,
+   "o": 82,
+   "p": 13,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#8JV89UU2P",
+   "ath": 18,
+   "d": "#UYV0QRVP",
+   "dth": 19,
+   "dur": 22,
+   "o": 83,
+   "p": 10,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#8JV89UU2P",
+   "ath": 18,
+   "d": "#22VGPJY9J",
+   "dth": 19,
+   "dur": 20,
+   "o": 84,
+   "p": 9,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#Y2Q0GC08",
+   "ath": 19,
+   "d": "#UYV0QRVP",
+   "dth": 19,
+   "dur": 13,
+   "o": 85,
+   "p": 8,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#Y2Q0GC08",
+   "ath": 19,
+   "d": "#22VGPJY9J",
+   "dth": 19,
+   "dur": 4,
+   "o": 86,
+   "p": 10,
+   "s": 1,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
@@ -1036,7 +1168,7 @@
  },
  "end": "20261214T204906.000Z",
  "opponent": {
-  "destruction": 72.71429,
+  "destruction": 79.74286,
   "members": [
    {
     "name": "Climber109",
@@ -1250,7 +1382,7 @@
    }
   ],
   "name": "Darkness Squad",
-  "stars": 70,
+  "stars": 79,
   "tag": "#RQ2P2RPL"
  },
  "start": "20261213T204906.000Z",

@@ -945,11 +945,165 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#P0JRU0090",
+   "ath": 18,
+   "d": "#Y9QRCQCVJ",
+   "dth": 19,
+   "dur": 137,
+   "o": 87,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GQ90Y8VG",
+   "ath": 19,
+   "d": "#202RCYPU0",
+   "dth": 19,
+   "dur": 128,
+   "o": 88,
+   "p": 73,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#GQ90Y8VG",
+   "ath": 19,
+   "d": "#QGVLVLVVG",
+   "dth": 19,
+   "dur": 105,
+   "o": 89,
+   "p": 84,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#RLVJ8CQL",
+   "ath": 19,
+   "d": "#202RCYPU0",
+   "dth": 19,
+   "dur": 155,
+   "o": 90,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#RLVJ8CQL",
+   "ath": 19,
+   "d": "#QGVLVLVVG",
+   "dth": 19,
+   "dur": 135,
+   "o": 91,
+   "p": 85,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#88L8RJVYC",
+   "ath": 18,
+   "d": "#QGVLVLVVG",
+   "dth": 19,
+   "dur": 156,
+   "o": 92,
+   "p": 87,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#LGL899998",
+   "ath": 19,
+   "d": "#8V2QPVGVL",
+   "dth": 19,
+   "dur": 98,
+   "o": 93,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8JL2VQ9UC",
+   "ath": 19,
+   "d": "#QGVLVLVVG",
+   "dth": 19,
+   "dur": 131,
+   "o": 94,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8JL2VQ9UC",
+   "ath": 19,
+   "d": "#C99LQY80",
+   "dth": 19,
+   "dur": 131,
+   "o": 95,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LGL899998",
+   "ath": 19,
+   "d": "#GYPC098PL",
+   "dth": 19,
+   "dur": 102,
+   "o": 96,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#RY098J9U",
+   "ath": 19,
+   "d": "#88L8RJVYC",
+   "dth": 18,
+   "dur": 116,
+   "o": 97,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8YVL020",
+   "ath": 19,
+   "d": "#889LR0VV0",
+   "dth": 19,
+   "dur": 109,
+   "o": 98,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8YVL020",
+   "ath": 19,
+   "d": "#JJQUJ9PV",
+   "dth": 19,
+   "dur": 101,
+   "o": 99,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#RY098J9U",
+   "ath": 19,
+   "d": "#2QPQPG80J",
+   "dth": 19,
+   "dur": 163,
+   "o": 100,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 94.4,
+  "destruction": 100.0,
   "members": [
    {
     "name": "THRON",
@@ -1193,12 +1347,12 @@
    }
   ],
   "name": "SteinFrucht",
-  "stars": 112,
+  "stars": 120,
   "tag": "#2JU9URU2L"
  },
  "end": "20261214T193958.000Z",
  "opponent": {
-  "destruction": 92.05,
+  "destruction": 99.6,
   "members": [
    {
     "name": "B.KRaL⚡HaSaN",
@@ -1442,7 +1596,7 @@
    }
   ],
   "name": "BARBAR KRAL",
-  "stars": 109,
+  "stars": 119,
   "tag": "#YVYUVCG0"
  },
  "start": "20261213T193958.000Z",
