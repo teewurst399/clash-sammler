@@ -505,11 +505,88 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#8YCCGQPJQ",
+   "ath": 19,
+   "d": "#28220L22C",
+   "dth": 19,
+   "dur": 140,
+   "o": 47,
+   "p": 96,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#8YCCGQPJQ",
+   "ath": 19,
+   "d": "#JPQUUYUQ",
+   "dth": 19,
+   "dur": 175,
+   "o": 48,
+   "p": 97,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#22UG9PJ",
+   "ath": 19,
+   "d": "#28220L22C",
+   "dth": 19,
+   "dur": 154,
+   "o": 49,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#V0VUVLV",
+   "ath": 19,
+   "d": "#2U9Y9QUCC",
+   "dth": 19,
+   "dur": 136,
+   "o": 50,
+   "p": 98,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#22UG9PJ",
+   "ath": 19,
+   "d": "#JPQUUYUQ",
+   "dth": 19,
+   "dur": 144,
+   "o": 51,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PV0YYQ9R2",
+   "ath": 19,
+   "d": "#UUV9LLJ9",
+   "dth": 19,
+   "dur": 168,
+   "o": 52,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PV0YYQ9R2",
+   "ath": 19,
+   "d": "#RGYV8GVJ",
+   "dth": 19,
+   "dur": 123,
+   "o": 53,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 33.333332,
+  "destruction": 35.511112,
   "members": [
    {
     "name": "Saheb",
@@ -783,12 +860,12 @@
    }
   ],
   "name": "Secondzone",
-  "stars": 45,
+  "stars": 46,
   "tag": "#2QQPYRRCU"
  },
  "end": "20261215T202752.000Z",
  "opponent": {
-  "destruction": 55.933334,
+  "destruction": 59.377777,
   "members": [
    {
     "name": "ALT <<BASIM>>",
@@ -1062,7 +1139,7 @@
    }
   ],
   "name": "rapid fire",
-  "stars": 72,
+  "stars": 79,
   "tag": "#LPC0G9U"
  },
  "start": "20261214T202752.000Z",

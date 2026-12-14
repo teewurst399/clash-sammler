@@ -428,6 +428,28 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#Y2UC9CRR",
+   "ath": 19,
+   "d": "#P0QRCQGCQ",
+   "dth": 19,
+   "dur": 146,
+   "o": 40,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Y2UC9CRR",
+   "ath": 19,
+   "d": "#L8RCRC2G",
+   "dth": 19,
+   "dur": 135,
+   "o": 41,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -681,7 +703,7 @@
  },
  "end": "20261215T205840.000Z",
  "opponent": {
-  "destruction": 62.125,
+  "destruction": 62.45,
   "members": [
    {
     "name": ".:raket6:.",
@@ -925,7 +947,7 @@
    }
   ],
   "name": "RoyalGhosts",
-  "stars": 71,
+  "stars": 74,
   "tag": "#22YLV90LJ"
  },
  "start": "20261214T205840.000Z",

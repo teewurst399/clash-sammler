@@ -593,11 +593,55 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#UQGCP9RV",
+   "ath": 19,
+   "d": "#2PY0U8UVQ",
+   "dth": 19,
+   "dur": 84,
+   "o": 55,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#UQGCP9RV",
+   "ath": 19,
+   "d": "#QQQPJJVGU",
+   "dth": 19,
+   "dur": 124,
+   "o": 56,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QV8YG2UL",
+   "ath": 19,
+   "d": "#8YGC02Q88",
+   "dth": 19,
+   "dur": 180,
+   "o": 57,
+   "p": 92,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#Y029PY2C8",
+   "ath": 19,
+   "d": "#22P0P9PPJ",
+   "dth": 19,
+   "dur": 177,
+   "o": 58,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 42.325,
+  "destruction": 44.625,
   "members": [
    {
     "name": "DTA Insomniac",
@@ -841,12 +885,12 @@
    }
   ],
   "name": "Beerenbrüder",
-  "stars": 50,
+  "stars": 52,
   "tag": "#2YGLUYJPR"
  },
  "end": "20261215T201150.000Z",
  "opponent": {
-  "destruction": 61.85,
+  "destruction": 69.35,
   "members": [
    {
     "name": "Cinnamon",
@@ -1090,7 +1134,7 @@
    }
   ],
   "name": "!OstatniBastion",
-  "stars": 72,
+  "stars": 81,
   "tag": "#2G2GLJ800"
  },
  "start": "20261214T201150.000Z",

@@ -1154,6 +1154,61 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#P9G2JPU2U",
+   "ath": 19,
+   "d": "#8QQ8U9P88",
+   "dth": 19,
+   "dur": 133,
+   "o": 106,
+   "p": 60,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#GLL2CYVRV",
+   "ath": 19,
+   "d": "#RYUUPP88",
+   "dth": 19,
+   "dur": 89,
+   "o": 107,
+   "p": 61,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#GLL2CYVRV",
+   "ath": 19,
+   "d": "#PUVPC2V2C",
+   "dth": 19,
+   "dur": 74,
+   "o": 108,
+   "p": 54,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#GPGQQ222G",
+   "ath": 19,
+   "d": "#PUVPC2V2C",
+   "dth": 19,
+   "dur": 149,
+   "o": 109,
+   "p": 54,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#GPGQQ222G",
+   "ath": 19,
+   "d": "#YLL080LG",
+   "dth": 19,
+   "dur": 180,
+   "o": 110,
+   "p": 72,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1377,7 +1432,7 @@
  },
  "end": "20261215T094908.000Z",
  "opponent": {
-  "destruction": 94.02857,
+  "destruction": 94.314285,
   "members": [
    {
     "name": "Momo..^^",
@@ -1591,7 +1646,7 @@
    }
   ],
   "name": "Thai warriors",
-  "stars": 94,
+  "stars": 95,
   "tag": "#YQV9RQRR"
  },
  "start": "20261214T094908.000Z",

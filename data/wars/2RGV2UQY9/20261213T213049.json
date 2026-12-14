@@ -527,11 +527,55 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#GR082QVU",
+   "ath": 19,
+   "d": "#PLJ2R0PJ",
+   "dth": 19,
+   "dur": 147,
+   "o": 49,
+   "p": 84,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#8J9RR08CP",
+   "ath": 19,
+   "d": "#GV9922J0",
+   "dth": 19,
+   "dur": 109,
+   "o": 50,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8J9RR08CP",
+   "ath": 19,
+   "d": "#9UVRLQQLG",
+   "dth": 19,
+   "dur": 103,
+   "o": 51,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PLJ2R0PJ",
+   "ath": 19,
+   "d": "#8LG98GVJ",
+   "dth": 19,
+   "dur": 180,
+   "o": 52,
+   "p": 93,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 56.4,
+  "destruction": 59.057144,
   "members": [
    {
     "name": "pAx",
@@ -745,12 +789,12 @@
    }
   ],
   "name": "FruchtLabor III",
-  "stars": 58,
+  "stars": 60,
   "tag": "#2RGV2UQY9"
  },
  "end": "20261215T203049.000Z",
  "opponent": {
-  "destruction": 56.971428,
+  "destruction": 65.08572,
   "members": [
    {
     "name": "ThePunisher",
@@ -964,7 +1008,7 @@
    }
   ],
   "name": "Walhalla",
-  "stars": 59,
+  "stars": 67,
   "tag": "#98YYC9LR"
  },
  "start": "20261214T203049.000Z",

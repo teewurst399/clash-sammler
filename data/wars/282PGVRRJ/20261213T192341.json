@@ -483,11 +483,66 @@
    "p": 84,
    "s": 1,
    "side": "gegner"
+  },
+  {
+   "a": "#RVJCLQ8R",
+   "ath": 19,
+   "d": "#GY28YLCVP",
+   "dth": 19,
+   "dur": 137,
+   "o": 45,
+   "p": 66,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#RGU82RQG",
+   "ath": 19,
+   "d": "#G0JUUQ8VJ",
+   "dth": 19,
+   "dur": 110,
+   "o": 46,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#RGU82RQG",
+   "ath": 19,
+   "d": "#GQ22P9RQU",
+   "dth": 18,
+   "dur": 141,
+   "o": 47,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QYJQCP89",
+   "ath": 19,
+   "d": "#GCYCCQR8P",
+   "dth": 19,
+   "dur": 127,
+   "o": 48,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QYJQCP89",
+   "ath": 19,
+   "d": "#V9VCG02G",
+   "dth": 19,
+   "dur": 137,
+   "o": 49,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 70.0,
+  "destruction": 76.666664,
   "members": [
    {
     "name": "#BS# T,",
@@ -671,12 +726,12 @@
    }
   ],
   "name": "#Black Stone# 2",
-  "stars": 63,
+  "stars": 69,
   "tag": "#282PGVRRJ"
  },
  "end": "20261215T182341.000Z",
  "opponent": {
-  "destruction": 55.233334,
+  "destruction": 61.3,
   "members": [
    {
     "name": "neiltownwar",
@@ -860,7 +915,7 @@
    }
   ],
   "name": "Gold Bush",
-  "stars": 44,
+  "stars": 51,
   "tag": "#PCG2Y0UL"
  },
  "start": "20261214T182341.000Z",
