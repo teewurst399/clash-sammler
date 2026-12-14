@@ -1088,6 +1088,17 @@
    "p": 82,
    "s": 1,
    "side": "gegner"
+  },
+  {
+   "a": "#UPR0JCRQ",
+   "ath": 19,
+   "d": "#PGVPULU9J",
+   "dth": 19,
+   "dur": 168,
+   "o": 100,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1311,7 +1322,7 @@
  },
  "end": "20261214T204906.000Z",
  "opponent": {
-  "destruction": 96.2,
+  "destruction": 96.42857,
   "members": [
    {
     "name": "Climber109",
@@ -1525,7 +1536,7 @@
    }
   ],
   "name": "Darkness Squad",
-  "stars": 94,
+  "stars": 95,
   "tag": "#RQ2P2RPL"
  },
  "start": "20261213T204906.000Z",

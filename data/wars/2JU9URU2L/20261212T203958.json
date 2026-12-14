@@ -1242,6 +1242,171 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#JJG02CG9",
+   "ath": 19,
+   "d": "#2P0CGV88L",
+   "dth": 19,
+   "dur": 3,
+   "o": 114,
+   "p": 11,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#JJG02CG9",
+   "ath": 19,
+   "d": "#JP2QLPRP",
+   "dth": 19,
+   "dur": 12,
+   "o": 115,
+   "p": 15,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#82L9RVGJ9",
+   "ath": 19,
+   "d": "#9CYCVUPLR",
+   "dth": 19,
+   "dur": 15,
+   "o": 116,
+   "p": 19,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#82L9RVGJ9",
+   "ath": 19,
+   "d": "#2G8VCYCJ2",
+   "dth": 19,
+   "dur": 17,
+   "o": 117,
+   "p": 16,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#GQY2RG2JR",
+   "ath": 19,
+   "d": "#LC0J8U8C2",
+   "dth": 19,
+   "dur": 143,
+   "o": 118,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GQY2RG2JR",
+   "ath": 19,
+   "d": "#UC9C809",
+   "dth": 19,
+   "dur": 150,
+   "o": 119,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LY0C9JRL",
+   "ath": 19,
+   "d": "#UC9C809",
+   "dth": 19,
+   "dur": 82,
+   "o": 120,
+   "p": 56,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#LQVCGC20",
+   "ath": 19,
+   "d": "#GQY2RG2JR",
+   "dth": 19,
+   "dur": 116,
+   "o": 121,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QJVVJCPR",
+   "ath": 19,
+   "d": "#2QPQPG80J",
+   "dth": 19,
+   "dur": 152,
+   "o": 122,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LY0C9JRL",
+   "ath": 19,
+   "d": "#9RCPP82G",
+   "dth": 19,
+   "dur": 83,
+   "o": 123,
+   "p": 51,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#QJVVJCPR",
+   "ath": 19,
+   "d": "#9CYCVUPLR",
+   "dth": 19,
+   "dur": 158,
+   "o": 124,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LQVCGC20",
+   "ath": 19,
+   "d": "#RLVJ8CQL",
+   "dth": 19,
+   "dur": 136,
+   "o": 125,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2VCQLGL9P",
+   "ath": 19,
+   "d": "#UC9C809",
+   "dth": 19,
+   "dur": 174,
+   "o": 126,
+   "p": 90,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2VCQLGL9P",
+   "ath": 19,
+   "d": "#G8PG8RRVG",
+   "dth": 19,
+   "dur": 128,
+   "o": 127,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q9PUQPGCC",
+   "ath": 19,
+   "d": "#YLRRU29L2",
+   "dth": 19,
+   "dur": 91,
+   "o": 128,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
@@ -1495,7 +1660,7 @@
  },
  "end": "20261214T193958.000Z",
  "opponent": {
-  "destruction": 99.6,
+  "destruction": 100.0,
   "members": [
    {
     "name": "B.KRaL⚡HaSaN",
@@ -1739,7 +1904,7 @@
    }
   ],
   "name": "BARBAR KRAL",
-  "stars": 119,
+  "stars": 120,
   "tag": "#YVYUVCG0"
  },
  "start": "20261213T193958.000Z",

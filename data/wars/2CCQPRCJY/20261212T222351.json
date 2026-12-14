@@ -43,6 +43,28 @@
    "p": 70,
    "s": 2,
    "side": "clan"
+  },
+  {
+   "a": "#JP2GLRRL",
+   "ath": 13,
+   "d": "#GLLPLJL99",
+   "dth": 14,
+   "dur": 93,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#JP2GLRRL",
+   "ath": 13,
+   "d": "#8R9C8CVLV",
+   "dth": 10,
+   "dur": 118,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -86,7 +108,7 @@
  },
  "end": "20261214T212351.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 40.0,
   "members": [
    {
     "name": "hamid025",
@@ -120,7 +142,7 @@
    }
   ],
   "name": "tehran king",
-  "stars": 0,
+  "stars": 6,
   "tag": "#9U8CJ29Y"
  },
  "start": "20261213T212351.000Z",

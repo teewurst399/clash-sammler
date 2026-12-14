@@ -1594,6 +1594,72 @@
    "p": 75,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#PYJ2LVUQ",
+   "ath": 19,
+   "d": "#8LJ8L8RY8",
+   "dth": 19,
+   "dur": 110,
+   "o": 146,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8G0JCGY98",
+   "ath": 19,
+   "d": "#22J8YYC2C",
+   "dth": 19,
+   "dur": 180,
+   "o": 147,
+   "p": 98,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#UCPJ2QPL",
+   "ath": 19,
+   "d": "#LP9CY8QVC",
+   "dth": 19,
+   "dur": 14,
+   "o": 148,
+   "p": 10,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#UCPJ2QPL",
+   "ath": 19,
+   "d": "#G0LQ2LG0V",
+   "dth": 19,
+   "dur": 20,
+   "o": 149,
+   "p": 19,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#QJCYVPVP",
+   "ath": 19,
+   "d": "#2LGPJV0CQ",
+   "dth": 19,
+   "dur": 79,
+   "o": 150,
+   "p": 64,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#YV8GU92J",
+   "ath": 19,
+   "d": "#22J8YYC2C",
+   "dth": 19,
+   "dur": 160,
+   "o": 151,
+   "p": 96,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1877,7 +1943,7 @@
  },
  "end": "20261214T191850.000Z",
  "opponent": {
-  "destruction": 99.155556,
+  "destruction": 99.2,
   "members": [
    {
     "name": "GMoney",
@@ -2151,7 +2217,7 @@
    }
   ],
   "name": "Shadow ¥ Legacy",
-  "stars": 129,
+  "stars": 130,
   "tag": "#JGR20PL"
  },
  "start": "20261213T191850.000Z",
