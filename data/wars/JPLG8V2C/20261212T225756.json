@@ -208,11 +208,121 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#JRVPR0VP",
+   "ath": 19,
+   "d": "#QYLJC90G0",
+   "dth": 19,
+   "dur": 128,
+   "o": 20,
+   "p": 88,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#QL099JRLR",
+   "ath": 19,
+   "d": "#2Q29UQ8RP",
+   "dth": 19,
+   "dur": 166,
+   "o": 21,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QL099JRLR",
+   "ath": 19,
+   "d": "#8RPGQPU",
+   "dth": 19,
+   "dur": 155,
+   "o": 22,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Q8G8V82R",
+   "ath": 19,
+   "d": "#292VUJUVJ",
+   "dth": 19,
+   "dur": 131,
+   "o": 23,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Q8G8V82R",
+   "ath": 19,
+   "d": "#GLPJ0LLJU",
+   "dth": 19,
+   "dur": 103,
+   "o": 24,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PGG800ULQ",
+   "ath": 19,
+   "d": "#YLYCJL2VV",
+   "dth": 19,
+   "dur": 176,
+   "o": 25,
+   "p": 95,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#JCQ22UPG",
+   "ath": 19,
+   "d": "#2CP8P2R8U",
+   "dth": 19,
+   "dur": 180,
+   "o": 26,
+   "p": 99,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#PGG800ULQ",
+   "ath": 19,
+   "d": "#QRRYQ2LU",
+   "dth": 19,
+   "dur": 180,
+   "o": 27,
+   "p": 83,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#JCQ22UPG",
+   "ath": 19,
+   "d": "#8UP0U0JC2",
+   "dth": 19,
+   "dur": 180,
+   "o": 28,
+   "p": 88,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#RU2CGG2Y",
+   "ath": 19,
+   "d": "#2CRVJQJY",
+   "dth": 19,
+   "dur": 171,
+   "o": 29,
+   "p": 73,
+   "s": 1,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 30.514286,
+  "destruction": 49.54286,
   "members": [
    {
     "name": "Der Checker",
@@ -426,12 +536,12 @@
    }
   ],
   "name": "GhostZone",
-  "stars": 31,
+  "stars": 48,
   "tag": "#JPLG8V2C"
  },
  "end": "20261214T215756.000Z",
  "opponent": {
-  "destruction": 19.057142,
+  "destruction": 26.485714,
   "members": [
    {
     "name": "~(fanesz)~",
@@ -645,7 +755,7 @@
    }
   ],
   "name": "#amc mini",
-  "stars": 18,
+  "stars": 22,
   "tag": "#2QCV2GYVV"
  },
  "start": "20261213T215756.000Z",
