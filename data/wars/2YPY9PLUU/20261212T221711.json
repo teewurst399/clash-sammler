@@ -1011,11 +1011,88 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#20JGLU9PP",
+   "ath": 19,
+   "d": "#QQ8PUC082",
+   "dth": 19,
+   "dur": 86,
+   "o": 93,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#JCQV2LG",
+   "ath": 19,
+   "d": "#999UUPGC8",
+   "dth": 19,
+   "dur": 103,
+   "o": 94,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#20JGLU9PP",
+   "ath": 19,
+   "d": "#QU2YPJLC9",
+   "dth": 19,
+   "dur": 98,
+   "o": 95,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LURR922JY",
+   "ath": 19,
+   "d": "#2QRP9UYL",
+   "dth": 19,
+   "dur": 24,
+   "o": 96,
+   "p": 14,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#LURR922JY",
+   "ath": 19,
+   "d": "#9RLUPVCVL",
+   "dth": 19,
+   "dur": 23,
+   "o": 97,
+   "p": 22,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#UGUP0YG2",
+   "ath": 19,
+   "d": "#2QRP9UYL",
+   "dth": 19,
+   "dur": 20,
+   "o": 98,
+   "p": 14,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#UGUP0YG2",
+   "ath": 19,
+   "d": "#9RLUPVCVL",
+   "dth": 19,
+   "dur": 29,
+   "o": 99,
+   "p": 20,
+   "s": 1,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 95.55556,
+  "destruction": 100.0,
   "members": [
    {
     "name": "xXStelioXx",
@@ -1289,12 +1366,12 @@
    }
   ],
   "name": "Endzone",
-  "stars": 129,
+  "stars": 135,
   "tag": "#2YPY9PLUU"
  },
  "end": "20261214T211711.000Z",
  "opponent": {
-  "destruction": 94.95556,
+  "destruction": 97.17778,
   "members": [
    {
     "name": "MadsU",
@@ -1568,7 +1645,7 @@
    }
   ],
   "name": "DK 2nd Brigade",
-  "stars": 125,
+  "stars": 128,
   "tag": "#RGV2JCG"
  },
  "start": "20261213T211711.000Z",

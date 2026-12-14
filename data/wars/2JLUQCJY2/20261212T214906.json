@@ -1099,6 +1099,116 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#L2JJP9GL",
+   "ath": 17,
+   "d": "#2VRLRQULU",
+   "dth": 19,
+   "dur": 161,
+   "o": 101,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QQC929CVU",
+   "ath": 18,
+   "d": "#2U20C8LPL",
+   "dth": 19,
+   "dur": 90,
+   "o": 102,
+   "p": 51,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#QQC929CVU",
+   "ath": 18,
+   "d": "#UYV0QRVP",
+   "dth": 19,
+   "dur": 68,
+   "o": 103,
+   "p": 39,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#9CLLU88Q",
+   "ath": 19,
+   "d": "#29VRQ0CJ2",
+   "dth": 19,
+   "dur": 94,
+   "o": 104,
+   "p": 65,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#28GGQR082",
+   "ath": 18,
+   "d": "#LVJ9UQLPV",
+   "dth": 19,
+   "dur": 105,
+   "o": 105,
+   "p": 75,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#9CLLU88Q",
+   "ath": 19,
+   "d": "#Q9UL92QP9",
+   "dth": 19,
+   "dur": 117,
+   "o": 106,
+   "p": 78,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#20VPVQUL8",
+   "ath": 19,
+   "d": "#Q9UL92QP9",
+   "dth": 19,
+   "dur": 150,
+   "o": 107,
+   "p": 88,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#29VGRQQLU",
+   "ath": 19,
+   "d": "#29VRQ0CJ2",
+   "dth": 19,
+   "dur": 167,
+   "o": 108,
+   "p": 88,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#29VGRQQLU",
+   "ath": 19,
+   "d": "#Q9UL92QP9",
+   "dth": 19,
+   "dur": 158,
+   "o": 109,
+   "p": 76,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#228J0RJ8Y",
+   "ath": 18,
+   "d": "#PUGU829Q",
+   "dth": 19,
+   "dur": 180,
+   "o": 110,
+   "p": 98,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1322,7 +1432,7 @@
  },
  "end": "20261214T204906.000Z",
  "opponent": {
-  "destruction": 96.42857,
+  "destruction": 97.08572,
   "members": [
    {
     "name": "Climber109",
@@ -1536,7 +1646,7 @@
    }
   ],
   "name": "Darkness Squad",
-  "stars": 95,
+  "stars": 96,
   "tag": "#RQ2P2RPL"
  },
  "start": "20261213T204906.000Z",

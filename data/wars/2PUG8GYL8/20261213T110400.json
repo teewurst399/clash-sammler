@@ -824,11 +824,55 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#L9JJ82VRC",
+   "ath": 18,
+   "d": "#QPGCUYJRL",
+   "dth": 19,
+   "dur": 118,
+   "o": 76,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2LLVLVC02",
+   "ath": 19,
+   "d": "#2JVCLUYJC",
+   "dth": 19,
+   "dur": 169,
+   "o": 77,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2G0JUVU0J",
+   "ath": 19,
+   "d": "#G9CG9PJP0",
+   "dth": 19,
+   "dur": 180,
+   "o": 78,
+   "p": 94,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#GPQCYQU9R",
+   "ath": 19,
+   "d": "#G9CG9PJP0",
+   "dth": 19,
+   "dur": 173,
+   "o": 79,
+   "p": 77,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 95.36667,
+  "destruction": 99.73333,
   "members": [
    {
     "name": "Paul",
@@ -1012,12 +1056,12 @@
    }
   ],
   "name": "AUTofControl",
-  "stars": 84,
+  "stars": 88,
   "tag": "#2PUG8GYL8"
  },
  "end": "20261215T100400.000Z",
  "opponent": {
-  "destruction": 89.76667,
+  "destruction": 93.1,
   "members": [
    {
     "name": "牛津博士",
@@ -1201,7 +1245,7 @@
    }
   ],
   "name": "众神",
-  "stars": 74,
+  "stars": 77,
   "tag": "#2PGCURVRL"
  },
  "start": "20261214T100400.000Z",

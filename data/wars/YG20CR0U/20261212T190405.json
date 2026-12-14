@@ -681,6 +681,116 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#PQLUJVL28",
+   "ath": 19,
+   "d": "#2YRGJ208L",
+   "dth": 19,
+   "dur": 163,
+   "o": 63,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9VL2020UQ",
+   "ath": 16,
+   "d": "#PYUYUQ92C",
+   "dth": 18,
+   "dur": 14,
+   "o": 64,
+   "p": 13,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#9VL2020UQ",
+   "ath": 16,
+   "d": "#20J2CPLRQ",
+   "dth": 19,
+   "dur": 44,
+   "o": 65,
+   "p": 25,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#PQLUJVL28",
+   "ath": 19,
+   "d": "#2V90G99",
+   "dth": 18,
+   "dur": 87,
+   "o": 66,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#882CYGRLC",
+   "ath": 19,
+   "d": "#8YC2RPJ2",
+   "dth": 19,
+   "dur": 92,
+   "o": 67,
+   "p": 73,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#882CYGRLC",
+   "ath": 19,
+   "d": "#UPGGGCLU",
+   "dth": 19,
+   "dur": 97,
+   "o": 68,
+   "p": 84,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#8UQU98R9",
+   "ath": 19,
+   "d": "#9VL2020UQ",
+   "dth": 16,
+   "dur": 67,
+   "o": 69,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#J8YU0RVC",
+   "ath": 19,
+   "d": "#GRVY0YC2R",
+   "dth": 19,
+   "dur": 139,
+   "o": 70,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8UQU98R9",
+   "ath": 19,
+   "d": "#LC0GJL882",
+   "dth": 19,
+   "dur": 116,
+   "o": 71,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#J8YU0RVC",
+   "ath": 19,
+   "d": "#LLGPQ9CVU",
+   "dth": 19,
+   "dur": 132,
+   "o": 72,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -844,7 +954,7 @@
  },
  "end": "20261214T180405.000Z",
  "opponent": {
-  "destruction": 74.08,
+  "destruction": 98.08,
   "members": [
    {
     "name": "shlomi shemesh",
@@ -998,11 +1108,11 @@
    }
   ],
   "name": "ישראל בדם",
-  "stars": 55,
+  "stars": 73,
   "tag": "#CCVPJV8R"
  },
  "start": "20261213T180405.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 25,
  "type": "krieg"
 }
