@@ -164,6 +164,50 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#R9R99ULU",
+   "ath": 19,
+   "d": "#Q8G8V82R",
+   "dth": 19,
+   "dur": 83,
+   "o": 16,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#R9R99ULU",
+   "ath": 19,
+   "d": "#2PGPUGJG9",
+   "dth": 19,
+   "dur": 97,
+   "o": 17,
+   "p": 86,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#J82QCU8P",
+   "ath": 19,
+   "d": "#Q8YUQGV8",
+   "dth": 19,
+   "dur": 117,
+   "o": 18,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#J82QCU8P",
+   "ath": 19,
+   "d": "#QUUVCRU2",
+   "dth": 19,
+   "dur": 135,
+   "o": 19,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -387,7 +431,7 @@
  },
  "end": "20261214T215756.000Z",
  "opponent": {
-  "destruction": 8.028571,
+  "destruction": 19.057142,
   "members": [
    {
     "name": "~(fanesz)~",
@@ -601,7 +645,7 @@
    }
   ],
   "name": "#amc mini",
-  "stars": 7,
+  "stars": 18,
   "tag": "#2QCV2GYVV"
  },
  "start": "20261213T215756.000Z",

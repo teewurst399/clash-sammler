@@ -1154,6 +1154,61 @@
    "p": 63,
    "s": 1,
    "side": "gegner"
+  },
+  {
+   "a": "#80YCPLC",
+   "ath": 19,
+   "d": "#9GUJG9QR",
+   "dth": 19,
+   "dur": 119,
+   "o": 106,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2YU02QUR",
+   "ath": 19,
+   "d": "#8V9P9JJQL",
+   "dth": 19,
+   "dur": 158,
+   "o": 107,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2YU02QUR",
+   "ath": 19,
+   "d": "#GGP0UJP8",
+   "dth": 19,
+   "dur": 180,
+   "o": 108,
+   "p": 98,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q8VU8YQLP",
+   "ath": 19,
+   "d": "#LGQJQP2GQ",
+   "dth": 19,
+   "dur": 130,
+   "o": 109,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q8VU8YQLP",
+   "ath": 19,
+   "d": "#22J8YYC2C",
+   "dth": 19,
+   "dur": 180,
+   "o": 110,
+   "p": 99,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1437,7 +1492,7 @@
  },
  "end": "20261214T191850.000Z",
  "opponent": {
-  "destruction": 86.755554,
+  "destruction": 91.68889,
   "members": [
    {
     "name": "GMoney",
@@ -1711,7 +1766,7 @@
    }
   ],
   "name": "Shadow ¥ Legacy",
-  "stars": 108,
+  "stars": 115,
   "tag": "#JGR20PL"
  },
  "start": "20261213T191850.000Z",
