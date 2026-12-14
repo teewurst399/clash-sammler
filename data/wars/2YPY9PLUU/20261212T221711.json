@@ -846,11 +846,44 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#G9JV0URG",
+   "ath": 19,
+   "d": "#2QV0QG8CU",
+   "dth": 19,
+   "dur": 180,
+   "o": 78,
+   "p": 93,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#G9JV0URG",
+   "ath": 19,
+   "d": "#PG90QL9RQ",
+   "dth": 19,
+   "dur": 180,
+   "o": 79,
+   "p": 97,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#9Y9G8J9Q9",
+   "ath": 19,
+   "d": "#G9JV0URG",
+   "dth": 19,
+   "dur": 88,
+   "o": 80,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 80.0,
+  "destruction": 82.22222,
   "members": [
    {
     "name": "xXStelioXx",
@@ -1124,12 +1157,12 @@
    }
   ],
   "name": "Endzone",
-  "stars": 108,
+  "stars": 111,
   "tag": "#2YPY9PLUU"
  },
  "end": "20261214T211711.000Z",
  "opponent": {
-  "destruction": 85.0,
+  "destruction": 89.22222,
   "members": [
    {
     "name": "MadsU",
@@ -1403,7 +1436,7 @@
    }
   ],
   "name": "DK 2nd Brigade",
-  "stars": 112,
+  "stars": 116,
   "tag": "#RGV2JCG"
  },
  "start": "20261213T211711.000Z",

@@ -571,6 +571,61 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#R09Q2UUL",
+   "ath": 19,
+   "d": "#9RCCGGLCJ",
+   "dth": 19,
+   "dur": 102,
+   "o": 53,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#G8RRPJ0UP",
+   "ath": 19,
+   "d": "#2PVPG89LP",
+   "dth": 19,
+   "dur": 25,
+   "o": 54,
+   "p": 56,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#G8RRPJ0UP",
+   "ath": 19,
+   "d": "#8YC2RPJ2",
+   "dth": 19,
+   "dur": 22,
+   "o": 55,
+   "p": 54,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#LLGPQ9CVU",
+   "ath": 19,
+   "d": "#UPGGGCLU",
+   "dth": 19,
+   "dur": 4,
+   "o": 56,
+   "p": 3,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#LLGPQ9CVU",
+   "ath": 19,
+   "d": "#8UQU98R9",
+   "dth": 19,
+   "dur": 13,
+   "o": 57,
+   "p": 8,
+   "s": 1,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
@@ -734,7 +789,7 @@
  },
  "end": "20261214T180405.000Z",
  "opponent": {
-  "destruction": 64.6,
+  "destruction": 68.6,
   "members": [
    {
     "name": "shlomi shemesh",
@@ -888,7 +943,7 @@
    }
   ],
   "name": "ישראל בדם",
-  "stars": 48,
+  "stars": 51,
   "tag": "#CCVPJV8R"
  },
  "start": "20261213T180405.000Z",

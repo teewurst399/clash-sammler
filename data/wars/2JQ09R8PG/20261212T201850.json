@@ -1484,6 +1484,116 @@
    "p": 14,
    "s": 1,
    "side": "clan"
+  },
+  {
+   "a": "#JYCJUQCQ",
+   "ath": 19,
+   "d": "#8LJ8L8RY8",
+   "dth": 19,
+   "dur": 180,
+   "o": 136,
+   "p": 98,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#JYCJUQCQ",
+   "ath": 19,
+   "d": "#2RURUPCU",
+   "dth": 19,
+   "dur": 180,
+   "o": 137,
+   "p": 96,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#8PG29YURP",
+   "ath": 19,
+   "d": "#LP9CY8QVC",
+   "dth": 19,
+   "dur": 180,
+   "o": 138,
+   "p": 89,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#8PG29YURP",
+   "ath": 19,
+   "d": "#G0LQ2LG0V",
+   "dth": 19,
+   "dur": 180,
+   "o": 139,
+   "p": 83,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#80YRRUQLP",
+   "ath": 19,
+   "d": "#2RURUPCU",
+   "dth": 19,
+   "dur": 127,
+   "o": 140,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#80YRRUQLP",
+   "ath": 19,
+   "d": "#QCU8909Y8",
+   "dth": 19,
+   "dur": 107,
+   "o": 141,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9GLR900VU",
+   "ath": 19,
+   "d": "#LQU0UJGG8",
+   "dth": 19,
+   "dur": 180,
+   "o": 142,
+   "p": 84,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#9GLR900VU",
+   "ath": 19,
+   "d": "#UQ0G82JP",
+   "dth": 19,
+   "dur": 152,
+   "o": 143,
+   "p": 73,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#88V92U8J",
+   "ath": 19,
+   "d": "#VYGQV9P8",
+   "dth": 19,
+   "dur": 125,
+   "o": 144,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#88V92U8J",
+   "ath": 19,
+   "d": "#GGP0UJP8",
+   "dth": 19,
+   "dur": 144,
+   "o": 145,
+   "p": 75,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1767,7 +1877,7 @@
  },
  "end": "20261214T191850.000Z",
  "opponent": {
-  "destruction": 98.666664,
+  "destruction": 99.155556,
   "members": [
    {
     "name": "GMoney",
@@ -2041,7 +2151,7 @@
    }
   ],
   "name": "Shadow ¥ Legacy",
-  "stars": 126,
+  "stars": 129,
   "tag": "#JGR20PL"
  },
  "start": "20261213T191850.000Z",
