@@ -626,6 +626,39 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#GP0V88GL",
+   "ath": 19,
+   "d": "#2UJ8RRGUP",
+   "dth": 19,
+   "dur": 131,
+   "o": 58,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GP0V88GL",
+   "ath": 19,
+   "d": "#LR9GJVJQ2",
+   "dth": 19,
+   "dur": 180,
+   "o": 59,
+   "p": 95,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2PG2PQV9V",
+   "ath": 19,
+   "d": "#V9GQYUCJ",
+   "dth": 19,
+   "dur": 95,
+   "o": 60,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -879,7 +912,7 @@
  },
  "end": "20261215T210620.000Z",
  "opponent": {
-  "destruction": 79.4,
+  "destruction": 84.4,
   "members": [
    {
     "name": "OCM",
@@ -1123,7 +1156,7 @@
    }
   ],
   "name": "Furia Española",
-  "stars": 95,
+  "stars": 101,
   "tag": "#2LLL228"
  },
  "start": "20261214T210620.000Z",

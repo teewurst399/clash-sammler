@@ -1033,6 +1033,39 @@
    "p": 55,
    "s": 1,
    "side": "clan"
+  },
+  {
+   "a": "#PQVQ0C2Q",
+   "ath": 19,
+   "d": "#82VJY8R8C",
+   "dth": 19,
+   "dur": 126,
+   "o": 95,
+   "p": 72,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#YVJP2J90J",
+   "ath": 19,
+   "d": "#YRLLGLQU",
+   "dth": 19,
+   "dur": 102,
+   "o": 96,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YVJP2J90J",
+   "ath": 19,
+   "d": "#2JR8QL9PR",
+   "dth": 19,
+   "dur": 124,
+   "o": 97,
+   "p": 89,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1226,7 +1259,7 @@
  },
  "end": "20261215T100400.000Z",
  "opponent": {
-  "destruction": 97.73333,
+  "destruction": 98.1,
   "members": [
    {
     "name": "牛津博士",
@@ -1410,7 +1443,7 @@
    }
   ],
   "name": "众神",
-  "stars": 82,
+  "stars": 83,
   "tag": "#2PGCURVRL"
  },
  "start": "20261214T100400.000Z",

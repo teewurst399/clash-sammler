@@ -692,6 +692,28 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#92Q92RY0P",
+   "ath": 19,
+   "d": "#LRGL8RCQG",
+   "dth": 19,
+   "dur": 132,
+   "o": 64,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#92Q92RY0P",
+   "ath": 19,
+   "d": "#LUU28VY2",
+   "dth": 19,
+   "dur": 127,
+   "o": 65,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -975,7 +997,7 @@
  },
  "end": "20261215T202752.000Z",
  "opponent": {
-  "destruction": 77.155556,
+  "destruction": 81.6,
   "members": [
    {
     "name": "ALT <<BASIM>>",
@@ -1249,7 +1271,7 @@
    }
   ],
   "name": "rapid fire",
-  "stars": 103,
+  "stars": 109,
   "tag": "#LPC0G9U"
  },
  "start": "20261214T202752.000Z",

@@ -120,11 +120,187 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#QPVR0P2JJ",
+   "ath": 19,
+   "d": "#2RRV98GYC",
+   "dth": 19,
+   "dur": 135,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2RRV98GYC",
+   "ath": 19,
+   "d": "#PVVQPGRQL",
+   "dth": 19,
+   "dur": 167,
+   "o": 13,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YPGGJGUJY",
+   "ath": 19,
+   "d": "#J2RUY9LV",
+   "dth": 19,
+   "dur": 90,
+   "o": 14,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QPVR0P2JJ",
+   "ath": 19,
+   "d": "#CYY22JGV",
+   "dth": 19,
+   "dur": 153,
+   "o": 15,
+   "p": 98,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#9Y0R0QC2",
+   "ath": 19,
+   "d": "#L92U2GG8C",
+   "dth": 19,
+   "dur": 110,
+   "o": 16,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#G2L2PUC0L",
+   "ath": 19,
+   "d": "#CYY22JGV",
+   "dth": 19,
+   "dur": 139,
+   "o": 17,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2RRV98GYC",
+   "ath": 19,
+   "d": "#YL2C8QYGU",
+   "dth": 19,
+   "dur": 144,
+   "o": 18,
+   "p": 98,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#YPGGJGUJY",
+   "ath": 19,
+   "d": "#G0JVP2G80",
+   "dth": 19,
+   "dur": 98,
+   "o": 19,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#G2L2PUC0L",
+   "ath": 19,
+   "d": "#2QCYU8C2G",
+   "dth": 19,
+   "dur": 130,
+   "o": 20,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9Y0R0QC2",
+   "ath": 19,
+   "d": "#QUULPQ209",
+   "dth": 19,
+   "dur": 101,
+   "o": 21,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YG080YJ0Q",
+   "ath": 19,
+   "d": "#PVCQ2QCC",
+   "dth": 19,
+   "dur": 159,
+   "o": 22,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PCRQ8UGJL",
+   "ath": 19,
+   "d": "#889J008P0",
+   "dth": 19,
+   "dur": 143,
+   "o": 23,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#CQC0QRJ0",
+   "ath": 19,
+   "d": "#LGGQL82LG",
+   "dth": 19,
+   "dur": 127,
+   "o": 24,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#CQC0QRJ0",
+   "ath": 19,
+   "d": "#PJ0C9R00U",
+   "dth": 19,
+   "dur": 117,
+   "o": 25,
+   "p": 93,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#LR9JU8090",
+   "ath": 19,
+   "d": "#YL2C8QYGU",
+   "dth": 19,
+   "dur": 134,
+   "o": 26,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LR9JU8090",
+   "ath": 19,
+   "d": "#GYCGURCYV",
+   "dth": 19,
+   "dur": 135,
+   "o": 27,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 12.755555,
+  "destruction": 19.422222,
   "members": [
    {
     "name": "FL • Cedax",
@@ -398,12 +574,12 @@
    }
   ],
   "name": "Obstgarten",
-  "stars": 16,
+  "stars": 25,
   "tag": "#2U08QGR9U"
  },
  "end": "20261215T211312.000Z",
  "opponent": {
-  "destruction": 11.111111,
+  "destruction": 35.4,
   "members": [
    {
     "name": "triệu tuấn khai",
@@ -677,7 +853,7 @@
    }
   ],
   "name": "Quê hương tôi",
-  "stars": 15,
+  "stars": 46,
   "tag": "#G988YGUU"
  },
  "start": "20261214T211312.000Z",

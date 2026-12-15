@@ -670,6 +670,28 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#8YGC02Q88",
+   "ath": 19,
+   "d": "#8LVUR0JPQ",
+   "dth": 19,
+   "dur": 118,
+   "o": 62,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8YGC02Q88",
+   "ath": 19,
+   "d": "#UQVVJQJ0",
+   "dth": 19,
+   "dur": 121,
+   "o": 63,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -923,7 +945,7 @@
  },
  "end": "20261215T201150.000Z",
  "opponent": {
-  "destruction": 71.7,
+  "destruction": 74.7,
   "members": [
    {
     "name": "Cinnamon",
@@ -1167,7 +1189,7 @@
    }
   ],
   "name": "!OstatniBastion",
-  "stars": 82,
+  "stars": 87,
   "tag": "#2G2GLJ800"
  },
  "start": "20261214T201150.000Z",

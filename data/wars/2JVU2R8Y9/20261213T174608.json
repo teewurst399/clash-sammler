@@ -296,6 +296,28 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#LUP0QC98",
+   "ath": 19,
+   "d": "#9RYCR0CV8",
+   "dth": 19,
+   "dur": 105,
+   "o": 28,
+   "p": 80,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#LUP0QC98",
+   "ath": 19,
+   "d": "#CGRUP2R0",
+   "dth": 19,
+   "dur": 85,
+   "o": 29,
+   "p": 56,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -459,7 +481,7 @@
  },
  "end": "20261215T164608.000Z",
  "opponent": {
-  "destruction": 24.24,
+  "destruction": 29.68,
   "members": [
    {
     "name": "EDU",
@@ -613,7 +635,7 @@
    }
   ],
   "name": "OS EXCLUÍDOS",
-  "stars": 18,
+  "stars": 22,
   "tag": "#G8QYJ2QC"
  },
  "start": "20261214T164608.000Z",
