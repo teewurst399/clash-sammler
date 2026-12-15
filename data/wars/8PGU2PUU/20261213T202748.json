@@ -923,11 +923,165 @@
    "p": 69,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#8GRPQVPP",
+   "ath": 19,
+   "d": "#VLY8G9C8",
+   "dth": 19,
+   "dur": 116,
+   "o": 85,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9QULRJYUC",
+   "ath": 18,
+   "d": "#YLJPQVLP",
+   "dth": 19,
+   "dur": 180,
+   "o": 86,
+   "p": 87,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#2U2PYQY9Q",
+   "ath": 19,
+   "d": "#28GYQPPG9",
+   "dth": 19,
+   "dur": 128,
+   "o": 87,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2U2PYQY9Q",
+   "ath": 19,
+   "d": "#8VV2U0GCL",
+   "dth": 19,
+   "dur": 128,
+   "o": 88,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#P02P8JV2G",
+   "ath": 19,
+   "d": "#Y9CRY2Q0",
+   "dth": 19,
+   "dur": 97,
+   "o": 89,
+   "p": 80,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#P02P8JV2G",
+   "ath": 19,
+   "d": "#URVRQ20Q",
+   "dth": 19,
+   "dur": 96,
+   "o": 90,
+   "p": 60,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#YJU82P99L",
+   "ath": 19,
+   "d": "#Y9CRY2Q0",
+   "dth": 19,
+   "dur": 58,
+   "o": 91,
+   "p": 42,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#YJU82P99L",
+   "ath": 19,
+   "d": "#URVRQ20Q",
+   "dth": 19,
+   "dur": 55,
+   "o": 92,
+   "p": 25,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#GR28UJGCV",
+   "ath": 19,
+   "d": "#Y9CRY2Q0",
+   "dth": 19,
+   "dur": 131,
+   "o": 93,
+   "p": 86,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#GR28UJGCV",
+   "ath": 19,
+   "d": "#URVRQ20Q",
+   "dth": 19,
+   "dur": 177,
+   "o": 94,
+   "p": 92,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#9PY08YCVL",
+   "ath": 19,
+   "d": "#QVU8LJ2C2",
+   "dth": 19,
+   "dur": 96,
+   "o": 95,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9PY08YCVL",
+   "ath": 19,
+   "d": "#UVL0PR0U",
+   "dth": 19,
+   "dur": 180,
+   "o": 96,
+   "p": 63,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#LPPCUP8L9",
+   "ath": 19,
+   "d": "#882VG8VG",
+   "dth": 19,
+   "dur": 150,
+   "o": 97,
+   "p": 87,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#LPPCUP8L9",
+   "ath": 19,
+   "d": "#GCPR0URLC",
+   "dth": 19,
+   "dur": 180,
+   "o": 98,
+   "p": 69,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 72.48572,
+  "destruction": 86.48572,
   "members": [
    {
     "name": "Platanium",
@@ -1141,7 +1295,7 @@
    }
   ],
   "name": "Warriors!",
-  "stars": 74,
+  "stars": 88,
   "tag": "#8PGU2PUU"
  },
  "end": "20261215T192748.000Z",

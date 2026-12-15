@@ -769,11 +769,44 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#9Y2LLUYY0",
+   "ath": 19,
+   "d": "#YGYLRVRL",
+   "dth": 19,
+   "dur": 153,
+   "o": 71,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9Y2LLUYY0",
+   "ath": 19,
+   "d": "#PR8CRGLCU",
+   "dth": 19,
+   "dur": 134,
+   "o": 72,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YGYLRVRL",
+   "ath": 19,
+   "d": "#9Y2LLUYY0",
+   "dth": 19,
+   "dur": 142,
+   "o": 73,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 59.2,
+  "destruction": 61.7,
   "members": [
    {
     "name": "EG⚡️KING",
@@ -1017,12 +1050,12 @@
    }
   ],
   "name": "Get Cooked!",
-  "stars": 68,
+  "stars": 71,
   "tag": "#2J922VYQ0"
  },
  "end": "20261215T191740.000Z",
  "opponent": {
-  "destruction": 99.2,
+  "destruction": 99.5,
   "members": [
    {
     "name": "erfan",
@@ -1266,7 +1299,7 @@
    }
   ],
   "name": "Mega persian",
-  "stars": 115,
+  "stars": 117,
   "tag": "#L0QYU8GG"
  },
  "start": "20261214T191740.000Z",

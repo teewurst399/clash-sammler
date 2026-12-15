@@ -604,11 +604,121 @@
    "p": 99,
    "s": 2,
    "side": "clan"
+  },
+  {
+   "a": "#8VR88RJ8",
+   "ath": 19,
+   "d": "#9CC2YGGY",
+   "dth": 19,
+   "dur": 146,
+   "o": 56,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GG2V8G28",
+   "ath": 19,
+   "d": "#YGQJ8JVJ",
+   "dth": 19,
+   "dur": 150,
+   "o": 57,
+   "p": 92,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#GG2V8G28",
+   "ath": 19,
+   "d": "#PG9R9UR2",
+   "dth": 19,
+   "dur": 177,
+   "o": 58,
+   "p": 74,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#QUR20CLG",
+   "ath": 19,
+   "d": "#YGQJ8JVJ",
+   "dth": 19,
+   "dur": 180,
+   "o": 59,
+   "p": 92,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#9CC2YGGY",
+   "ath": 19,
+   "d": "#YCQGJUVU2",
+   "dth": 19,
+   "dur": 98,
+   "o": 60,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9CC2YGGY",
+   "ath": 19,
+   "d": "#2LQ9ULCLG",
+   "dth": 19,
+   "dur": 120,
+   "o": 61,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Y9VRUCJLQ",
+   "ath": 19,
+   "d": "#GC0LCUQVJ",
+   "dth": 19,
+   "dur": 157,
+   "o": 62,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Y9VRUCJLQ",
+   "ath": 19,
+   "d": "#22G9VUQ80",
+   "dth": 19,
+   "dur": 180,
+   "o": 63,
+   "p": 78,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#JL2YC99Q",
+   "ath": 19,
+   "d": "#YGQJ8JVJ",
+   "dth": 19,
+   "dur": 155,
+   "o": 64,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#JL2YC99Q",
+   "ath": 19,
+   "d": "#2QLJC00JG",
+   "dth": 19,
+   "dur": 104,
+   "o": 65,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 36.45,
+  "destruction": 39.5,
   "members": [
    {
     "name": "Gsälzbrot",
@@ -852,12 +962,12 @@
    }
   ],
   "name": "headstart",
-  "stars": 39,
+  "stars": 45,
   "tag": "#RLQC8QQY"
  },
  "end": "20261215T205840.000Z",
  "opponent": {
-  "destruction": 77.45,
+  "destruction": 86.8,
   "members": [
    {
     "name": ".:raket6:.",
@@ -1101,7 +1211,7 @@
    }
   ],
   "name": "RoyalGhosts",
-  "stars": 92,
+  "stars": 103,
   "tag": "#22YLV90LJ"
  },
  "start": "20261214T205840.000Z",
