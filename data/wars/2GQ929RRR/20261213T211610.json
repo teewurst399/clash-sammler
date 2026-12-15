@@ -1242,6 +1242,72 @@
    "p": 91,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#JY28C8QL",
+   "ath": 19,
+   "d": "#PG80U0UU",
+   "dth": 19,
+   "dur": 102,
+   "o": 114,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#JY28C8QL",
+   "ath": 19,
+   "d": "#28Q8RUC2Q",
+   "dth": 19,
+   "dur": 106,
+   "o": 115,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2GCC0U80",
+   "ath": 19,
+   "d": "#JLPCQVQC",
+   "dth": 19,
+   "dur": 141,
+   "o": 116,
+   "p": 91,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#22GG00QYJ",
+   "ath": 19,
+   "d": "#20P029Y0R",
+   "dth": 19,
+   "dur": 164,
+   "o": 117,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#VQJ080JP",
+   "ath": 19,
+   "d": "#LRPJLGY8",
+   "dth": 19,
+   "dur": 144,
+   "o": 118,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#VQJ080JP",
+   "ath": 19,
+   "d": "#JLPCQVQC",
+   "dth": 19,
+   "dur": 164,
+   "o": 119,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1495,7 +1561,7 @@
  },
  "end": "20261215T201610.000Z",
  "opponent": {
-  "destruction": 99.75,
+  "destruction": 100.0,
   "members": [
    {
     "name": "lustucru",
@@ -1739,7 +1805,7 @@
    }
   ],
   "name": "WestLife",
-  "stars": 118,
+  "stars": 120,
   "tag": "#QR8RQJGV"
  },
  "start": "20261214T201610.000Z",

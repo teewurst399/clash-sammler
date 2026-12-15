@@ -670,11 +670,99 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#PQGCP9QP",
+   "ath": 18,
+   "d": "#9JL2VRUY",
+   "dth": 15,
+   "dur": 139,
+   "o": 62,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#220QCYVL0",
+   "ath": 19,
+   "d": "#P08LVGR0U",
+   "dth": 19,
+   "dur": 180,
+   "o": 63,
+   "p": 97,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#8C8V0CCCG",
+   "ath": 19,
+   "d": "#2VRL8RQ9Y",
+   "dth": 18,
+   "dur": 180,
+   "o": 64,
+   "p": 99,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#QJ9CYPGG2",
+   "ath": 19,
+   "d": "#2VRL8RQ9Y",
+   "dth": 18,
+   "dur": 31,
+   "o": 65,
+   "p": 14,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#QJ9CYPGG2",
+   "ath": 19,
+   "d": "#2UGC2GPL",
+   "dth": 18,
+   "dur": 12,
+   "o": 66,
+   "p": 17,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#RP9GLQLGL",
+   "ath": 13,
+   "d": "#GCPLCQC8R",
+   "dth": 13,
+   "dur": 180,
+   "o": 67,
+   "p": 92,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#R0U9JJUGU",
+   "ath": 15,
+   "d": "#LVVU2RGQR",
+   "dth": 15,
+   "dur": 173,
+   "o": 68,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LJQY0R89G",
+   "ath": 19,
+   "d": "#P08LVGR0U",
+   "dth": 19,
+   "dur": 180,
+   "o": 69,
+   "p": 99,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 92.22857,
+  "destruction": 96.88571,
   "members": [
    {
     "name": "Engelmacher",
@@ -888,12 +976,12 @@
    }
   ],
   "name": "Alphazone",
-  "stars": 95,
+  "stars": 100,
   "tag": "#2YCUCPCC0"
  },
  "end": "20261215T203859.000Z",
  "opponent": {
-  "destruction": 53.771427,
+  "destruction": 56.6,
   "members": [
    {
     "name": "سرايا العرين",
@@ -1107,7 +1195,7 @@
    }
   ],
   "name": "OMAN CROWN",
-  "stars": 56,
+  "stars": 58,
   "tag": "#2R0PCRCC0"
  },
  "start": "20261214T203859.000Z",

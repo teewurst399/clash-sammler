@@ -1099,11 +1099,44 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#8LGL8CP00",
+   "ath": 19,
+   "d": "#20JR2QPRP",
+   "dth": 19,
+   "dur": 104,
+   "o": 101,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2Y0YJ0UJY",
+   "ath": 19,
+   "d": "#20YQUU0PG",
+   "dth": 19,
+   "dur": 11,
+   "o": 102,
+   "p": 21,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#2Y0YJ0UJY",
+   "ath": 19,
+   "d": "#LYY00VR8",
+   "dth": 19,
+   "dur": 23,
+   "o": 103,
+   "p": 17,
+   "s": 1,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 99.942856,
+  "destruction": 100.0,
   "members": [
    {
     "name": "pAx",
@@ -1317,7 +1350,7 @@
    }
   ],
   "name": "FruchtLabor III",
-  "stars": 104,
+  "stars": 105,
   "tag": "#2RGV2UQY9"
  },
  "end": "20261215T203049.000Z",

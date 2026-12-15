@@ -725,6 +725,94 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#2PR82PJCL",
+   "ath": 19,
+   "d": "#G9RQCLJQ",
+   "dth": 19,
+   "dur": 180,
+   "o": 67,
+   "p": 85,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#YPLPQGY2L",
+   "ath": 19,
+   "d": "#28GV882G2",
+   "dth": 19,
+   "dur": 40,
+   "o": 68,
+   "p": 53,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#P89Q90YYC",
+   "ath": 19,
+   "d": "#990VQR2U9",
+   "dth": 19,
+   "dur": 33,
+   "o": 69,
+   "p": 27,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#P89Q90YYC",
+   "ath": 19,
+   "d": "#9LYRCRYG",
+   "dth": 19,
+   "dur": 10,
+   "o": 70,
+   "p": 2,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#G80CV9CPU",
+   "ath": 19,
+   "d": "#YC2CYPL8Q",
+   "dth": 19,
+   "dur": 128,
+   "o": 71,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#U2JPGRL",
+   "ath": 19,
+   "d": "#28GV882G2",
+   "dth": 19,
+   "dur": 93,
+   "o": 72,
+   "p": 85,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#YPLPQGY2L",
+   "ath": 19,
+   "d": "#990VQR2U9",
+   "dth": 19,
+   "dur": 16,
+   "o": 73,
+   "p": 13,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#28GV882G2",
+   "ath": 19,
+   "d": "#PCQGQ9YJ",
+   "dth": 19,
+   "dur": 85,
+   "o": 74,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -888,7 +976,7 @@
  },
  "end": "20261215T190238.000Z",
  "opponent": {
-  "destruction": 83.32,
+  "destruction": 87.32,
   "members": [
    {
     "name": "Ulisse",
@@ -1042,7 +1130,7 @@
    }
   ],
   "name": "ParaBellum",
-  "stars": 61,
+  "stars": 64,
   "tag": "#2PV9RCJLY"
  },
  "start": "20261214T190238.000Z",

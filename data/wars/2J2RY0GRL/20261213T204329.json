@@ -945,6 +945,138 @@
    "p": 62,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#L0Q0QLRCC",
+   "ath": 19,
+   "d": "#PR8LG8G9",
+   "dth": 19,
+   "dur": 180,
+   "o": 87,
+   "p": 98,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#P2Q08U2RQ",
+   "ath": 19,
+   "d": "#QC0CPVRJ9",
+   "dth": 19,
+   "dur": 101,
+   "o": 88,
+   "p": 85,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#C00JJ20U",
+   "ath": 19,
+   "d": "#PUU2RVRUG",
+   "dth": 19,
+   "dur": 179,
+   "o": 89,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#92YJRYPJ2",
+   "ath": 19,
+   "d": "#LGY09QLY8",
+   "dth": 19,
+   "dur": 94,
+   "o": 90,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#229GG8LLG",
+   "ath": 19,
+   "d": "#PYQRQJQ8",
+   "dth": 19,
+   "dur": 150,
+   "o": 91,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#229GG8LLG",
+   "ath": 19,
+   "d": "#8R0YPYQP2",
+   "dth": 19,
+   "dur": 140,
+   "o": 92,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PUU2RVRUG",
+   "ath": 19,
+   "d": "#PYQRQJQ8",
+   "dth": 19,
+   "dur": 12,
+   "o": 93,
+   "p": 50,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#PUU2RVRUG",
+   "ath": 19,
+   "d": "#8R0YPYQP2",
+   "dth": 19,
+   "dur": 12,
+   "o": 94,
+   "p": 51,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#8CULUCQQ",
+   "ath": 19,
+   "d": "#PR8LG8G9",
+   "dth": 19,
+   "dur": 163,
+   "o": 95,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#L9CRVCQ9",
+   "ath": 19,
+   "d": "#2VLP89P8U",
+   "dth": 19,
+   "dur": 102,
+   "o": 96,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8CULUCQQ",
+   "ath": 19,
+   "d": "#QC0CPVRJ9",
+   "dth": 19,
+   "dur": 118,
+   "o": 97,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PJRYPRUU",
+   "ath": 19,
+   "d": "#PYQRQJQ8",
+   "dth": 19,
+   "dur": 103,
+   "o": 98,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
@@ -1168,7 +1300,7 @@
  },
  "end": "20261215T194329.000Z",
  "opponent": {
-  "destruction": 98.11429,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Achilles",
@@ -1382,7 +1514,7 @@
    }
   ],
   "name": "Die Königlichen",
-  "stars": 100,
+  "stars": 105,
   "tag": "#CUJRLRYP"
  },
  "start": "20261214T194329.000Z",

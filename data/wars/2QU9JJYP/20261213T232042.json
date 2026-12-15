@@ -626,6 +626,72 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#G82JJG8Y8",
+   "ath": 19,
+   "d": "#98LG28G8C",
+   "dth": 19,
+   "dur": 116,
+   "o": 58,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#G82JJG8Y8",
+   "ath": 19,
+   "d": "#9RYY8P2Q",
+   "dth": 19,
+   "dur": 141,
+   "o": 59,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9U0Y0QCYR",
+   "ath": 19,
+   "d": "#2LGV9G8P",
+   "dth": 19,
+   "dur": 8,
+   "o": 60,
+   "p": 11,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#9U0Y0QCYR",
+   "ath": 19,
+   "d": "#8V92UPG9L",
+   "dth": 19,
+   "dur": 10,
+   "o": 61,
+   "p": 15,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#QULCG2Y2C",
+   "ath": 19,
+   "d": "#LG2JYG8RC",
+   "dth": 19,
+   "dur": 4,
+   "o": 62,
+   "p": 8,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#QULCG2Y2C",
+   "ath": 19,
+   "d": "#QV829Q0P",
+   "dth": 19,
+   "dur": 15,
+   "o": 63,
+   "p": 15,
+   "s": 1,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -819,7 +885,7 @@
  },
  "end": "20261215T222042.000Z",
  "opponent": {
-  "destruction": 99.8,
+  "destruction": 100.0,
   "members": [
    {
     "name": "TyRox",
@@ -1003,7 +1069,7 @@
    }
   ],
   "name": "Lotus",
-  "stars": 89,
+  "stars": 90,
   "tag": "#2C0C2V80R"
  },
  "start": "20261214T222042.000Z",
