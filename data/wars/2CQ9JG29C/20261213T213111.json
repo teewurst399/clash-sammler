@@ -714,6 +714,39 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#8VGUGCL8Q",
+   "ath": 19,
+   "d": "#CL98GL8G",
+   "dth": 19,
+   "dur": 142,
+   "o": 66,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8YV9VJLG",
+   "ath": 19,
+   "d": "#YCYCRCGLR",
+   "dth": 17,
+   "dur": 70,
+   "o": 67,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#UJPCPRUP",
+   "ath": 19,
+   "d": "#29UJPR2YC",
+   "dth": 19,
+   "dur": 180,
+   "o": 68,
+   "p": 85,
+   "s": 1,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -907,7 +940,7 @@
  },
  "end": "20261215T203111.000Z",
  "opponent": {
-  "destruction": 93.333336,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Matheus",
@@ -1091,7 +1124,7 @@
    }
   ],
   "name": "WAR RIDERSHORSE",
-  "stars": 84,
+  "stars": 90,
   "tag": "#9LL98YLG"
  },
  "start": "20261214T203111.000Z",

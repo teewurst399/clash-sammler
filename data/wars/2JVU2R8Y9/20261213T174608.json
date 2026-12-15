@@ -472,11 +472,44 @@
    "p": 71,
    "s": 1,
    "side": "gegner"
+  },
+  {
+   "a": "#CGRUP2R0",
+   "ath": 19,
+   "d": "#CPR082RV",
+   "dth": 17,
+   "dur": 82,
+   "o": 44,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LQPC9V98Y",
+   "ath": 19,
+   "d": "#90YJCCYV2",
+   "dth": 19,
+   "dur": 135,
+   "o": 45,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LQPC9V98Y",
+   "ath": 19,
+   "d": "#9JR0G0Q0C",
+   "dth": 19,
+   "dur": 104,
+   "o": 46,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 91.4,
+  "destruction": 100.0,
   "members": [
    {
     "name": "R A B B I",
@@ -630,7 +663,7 @@
    }
   ],
   "name": "HolzFrucht",
-  "stars": 68,
+  "stars": 75,
   "tag": "#2JVU2R8Y9"
  },
  "end": "20261215T164608.000Z",
