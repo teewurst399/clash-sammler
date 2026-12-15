@@ -934,11 +934,88 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#2QCUYRL00",
+   "ath": 19,
+   "d": "#9GJJPRRQJ",
+   "dth": 19,
+   "dur": 129,
+   "o": 86,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8VGPVP2V",
+   "ath": 19,
+   "d": "#YY8JCJQL",
+   "dth": 19,
+   "dur": 127,
+   "o": 87,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8VGPVP2V",
+   "ath": 19,
+   "d": "#28GCRC098",
+   "dth": 19,
+   "dur": 130,
+   "o": 88,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9829GG8UL",
+   "ath": 19,
+   "d": "#9Y9VLGGY8",
+   "dth": 19,
+   "dur": 100,
+   "o": 89,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PL8RG099Q",
+   "ath": 19,
+   "d": "#8G9282QYG",
+   "dth": 19,
+   "dur": 140,
+   "o": 90,
+   "p": 79,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#PL8RG099Q",
+   "ath": 19,
+   "d": "#QLY0UCP0R",
+   "dth": 19,
+   "dur": 178,
+   "o": 91,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9829GG8UL",
+   "ath": 19,
+   "d": "#L9Q90RPU2",
+   "dth": 19,
+   "dur": 81,
+   "o": 92,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 96.975,
+  "destruction": 100.0,
   "members": [
    {
     "name": "SRG⭐️Leo",
@@ -1182,12 +1259,12 @@
    }
   ],
   "name": "Throne_of_SRG",
-  "stars": 115,
+  "stars": 120,
   "tag": "#2CU98J0CU"
  },
  "end": "20261215T180220.000Z",
  "opponent": {
-  "destruction": 90.0,
+  "destruction": 99.475,
   "members": [
    {
     "name": "BB •Nico•",
@@ -1431,7 +1508,7 @@
    }
   ],
   "name": "BrawlerBaller",
-  "stars": 108,
+  "stars": 119,
   "tag": "#2GCRL8L8L"
  },
  "start": "20261214T180220.000Z",
