@@ -593,6 +593,28 @@
    "p": 89,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#QJLURL09G",
+   "ath": 19,
+   "d": "#YGYLRVRL",
+   "dth": 19,
+   "dur": 110,
+   "o": 55,
+   "p": 91,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#QJLURL09G",
+   "ath": 19,
+   "d": "#QJUYR9VV",
+   "dth": 19,
+   "dur": 110,
+   "o": 56,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -846,7 +868,7 @@
  },
  "end": "20261215T191740.000Z",
  "opponent": {
-  "destruction": 87.05,
+  "destruction": 91.825,
   "members": [
    {
     "name": "erfan",
@@ -1090,7 +1112,7 @@
    }
   ],
   "name": "Mega persian",
-  "stars": 101,
+  "stars": 106,
   "tag": "#L0QYU8GG"
  },
  "start": "20261214T191740.000Z",

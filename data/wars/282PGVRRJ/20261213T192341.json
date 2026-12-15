@@ -670,6 +670,28 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#J00CPCJ",
+   "ath": 19,
+   "d": "#GJQYYUR8V",
+   "dth": 19,
+   "dur": 120,
+   "o": 62,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8Y0PYR90Q",
+   "ath": 19,
+   "d": "#PY89UPY92",
+   "dth": 19,
+   "dur": 103,
+   "o": 63,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -863,7 +885,7 @@
  },
  "end": "20261215T182341.000Z",
  "opponent": {
-  "destruction": 94.0,
+  "destruction": 94.76667,
   "members": [
    {
     "name": "neiltownwar",
@@ -1047,7 +1069,7 @@
    }
   ],
   "name": "Gold Bush",
-  "stars": 80,
+  "stars": 83,
   "tag": "#PCG2Y0UL"
  },
  "start": "20261214T182341.000Z",

@@ -714,11 +714,44 @@
    "p": 99,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#QG9QGVQPG",
+   "ath": 19,
+   "d": "#LVL8LYUQU",
+   "dth": 19,
+   "dur": 158,
+   "o": 66,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#U0GQRG29",
+   "ath": 19,
+   "d": "#PGVLYCJVU",
+   "dth": 19,
+   "dur": 165,
+   "o": 67,
+   "p": 97,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#U0GQRG29",
+   "ath": 19,
+   "d": "#22VCRVLPL",
+   "dth": 19,
+   "dur": 156,
+   "o": 68,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 76.4,
+  "destruction": 81.325,
   "members": [
    {
     "name": "Agent Hulk",
@@ -962,12 +995,12 @@
    }
   ],
   "name": "FruchtLabor II",
-  "stars": 89,
+  "stars": 94,
   "tag": "#2GQ929RRR"
  },
  "end": "20261215T201610.000Z",
  "opponent": {
-  "destruction": 74.475,
+  "destruction": 74.625,
   "members": [
    {
     "name": "lustucru",
@@ -1211,7 +1244,7 @@
    }
   ],
   "name": "WestLife",
-  "stars": 86,
+  "stars": 87,
   "tag": "#QR8RQJGV"
  },
  "start": "20261214T201610.000Z",
