@@ -824,6 +824,138 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#2C2Q0RCL",
+   "ath": 19,
+   "d": "#PJC9VU2UG",
+   "dth": 19,
+   "dur": 135,
+   "o": 76,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#20CUV2PQJ",
+   "ath": 19,
+   "d": "#GCC8LVL",
+   "dth": 19,
+   "dur": 165,
+   "o": 77,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2C2Q0RCL",
+   "ath": 19,
+   "d": "#LUGPYLUP",
+   "dth": 19,
+   "dur": 139,
+   "o": 78,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#20CUV2PQJ",
+   "ath": 19,
+   "d": "#LCC8CCGCY",
+   "dth": 19,
+   "dur": 27,
+   "o": 79,
+   "p": 14,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#2YG098U0",
+   "ath": 19,
+   "d": "#2UQP90UGP",
+   "dth": 19,
+   "dur": 38,
+   "o": 80,
+   "p": 32,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#LRLVV0P",
+   "ath": 19,
+   "d": "#9C8UU2YG2",
+   "dth": 19,
+   "dur": 18,
+   "o": 81,
+   "p": 12,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#LRLVV0P",
+   "ath": 19,
+   "d": "#2UQP90UGP",
+   "dth": 19,
+   "dur": 30,
+   "o": 82,
+   "p": 33,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#2YG098U0",
+   "ath": 19,
+   "d": "#20CUV2PQJ",
+   "dth": 19,
+   "dur": 60,
+   "o": 83,
+   "p": 44,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#Y02PQCJPV",
+   "ath": 19,
+   "d": "#9C8UU2YG2",
+   "dth": 19,
+   "dur": 32,
+   "o": 84,
+   "p": 17,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#Y02PQCJPV",
+   "ath": 19,
+   "d": "#20CUV2PQJ",
+   "dth": 19,
+   "dur": 19,
+   "o": 85,
+   "p": 14,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#8QCC82C28",
+   "ath": 19,
+   "d": "#9C8UU2YG2",
+   "dth": 19,
+   "dur": 35,
+   "o": 86,
+   "p": 21,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#8QCC82C28",
+   "ath": 19,
+   "d": "#20CUV2PQJ",
+   "dth": 19,
+   "dur": 29,
+   "o": 87,
+   "p": 16,
+   "s": 1,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
@@ -987,7 +1119,7 @@
  },
  "end": "20261215T200109.000Z",
  "opponent": {
-  "destruction": 98.56,
+  "destruction": 100.0,
   "members": [
    {
     "name": "ali almalky",
@@ -1141,7 +1273,7 @@
    }
   ],
   "name": "درع ابو فاضل",
-  "stars": 72,
+  "stars": 75,
   "tag": "#2QYUQQ92G"
  },
  "start": "20261214T200109.000Z",

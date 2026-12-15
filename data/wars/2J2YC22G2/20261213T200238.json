@@ -813,6 +813,61 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#990VQR2U9",
+   "ath": 19,
+   "d": "#LJ2YUJL2R",
+   "dth": 19,
+   "dur": 109,
+   "o": 75,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#990VQR2U9",
+   "ath": 19,
+   "d": "#L8LCQ0GG8",
+   "dth": 19,
+   "dur": 99,
+   "o": 76,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2G0J8VU2",
+   "ath": 19,
+   "d": "#28GV882G2",
+   "dth": 19,
+   "dur": 160,
+   "o": 77,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2G0J8VU2",
+   "ath": 19,
+   "d": "#990VQR2U9",
+   "dth": 19,
+   "dur": 151,
+   "o": 78,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#28GV882G2",
+   "ath": 19,
+   "d": "#G9RQCLJQ",
+   "dth": 19,
+   "dur": 127,
+   "o": 79,
+   "p": 85,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -976,7 +1031,7 @@
  },
  "end": "20261215T190238.000Z",
  "opponent": {
-  "destruction": 87.32,
+  "destruction": 95.32,
   "members": [
    {
     "name": "Ulisse",
@@ -1130,7 +1185,7 @@
    }
   ],
   "name": "ParaBellum",
-  "stars": 64,
+  "stars": 70,
   "tag": "#2PV9RCJLY"
  },
  "start": "20261214T190238.000Z",

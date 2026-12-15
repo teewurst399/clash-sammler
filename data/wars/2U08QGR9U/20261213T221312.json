@@ -1253,11 +1253,176 @@
    "p": 91,
    "s": 2,
    "side": "clan"
+  },
+  {
+   "a": "#PCY0LLCR2",
+   "ath": 19,
+   "d": "#292PCPYQU",
+   "dth": 19,
+   "dur": 42,
+   "o": 115,
+   "p": 13,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#QP8CRC9L",
+   "ath": 19,
+   "d": "#2PP0QR8C9",
+   "dth": 19,
+   "dur": 100,
+   "o": 116,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PCY0LLCR2",
+   "ath": 19,
+   "d": "#GR9QCPVC",
+   "dth": 19,
+   "dur": 120,
+   "o": 117,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2VPQ0LLV2",
+   "ath": 19,
+   "d": "#292PCPYQU",
+   "dth": 19,
+   "dur": 29,
+   "o": 118,
+   "p": 17,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#2VPQ0LLV2",
+   "ath": 19,
+   "d": "#GR9QCPVC",
+   "dth": 19,
+   "dur": 32,
+   "o": 119,
+   "p": 14,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#YQ8QGLPC",
+   "ath": 19,
+   "d": "#2VPQ0LLV2",
+   "dth": 19,
+   "dur": 118,
+   "o": 120,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YQ8QGLPC",
+   "ath": 19,
+   "d": "#2CCQ9R2YY",
+   "dth": 19,
+   "dur": 86,
+   "o": 121,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#292PCPYQU",
+   "ath": 19,
+   "d": "#8JCC0PR00",
+   "dth": 19,
+   "dur": 148,
+   "o": 122,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#292PCPYQU",
+   "ath": 19,
+   "d": "#8R028V",
+   "dth": 19,
+   "dur": 112,
+   "o": 123,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GR9QCPVC",
+   "ath": 19,
+   "d": "#Q2YYGCGG9",
+   "dth": 19,
+   "dur": 156,
+   "o": 124,
+   "p": 71,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#Q0PCL22U9",
+   "ath": 19,
+   "d": "#G2L2PUC0L",
+   "dth": 19,
+   "dur": 110,
+   "o": 125,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Q0PCL22U9",
+   "ath": 19,
+   "d": "#88J9J9RGC",
+   "dth": 19,
+   "dur": 113,
+   "o": 126,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QC0C0P2J",
+   "ath": 19,
+   "d": "#Q2YYGCGG9",
+   "dth": 19,
+   "dur": 88,
+   "o": 127,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QPVU09VYG",
+   "ath": 19,
+   "d": "#U0YYCCP9",
+   "dth": 19,
+   "dur": 122,
+   "o": 128,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QPVU09VYG",
+   "ath": 19,
+   "d": "#QQV092RRL",
+   "dth": 19,
+   "dur": 25,
+   "o": 129,
+   "p": 4,
+   "s": 1,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 87.8,
+  "destruction": 100.0,
   "members": [
    {
     "name": "FL • Cedax",
@@ -1531,7 +1696,7 @@
    }
   ],
   "name": "Obstgarten",
-  "stars": 116,
+  "stars": 135,
   "tag": "#2U08QGR9U"
  },
  "end": "20261215T211312.000Z",
