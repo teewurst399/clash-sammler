@@ -120,11 +120,110 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#GQUQYR9QC",
+   "ath": 19,
+   "d": "#2LGV9G8P",
+   "dth": 19,
+   "dur": 120,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GQUQYR9QC",
+   "ath": 19,
+   "d": "#20LURGJPC",
+   "dth": 19,
+   "dur": 108,
+   "o": 13,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8UCVJP88V",
+   "ath": 19,
+   "d": "#L8UGUGPCG",
+   "dth": 19,
+   "dur": 123,
+   "o": 14,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PV22Q9R8",
+   "ath": 19,
+   "d": "#Q9CJGYV9C",
+   "dth": 19,
+   "dur": 116,
+   "o": 15,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PV22Q9R8",
+   "ath": 19,
+   "d": "#P2V9RP0LU",
+   "dth": 19,
+   "dur": 129,
+   "o": 16,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9RYY8P2Q",
+   "ath": 19,
+   "d": "#GQUQYR9QC",
+   "dth": 19,
+   "dur": 90,
+   "o": 17,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9RYY8P2Q",
+   "ath": 19,
+   "d": "#PLGJ0LYL",
+   "dth": 19,
+   "dur": 106,
+   "o": 18,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GPP29GGL0",
+   "ath": 19,
+   "d": "#LG2JYG8RC",
+   "dth": 19,
+   "dur": 150,
+   "o": 19,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GPP29GGL0",
+   "ath": 19,
+   "d": "#QQUVV0PQP",
+   "dth": 19,
+   "dur": 165,
+   "o": 20,
+   "p": 92,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 13.333333,
+  "destruction": 26.666666,
   "members": [
    {
     "name": "Ben",
@@ -308,12 +407,12 @@
    }
   ],
   "name": "Confusion",
-  "stars": 12,
+  "stars": 24,
   "tag": "#2QU9JJYP"
  },
  "end": "20261215T222042.000Z",
  "opponent": {
-  "destruction": 23.333334,
+  "destruction": 39.733334,
   "members": [
    {
     "name": "TyRox",
@@ -497,7 +596,7 @@
    }
   ],
   "name": "Lotus",
-  "stars": 21,
+  "stars": 35,
   "tag": "#2C0C2V80R"
  },
  "start": "20261214T222042.000Z",
