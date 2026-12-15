@@ -846,11 +846,110 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#Q0R229UVC",
+   "ath": 18,
+   "d": "#P2Q08U2RQ",
+   "dth": 19,
+   "dur": 100,
+   "o": 78,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#JLR9UY0L",
+   "ath": 19,
+   "d": "#J9YJRUJU",
+   "dth": 19,
+   "dur": 135,
+   "o": 79,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q0R229UVC",
+   "ath": 18,
+   "d": "#YJ0UP0LV",
+   "dth": 18,
+   "dur": 97,
+   "o": 80,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#JLR9UY0L",
+   "ath": 19,
+   "d": "#22QQVVQP",
+   "dth": 19,
+   "dur": 160,
+   "o": 81,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LGVL8QYCG",
+   "ath": 19,
+   "d": "#PUU2RVRUG",
+   "dth": 19,
+   "dur": 118,
+   "o": 82,
+   "p": 87,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#Y2JVG2PP",
+   "ath": 19,
+   "d": "#98CLRPUJ0",
+   "dth": 19,
+   "dur": 90,
+   "o": 83,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Y2JVG2PP",
+   "ath": 19,
+   "d": "#9U8P002R2",
+   "dth": 19,
+   "dur": 108,
+   "o": 84,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YVLQLCJPG",
+   "ath": 19,
+   "d": "#PUU2RVRUG",
+   "dth": 19,
+   "dur": 155,
+   "o": 85,
+   "p": 94,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#L9CRVCQ9",
+   "ath": 19,
+   "d": "#QC0CPVRJ9",
+   "dth": 19,
+   "dur": 106,
+   "o": 86,
+   "p": 62,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 94.28571,
+  "destruction": 100.0,
   "members": [
    {
     "name": "PaPaPatrick",
@@ -1064,12 +1163,12 @@
    }
   ],
   "name": "Confusion II",
-  "stars": 99,
+  "stars": 105,
   "tag": "#2J2RY0GRL"
  },
  "end": "20261215T194329.000Z",
  "opponent": {
-  "destruction": 90.14286,
+  "destruction": 98.11429,
   "members": [
    {
     "name": "Achilles",
@@ -1283,7 +1382,7 @@
    }
   ],
   "name": "Die Königlichen",
-  "stars": 91,
+  "stars": 100,
   "tag": "#CUJRLRYP"
  },
  "start": "20261214T194329.000Z",

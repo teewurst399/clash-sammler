@@ -791,11 +791,55 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#YGQJ8JVJ",
+   "ath": 19,
+   "d": "#RVCVQY89",
+   "dth": 19,
+   "dur": 160,
+   "o": 73,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LJULJ2UJ",
+   "ath": 19,
+   "d": "#G9LQVP92",
+   "dth": 19,
+   "dur": 116,
+   "o": 74,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#P9G0C2U2",
+   "ath": 19,
+   "d": "#LQLU98P2Y",
+   "dth": 19,
+   "dur": 156,
+   "o": 75,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#P9G0C2U2",
+   "ath": 19,
+   "d": "#PLC9GRCQL",
+   "dth": 19,
+   "dur": 149,
+   "o": 76,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 49.625,
+  "destruction": 54.625,
   "members": [
    {
     "name": "Gsälzbrot",
@@ -1039,12 +1083,12 @@
    }
   ],
   "name": "headstart",
-  "stars": 58,
+  "stars": 64,
   "tag": "#RLQC8QQY"
  },
  "end": "20261215T205840.000Z",
  "opponent": {
-  "destruction": 89.95,
+  "destruction": 94.95,
   "members": [
    {
     "name": ".:raket6:.",
@@ -1288,7 +1332,7 @@
    }
   ],
   "name": "RoyalGhosts",
-  "stars": 107,
+  "stars": 113,
   "tag": "#22YLV90LJ"
  },
  "start": "20261214T205840.000Z",
