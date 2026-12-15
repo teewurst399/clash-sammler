@@ -1055,11 +1055,209 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#2VRL8RQ9Y",
+   "ath": 18,
+   "d": "#LRRLVGC92",
+   "dth": 18,
+   "dur": 107,
+   "o": 97,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2VRL8RQ9Y",
+   "ath": 18,
+   "d": "#R0U9JJUGU",
+   "dth": 15,
+   "dur": 119,
+   "o": 98,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8Q9P0VLGJ",
+   "ath": 19,
+   "d": "#QG8CLGQRJ",
+   "dth": 12,
+   "dur": 100,
+   "o": 99,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LJUYL0JY",
+   "ath": 15,
+   "d": "#R2RP9V90J",
+   "dth": 11,
+   "dur": 76,
+   "o": 100,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LJUYL0JY",
+   "ath": 15,
+   "d": "#LGGLP0YUL",
+   "dth": 12,
+   "dur": 86,
+   "o": 101,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#20PP2GGCU",
+   "ath": 19,
+   "d": "#P0RP9280",
+   "dth": 18,
+   "dur": 96,
+   "o": 102,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LJQY0R89G",
+   "ath": 19,
+   "d": "#LGCPRQYJ",
+   "dth": 19,
+   "dur": 38,
+   "o": 103,
+   "p": 7,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#L8C0JRLJP",
+   "ath": 19,
+   "d": "#LGCPRQYJ",
+   "dth": 19,
+   "dur": 167,
+   "o": 104,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#R9Y089CCC",
+   "ath": 11,
+   "d": "#G0C8PV08J",
+   "dth": 17,
+   "dur": 32,
+   "o": 105,
+   "p": 24,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#R9Y089CCC",
+   "ath": 11,
+   "d": "#9JL2VRUY",
+   "dth": 15,
+   "dur": 18,
+   "o": 106,
+   "p": 9,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#LGGLP0YUL",
+   "ath": 12,
+   "d": "#G0C8PV08J",
+   "dth": 17,
+   "dur": 16,
+   "o": 107,
+   "p": 5,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#LGGLP0YUL",
+   "ath": 12,
+   "d": "#9JL2VRUY",
+   "dth": 15,
+   "dur": 14,
+   "o": 108,
+   "p": 6,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#GG8CU0UY8",
+   "ath": 18,
+   "d": "#2Q8VJV89P",
+   "dth": 17,
+   "dur": 18,
+   "o": 109,
+   "p": 59,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#PJJVPLPRP",
+   "ath": 13,
+   "d": "#G0C8PV08J",
+   "dth": 17,
+   "dur": 15,
+   "o": 110,
+   "p": 7,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#GG8CU0UY8",
+   "ath": 18,
+   "d": "#QYJ2Q20YQ",
+   "dth": 18,
+   "dur": 23,
+   "o": 111,
+   "p": 64,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#PJJVPLPRP",
+   "ath": 13,
+   "d": "#9JL2VRUY",
+   "dth": 15,
+   "dur": 13,
+   "o": 112,
+   "p": 6,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#QG8CLGQRJ",
+   "ath": 12,
+   "d": "#9JL2VRUY",
+   "dth": 15,
+   "dur": 17,
+   "o": 113,
+   "p": 9,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#QG8CLGQRJ",
+   "ath": 12,
+   "d": "#G0C8PV08J",
+   "dth": 17,
+   "dur": 21,
+   "o": 114,
+   "p": 6,
+   "s": 1,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 99.57143,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Engelmacher",
@@ -1273,12 +1471,12 @@
    }
   ],
   "name": "Alphazone",
-  "stars": 104,
+  "stars": 105,
   "tag": "#2YCUCPCC0"
  },
  "end": "20261215T203859.000Z",
  "opponent": {
-  "destruction": 88.057144,
+  "destruction": 100.0,
   "members": [
    {
     "name": "سرايا العرين",
@@ -1492,7 +1690,7 @@
    }
   ],
   "name": "OMAN CROWN",
-  "stars": 92,
+  "stars": 105,
   "tag": "#2R0PCRCC0"
  },
  "start": "20261214T203859.000Z",

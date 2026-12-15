@@ -65,11 +65,110 @@
    "p": 98,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#QLCL0P0G",
+   "ath": 19,
+   "d": "#JG0GPCGP",
+   "dth": 19,
+   "dur": 171,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QLCL0P0G",
+   "ath": 19,
+   "d": "#9L2G2JL2G",
+   "dth": 19,
+   "dur": 178,
+   "o": 8,
+   "p": 98,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#PC8CYRUG0",
+   "ath": 19,
+   "d": "#UC9C809",
+   "dth": 19,
+   "dur": 107,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#202RCYPU0",
+   "ath": 19,
+   "d": "#9L2G2JL2G",
+   "dth": 19,
+   "dur": 180,
+   "o": 10,
+   "p": 98,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#999JJQGGQ",
+   "ath": 19,
+   "d": "#8URLUPRP8",
+   "dth": 19,
+   "dur": 146,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#999JJQGGQ",
+   "ath": 19,
+   "d": "#CCQ908R",
+   "dth": 19,
+   "dur": 168,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#202RCYPU0",
+   "ath": 19,
+   "d": "#G9RU28LV0",
+   "dth": 19,
+   "dur": 135,
+   "o": 13,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LQVYGYY0J",
+   "ath": 19,
+   "d": "#2PRJYQ29",
+   "dth": 19,
+   "dur": 142,
+   "o": 14,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LQVYGYY0J",
+   "ath": 19,
+   "d": "#9L90LYPY8",
+   "dth": 19,
+   "dur": 135,
+   "o": 15,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 5.0,
+  "destruction": 22.45,
   "members": [
    {
     "name": "THRON",
@@ -313,12 +412,12 @@
    }
   ],
   "name": "SteinFrucht",
-  "stars": 6,
+  "stars": 26,
   "tag": "#2JU9URU2L"
  },
  "end": "20261216T184042.000Z",
  "opponent": {
-  "destruction": 8.975,
+  "destruction": 9.45,
   "members": [
    {
     "name": "尺丫ㄖ爪乇刀 ☆彡",
@@ -562,7 +661,7 @@
    }
   ],
   "name": "LADIES ESPORT",
-  "stars": 8,
+  "stars": 9,
   "tag": "#2QVCGVJYU"
  },
  "start": "20261215T184042.000Z",
