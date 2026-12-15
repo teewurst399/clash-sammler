@@ -868,6 +868,105 @@
    "p": 85,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#P09UP2GVG",
+   "ath": 19,
+   "d": "#290QVQ88U",
+   "dth": 19,
+   "dur": 180,
+   "o": 80,
+   "p": 87,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#U9RPG0RU",
+   "ath": 19,
+   "d": "#G9RQCLJQ",
+   "dth": 19,
+   "dur": 128,
+   "o": 81,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8PQY0888L",
+   "ath": 19,
+   "d": "#P89Q90YYC",
+   "dth": 19,
+   "dur": 159,
+   "o": 82,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8PQY0888L",
+   "ath": 19,
+   "d": "#290QVQ88U",
+   "dth": 19,
+   "dur": 118,
+   "o": 83,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8Q0CYG9UQ",
+   "ath": 19,
+   "d": "#8UYRVJ88",
+   "dth": 19,
+   "dur": 23,
+   "o": 84,
+   "p": 21,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#8Q0CYG9UQ",
+   "ath": 19,
+   "d": "#8YL89PLVR",
+   "dth": 19,
+   "dur": 25,
+   "o": 85,
+   "p": 13,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#8LRQL00R8",
+   "ath": 19,
+   "d": "#2G0J8VU2",
+   "dth": 19,
+   "dur": 32,
+   "o": 86,
+   "p": 25,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#8LRQL00R8",
+   "ath": 19,
+   "d": "#8UYRVJ88",
+   "dth": 19,
+   "dur": 21,
+   "o": 87,
+   "p": 14,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#YC2CYPL8Q",
+   "ath": 19,
+   "d": "#2G0J8VU2",
+   "dth": 19,
+   "dur": 42,
+   "o": 88,
+   "p": 26,
+   "s": 1,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1031,7 +1130,7 @@
  },
  "end": "20261215T190238.000Z",
  "opponent": {
-  "destruction": 95.32,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Ulisse",
@@ -1185,11 +1284,11 @@
    }
   ],
   "name": "ParaBellum",
-  "stars": 70,
+  "stars": 75,
   "tag": "#2PV9RCJLY"
  },
  "start": "20261214T190238.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 25,
  "type": "krieg"
 }

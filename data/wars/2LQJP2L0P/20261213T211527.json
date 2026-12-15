@@ -615,6 +615,94 @@
    "p": 98,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#9UL0VURG2",
+   "ath": 19,
+   "d": "#8YYYV28C",
+   "dth": 19,
+   "dur": 144,
+   "o": 57,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9UL0VURG2",
+   "ath": 19,
+   "d": "#GPJGVRLVL",
+   "dth": 19,
+   "dur": 128,
+   "o": 58,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#JV00PJPU",
+   "ath": 17,
+   "d": "#PQ2CCPYPG",
+   "dth": 18,
+   "dur": 142,
+   "o": 59,
+   "p": 86,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#20VGGCGG9",
+   "ath": 19,
+   "d": "#YCYC8LRL2",
+   "dth": 19,
+   "dur": 19,
+   "o": 60,
+   "p": 11,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#99G2Q2UQL",
+   "ath": 19,
+   "d": "#L8QPY9QPV",
+   "dth": 19,
+   "dur": 145,
+   "o": 61,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#99G2Q2UQL",
+   "ath": 19,
+   "d": "#PJP9QY9L8",
+   "dth": 19,
+   "dur": 108,
+   "o": 62,
+   "p": 75,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#8YYYV28C",
+   "ath": 19,
+   "d": "#29URV2VPR",
+   "dth": 19,
+   "dur": 17,
+   "o": 63,
+   "p": 13,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#8YYYV28C",
+   "ath": 19,
+   "d": "#99G2Q2UQL",
+   "dth": 19,
+   "dur": 29,
+   "o": 64,
+   "p": 47,
+   "s": 1,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
@@ -748,7 +836,7 @@
  },
  "end": "20261215T201527.000Z",
  "opponent": {
-  "destruction": 98.0,
+  "destruction": 99.6,
   "members": [
    {
     "name": "zoro",
@@ -872,7 +960,7 @@
    }
   ],
   "name": "فریاد زیر آب",
-  "stars": 56,
+  "stars": 59,
   "tag": "#G20QGUJJ"
  },
  "start": "20261214T201527.000Z",
