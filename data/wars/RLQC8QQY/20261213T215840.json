@@ -505,11 +505,110 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#CLJGV0R2",
+   "ath": 19,
+   "d": "#YCL0GUJ",
+   "dth": 19,
+   "dur": 166,
+   "o": 47,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YU0L08UL2",
+   "ath": 19,
+   "d": "#GR9R9Q88",
+   "dth": 19,
+   "dur": 139,
+   "o": 48,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YU0L08UL2",
+   "ath": 19,
+   "d": "#P0RLQJLG2",
+   "dth": 19,
+   "dur": 138,
+   "o": 49,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#CLJGV0R2",
+   "ath": 19,
+   "d": "#UV00CLG2",
+   "dth": 19,
+   "dur": 180,
+   "o": 50,
+   "p": 96,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#PP29YYRLV",
+   "ath": 19,
+   "d": "#YCP0VGYQ8",
+   "dth": 18,
+   "dur": 164,
+   "o": 51,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PP29YYRLV",
+   "ath": 19,
+   "d": "#JR0RPUYG",
+   "dth": 18,
+   "dur": 151,
+   "o": 52,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#92C8RG9CP",
+   "ath": 19,
+   "d": "#YVYJRVPCG",
+   "dth": 19,
+   "dur": 125,
+   "o": 53,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#UCRCCCGU",
+   "ath": 19,
+   "d": "#29RPL88",
+   "dth": 19,
+   "dur": 155,
+   "o": 54,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#UCRCCCGU",
+   "ath": 19,
+   "d": "#YCQGJUVU2",
+   "dth": 19,
+   "dur": 180,
+   "o": 55,
+   "p": 99,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 23.95,
+  "destruction": 36.45,
   "members": [
    {
     "name": "Gsälzbrot",
@@ -753,12 +852,12 @@
    }
   ],
   "name": "headstart",
-  "stars": 24,
+  "stars": 39,
   "tag": "#RLQC8QQY"
  },
  "end": "20261215T205840.000Z",
  "opponent": {
-  "destruction": 69.95,
+  "destruction": 77.45,
   "members": [
    {
     "name": ".:raket6:.",
@@ -1002,7 +1101,7 @@
    }
   ],
   "name": "RoyalGhosts",
-  "stars": 83,
+  "stars": 92,
   "tag": "#22YLV90LJ"
  },
  "start": "20261214T205840.000Z",

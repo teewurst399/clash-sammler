@@ -780,11 +780,77 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#Q8RU8JCCY",
+   "ath": 19,
+   "d": "#LLG9QG2CV",
+   "dth": 19,
+   "dur": 156,
+   "o": 72,
+   "p": 99,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q8RU8JCCY",
+   "ath": 19,
+   "d": "#LG8C2PYQY",
+   "dth": 19,
+   "dur": 141,
+   "o": 73,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GP98L00P9",
+   "ath": 19,
+   "d": "#YYPC8L8PJ",
+   "dth": 19,
+   "dur": 117,
+   "o": 74,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GP98L00P9",
+   "ath": 19,
+   "d": "#Q90CVLV0G",
+   "dth": 19,
+   "dur": 112,
+   "o": 75,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LG8C2PYQY",
+   "ath": 19,
+   "d": "#Y90V9QJJL",
+   "dth": 19,
+   "dur": 122,
+   "o": 76,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Q2U9CUCYQ",
+   "ath": 19,
+   "d": "#QG0VQUUR0",
+   "dth": 19,
+   "dur": 148,
+   "o": 77,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 99.28,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Bozz⚡️Bandit",
@@ -938,7 +1004,7 @@
    }
   ],
   "name": "Infructus",
-  "stars": 71,
+  "stars": 75,
   "tag": "#2QQJQ2CJP"
  },
  "end": "20261215T095107.000Z",
@@ -1101,7 +1167,7 @@
   "tag": "#2YUPC0RCY"
  },
  "start": "20261214T095107.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 25,
  "type": "krieg"
 }

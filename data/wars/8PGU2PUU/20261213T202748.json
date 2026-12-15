@@ -758,11 +758,176 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#8RPVY9LQ2",
+   "ath": 19,
+   "d": "#2U2PYQY9Q",
+   "dth": 19,
+   "dur": 73,
+   "o": 70,
+   "p": 59,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#8RPVY9LQ2",
+   "ath": 19,
+   "d": "#2PGLVGVV",
+   "dth": 19,
+   "dur": 123,
+   "o": 71,
+   "p": 79,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#LVRR9VPV",
+   "ath": 19,
+   "d": "#UVL0PR0U",
+   "dth": 19,
+   "dur": 156,
+   "o": 72,
+   "p": 84,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#UVL0PR0U",
+   "ath": 19,
+   "d": "#2PGLVGVV",
+   "dth": 19,
+   "dur": 128,
+   "o": 73,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#20J2LYL2G",
+   "ath": 19,
+   "d": "#QLCY9CY8J",
+   "dth": 19,
+   "dur": 128,
+   "o": 74,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#20J2LYL2G",
+   "ath": 19,
+   "d": "#8V02L8CQL",
+   "dth": 19,
+   "dur": 159,
+   "o": 75,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#92QQCGVJC",
+   "ath": 19,
+   "d": "#P2PQL0JG2",
+   "dth": 19,
+   "dur": 106,
+   "o": 76,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#92QQCGVJC",
+   "ath": 19,
+   "d": "#2U2PYQY9Q",
+   "dth": 19,
+   "dur": 108,
+   "o": 77,
+   "p": 83,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#LP0LJCVQL",
+   "ath": 19,
+   "d": "#8RJVQU02",
+   "dth": 19,
+   "dur": 136,
+   "o": 78,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#RULP00R",
+   "ath": 19,
+   "d": "#2GY89CQJ",
+   "dth": 19,
+   "dur": 166,
+   "o": 79,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GU8PVUCQU",
+   "ath": 19,
+   "d": "#2U2PYQY9Q",
+   "dth": 19,
+   "dur": 173,
+   "o": 80,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GU8PVUCQU",
+   "ath": 19,
+   "d": "#Y9CRY2Q0",
+   "dth": 19,
+   "dur": 82,
+   "o": 81,
+   "p": 93,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#J9Q8CG8C",
+   "ath": 19,
+   "d": "#Y9CRY2Q0",
+   "dth": 19,
+   "dur": 82,
+   "o": 82,
+   "p": 86,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#J9Q8CG8C",
+   "ath": 19,
+   "d": "#URVRQ20Q",
+   "dth": 19,
+   "dur": 72,
+   "o": 83,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q8JRL8LJQ",
+   "ath": 19,
+   "d": "#Y9CRY2Q0",
+   "dth": 19,
+   "dur": 78,
+   "o": 84,
+   "p": 69,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 61.0,
+  "destruction": 72.48572,
   "members": [
    {
     "name": "Platanium",
@@ -976,12 +1141,12 @@
    }
   ],
   "name": "Warriors!",
-  "stars": 62,
+  "stars": 74,
   "tag": "#8PGU2PUU"
  },
  "end": "20261215T192748.000Z",
  "opponent": {
-  "destruction": 96.542854,
+  "destruction": 100.0,
   "members": [
    {
     "name": "⚡️Colton⚡️",
@@ -1195,7 +1360,7 @@
    }
   ],
   "name": "Lost in Transit",
-  "stars": 100,
+  "stars": 105,
   "tag": "#2G9ULLJC2"
  },
  "start": "20261214T192748.000Z",

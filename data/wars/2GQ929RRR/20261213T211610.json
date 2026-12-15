@@ -857,11 +857,143 @@
    "p": 78,
    "s": 2,
    "side": "clan"
+  },
+  {
+   "a": "#20PJL0098",
+   "ath": 19,
+   "d": "#2GCC0U80",
+   "dth": 19,
+   "dur": 180,
+   "o": 79,
+   "p": 97,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#20PJL0098",
+   "ath": 19,
+   "d": "#9GY9JR28",
+   "dth": 19,
+   "dur": 131,
+   "o": 80,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#L9URVCQUV",
+   "ath": 19,
+   "d": "#PGVLYCJVU",
+   "dth": 19,
+   "dur": 128,
+   "o": 81,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#L0PV2R2L0",
+   "ath": 19,
+   "d": "#9LUP0GJYP",
+   "dth": 19,
+   "dur": 80,
+   "o": 82,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#L9URVCQUV",
+   "ath": 19,
+   "d": "#2GCC0U80",
+   "dth": 19,
+   "dur": 136,
+   "o": 83,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#L0PV2R2L0",
+   "ath": 19,
+   "d": "#220Q0JU8U",
+   "dth": 19,
+   "dur": 115,
+   "o": 84,
+   "p": 88,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#PRV0GPU2",
+   "ath": 19,
+   "d": "#LLG2YQCCV",
+   "dth": 19,
+   "dur": 180,
+   "o": 85,
+   "p": 89,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#PRV0GPU2",
+   "ath": 19,
+   "d": "#9UL2CC2V",
+   "dth": 19,
+   "dur": 150,
+   "o": 86,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9LUP0GJYP",
+   "ath": 19,
+   "d": "#LYP2Q9VL2",
+   "dth": 19,
+   "dur": 167,
+   "o": 87,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9LUP0GJYP",
+   "ath": 19,
+   "d": "#PGUVGLLP",
+   "dth": 19,
+   "dur": 147,
+   "o": 88,
+   "p": 72,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#LGL2PLLJJ",
+   "ath": 19,
+   "d": "#LLG2YQCCV",
+   "dth": 19,
+   "dur": 180,
+   "o": 89,
+   "p": 92,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#LGL2PLLJJ",
+   "ath": 19,
+   "d": "#PGUVGLLP",
+   "dth": 19,
+   "dur": 175,
+   "o": 90,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 93.725,
+  "destruction": 99.8,
   "members": [
    {
     "name": "Agent Hulk",
@@ -1105,12 +1237,12 @@
    }
   ],
   "name": "FruchtLabor II",
-  "stars": 108,
+  "stars": 119,
   "tag": "#2GQ929RRR"
  },
  "end": "20261215T201610.000Z",
  "opponent": {
-  "destruction": 79.8,
+  "destruction": 84.5,
   "members": [
    {
     "name": "lustucru",
@@ -1354,7 +1486,7 @@
    }
   ],
   "name": "WestLife",
-  "stars": 94,
+  "stars": 99,
   "tag": "#QR8RQJGV"
  },
  "start": "20261214T201610.000Z",

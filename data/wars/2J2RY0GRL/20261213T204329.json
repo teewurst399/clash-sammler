@@ -637,11 +637,99 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#2R2GU2RP",
+   "ath": 19,
+   "d": "#229GG8LLG",
+   "dth": 19,
+   "dur": 133,
+   "o": 59,
+   "p": 91,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#LPLG0JPQP",
+   "ath": 19,
+   "d": "#LPPRVCYUQ",
+   "dth": 19,
+   "dur": 123,
+   "o": 60,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#C8JY2LVQ",
+   "ath": 19,
+   "d": "#2J0YCJPU",
+   "dth": 19,
+   "dur": 91,
+   "o": 61,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#C8JY2LVQ",
+   "ath": 19,
+   "d": "#C00JJ20U",
+   "dth": 19,
+   "dur": 144,
+   "o": 62,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LPLG0JPQP",
+   "ath": 19,
+   "d": "#YVLQLCJPG",
+   "dth": 19,
+   "dur": 122,
+   "o": 63,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8VCG9YU0",
+   "ath": 19,
+   "d": "#C8JY2LVQ",
+   "dth": 19,
+   "dur": 152,
+   "o": 64,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QVCRQVYG",
+   "ath": 19,
+   "d": "#98CLRPUJ0",
+   "dth": 19,
+   "dur": 114,
+   "o": 65,
+   "p": 66,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#8VCG9YU0",
+   "ath": 19,
+   "d": "#29VC0P9RP",
+   "dth": 19,
+   "dur": 130,
+   "o": 66,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 68.2,
+  "destruction": 79.62857,
   "members": [
    {
     "name": "PaPaPatrick",
@@ -855,12 +943,12 @@
    }
   ],
   "name": "Confusion II",
-  "stars": 71,
+  "stars": 83,
   "tag": "#2J2RY0GRL"
  },
  "end": "20261215T194329.000Z",
  "opponent": {
-  "destruction": 69.62857,
+  "destruction": 79.828575,
   "members": [
    {
     "name": "Achilles",
@@ -1074,7 +1162,7 @@
    }
   ],
   "name": "Die Königlichen",
-  "stars": 71,
+  "stars": 80,
   "tag": "#CUJRLRYP"
  },
  "start": "20261214T194329.000Z",

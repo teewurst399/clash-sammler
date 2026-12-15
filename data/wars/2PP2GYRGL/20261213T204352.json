@@ -934,11 +934,198 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#9RRQ8P08J",
+   "ath": 19,
+   "d": "#Y8JQGGLUR",
+   "dth": 19,
+   "dur": 177,
+   "o": 86,
+   "p": 69,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#9RRQ8P08J",
+   "ath": 19,
+   "d": "#LQ8288GVY",
+   "dth": 19,
+   "dur": 153,
+   "o": 87,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#R89RGV8C",
+   "ath": 19,
+   "d": "#LUJJPLU0V",
+   "dth": 19,
+   "dur": 139,
+   "o": 88,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#CCGLLJVY",
+   "ath": 19,
+   "d": "#LQYLGR8CP",
+   "dth": 19,
+   "dur": 154,
+   "o": 89,
+   "p": 92,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#CCGLLJVY",
+   "ath": 19,
+   "d": "#QYUU8R9P8",
+   "dth": 19,
+   "dur": 149,
+   "o": 90,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LGRQGCVGC",
+   "ath": 19,
+   "d": "#CR0RYYYQ",
+   "dth": 19,
+   "dur": 143,
+   "o": 91,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LGRQGCVGC",
+   "ath": 19,
+   "d": "#2RPRRVJ2U",
+   "dth": 19,
+   "dur": 142,
+   "o": 92,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9C2JGVUV",
+   "ath": 19,
+   "d": "#LQYLGR8CP",
+   "dth": 19,
+   "dur": 103,
+   "o": 93,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LJ8CJ8QJ",
+   "ath": 19,
+   "d": "#Y8JQGGLUR",
+   "dth": 19,
+   "dur": 130,
+   "o": 94,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LJ8CJ8QJ",
+   "ath": 19,
+   "d": "#28VCY2RLU",
+   "dth": 19,
+   "dur": 132,
+   "o": 95,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9C2JGVUV",
+   "ath": 19,
+   "d": "#R0YYYR229",
+   "dth": 19,
+   "dur": 133,
+   "o": 96,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LU8LL20LR",
+   "ath": 19,
+   "d": "#2YYRPJ2Q",
+   "dth": 19,
+   "dur": 153,
+   "o": 97,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2UJLCGR2Q",
+   "ath": 19,
+   "d": "#Y8JQGGLUR",
+   "dth": 19,
+   "dur": 120,
+   "o": 98,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YJJC808P2",
+   "ath": 19,
+   "d": "#R0YYYR229",
+   "dth": 19,
+   "dur": 168,
+   "o": 99,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2UJLCGR2Q",
+   "ath": 19,
+   "d": "#LLY9U2UU8",
+   "dth": 9,
+   "dur": 33,
+   "o": 100,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#VLRRUV2Q",
+   "ath": 19,
+   "d": "#LQ9Q28VLC",
+   "dth": 19,
+   "dur": 125,
+   "o": 101,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#VLRRUV2Q",
+   "ath": 19,
+   "d": "#JCQRYJYJ",
+   "dth": 19,
+   "dur": 110,
+   "o": 102,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 90.64445,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Salih",
@@ -1212,12 +1399,12 @@
    }
   ],
   "name": "Hoher Geheimrat",
-  "stars": 122,
+  "stars": 135,
   "tag": "#2PP2GYRGL"
  },
  "end": "20261215T194352.000Z",
  "opponent": {
-  "destruction": 75.55556,
+  "destruction": 86.666664,
   "members": [
    {
     "name": "CAL",
@@ -1491,7 +1678,7 @@
    }
   ],
   "name": "DifferentClass!",
-  "stars": 102,
+  "stars": 117,
   "tag": "#2JRYQCJRR"
  },
  "start": "20261214T194352.000Z",

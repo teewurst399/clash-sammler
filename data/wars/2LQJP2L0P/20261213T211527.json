@@ -274,11 +274,55 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#QUVUY9JL2",
+   "ath": 19,
+   "d": "#20LC8CJYV",
+   "dth": 19,
+   "dur": 100,
+   "o": 26,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QUVUY9JL2",
+   "ath": 19,
+   "d": "#9RLQGCRVQ",
+   "dth": 16,
+   "dur": 94,
+   "o": 27,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#CYQC0GJC",
+   "ath": 19,
+   "d": "#29URV2VPR",
+   "dth": 19,
+   "dur": 128,
+   "o": 28,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#CYQC0GJC",
+   "ath": 19,
+   "d": "#PCJC0YQJR",
+   "dth": 19,
+   "dur": 140,
+   "o": 29,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 43.4,
+  "destruction": 59.35,
   "members": [
    {
     "name": "Ravioli",
@@ -402,7 +446,7 @@
    }
   ],
   "name": "Beta-Beeren",
-  "stars": 24,
+  "stars": 34,
   "tag": "#2LQJP2L0P"
  },
  "end": "20261215T201527.000Z",
