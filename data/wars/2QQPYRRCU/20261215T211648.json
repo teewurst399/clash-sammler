@@ -439,11 +439,77 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#P0C0QRGQ",
+   "ath": 19,
+   "d": "#8JGVU2JC8",
+   "dth": 19,
+   "dur": 159,
+   "o": 41,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#200CGQ8Q2",
+   "ath": 19,
+   "d": "#PQCJC9C2L",
+   "dth": 19,
+   "dur": 160,
+   "o": 42,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#P0C0QRGQ",
+   "ath": 19,
+   "d": "#JPQUUYUQ",
+   "dth": 19,
+   "dur": 157,
+   "o": 43,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LRGL8RCQG",
+   "ath": 19,
+   "d": "#2GCC0U80",
+   "dth": 19,
+   "dur": 139,
+   "o": 44,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8G2J8VCYU",
+   "ath": 19,
+   "d": "#GLGJCJGR0",
+   "dth": 19,
+   "dur": 102,
+   "o": 45,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LRGL8RCQG",
+   "ath": 19,
+   "d": "#YUYYYC0PR",
+   "dth": 19,
+   "dur": 175,
+   "o": 46,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 26.622223,
+  "destruction": 31.066668,
   "members": [
    {
     "name": "Saheb",
@@ -717,12 +783,12 @@
    }
   ],
   "name": "Secondzone",
-  "stars": 34,
+  "stars": 40,
   "tag": "#2QQPYRRCU"
  },
  "end": "20261217T201648.000Z",
  "opponent": {
-  "destruction": 50.355556,
+  "destruction": 59.244446,
   "members": [
    {
     "name": "lustucru",
@@ -996,7 +1062,7 @@
    }
   ],
   "name": "WestLife",
-  "stars": 66,
+  "stars": 78,
   "tag": "#QR8RQJGV"
  },
  "start": "20261216T201648.000Z",

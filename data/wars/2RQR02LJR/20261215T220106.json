@@ -340,6 +340,50 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#9YCYRQL9R",
+   "ath": 19,
+   "d": "#PL9J229RQ",
+   "dth": 19,
+   "dur": 96,
+   "o": 32,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YJUYURL2G",
+   "ath": 19,
+   "d": "#QRR0YY0U9",
+   "dth": 19,
+   "dur": 109,
+   "o": 33,
+   "p": 79,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#YJUYURL2G",
+   "ath": 19,
+   "d": "#9GCCGQ0G8",
+   "dth": 19,
+   "dur": 107,
+   "o": 34,
+   "p": 88,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#9YCYRQL9R",
+   "ath": 19,
+   "d": "#GPCV2QLQQ",
+   "dth": 19,
+   "dur": 129,
+   "o": 35,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -593,7 +637,7 @@
  },
  "end": "20261217T210106.000Z",
  "opponent": {
-  "destruction": 46.775,
+  "destruction": 55.95,
   "members": [
    {
     "name": "TheDeadKenny",
@@ -837,7 +881,7 @@
    }
   ],
   "name": "Team Winter X",
-  "stars": 54,
+  "stars": 64,
   "tag": "#2JPVV99RP"
  },
  "start": "20261216T210106.000Z",

@@ -439,11 +439,44 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#2P80YP90",
+   "ath": 19,
+   "d": "#QRJVQVV0",
+   "dth": 19,
+   "dur": 170,
+   "o": 41,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LRVJGG902",
+   "ath": 19,
+   "d": "#JU0VLLQY",
+   "dth": 19,
+   "dur": 155,
+   "o": 42,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LRVJGG902",
+   "ath": 19,
+   "d": "#8Y28LPGPL",
+   "dth": 19,
+   "dur": 144,
+   "o": 43,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 39.028572,
+  "destruction": 44.74286,
   "members": [
    {
     "name": "PaPaPatrick",
@@ -657,12 +690,12 @@
    }
   ],
   "name": "Confusion II",
-  "stars": 40,
+  "stars": 46,
   "tag": "#2J2RY0GRL"
  },
  "end": "20261217T192425.000Z",
  "opponent": {
-  "destruction": 58.57143,
+  "destruction": 61.42857,
   "members": [
    {
     "name": "SV Jupp",
@@ -876,7 +909,7 @@
    }
   ],
   "name": "Monstergas jr.",
-  "stars": 59,
+  "stars": 62,
   "tag": "#29CV02VC"
  },
  "start": "20261216T192425.000Z",

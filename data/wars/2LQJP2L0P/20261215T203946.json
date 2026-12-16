@@ -153,11 +153,88 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#UJU222Q",
+   "ath": 16,
+   "d": "#9RUG98QRR",
+   "dth": 16,
+   "dur": 180,
+   "o": 15,
+   "p": 94,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#GYRYJQYQQ",
+   "ath": 17,
+   "d": "#2J0UYLP2G",
+   "dth": 17,
+   "dur": 78,
+   "o": 16,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2Y9U8PQ22",
+   "ath": 17,
+   "d": "#8JGGYRRL",
+   "dth": 19,
+   "dur": 126,
+   "o": 17,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#UJU222Q",
+   "ath": 16,
+   "d": "#9CCGCV282",
+   "dth": 16,
+   "dur": 171,
+   "o": 18,
+   "p": 99,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#J22PRV9V",
+   "ath": 19,
+   "d": "#CYQC0GJC",
+   "dth": 19,
+   "dur": 88,
+   "o": 19,
+   "p": 79,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2PCGYPVYY",
+   "ath": 16,
+   "d": "#Q89C0Y0YP",
+   "dth": 16,
+   "dur": 105,
+   "o": 20,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GYRYJQYQQ",
+   "ath": 17,
+   "d": "#PG98JLJG",
+   "dth": 17,
+   "dur": 95,
+   "o": 21,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 22.32,
+  "destruction": 38.32,
   "members": [
    {
     "name": "Rediza2",
@@ -311,12 +388,12 @@
    }
   ],
   "name": "Beta-Beeren",
-  "stars": 16,
+  "stars": 28,
   "tag": "#2LQJP2L0P"
  },
  "end": "20261217T193946.000Z",
  "opponent": {
-  "destruction": 25.4,
+  "destruction": 36.28,
   "members": [
    {
     "name": "Uisge Beatha",
@@ -470,7 +547,7 @@
    }
   ],
   "name": "SWE ANGELS",
-  "stars": 18,
+  "stars": 24,
   "tag": "#20UV2GLR"
  },
  "start": "20261216T193946.000Z",

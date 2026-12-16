@@ -483,11 +483,55 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#RJRG2R2Q",
+   "ath": 19,
+   "d": "#QUJY9UQ8Y",
+   "dth": 19,
+   "dur": 180,
+   "o": 45,
+   "p": 95,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#RJRG2R2Q",
+   "ath": 19,
+   "d": "#J8CPGP8",
+   "dth": 19,
+   "dur": 128,
+   "o": 46,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2QLQL9YC0",
+   "ath": 19,
+   "d": "#Q0UQLGLY2",
+   "dth": 19,
+   "dur": 129,
+   "o": 47,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2QLQL9YC0",
+   "ath": 19,
+   "d": "#PQJYG2PU2",
+   "dth": 19,
+   "dur": 146,
+   "o": 48,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 35.555557,
+  "destruction": 40.0,
   "members": [
    {
     "name": "Travel327",
@@ -761,12 +805,12 @@
    }
   ],
   "name": "Der Obstorden",
-  "stars": 48,
+  "stars": 54,
   "tag": "#2Q8QPCUCU"
  },
  "end": "20261217T190217.000Z",
  "opponent": {
-  "destruction": 48.22222,
+  "destruction": 50.533333,
   "members": [
    {
     "name": "Muhammed",
@@ -1040,7 +1084,7 @@
    }
   ],
   "name": "#Turkish'Üstad",
-  "stars": 61,
+  "stars": 65,
   "tag": "#2P9C8JYV"
  },
  "start": "20261216T190217.000Z",

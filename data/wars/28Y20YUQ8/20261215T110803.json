@@ -879,11 +879,55 @@
    "p": 54,
    "s": 1,
    "side": "clan"
+  },
+  {
+   "a": "#28RCU2QYR",
+   "ath": 19,
+   "d": "#2P8L2LPU",
+   "dth": 19,
+   "dur": 152,
+   "o": 81,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#28RCU2QYR",
+   "ath": 19,
+   "d": "#GGLQ99VP8",
+   "dth": 19,
+   "dur": 180,
+   "o": 82,
+   "p": 99,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#2LJJ99RRC",
+   "ath": 19,
+   "d": "#PJGVLRJQ",
+   "dth": 19,
+   "dur": 108,
+   "o": 83,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2LJJ99RRC",
+   "ath": 19,
+   "d": "#8P8L8GYJ",
+   "dth": 19,
+   "dur": 118,
+   "o": 84,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 99.85714,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Hektor",
@@ -1097,12 +1141,12 @@
    }
   ],
   "name": "Hamburg",
-  "stars": 104,
+  "stars": 105,
   "tag": "#28Y20YUQ8"
  },
  "end": "20261217T100803.000Z",
  "opponent": {
-  "destruction": 63.514286,
+  "destruction": 69.22857,
   "members": [
    {
     "name": "천상천하유아독존",
@@ -1316,7 +1360,7 @@
    }
   ],
   "name": "R-Va",
-  "stars": 67,
+  "stars": 73,
   "tag": "#2RUVQQ0VP"
  },
  "start": "20261216T100803.000Z",

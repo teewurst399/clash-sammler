@@ -769,6 +769,61 @@
    "p": 52,
    "s": 1,
    "side": "clan"
+  },
+  {
+   "a": "#2CRP0P2Q8",
+   "ath": 19,
+   "d": "#9JCPGVJRL",
+   "dth": 19,
+   "dur": 18,
+   "o": 71,
+   "p": 56,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#RQYGYC0P",
+   "ath": 19,
+   "d": "#PUQ0GCCUG",
+   "dth": 19,
+   "dur": 11,
+   "o": 72,
+   "p": 56,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#RQYGYC0P",
+   "ath": 19,
+   "d": "#G8VVGCYV",
+   "dth": 19,
+   "dur": 8,
+   "o": 73,
+   "p": 50,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#2GR0UQJLC",
+   "ath": 19,
+   "d": "#2CRP0P2Q8",
+   "dth": 19,
+   "dur": 143,
+   "o": 74,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PJG890U2Q",
+   "ath": 17,
+   "d": "#G8RCJGV82",
+   "dth": 18,
+   "dur": 116,
+   "o": 75,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -992,7 +1047,7 @@
  },
  "end": "20261217T113303.000Z",
  "opponent": {
-  "destruction": 71.42857,
+  "destruction": 77.14286,
   "members": [
    {
     "name": "Arten",
@@ -1206,7 +1261,7 @@
    }
   ],
   "name": "#SK CLA$HER#!",
-  "stars": 75,
+  "stars": 81,
   "tag": "#2LCQ8Q020"
  },
  "start": "20261216T113303.000Z",

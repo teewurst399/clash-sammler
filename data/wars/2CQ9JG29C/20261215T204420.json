@@ -406,11 +406,55 @@
    "p": 88,
    "s": 1,
    "side": "gegner"
+  },
+  {
+   "a": "#UL99JUL0",
+   "ath": 14,
+   "d": "#QVCLY8PL",
+   "dth": 19,
+   "dur": 90,
+   "o": 38,
+   "p": 61,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#80URVQUPG",
+   "ath": 19,
+   "d": "#2GCCYLR9P",
+   "dth": 19,
+   "dur": 156,
+   "o": 39,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#80URVQUPG",
+   "ath": 19,
+   "d": "#29UJPR2YC",
+   "dth": 19,
+   "dur": 148,
+   "o": 40,
+   "p": 85,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#GJYPY80U0",
+   "ath": 19,
+   "d": "#8YJPPRYQ",
+   "dth": 19,
+   "dur": 177,
+   "o": 41,
+   "p": 88,
+   "s": 1,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 44.4,
+  "destruction": 49.366665,
   "members": [
    {
     "name": "OblatensalatF2P",
@@ -594,12 +638,12 @@
    }
   ],
   "name": "KiwiKartell",
-  "stars": 34,
+  "stars": 37,
   "tag": "#2CQ9JG29C"
  },
  "end": "20261217T194420.000Z",
  "opponent": {
-  "destruction": 66.26667,
+  "destruction": 69.5,
   "members": [
    {
     "name": "☆☆☆Tche☆☆☆",
@@ -783,7 +827,7 @@
    }
   ],
   "name": "BelgiumFamily 2",
-  "stars": 58,
+  "stars": 62,
   "tag": "#VU8U0JQY"
  },
  "start": "20261216T194420.000Z",

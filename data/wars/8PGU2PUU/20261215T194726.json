@@ -626,11 +626,33 @@
    "p": 75,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#C0GP0Q8Y",
+   "ath": 19,
+   "d": "#G09QJLU89",
+   "dth": 19,
+   "dur": 158,
+   "o": 58,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#P2PQL0JG2",
+   "ath": 19,
+   "d": "#2LQQ9UUG2",
+   "dth": 19,
+   "dur": 153,
+   "o": 59,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 36.425,
+  "destruction": 37.0,
   "members": [
    {
     "name": "Platanium",
@@ -874,12 +896,12 @@
    }
   ],
   "name": "Warriors!",
-  "stars": 41,
+  "stars": 42,
   "tag": "#8PGU2PUU"
  },
  "end": "20261217T184726.000Z",
  "opponent": {
-  "destruction": 82.875,
+  "destruction": 85.375,
   "members": [
    {
     "name": "مسعود",
@@ -1123,7 +1145,7 @@
    }
   ],
   "name": "champions clash",
-  "stars": 98,
+  "stars": 101,
   "tag": "#YQPJCPVL"
  },
  "start": "20261216T184726.000Z",
