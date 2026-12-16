@@ -120,11 +120,165 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#GCQQY0YV",
+   "ath": 19,
+   "d": "#8U2RLLYJL",
+   "dth": 19,
+   "dur": 139,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2YV9PCJ2",
+   "ath": 19,
+   "d": "#8029PCUP",
+   "dth": 19,
+   "dur": 136,
+   "o": 13,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2RVYCPQ0R",
+   "ath": 18,
+   "d": "#L08UPUJQ",
+   "dth": 19,
+   "dur": 126,
+   "o": 14,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LL0UGVPP",
+   "ath": 19,
+   "d": "#QQ2GJLQ0Q",
+   "dth": 19,
+   "dur": 167,
+   "o": 15,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GCQQY0YV",
+   "ath": 19,
+   "d": "#YRLLRLV",
+   "dth": 19,
+   "dur": 126,
+   "o": 16,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2YV9PCJ2",
+   "ath": 19,
+   "d": "#909C2PCQG",
+   "dth": 19,
+   "dur": 153,
+   "o": 17,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LL0UGVPP",
+   "ath": 19,
+   "d": "#QQJ822VUJ",
+   "dth": 19,
+   "dur": 180,
+   "o": 18,
+   "p": 75,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#2RVYCPQ0R",
+   "ath": 18,
+   "d": "#QQJ822VUJ",
+   "dth": 19,
+   "dur": 170,
+   "o": 19,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2P828C20",
+   "ath": 19,
+   "d": "#8QQ0U8GCQ",
+   "dth": 19,
+   "dur": 175,
+   "o": 20,
+   "p": 93,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#G2P2LYQJ0",
+   "ath": 19,
+   "d": "#QV8YG2UL",
+   "dth": 19,
+   "dur": 96,
+   "o": 21,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2P828C20",
+   "ath": 19,
+   "d": "#Q9P8C0LY",
+   "dth": 19,
+   "dur": 122,
+   "o": 22,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9G209J0CG",
+   "ath": 19,
+   "d": "#Y9QGCVYY",
+   "dth": 19,
+   "dur": 161,
+   "o": 23,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#G2P2LYQJ0",
+   "ath": 19,
+   "d": "#YUGPPJ92R",
+   "dth": 19,
+   "dur": 117,
+   "o": 24,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9G209J0CG",
+   "ath": 19,
+   "d": "#L9GYJ8RQ9",
+   "dth": 19,
+   "dur": 152,
+   "o": 25,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 12.225,
+  "destruction": 22.325,
   "members": [
    {
     "name": "DTA Insomniac",
@@ -368,12 +522,12 @@
    }
   ],
   "name": "Beerenbrüder",
-  "stars": 14,
+  "stars": 26,
   "tag": "#2YGLUYJPR"
  },
  "end": "20261217T193646.000Z",
  "opponent": {
-  "destruction": 12.5,
+  "destruction": 32.5,
   "members": [
    {
     "name": "MR.C",
@@ -617,7 +771,7 @@
    }
   ],
   "name": "Immortals",
-  "stars": 15,
+  "stars": 39,
   "tag": "#289RYR882"
  },
  "start": "20261216T193646.000Z",

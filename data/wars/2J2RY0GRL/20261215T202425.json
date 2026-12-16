@@ -98,11 +98,88 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#UCGCYV8J",
+   "ath": 19,
+   "d": "#L80UU2VG0",
+   "dth": 19,
+   "dur": 102,
+   "o": 10,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#29VC0P9RP",
+   "ath": 19,
+   "d": "#QCPUPJ00",
+   "dth": 19,
+   "dur": 152,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#UCGCYV8J",
+   "ath": 19,
+   "d": "#QRRL20GR",
+   "dth": 19,
+   "dur": 141,
+   "o": 12,
+   "p": 90,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#9QPCCJQCV",
+   "ath": 19,
+   "d": "#QRRL20GR",
+   "dth": 19,
+   "dur": 110,
+   "o": 13,
+   "p": 61,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#9QPCCJQCV",
+   "ath": 19,
+   "d": "#2QVCQLU0P",
+   "dth": 19,
+   "dur": 148,
+   "o": 14,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LG8RJL9",
+   "ath": 18,
+   "d": "#LGUGQY08J",
+   "dth": 18,
+   "dur": 151,
+   "o": 15,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LPLG0JPQP",
+   "ath": 19,
+   "d": "#8GR2YY0P8",
+   "dth": 19,
+   "dur": 118,
+   "o": 16,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 8.571428,
+  "destruction": 14.285714,
   "members": [
    {
     "name": "PaPaPatrick",
@@ -316,12 +393,12 @@
    }
   ],
   "name": "Confusion II",
-  "stars": 9,
+  "stars": 15,
   "tag": "#2J2RY0GRL"
  },
  "end": "20261217T192425.000Z",
  "opponent": {
-  "destruction": 16.057142,
+  "destruction": 27.2,
   "members": [
    {
     "name": "SV Jupp",
@@ -535,7 +612,7 @@
    }
   ],
   "name": "Monstergas jr.",
-  "stars": 17,
+  "stars": 28,
   "tag": "#29CV02VC"
  },
  "start": "20261216T192425.000Z",

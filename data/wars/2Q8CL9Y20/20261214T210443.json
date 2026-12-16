@@ -1682,6 +1682,17 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#Q0YCR88CC",
+   "ath": 19,
+   "d": "#RV8JG08P",
+   "dth": 19,
+   "dur": 112,
+   "o": 154,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
@@ -2183,7 +2194,7 @@
   "tag": "#80PC90UP"
  },
  "start": "20261215T200443.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 40,
  "type": "krieg"
 }
