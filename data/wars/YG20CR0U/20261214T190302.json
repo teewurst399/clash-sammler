@@ -615,6 +615,28 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#LV922U0RL",
+   "ath": 19,
+   "d": "#QJLJU2UYY",
+   "dth": 19,
+   "dur": 110,
+   "o": 57,
+   "p": 76,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#LV922U0RL",
+   "ath": 19,
+   "d": "#LLGPQ9CVU",
+   "dth": 19,
+   "dur": 109,
+   "o": 58,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -778,7 +800,7 @@
  },
  "end": "20261216T180302.000Z",
  "opponent": {
-  "destruction": 79.0,
+  "destruction": 79.76,
   "members": [
    {
     "name": "Yamato",
@@ -932,7 +954,7 @@
    }
   ],
   "name": "War Clasher",
-  "stars": 58,
+  "stars": 59,
   "tag": "#YYCQC2VQ"
  },
  "start": "20261215T180302.000Z",

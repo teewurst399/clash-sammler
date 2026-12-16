@@ -824,6 +824,50 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#QJG98PYV",
+   "ath": 19,
+   "d": "#L928QC8UV",
+   "dth": 19,
+   "dur": 102,
+   "o": 76,
+   "p": 79,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#QJG98PYV",
+   "ath": 19,
+   "d": "#QJPGQP28",
+   "dth": 19,
+   "dur": 126,
+   "o": 77,
+   "p": 89,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#8299JUJY",
+   "ath": 19,
+   "d": "#LPVJY0R8P",
+   "dth": 19,
+   "dur": 180,
+   "o": 78,
+   "p": 96,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#8299JUJY",
+   "ath": 19,
+   "d": "#L88P92U08",
+   "dth": 19,
+   "dur": 161,
+   "o": 79,
+   "p": 85,
+   "s": 1,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1077,7 +1121,7 @@
  },
  "end": "20261216T200443.000Z",
  "opponent": {
-  "destruction": 97.1,
+  "destruction": 97.4,
   "members": [
    {
     "name": "moonie",
