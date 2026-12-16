@@ -461,11 +461,165 @@
    "p": 80,
    "s": 1,
    "side": "gegner"
+  },
+  {
+   "a": "#209JVLLJ",
+   "ath": 19,
+   "d": "#28UYP09Y2",
+   "dth": 19,
+   "dur": 96,
+   "o": 43,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PP08LQY2P",
+   "ath": 19,
+   "d": "#209JVLLJ",
+   "dth": 19,
+   "dur": 177,
+   "o": 44,
+   "p": 96,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#209JVLLJ",
+   "ath": 19,
+   "d": "#8VCLPPYCY",
+   "dth": 19,
+   "dur": 108,
+   "o": 45,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PP08LQY2P",
+   "ath": 19,
+   "d": "#P9J2JP88G",
+   "dth": 19,
+   "dur": 148,
+   "o": 46,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PP228YP8R",
+   "ath": 19,
+   "d": "#8V0J0GLRP",
+   "dth": 19,
+   "dur": 149,
+   "o": 47,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#P9U809CY9",
+   "ath": 19,
+   "d": "#209JVLLJ",
+   "dth": 19,
+   "dur": 138,
+   "o": 48,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PP228YP8R",
+   "ath": 19,
+   "d": "#29GCQRJRL",
+   "dth": 19,
+   "dur": 167,
+   "o": 49,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#P9U809CY9",
+   "ath": 19,
+   "d": "#Q28URL8L9",
+   "dth": 19,
+   "dur": 117,
+   "o": 50,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#P0JYJL0P2",
+   "ath": 19,
+   "d": "#RG0CGCU0",
+   "dth": 19,
+   "dur": 165,
+   "o": 51,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8JQY0YPQQ",
+   "ath": 19,
+   "d": "#PUU0C9JV",
+   "dth": 19,
+   "dur": 180,
+   "o": 52,
+   "p": 90,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#P0JYJL0P2",
+   "ath": 19,
+   "d": "#2PJ2LPJQ",
+   "dth": 19,
+   "dur": 170,
+   "o": 53,
+   "p": 96,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#PJ9G289U9",
+   "ath": 19,
+   "d": "#2PJ2LPJQ",
+   "dth": 19,
+   "dur": 152,
+   "o": 54,
+   "p": 92,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#8JQY0YPQQ",
+   "ath": 19,
+   "d": "#PRPP0LQUY",
+   "dth": 19,
+   "dur": 149,
+   "o": 55,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PJ9G289U9",
+   "ath": 19,
+   "d": "#PUU0C9JV",
+   "dth": 19,
+   "dur": 180,
+   "o": 56,
+   "p": 99,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 42.325,
+  "destruction": 50.0,
   "members": [
    {
     "name": "SRG⭐️Leo",
@@ -709,12 +863,12 @@
    }
   ],
   "name": "Throne_of_SRG",
-  "stars": 50,
+  "stars": 60,
   "tag": "#2CU98J0CU"
  },
  "end": "20261217T171835.000Z",
  "opponent": {
-  "destruction": 54.7,
+  "destruction": 69.875,
   "members": [
    {
     "name": "ＤＨ`ＢＩＬＭＩＳ╬ईह═─",
@@ -958,7 +1112,7 @@
    }
   ],
   "name": "DEATH HUNTERS",
-  "stars": 64,
+  "stars": 82,
   "tag": "#9GJULJY0"
  },
  "start": "20261216T171835.000Z",

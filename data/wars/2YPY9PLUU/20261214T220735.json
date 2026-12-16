@@ -1264,11 +1264,99 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#GPPUQCVQJ",
+   "ath": 19,
+   "d": "#PVYQQG2LJ",
+   "dth": 19,
+   "dur": 142,
+   "o": 116,
+   "p": 95,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#GPPUQCVQJ",
+   "ath": 19,
+   "d": "#22PUVQU29",
+   "dth": 19,
+   "dur": 11,
+   "o": 117,
+   "p": 52,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#YPUCRG0YL",
+   "ath": 19,
+   "d": "#LRYGGC2LV",
+   "dth": 19,
+   "dur": 109,
+   "o": 118,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YPUCRG0YL",
+   "ath": 19,
+   "d": "#8RPYRP28J",
+   "dth": 19,
+   "dur": 97,
+   "o": 119,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2YGV29JGR",
+   "ath": 19,
+   "d": "#L882UPRQG",
+   "dth": 19,
+   "dur": 108,
+   "o": 120,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2YGV29JGR",
+   "ath": 19,
+   "d": "#QP90LL202",
+   "dth": 19,
+   "dur": 125,
+   "o": 121,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GY09JUL98",
+   "ath": 19,
+   "d": "#P2P0UL0UU",
+   "dth": 18,
+   "dur": 121,
+   "o": 122,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GY09JUL98",
+   "ath": 19,
+   "d": "#PURQQVV8P",
+   "dth": 19,
+   "dur": 7,
+   "o": 123,
+   "p": 2,
+   "s": 1,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 88.888885,
+  "destruction": 100.0,
   "members": [
    {
     "name": "xXStelioXx",
@@ -1542,7 +1630,7 @@
    }
   ],
   "name": "Endzone",
-  "stars": 120,
+  "stars": 135,
   "tag": "#2YPY9PLUU"
  },
  "end": "20261216T210735.000Z",

@@ -1484,6 +1484,149 @@
    "p": 94,
    "s": 2,
    "side": "clan"
+  },
+  {
+   "a": "#LPJYR2288",
+   "ath": 19,
+   "d": "#98YJRV2CU",
+   "dth": 19,
+   "dur": 150,
+   "o": 136,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#890V898QP",
+   "ath": 19,
+   "d": "#YUQC8YG2L",
+   "dth": 19,
+   "dur": 155,
+   "o": 137,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LPJYR2288",
+   "ath": 19,
+   "d": "#PJVUCRU2P",
+   "dth": 19,
+   "dur": 155,
+   "o": 138,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LYPV8J8CY",
+   "ath": 19,
+   "d": "#20JJ9CCQJ",
+   "dth": 19,
+   "dur": 136,
+   "o": 139,
+   "p": 99,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#9PRR8PY8P",
+   "ath": 19,
+   "d": "#R0LJR999",
+   "dth": 19,
+   "dur": 16,
+   "o": 140,
+   "p": 15,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#9PRR8PY8P",
+   "ath": 19,
+   "d": "#208CY00UV",
+   "dth": 19,
+   "dur": 28,
+   "o": 141,
+   "p": 20,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#LYPV8J8CY",
+   "ath": 19,
+   "d": "#9PRR8PY8P",
+   "dth": 19,
+   "dur": 180,
+   "o": 142,
+   "p": 93,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#890V898QP",
+   "ath": 19,
+   "d": "#Q9UJ0UJ",
+   "dth": 19,
+   "dur": 180,
+   "o": 143,
+   "p": 94,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#89GRCLLPV",
+   "ath": 19,
+   "d": "#R0LJR999",
+   "dth": 19,
+   "dur": 15,
+   "o": 144,
+   "p": 10,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#89GRCLLPV",
+   "ath": 19,
+   "d": "#208CY00UV",
+   "dth": 19,
+   "dur": 11,
+   "o": 145,
+   "p": 3,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#QL922URC",
+   "ath": 19,
+   "d": "#22ULCPLPV",
+   "dth": 19,
+   "dur": 180,
+   "o": 146,
+   "p": 76,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#22ULCPLPV",
+   "ath": 19,
+   "d": "#R0LJR999",
+   "dth": 19,
+   "dur": 11,
+   "o": 147,
+   "p": 13,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#22ULCPLPV",
+   "ath": 19,
+   "d": "#208CY00UV",
+   "dth": 19,
+   "dur": 41,
+   "o": 148,
+   "p": 38,
+   "s": 1,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1985,7 +2128,7 @@
   "tag": "#Y0L0QPPC"
  },
  "start": "20261215T190212.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 40,
  "type": "krieg"
 }
