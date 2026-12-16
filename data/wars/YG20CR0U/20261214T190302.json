@@ -483,6 +483,28 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#PQU9Q8RL9",
+   "ath": 19,
+   "d": "#Q2LG0PGC",
+   "dth": 19,
+   "dur": 153,
+   "o": 45,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PQU9Q8RL9",
+   "ath": 19,
+   "d": "#2LUV2P00",
+   "dth": 19,
+   "dur": 180,
+   "o": 46,
+   "p": 84,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -646,7 +668,7 @@
  },
  "end": "20261216T180302.000Z",
  "opponent": {
-  "destruction": 62.4,
+  "destruction": 62.8,
   "members": [
    {
     "name": "Yamato",
@@ -800,7 +822,7 @@
    }
   ],
   "name": "War Clasher",
-  "stars": 44,
+  "stars": 45,
   "tag": "#YYCQC2VQ"
  },
  "start": "20261215T180302.000Z",
