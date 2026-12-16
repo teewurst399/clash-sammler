@@ -263,6 +263,61 @@
    "p": 98,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#20PV2J8R",
+   "ath": 19,
+   "d": "#9PYLJUUY2",
+   "dth": 19,
+   "dur": 115,
+   "o": 25,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#L9PGYCG8",
+   "ath": 19,
+   "d": "#GCRGG08L",
+   "dth": 19,
+   "dur": 119,
+   "o": 26,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#20PV2J8R",
+   "ath": 19,
+   "d": "#L2UUC9G82",
+   "dth": 19,
+   "dur": 88,
+   "o": 27,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#L9PGYCG8",
+   "ath": 19,
+   "d": "#Q2QCQ200",
+   "dth": 19,
+   "dur": 91,
+   "o": 28,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PJQ0GJ2Y",
+   "ath": 19,
+   "d": "#82VQGLC8",
+   "dth": 19,
+   "dur": 160,
+   "o": 29,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -456,7 +511,7 @@
  },
  "end": "20261216T192615.000Z",
  "opponent": {
-  "destruction": 32.066666,
+  "destruction": 45.466667,
   "members": [
    {
     "name": "Jordan",
@@ -640,7 +695,7 @@
    }
   ],
   "name": "The Apocalypse",
-  "stars": 28,
+  "stars": 41,
   "tag": "#2G00PYU29"
  },
  "start": "20261215T192615.000Z",
