@@ -76,6 +76,28 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#QQ9G80R2R",
+   "ath": 19,
+   "d": "#G0RQRVQUU",
+   "dth": 17,
+   "dur": 100,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QQ9G80R2R",
+   "ath": 19,
+   "d": "#8CPJ8GUU",
+   "dth": 17,
+   "dur": 119,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -179,7 +201,7 @@
  },
  "end": "20261217T185613.000Z",
  "opponent": {
-  "destruction": 26.666666,
+  "destruction": 40.0,
   "members": [
    {
     "name": "Justin",
@@ -273,7 +295,7 @@
    }
   ],
   "name": "Talanga Legion",
-  "stars": 12,
+  "stars": 18,
   "tag": "#2JCC89PGU"
  },
  "start": "20261216T185613.000Z",

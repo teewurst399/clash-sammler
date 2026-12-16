@@ -296,11 +296,154 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#89QU80V9Y",
+   "ath": 19,
+   "d": "#LR2VR9YR8",
+   "dth": 19,
+   "dur": 166,
+   "o": 28,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9QGYJYQU",
+   "ath": 19,
+   "d": "#28J08YV0Y",
+   "dth": 19,
+   "dur": 143,
+   "o": 29,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LRJQU2PQ",
+   "ath": 19,
+   "d": "#YG8Y0YUJC",
+   "dth": 19,
+   "dur": 169,
+   "o": 30,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#RGYV8GVJ",
+   "ath": 19,
+   "d": "#200CGQ8Q2",
+   "dth": 19,
+   "dur": 176,
+   "o": 31,
+   "p": 95,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#LRJQU2PQ",
+   "ath": 19,
+   "d": "#200CGQ8Q2",
+   "dth": 19,
+   "dur": 180,
+   "o": 32,
+   "p": 90,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#9GY9JR28",
+   "ath": 19,
+   "d": "#RGYV8GVJ",
+   "dth": 19,
+   "dur": 116,
+   "o": 33,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#RGYV8GVJ",
+   "ath": 19,
+   "d": "#LYLPLRQC0",
+   "dth": 19,
+   "dur": 177,
+   "o": 34,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9GY9JR28",
+   "ath": 19,
+   "d": "#L8P2YUJJ8",
+   "dth": 19,
+   "dur": 138,
+   "o": 35,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YU8VRCCQP",
+   "ath": 19,
+   "d": "#20P029Y0R",
+   "dth": 19,
+   "dur": 123,
+   "o": 36,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8JGVU2JC8",
+   "ath": 19,
+   "d": "#200CGQ8Q2",
+   "dth": 19,
+   "dur": 175,
+   "o": 37,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YU8VRCCQP",
+   "ath": 19,
+   "d": "#QG9QGVQPG",
+   "dth": 19,
+   "dur": 133,
+   "o": 38,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8JGVU2JC8",
+   "ath": 19,
+   "d": "#2U8RGYVP",
+   "dth": 19,
+   "dur": 172,
+   "o": 39,
+   "p": 98,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#9QGYJYQU",
+   "ath": 19,
+   "d": "#UUV9LLJ9",
+   "dth": 19,
+   "dur": 143,
+   "o": 40,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 15.422222,
+  "destruction": 26.622223,
   "members": [
    {
     "name": "Saheb",
@@ -574,12 +717,12 @@
    }
   ],
   "name": "Secondzone",
-  "stars": 20,
+  "stars": 34,
   "tag": "#2QQPYRRCU"
  },
  "end": "20261217T201648.000Z",
  "opponent": {
-  "destruction": 39.244446,
+  "destruction": 50.355556,
   "members": [
    {
     "name": "lustucru",
@@ -853,7 +996,7 @@
    }
   ],
   "name": "WestLife",
-  "stars": 51,
+  "stars": 66,
   "tag": "#QR8RQJGV"
  },
  "start": "20261216T201648.000Z",

@@ -164,11 +164,132 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#QGR8JVQUJ",
+   "ath": 19,
+   "d": "#29RJR9R8J",
+   "dth": 19,
+   "dur": 100,
+   "o": 16,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QGR8JVQUJ",
+   "ath": 19,
+   "d": "#GYGQ9CG9J",
+   "dth": 19,
+   "dur": 134,
+   "o": 17,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#29RJR9R8J",
+   "ath": 19,
+   "d": "#8GVLGCQ2C",
+   "dth": 19,
+   "dur": 85,
+   "o": 18,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#29RJR9R8J",
+   "ath": 19,
+   "d": "#8JCUCLLPG",
+   "dth": 19,
+   "dur": 109,
+   "o": 19,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#L8RLYLP8",
+   "ath": 19,
+   "d": "#Q8UR28UUC",
+   "dth": 19,
+   "dur": 137,
+   "o": 20,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LR29VVG9",
+   "ath": 19,
+   "d": "#LJCGJVL2",
+   "dth": 19,
+   "dur": 118,
+   "o": 21,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#28RJLU09",
+   "ath": 19,
+   "d": "#9R9PL98R2",
+   "dth": 19,
+   "dur": 180,
+   "o": 22,
+   "p": 89,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#LR29VVG9",
+   "ath": 19,
+   "d": "#RL9JYPP2",
+   "dth": 19,
+   "dur": 131,
+   "o": 23,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#28RJLU09",
+   "ath": 19,
+   "d": "#8U8LPRJ9V",
+   "dth": 19,
+   "dur": 180,
+   "o": 24,
+   "p": 99,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#LYLL0J9G8",
+   "ath": 19,
+   "d": "#988JGY88C",
+   "dth": 19,
+   "dur": 180,
+   "o": 25,
+   "p": 95,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#LYLL0J9G8",
+   "ath": 19,
+   "d": "#G0V9C9LVU",
+   "dth": 19,
+   "dur": 164,
+   "o": 26,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 14.285714,
+  "destruction": 33.8,
   "members": [
    {
     "name": "Louis",
@@ -382,12 +503,12 @@
    }
   ],
   "name": "Pokerzone",
-  "stars": 15,
+  "stars": 33,
   "tag": "#2JPJ8J8CQ"
  },
  "end": "20261217T193335.000Z",
  "opponent": {
-  "destruction": 25.714285,
+  "destruction": 37.142857,
   "members": [
    {
     "name": "AC Distignifryd",
@@ -601,7 +722,7 @@
    }
   ],
   "name": "active city",
-  "stars": 27,
+  "stars": 39,
   "tag": "#2RRVQY29J"
  },
  "start": "20261216T193335.000Z",

@@ -87,11 +87,77 @@
    "p": 92,
    "s": 2,
    "side": "clan"
+  },
+  {
+   "a": "#8R08YLU0P",
+   "ath": 16,
+   "d": "#QJVPJP00R",
+   "dth": 17,
+   "dur": 97,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8R08YLU0P",
+   "ath": 16,
+   "d": "#R0U9JJUGU",
+   "dth": 15,
+   "dur": 91,
+   "o": 10,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8JRRLU8GR",
+   "ath": 16,
+   "d": "#L88J28P9V",
+   "dth": 17,
+   "dur": 139,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PGYYJ89Y9",
+   "ath": 19,
+   "d": "#80CULPPUY",
+   "dth": 19,
+   "dur": 149,
+   "o": 12,
+   "p": 82,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#8JRRLU8GR",
+   "ath": 16,
+   "d": "#LGR2YJVJY",
+   "dth": 13,
+   "dur": 77,
+   "o": 13,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PGYYJ89Y9",
+   "ath": 19,
+   "d": "#2LUPP288V",
+   "dth": 19,
+   "dur": 150,
+   "o": 14,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 9.733334,
+  "destruction": 15.8,
   "members": [
    {
     "name": "Engelmacher",
@@ -275,12 +341,12 @@
    }
   ],
   "name": "Alphazone",
-  "stars": 8,
+  "stars": 13,
   "tag": "#2YCUCPCC0"
  },
  "end": "20261217T200429.000Z",
  "opponent": {
-  "destruction": 12.133333,
+  "destruction": 25.466667,
   "members": [
    {
     "name": "بانو نیایش",
@@ -464,7 +530,7 @@
    }
   ],
   "name": "سیاپوشان هیرمند",
-  "stars": 9,
+  "stars": 21,
   "tag": "#RVPJ0RQ8"
  },
  "start": "20261216T200429.000Z",

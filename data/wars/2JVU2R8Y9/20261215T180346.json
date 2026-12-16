@@ -230,6 +230,72 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#CC0P02V",
+   "ath": 19,
+   "d": "#292RYL9JR",
+   "dth": 19,
+   "dur": 87,
+   "o": 22,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YYL8LJCQV",
+   "ath": 19,
+   "d": "#LQPC9V98Y",
+   "dth": 19,
+   "dur": 142,
+   "o": 23,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#CC0P02V",
+   "ath": 19,
+   "d": "#CGRUP2R0",
+   "dth": 19,
+   "dur": 124,
+   "o": 24,
+   "p": 84,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#YYL8LJCQV",
+   "ath": 19,
+   "d": "#2U20C2VQU",
+   "dth": 19,
+   "dur": 153,
+   "o": 25,
+   "p": 81,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#JJ9L2RG",
+   "ath": 19,
+   "d": "#8YCGPCCP",
+   "dth": 18,
+   "dur": 152,
+   "o": 26,
+   "p": 71,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#8YCRR2PRJ",
+   "ath": 19,
+   "d": "#29G922VYR",
+   "dth": 19,
+   "dur": 180,
+   "o": 27,
+   "p": 88,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -393,7 +459,7 @@
  },
  "end": "20261217T170346.000Z",
  "opponent": {
-  "destruction": 7.68,
+  "destruction": 25.4,
   "members": [
    {
     "name": "マーサ",
@@ -547,7 +613,7 @@
    }
   ],
   "name": "BAD GIRLs 2",
-  "stars": 4,
+  "stars": 16,
   "tag": "#2LY0VP2G9"
  },
  "start": "20261216T170346.000Z",
