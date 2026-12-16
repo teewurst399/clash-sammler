@@ -637,11 +637,154 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#PV2RQ99R9",
+   "ath": 19,
+   "d": "#8VJGGCL88",
+   "dth": 19,
+   "dur": 130,
+   "o": 59,
+   "p": 91,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#PV2RQ99R9",
+   "ath": 19,
+   "d": "#JVUQRUP",
+   "dth": 19,
+   "dur": 149,
+   "o": 60,
+   "p": 83,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#208LURYQ9",
+   "ath": 19,
+   "d": "#QYJVVRPRY",
+   "dth": 19,
+   "dur": 100,
+   "o": 61,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#208LURYQ9",
+   "ath": 19,
+   "d": "#P2VYRQQPG",
+   "dth": 19,
+   "dur": 106,
+   "o": 62,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9V8JLJ9CJ",
+   "ath": 14,
+   "d": "#GV9QPPPJG",
+   "dth": 15,
+   "dur": 86,
+   "o": 63,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9VGJP9Q9P",
+   "ath": 15,
+   "d": "#GVJLJJYQ0",
+   "dth": 16,
+   "dur": 180,
+   "o": 64,
+   "p": 99,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#9VGJP9Q9P",
+   "ath": 15,
+   "d": "#GVVYRULYV",
+   "dth": 16,
+   "dur": 99,
+   "o": 65,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QY9RJ89VP",
+   "ath": 15,
+   "d": "#LV0Y9RRG",
+   "dth": 16,
+   "dur": 147,
+   "o": 66,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9RGQ8GY0L",
+   "ath": 16,
+   "d": "#GVJLJJYQ0",
+   "dth": 16,
+   "dur": 86,
+   "o": 67,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9J220P8UV",
+   "ath": 19,
+   "d": "#Y2GCCUJ8C",
+   "dth": 19,
+   "dur": 40,
+   "o": 68,
+   "p": 19,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#9L02LPUUC",
+   "ath": 16,
+   "d": "#QGPVCPYYG",
+   "dth": 17,
+   "dur": 125,
+   "o": 69,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#90UG9LPUR",
+   "ath": 17,
+   "d": "#QPJ2RP988",
+   "dth": 17,
+   "dur": 89,
+   "o": 70,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8QGJQYUU8",
+   "ath": 17,
+   "d": "#GQQ2Q2V2Y",
+   "dth": 19,
+   "dur": 86,
+   "o": 71,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 98.85714,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Dschini -L-",
@@ -855,12 +998,12 @@
    }
   ],
   "name": "FruchtLabor V",
-  "stars": 103,
+  "stars": 105,
   "tag": "#2RV89992C"
  },
  "end": "20261216T190841.000Z",
  "opponent": {
-  "destruction": 28.0,
+  "destruction": 46.45714,
   "members": [
    {
     "name": "Basanta1.0",
@@ -1074,7 +1217,7 @@
    }
   ],
   "name": "GREAT CHITWAN",
-  "stars": 22,
+  "stars": 42,
   "tag": "#2LRPQPV8R"
  },
  "start": "20261215T190841.000Z",

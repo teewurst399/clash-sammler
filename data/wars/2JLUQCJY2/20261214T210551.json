@@ -1121,6 +1121,61 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#9GRU2RY0R",
+   "ath": 19,
+   "d": "#28Q2V9R2",
+   "dth": 19,
+   "dur": 121,
+   "o": 103,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9GRU2RY0R",
+   "ath": 19,
+   "d": "#GQP0R2UQ",
+   "dth": 19,
+   "dur": 148,
+   "o": 104,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PQRJY2PJ9",
+   "ath": 19,
+   "d": "#2VRLRQULU",
+   "dth": 19,
+   "dur": 180,
+   "o": 105,
+   "p": 91,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#YJVQ2Y08L",
+   "ath": 19,
+   "d": "#2VRLRQULU",
+   "dth": 19,
+   "dur": 167,
+   "o": 106,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YJVQ2Y08L",
+   "ath": 19,
+   "d": "#YJJ0CRJ0V",
+   "dth": 19,
+   "dur": 21,
+   "o": 107,
+   "p": 13,
+   "s": 1,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1344,7 +1399,7 @@
  },
  "end": "20261216T200551.000Z",
  "opponent": {
-  "destruction": 94.22857,
+  "destruction": 100.0,
   "members": [
    {
     "name": "jstreza",
@@ -1558,7 +1613,7 @@
    }
   ],
   "name": "فیس تو فیس.",
-  "stars": 98,
+  "stars": 105,
   "tag": "#CVYJ0RC8"
  },
  "start": "20261215T200551.000Z",

@@ -1308,11 +1308,22 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#Y89U200V0",
+   "ath": 19,
+   "d": "#LCLCP809",
+   "dth": 19,
+   "dur": 149,
+   "o": 120,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 99.933334,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Chiko",
@@ -1586,7 +1597,7 @@
    }
   ],
   "name": "GermanGladiator",
-  "stars": 134,
+  "stars": 135,
   "tag": "#2Y2L0J20V"
  },
  "end": "20261216T185425.000Z",
