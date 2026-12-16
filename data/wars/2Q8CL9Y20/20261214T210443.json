@@ -1242,6 +1242,116 @@
    "p": 75,
    "s": 1,
    "side": "gegner"
+  },
+  {
+   "a": "#L928QC8UV",
+   "ath": 19,
+   "d": "#GQ0RG9U0",
+   "dth": 19,
+   "dur": 104,
+   "o": 114,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#L928QC8UV",
+   "ath": 19,
+   "d": "#92UY8QCC",
+   "dth": 19,
+   "dur": 137,
+   "o": 115,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2YC0U2RQU",
+   "ath": 19,
+   "d": "#GQ0RG9U0",
+   "dth": 19,
+   "dur": 7,
+   "o": 116,
+   "p": 3,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#2YC0U2RQU",
+   "ath": 19,
+   "d": "#G9C029C8",
+   "dth": 19,
+   "dur": 18,
+   "o": 117,
+   "p": 6,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#QRCRJ0PY",
+   "ath": 19,
+   "d": "#J98VJQPL",
+   "dth": 19,
+   "dur": 118,
+   "o": 118,
+   "p": 89,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#8R2P8CUUU",
+   "ath": 19,
+   "d": "#GQ0RG9U0",
+   "dth": 19,
+   "dur": 144,
+   "o": 119,
+   "p": 89,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#9LLY8Y99",
+   "ath": 19,
+   "d": "#LG9PCRJYQ",
+   "dth": 19,
+   "dur": 157,
+   "o": 120,
+   "p": 74,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#8R2P8CUUU",
+   "ath": 19,
+   "d": "#92UY8QCC",
+   "dth": 19,
+   "dur": 145,
+   "o": 121,
+   "p": 94,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#9LLY8Y99",
+   "ath": 19,
+   "d": "#998R9VQQ9",
+   "dth": 19,
+   "dur": 162,
+   "o": 122,
+   "p": 79,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#QRCRJ0PY",
+   "ath": 19,
+   "d": "#998R9VQQ9",
+   "dth": 19,
+   "dur": 88,
+   "o": 123,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1495,7 +1605,7 @@
  },
  "end": "20261216T200443.000Z",
  "opponent": {
-  "destruction": 99.2,
+  "destruction": 99.675,
   "members": [
    {
     "name": "moonie",
@@ -1739,7 +1849,7 @@
    }
   ],
   "name": "Bummania 2",
-  "stars": 117,
+  "stars": 118,
   "tag": "#80PC90UP"
  },
  "start": "20261215T200443.000Z",
