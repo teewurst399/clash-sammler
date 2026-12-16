@@ -868,6 +868,39 @@
    "p": 2,
    "s": 1,
    "side": "clan"
+  },
+  {
+   "a": "#L9RLUQC0L",
+   "ath": 19,
+   "d": "#2VRLRQULU",
+   "dth": 19,
+   "dur": 180,
+   "o": 80,
+   "p": 98,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#GG2QG2YUU",
+   "ath": 19,
+   "d": "#L022C8UUL",
+   "dth": 18,
+   "dur": 180,
+   "o": 81,
+   "p": 99,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#GG2QG2YUU",
+   "ath": 19,
+   "d": "#QQC929CVU",
+   "dth": 18,
+   "dur": 131,
+   "o": 82,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1091,7 +1124,7 @@
  },
  "end": "20261216T200551.000Z",
  "opponent": {
-  "destruction": 51.42857,
+  "destruction": 59.914288,
   "members": [
    {
     "name": "jstreza",
@@ -1305,7 +1338,7 @@
    }
   ],
   "name": "فیس تو فیس.",
-  "stars": 54,
+  "stars": 61,
   "tag": "#CVYJ0RC8"
  },
  "start": "20261215T200551.000Z",
