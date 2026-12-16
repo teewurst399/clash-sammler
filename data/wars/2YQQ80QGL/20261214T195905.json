@@ -978,6 +978,39 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#GVJ9L9LC",
+   "ath": 19,
+   "d": "#2PRYG0UUJ",
+   "dth": 18,
+   "dur": 103,
+   "o": 90,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GVJ9L9LC",
+   "ath": 19,
+   "d": "#9LL82P00R",
+   "dth": 19,
+   "dur": 120,
+   "o": 91,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YYRVJRJY",
+   "ath": 19,
+   "d": "#G9GPGRQ00",
+   "dth": 19,
+   "dur": 132,
+   "o": 92,
+   "p": 81,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1261,7 +1294,7 @@
  },
  "end": "20261216T185905.000Z",
  "opponent": {
-  "destruction": 96.17778,
+  "destruction": 99.55556,
   "members": [
    {
     "name": "<--CRUSHER-->",
@@ -1535,7 +1568,7 @@
    }
   ],
   "name": "IronSky",
-  "stars": 129,
+  "stars": 133,
   "tag": "#9C9QQJPJ"
  },
  "start": "20261215T185905.000Z",
