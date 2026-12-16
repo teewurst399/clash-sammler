@@ -923,6 +923,61 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#RQJPU2QR",
+   "ath": 19,
+   "d": "#GVPQP2YV",
+   "dth": 19,
+   "dur": 25,
+   "o": 85,
+   "p": 7,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#RQJPU2QR",
+   "ath": 19,
+   "d": "#LGYUQJGL",
+   "dth": 19,
+   "dur": 25,
+   "o": 86,
+   "p": 22,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#GYL8G0JQY",
+   "ath": 19,
+   "d": "#PQ9Y99YP2",
+   "dth": 19,
+   "dur": 68,
+   "o": 87,
+   "p": 69,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#PJGVLRJQ",
+   "ath": 19,
+   "d": "#GUYLLCUPC",
+   "dth": 19,
+   "dur": 101,
+   "o": 88,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PJGVLRJQ",
+   "ath": 19,
+   "d": "#GGLQ99VP8",
+   "dth": 19,
+   "dur": 70,
+   "o": 89,
+   "p": 66,
+   "s": 1,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
@@ -1146,7 +1201,7 @@
  },
  "end": "20261217T100803.000Z",
  "opponent": {
-  "destruction": 69.22857,
+  "destruction": 71.2,
   "members": [
    {
     "name": "천상천하유아독존",
@@ -1360,7 +1415,7 @@
    }
   ],
   "name": "R-Va",
-  "stars": 73,
+  "stars": 74,
   "tag": "#2RUVQQ0VP"
  },
  "start": "20261216T100803.000Z",

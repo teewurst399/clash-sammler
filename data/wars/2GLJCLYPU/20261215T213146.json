@@ -230,11 +230,44 @@
    "p": 59,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#9LJUL9J2R",
+   "ath": 19,
+   "d": "#2PJ2YV08R",
+   "dth": 19,
+   "dur": 151,
+   "o": 22,
+   "p": 93,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#9GY98LQLQ",
+   "ath": 19,
+   "d": "#QYUYLJU9",
+   "dth": 19,
+   "dur": 116,
+   "o": 23,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YU92Q8LR",
+   "ath": 19,
+   "d": "#GVRYC8U",
+   "dth": 19,
+   "dur": 180,
+   "o": 24,
+   "p": 97,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 34.175,
+  "destruction": 36.95,
   "members": [
    {
     "name": "Nils^_^",
@@ -478,12 +511,12 @@
    }
   ],
   "name": "Northfront",
-  "stars": 40,
+  "stars": 43,
   "tag": "#2GLJCLYPU"
  },
  "end": "20261217T203146.000Z",
  "opponent": {
-  "destruction": 12.55,
+  "destruction": 14.975,
   "members": [
    {
     "name": "앙마",
@@ -727,7 +760,7 @@
    }
   ],
   "name": "파밍 약탈",
-  "stars": 14,
+  "stars": 16,
   "tag": "#PVY99RYR"
  },
  "start": "20261216T203146.000Z",

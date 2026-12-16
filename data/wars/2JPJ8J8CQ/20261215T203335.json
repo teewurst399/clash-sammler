@@ -329,6 +329,39 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#9R9PL98R2",
+   "ath": 19,
+   "d": "#8JRJP8JV",
+   "dth": 19,
+   "dur": 174,
+   "o": 31,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9R9PL98R2",
+   "ath": 19,
+   "d": "#GQJ0YJ20R",
+   "dth": 19,
+   "dur": 138,
+   "o": 32,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9LJ0P90QC",
+   "ath": 19,
+   "d": "#LYYU8G8LP",
+   "dth": 19,
+   "dur": 180,
+   "o": 33,
+   "p": 85,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -552,7 +585,7 @@
  },
  "end": "20261217T193335.000Z",
  "opponent": {
-  "destruction": 40.0,
+  "destruction": 48.142857,
   "members": [
    {
     "name": "AC Distignifryd",
@@ -766,7 +799,7 @@
    }
   ],
   "name": "active city",
-  "stars": 42,
+  "stars": 50,
   "tag": "#2RRVQY29J"
  },
  "start": "20261216T193335.000Z",

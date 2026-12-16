@@ -637,6 +637,50 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#L28Y9CGCL",
+   "ath": 19,
+   "d": "#2P828C20",
+   "dth": 19,
+   "dur": 126,
+   "o": 59,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LJ9LYULJJ",
+   "ath": 19,
+   "d": "#22P0P9PPJ",
+   "dth": 19,
+   "dur": 139,
+   "o": 60,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#L28Y9CGCL",
+   "ath": 19,
+   "d": "#YVYQ8J9V9",
+   "dth": 19,
+   "dur": 148,
+   "o": 61,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LJ9LYULJJ",
+   "ath": 19,
+   "d": "#JGQ9CUUG",
+   "dth": 19,
+   "dur": 134,
+   "o": 62,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -890,7 +934,7 @@
  },
  "end": "20261217T193646.000Z",
  "opponent": {
-  "destruction": 50.0,
+  "destruction": 60.0,
   "members": [
    {
     "name": "MR.C",
@@ -1134,7 +1178,7 @@
    }
   ],
   "name": "Immortals",
-  "stars": 60,
+  "stars": 72,
   "tag": "#289RYR882"
  },
  "start": "20261216T193646.000Z",

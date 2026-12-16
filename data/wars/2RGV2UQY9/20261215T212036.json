@@ -395,11 +395,33 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#CCYY908Y",
+   "ath": 19,
+   "d": "#9V2VLLUPU",
+   "dth": 19,
+   "dur": 112,
+   "o": 37,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LL92LUPLR",
+   "ath": 19,
+   "d": "#98GP0UJJ",
+   "dth": 19,
+   "dur": 145,
+   "o": 38,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 51.9,
+  "destruction": 54.4,
   "members": [
    {
     "name": "pAx",
@@ -643,12 +665,12 @@
    }
   ],
   "name": "FruchtLabor III",
-  "stars": 61,
+  "stars": 64,
   "tag": "#2RGV2UQY9"
  },
  "end": "20261217T202036.000Z",
  "opponent": {
-  "destruction": 32.875,
+  "destruction": 35.375,
   "members": [
    {
     "name": "Warrox",
@@ -892,7 +914,7 @@
    }
   ],
   "name": "DICOVIA",
-  "stars": 33,
+  "stars": 36,
   "tag": "#2Q0PRG90"
  },
  "start": "20261216T202036.000Z",
