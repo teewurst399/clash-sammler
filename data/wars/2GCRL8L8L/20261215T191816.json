@@ -230,11 +230,132 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#8L08CVJ0",
+   "ath": 19,
+   "d": "#29YCVPYC",
+   "dth": 19,
+   "dur": 130,
+   "o": 22,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2GJRYCL28",
+   "ath": 19,
+   "d": "#9L0Q0CL0",
+   "dth": 19,
+   "dur": 152,
+   "o": 23,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2GJRYCL28",
+   "ath": 19,
+   "d": "#200YPCPGR",
+   "dth": 19,
+   "dur": 152,
+   "o": 24,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9ULR9YJQU",
+   "ath": 19,
+   "d": "#C2PL2UVG",
+   "dth": 19,
+   "dur": 116,
+   "o": 25,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8L08CVJ0",
+   "ath": 19,
+   "d": "#VLUUCCJU",
+   "dth": 19,
+   "dur": 180,
+   "o": 26,
+   "p": 94,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#9ULR9YJQU",
+   "ath": 19,
+   "d": "#2LGRRQ889",
+   "dth": 19,
+   "dur": 113,
+   "o": 27,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9GU992C98",
+   "ath": 19,
+   "d": "#LU0C8UCQQ",
+   "dth": 19,
+   "dur": 166,
+   "o": 28,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9GU992C98",
+   "ath": 19,
+   "d": "#Q90V2YC2Q",
+   "dth": 19,
+   "dur": 129,
+   "o": 29,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8CGRCY80",
+   "ath": 19,
+   "d": "#PGL0QUC0",
+   "dth": 19,
+   "dur": 180,
+   "o": 30,
+   "p": 91,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#GPU2PJGVY",
+   "ath": 19,
+   "d": "#G28G9CCU2",
+   "dth": 19,
+   "dur": 138,
+   "o": 31,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GPU2PJGVY",
+   "ath": 19,
+   "d": "#VLUUCCJU",
+   "dth": 19,
+   "dur": 144,
+   "o": 32,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 20.0,
+  "destruction": 42.5,
   "members": [
    {
     "name": "BB •Nico•",
@@ -478,12 +599,12 @@
    }
   ],
   "name": "BrawlerBaller",
-  "stars": 24,
+  "stars": 51,
   "tag": "#2GCRL8L8L"
  },
  "end": "20261217T181816.000Z",
  "opponent": {
-  "destruction": 27.5,
+  "destruction": 29.775,
   "members": [
    {
     "name": "SK Hasan/2",
@@ -727,7 +848,7 @@
    }
   ],
   "name": "Fever Pitch",
-  "stars": 33,
+  "stars": 34,
   "tag": "#28Q0V2PV0"
  },
  "start": "20261216T181816.000Z",

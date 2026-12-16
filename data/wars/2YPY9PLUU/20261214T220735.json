@@ -1352,6 +1352,138 @@
    "p": 2,
    "s": 1,
    "side": "clan"
+  },
+  {
+   "a": "#CVC00QYR",
+   "ath": 19,
+   "d": "#PURQQVV8P",
+   "dth": 19,
+   "dur": 3,
+   "o": 124,
+   "p": 8,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#CVC00QYR",
+   "ath": 19,
+   "d": "#99RPV9GVV",
+   "dth": 19,
+   "dur": 15,
+   "o": 125,
+   "p": 10,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#202GL9VQ8",
+   "ath": 19,
+   "d": "#PURQQVV8P",
+   "dth": 19,
+   "dur": 9,
+   "o": 126,
+   "p": 15,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#202GL9VQ8",
+   "ath": 19,
+   "d": "#VP98L0GR",
+   "dth": 19,
+   "dur": 11,
+   "o": 127,
+   "p": 21,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#8J08VJVLQ",
+   "ath": 19,
+   "d": "#PURQQVV8P",
+   "dth": 19,
+   "dur": 10,
+   "o": 128,
+   "p": 13,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#8J08VJVLQ",
+   "ath": 19,
+   "d": "#VP98L0GR",
+   "dth": 19,
+   "dur": 8,
+   "o": 129,
+   "p": 20,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#Y9Q2JUL9",
+   "ath": 19,
+   "d": "#PURQQVV8P",
+   "dth": 19,
+   "dur": 7,
+   "o": 130,
+   "p": 16,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#Y9Q2JUL9",
+   "ath": 19,
+   "d": "#VP98L0GR",
+   "dth": 19,
+   "dur": 11,
+   "o": 131,
+   "p": 21,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#2UP9G09P",
+   "ath": 19,
+   "d": "#PVYQQG2LJ",
+   "dth": 19,
+   "dur": 110,
+   "o": 132,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2CGLPRGQU",
+   "ath": 19,
+   "d": "#PURQQVV8P",
+   "dth": 19,
+   "dur": 9,
+   "o": 133,
+   "p": 8,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#2UP9G09P",
+   "ath": 19,
+   "d": "#22PUVQU29",
+   "dth": 19,
+   "dur": 17,
+   "o": 134,
+   "p": 8,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#2CGLPRGQU",
+   "ath": 19,
+   "d": "#8U80UUVRR",
+   "dth": 19,
+   "dur": 9,
+   "o": 135,
+   "p": 10,
+   "s": 1,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
@@ -1635,7 +1767,7 @@
  },
  "end": "20261216T210735.000Z",
  "opponent": {
-  "destruction": 99.933334,
+  "destruction": 100.0,
   "members": [
    {
     "name": "DΔツLion",
@@ -1909,7 +2041,7 @@
    }
   ],
   "name": "Dark Angel",
-  "stars": 134,
+  "stars": 135,
   "tag": "#2JJG9RLY8"
  },
  "start": "20261215T210735.000Z",
