@@ -802,6 +802,28 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#2JPVY8V0P",
+   "ath": 19,
+   "d": "#C9YPYYVQ",
+   "dth": 19,
+   "dur": 114,
+   "o": 74,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2JPVY8V0P",
+   "ath": 19,
+   "d": "#98YR8QL0",
+   "dth": 19,
+   "dur": 127,
+   "o": 75,
+   "p": 96,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1085,7 +1107,7 @@
  },
  "end": "20261216T192355.000Z",
  "opponent": {
-  "destruction": 43.866665,
+  "destruction": 48.22222,
   "members": [
    {
     "name": "Brommstar",
@@ -1359,7 +1381,7 @@
    }
   ],
   "name": "sevens",
-  "stars": 56,
+  "stars": 61,
   "tag": "#2QRU2VRV"
  },
  "start": "20261215T192355.000Z",

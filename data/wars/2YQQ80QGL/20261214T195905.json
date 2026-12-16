@@ -626,6 +626,28 @@
    "p": 79,
    "s": 1,
    "side": "clan"
+  },
+  {
+   "a": "#2QLPUVRVR",
+   "ath": 19,
+   "d": "#28JG89U8R",
+   "dth": 19,
+   "dur": 155,
+   "o": 58,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YQ0R2Y08C",
+   "ath": 19,
+   "d": "#8P2R0PJCU",
+   "dth": 19,
+   "dur": 128,
+   "o": 59,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -909,7 +931,7 @@
  },
  "end": "20261216T185905.000Z",
  "opponent": {
-  "destruction": 68.77778,
+  "destruction": 73.22222,
   "members": [
    {
     "name": "<--CRUSHER-->",
@@ -1183,7 +1205,7 @@
    }
   ],
   "name": "IronSky",
-  "stars": 90,
+  "stars": 96,
   "tag": "#9C9QQJPJ"
  },
  "start": "20261215T185905.000Z",
