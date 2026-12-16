@@ -87,6 +87,28 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#LQ29UPG0V",
+   "ath": 19,
+   "d": "#QJUYR9VV",
+   "dth": 19,
+   "dur": 145,
+   "o": 9,
+   "p": 99,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#LQ29UPG0V",
+   "ath": 19,
+   "d": "#Y0C0PRRUU",
+   "dth": 19,
+   "dur": 150,
+   "o": 10,
+   "p": 90,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -310,7 +332,7 @@
  },
  "end": "20261217T191535.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 5.4,
   "members": [
    {
     "name": "ede",
@@ -524,7 +546,7 @@
    }
   ],
   "name": "Jimmy&Charly",
-  "stars": 0,
+  "stars": 4,
   "tag": "#9J2R8RL8"
  },
  "start": "20261216T191535.000Z",

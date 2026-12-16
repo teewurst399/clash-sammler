@@ -65,11 +65,110 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#2G0RRY2R8",
+   "ath": 19,
+   "d": "#9CYRGRG9",
+   "dth": 19,
+   "dur": 154,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GYGQ9CG9J",
+   "ath": 19,
+   "d": "#28RJLU09",
+   "dth": 19,
+   "dur": 128,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#UUG8GRU",
+   "ath": 19,
+   "d": "#C9J89CGU",
+   "dth": 19,
+   "dur": 124,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#889UGV08C",
+   "ath": 19,
+   "d": "#8QY08ULP",
+   "dth": 19,
+   "dur": 163,
+   "o": 10,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#889UGV08C",
+   "ath": 19,
+   "d": "#LUP90GP9",
+   "dth": 19,
+   "dur": 147,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q90QJVPQC",
+   "ath": 19,
+   "d": "#2PCJ9YV00",
+   "dth": 19,
+   "dur": 156,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Q90QJVPQC",
+   "ath": 19,
+   "d": "#YGP9QR0C8",
+   "dth": 19,
+   "dur": 151,
+   "o": 13,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8GVLGCQ2C",
+   "ath": 19,
+   "d": "#9QLU8QY8",
+   "dth": 19,
+   "dur": 129,
+   "o": 14,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8GVLGCQ2C",
+   "ath": 19,
+   "d": "#UUG8GRU",
+   "dth": 19,
+   "dur": 115,
+   "o": 15,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 2.857143,
+  "destruction": 14.285714,
   "members": [
    {
     "name": "Louis",
@@ -283,12 +382,12 @@
    }
   ],
   "name": "Pokerzone",
-  "stars": 3,
+  "stars": 15,
   "tag": "#2JPJ8J8CQ"
  },
  "end": "20261217T193335.000Z",
  "opponent": {
-  "destruction": 13.457143,
+  "destruction": 25.714285,
   "members": [
    {
     "name": "AC Distignifryd",
@@ -502,7 +601,7 @@
    }
   ],
   "name": "active city",
-  "stars": 14,
+  "stars": 27,
   "tag": "#2RRVQY29J"
  },
  "start": "20261216T193335.000Z",

@@ -153,11 +153,110 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#JY0C2RV9",
+   "ath": 19,
+   "d": "#2GL2GJ8RU",
+   "dth": 19,
+   "dur": 140,
+   "o": 15,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#88YJQU0Y8",
+   "ath": 19,
+   "d": "#L82PG9LR",
+   "dth": 19,
+   "dur": 142,
+   "o": 16,
+   "p": 69,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#20PJL0098",
+   "ath": 19,
+   "d": "#20GRJCPU8",
+   "dth": 19,
+   "dur": 144,
+   "o": 17,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8PJ9CP89",
+   "ath": 19,
+   "d": "#2QGCPVJV2",
+   "dth": 19,
+   "dur": 133,
+   "o": 18,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#JY28C8QL",
+   "ath": 19,
+   "d": "#UYCLVGY9",
+   "dth": 19,
+   "dur": 112,
+   "o": 19,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#909JUURLR",
+   "ath": 19,
+   "d": "#8CR0JVPY",
+   "dth": 19,
+   "dur": 171,
+   "o": 20,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#JY28C8QL",
+   "ath": 19,
+   "d": "#8VU92RGQ2",
+   "dth": 19,
+   "dur": 103,
+   "o": 21,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GQLGLGV2C",
+   "ath": 19,
+   "d": "#2RL88LCG8",
+   "dth": 19,
+   "dur": 114,
+   "o": 22,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GQLGLGV2C",
+   "ath": 19,
+   "d": "#PYJLPL8V",
+   "dth": 19,
+   "dur": 139,
+   "o": 23,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 22.5,
+  "destruction": 39.225,
   "members": [
    {
     "name": "Agent Hulk",
@@ -401,12 +500,12 @@
    }
   ],
   "name": "FruchtLabor II",
-  "stars": 27,
+  "stars": 47,
   "tag": "#2GQ929RRR"
  },
  "end": "20261217T200946.000Z",
  "opponent": {
-  "destruction": 10.0,
+  "destruction": 15.0,
   "members": [
    {
     "name": "Huango",
@@ -650,7 +749,7 @@
    }
   ],
   "name": "TRAINING DAY",
-  "stars": 12,
+  "stars": 18,
   "tag": "#2RUYYLPR0"
  },
  "start": "20261216T200946.000Z",

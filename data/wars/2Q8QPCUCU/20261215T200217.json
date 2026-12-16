@@ -362,11 +362,110 @@
    "p": 80,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#2PPJ2VJ9G",
+   "ath": 19,
+   "d": "#2RYYJV2GJ",
+   "dth": 19,
+   "dur": 117,
+   "o": 34,
+   "p": 78,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2PPJ2VJ9G",
+   "ath": 19,
+   "d": "#YCU2PGY9",
+   "dth": 19,
+   "dur": 129,
+   "o": 35,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YCU2PGY9",
+   "ath": 19,
+   "d": "#20LQ0C0GJ",
+   "dth": 19,
+   "dur": 164,
+   "o": 36,
+   "p": 96,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#PUQJ0G8RY",
+   "ath": 19,
+   "d": "#20LQ0C0GJ",
+   "dth": 19,
+   "dur": 101,
+   "o": 37,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YCU2PGY9",
+   "ath": 19,
+   "d": "#22YR800Q",
+   "dth": 19,
+   "dur": 115,
+   "o": 38,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PUQJ0G8RY",
+   "ath": 19,
+   "d": "#P2RR9YC9V",
+   "dth": 19,
+   "dur": 123,
+   "o": 39,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QP2VY88YL",
+   "ath": 19,
+   "d": "#22PJ0PLYR",
+   "dth": 19,
+   "dur": 164,
+   "o": 40,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#29PVQ9L08",
+   "ath": 19,
+   "d": "#PR9UU0UCR",
+   "dth": 19,
+   "dur": 146,
+   "o": 41,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QP2VY88YL",
+   "ath": 19,
+   "d": "#8CQLRCP2",
+   "dth": 19,
+   "dur": 155,
+   "o": 42,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 28.777779,
+  "destruction": 35.555557,
   "members": [
    {
     "name": "Travel327",
@@ -640,12 +739,12 @@
    }
   ],
   "name": "Der Obstorden",
-  "stars": 37,
+  "stars": 48,
   "tag": "#2Q8QPCUCU"
  },
  "end": "20261217T190217.000Z",
  "opponent": {
-  "destruction": 37.844444,
+  "destruction": 44.133335,
   "members": [
    {
     "name": "Muhammed",
@@ -919,7 +1018,7 @@
    }
   ],
   "name": "#Turkish'Üstad",
-  "stars": 46,
+  "stars": 56,
   "tag": "#2P9C8JYV"
  },
  "start": "20261216T190217.000Z",

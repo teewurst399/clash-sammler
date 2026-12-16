@@ -197,11 +197,44 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#CGRUP2R0",
+   "ath": 19,
+   "d": "#LJ2J88PQU",
+   "dth": 19,
+   "dur": 132,
+   "o": 19,
+   "p": 70,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#LJ2J88PQU",
+   "ath": 19,
+   "d": "#2U20C2VQU",
+   "dth": 19,
+   "dur": 161,
+   "o": 20,
+   "p": 92,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#LJ2J88PQU",
+   "ath": 19,
+   "d": "#GQ92Y99YV",
+   "dth": 19,
+   "dur": 155,
+   "o": 21,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 61.56,
+  "destruction": 64.36,
   "members": [
    {
     "name": "Luc",
@@ -355,12 +388,12 @@
    }
   ],
   "name": "HolzFrucht",
-  "stars": 44,
+  "stars": 46,
   "tag": "#2JVU2R8Y9"
  },
  "end": "20261217T170346.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 7.68,
   "members": [
    {
     "name": "マーサ",
@@ -514,7 +547,7 @@
    }
   ],
   "name": "BAD GIRLs 2",
-  "stars": 0,
+  "stars": 4,
   "tag": "#2LY0VP2G9"
  },
  "start": "20261216T170346.000Z",
