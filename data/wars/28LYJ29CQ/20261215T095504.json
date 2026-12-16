@@ -32,11 +32,154 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#L80RGYRQ",
+   "ath": 19,
+   "d": "#8C8RP02U",
+   "dth": 19,
+   "dur": 119,
+   "o": 4,
+   "p": 77,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#LQQJ9L9QY",
+   "ath": 19,
+   "d": "#JV9VQRQC",
+   "dth": 19,
+   "dur": 172,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#L80RGYRQ",
+   "ath": 19,
+   "d": "#98G9RQLYG",
+   "dth": 19,
+   "dur": 108,
+   "o": 6,
+   "p": 85,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2RYJGPJ8",
+   "ath": 19,
+   "d": "#YU9YJPQY",
+   "dth": 19,
+   "dur": 114,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Q0R9QPCJV",
+   "ath": 19,
+   "d": "#VPPVGCQ",
+   "dth": 19,
+   "dur": 130,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2RYJGPJ8",
+   "ath": 19,
+   "d": "#8LQJ2LG28",
+   "dth": 19,
+   "dur": 74,
+   "o": 9,
+   "p": 62,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#Q0R9QPCJV",
+   "ath": 19,
+   "d": "#LPRQVPL2",
+   "dth": 19,
+   "dur": 154,
+   "o": 10,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2G02080V2",
+   "ath": 19,
+   "d": "#RQRP0GU2",
+   "dth": 19,
+   "dur": 102,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LU90RRRQV",
+   "ath": 18,
+   "d": "#8LQJ2LG28",
+   "dth": 19,
+   "dur": 180,
+   "o": 12,
+   "p": 89,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#2G02080V2",
+   "ath": 19,
+   "d": "#8LQJ2LG28",
+   "dth": 19,
+   "dur": 145,
+   "o": 13,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9GRR0GGPG",
+   "ath": 19,
+   "d": "#PUVPC2V2C",
+   "dth": 19,
+   "dur": 162,
+   "o": 14,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PR9U00RP",
+   "ath": 19,
+   "d": "#2LV08Y09U",
+   "dth": 18,
+   "dur": 89,
+   "o": 15,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#20GCPRV0R",
+   "ath": 19,
+   "d": "#RUU2QYYP",
+   "dth": 19,
+   "dur": 131,
+   "o": 16,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 7.5,
+  "destruction": 25.0,
   "members": [
    {
     "name": "FL • SKINNYJIMM",
@@ -280,12 +423,12 @@
    }
   ],
   "name": "FruchtLabor",
-  "stars": 9,
+  "stars": 30,
   "tag": "#28LYJ29CQ"
  },
  "end": "20261217T085504.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 9.05,
   "members": [
    {
     "name": "jelab",
@@ -529,7 +672,7 @@
    }
   ],
   "name": "马来西亚-国际纪律部落",
-  "stars": 0,
+  "stars": 10,
   "tag": "#9P2V8C0U"
  },
  "start": "20261216T085504.000Z",

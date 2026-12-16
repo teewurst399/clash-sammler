@@ -1044,11 +1044,143 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#9YP02C0VC",
+   "ath": 19,
+   "d": "#RY02GQ92",
+   "dth": 19,
+   "dur": 180,
+   "o": 96,
+   "p": 98,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#YR0V9GPQU",
+   "ath": 19,
+   "d": "#RY02GQ92",
+   "dth": 19,
+   "dur": 163,
+   "o": 97,
+   "p": 93,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#9YP02C0VC",
+   "ath": 19,
+   "d": "#89CRGC0JL",
+   "dth": 19,
+   "dur": 160,
+   "o": 98,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YR0V9GPQU",
+   "ath": 19,
+   "d": "#2UUGQULY",
+   "dth": 19,
+   "dur": 158,
+   "o": 99,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GQUVCR90",
+   "ath": 19,
+   "d": "#RY02GQ92",
+   "dth": 19,
+   "dur": 138,
+   "o": 100,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9209J8R9L",
+   "ath": 19,
+   "d": "#Q9G2RC2G0",
+   "dth": 19,
+   "dur": 122,
+   "o": 101,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9LL82P00R",
+   "ath": 19,
+   "d": "#YVGGLVVP",
+   "dth": 19,
+   "dur": 111,
+   "o": 102,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#L2CQPCGY",
+   "ath": 19,
+   "d": "#Q2URVRC08",
+   "dth": 19,
+   "dur": 119,
+   "o": 103,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8VL9U2G2J",
+   "ath": 18,
+   "d": "#89CRGC0JL",
+   "dth": 19,
+   "dur": 8,
+   "o": 104,
+   "p": 2,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#9209J8R9L",
+   "ath": 19,
+   "d": "#QC0JUJRPC",
+   "dth": 19,
+   "dur": 162,
+   "o": 105,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8VL9U2G2J",
+   "ath": 18,
+   "d": "#98899CP2P",
+   "dth": 19,
+   "dur": 14,
+   "o": 106,
+   "p": 3,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#9LL82P00R",
+   "ath": 19,
+   "d": "#QQJJ9QRQY",
+   "dth": 19,
+   "dur": 81,
+   "o": 107,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 61.0,
+  "destruction": 69.933334,
   "members": [
    {
     "name": "MOZ.ART",
@@ -1322,12 +1454,12 @@
    }
   ],
   "name": "Firstzone",
-  "stars": 78,
+  "stars": 91,
   "tag": "#2YQQ80QGL"
  },
  "end": "20261216T185905.000Z",
  "opponent": {
-  "destruction": 99.977776,
+  "destruction": 100.0,
   "members": [
    {
     "name": "<--CRUSHER-->",
@@ -1601,7 +1733,7 @@
    }
   ],
   "name": "IronSky",
-  "stars": 134,
+  "stars": 135,
   "tag": "#9C9QQJPJ"
  },
  "start": "20261215T185905.000Z",

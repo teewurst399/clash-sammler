@@ -1,5 +1,61 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#L28989QY",
+   "ath": 19,
+   "d": "#LLG9QG2CV",
+   "dth": 19,
+   "dur": 164,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#L28989QY",
+   "ath": 19,
+   "d": "#GU9CJ9Y9",
+   "dth": 19,
+   "dur": 174,
+   "o": 2,
+   "p": 96,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#YUGPP99P",
+   "ath": 19,
+   "d": "#GU9CJ9Y9",
+   "dth": 19,
+   "dur": 177,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YUGPP99P",
+   "ath": 19,
+   "d": "#PQC8CCP8",
+   "dth": 19,
+   "dur": 180,
+   "o": 4,
+   "p": 95,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2JULQP9PC",
+   "ath": 19,
+   "d": "#PQC8CCP8",
+   "dth": 19,
+   "dur": 170,
+   "o": 5,
+   "p": 76,
+   "s": 2,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": 2,
  "clan": {
   "destruction": 0.0,
@@ -131,7 +187,7 @@
  },
  "end": "20261217T091643.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 14.75,
   "members": [
    {
     "name": "CHRYKAI",
@@ -255,7 +311,7 @@
    }
   ],
   "name": "Noobs",
-  "stars": 0,
+  "stars": 8,
   "tag": "#9LJVUCVQ"
  },
  "start": "20261216T091643.000Z",
