@@ -725,11 +725,44 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#98PC0JYY",
+   "ath": 19,
+   "d": "#C9VQUVQG",
+   "dth": 18,
+   "dur": 127,
+   "o": 67,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#98PC0JYY",
+   "ath": 19,
+   "d": "#8GUL9P8J",
+   "dth": 19,
+   "dur": 149,
+   "o": 68,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2U80LCVGC",
+   "ath": 19,
+   "d": "#9VL2020UQ",
+   "dth": 16,
+   "dur": 117,
+   "o": 69,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 99.44,
+  "destruction": 100.0,
   "members": [
    {
     "name": "~Fighter~☆☆",
@@ -883,12 +916,12 @@
    }
   ],
   "name": "Gammazone",
-  "stars": 73,
+  "stars": 75,
   "tag": "#YG20CR0U"
  },
  "end": "20261216T180302.000Z",
  "opponent": {
-  "destruction": 96.0,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Yamato",
@@ -1042,7 +1075,7 @@
    }
   ],
   "name": "War Clasher",
-  "stars": 72,
+  "stars": 75,
   "tag": "#YYCQC2VQ"
  },
  "start": "20261215T180302.000Z",

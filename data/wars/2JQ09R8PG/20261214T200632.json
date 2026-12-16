@@ -1330,11 +1330,77 @@
    "p": 95,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#8V08GR2L2",
+   "ath": 19,
+   "d": "#LLLYJ22C",
+   "dth": 19,
+   "dur": 94,
+   "o": 122,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YUVG9Q8Q",
+   "ath": 19,
+   "d": "#Q2CUUGCR2",
+   "dth": 19,
+   "dur": 167,
+   "o": 123,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QCU8909Y8",
+   "ath": 19,
+   "d": "#QV8CPLJL",
+   "dth": 19,
+   "dur": 146,
+   "o": 124,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QCU8909Y8",
+   "ath": 19,
+   "d": "#QVQGL2VG",
+   "dth": 19,
+   "dur": 149,
+   "o": 125,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LP0P0PQQC",
+   "ath": 19,
+   "d": "#QCU8909Y8",
+   "dth": 19,
+   "dur": 147,
+   "o": 126,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LP0P0PQQC",
+   "ath": 19,
+   "d": "#JPR9QV00",
+   "dth": 19,
+   "dur": 168,
+   "o": 127,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 98.0,
+  "destruction": 100.0,
   "members": [
    {
     "name": "G!B『ᴬⁿᵐᵘᵈᵉᴿᵉ』",
@@ -1638,12 +1704,12 @@
    }
   ],
   "name": "Get Dazed!",
-  "stars": 147,
+  "stars": 150,
   "tag": "#2JQ09R8PG"
  },
  "end": "20261216T190632.000Z",
  "opponent": {
-  "destruction": 97.78,
+  "destruction": 100.0,
   "members": [
    {
     "name": "yamakasi",
@@ -1947,7 +2013,7 @@
    }
   ],
   "name": "Made in France",
-  "stars": 145,
+  "stars": 150,
   "tag": "#8V22VVJR"
  },
  "start": "20261215T190632.000Z",
