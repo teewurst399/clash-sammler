@@ -1308,6 +1308,105 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#88U2L08Q0",
+   "ath": 19,
+   "d": "#98YR8QL0",
+   "dth": 19,
+   "dur": 176,
+   "o": 120,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#UYGQ92Q8",
+   "ath": 19,
+   "d": "#2YVGGYYG8",
+   "dth": 19,
+   "dur": 149,
+   "o": 121,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8PLRGRJP",
+   "ath": 19,
+   "d": "#GVQUJ22Q",
+   "dth": 19,
+   "dur": 134,
+   "o": 122,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#G99GCRVVC",
+   "ath": 19,
+   "d": "#YCUC8P2C",
+   "dth": 19,
+   "dur": 163,
+   "o": 123,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#G99GCRVVC",
+   "ath": 19,
+   "d": "#28U99CVLP",
+   "dth": 19,
+   "dur": 180,
+   "o": 124,
+   "p": 98,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#8PLRGRJP",
+   "ath": 19,
+   "d": "#8CVRGCR8",
+   "dth": 19,
+   "dur": 151,
+   "o": 125,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#UYGQ92Q8",
+   "ath": 19,
+   "d": "#9CQLLYP8",
+   "dth": 19,
+   "dur": 121,
+   "o": 126,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8028QQQLV",
+   "ath": 19,
+   "d": "#28U99CVLP",
+   "dth": 19,
+   "dur": 123,
+   "o": 127,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8028QQQLV",
+   "ath": 19,
+   "d": "#9CQLLYP8",
+   "dth": 19,
+   "dur": 111,
+   "o": 128,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1591,7 +1690,7 @@
  },
  "end": "20261216T192355.000Z",
  "opponent": {
-  "destruction": 99.48889,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Brommstar",
@@ -1865,7 +1964,7 @@
    }
   ],
   "name": "sevens",
-  "stars": 129,
+  "stars": 135,
   "tag": "#2QRU2VRV"
  },
  "start": "20261215T192355.000Z",

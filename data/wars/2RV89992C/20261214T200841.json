@@ -494,6 +494,28 @@
    "p": 61,
    "s": 1,
    "side": "clan"
+  },
+  {
+   "a": "#PJ2U0CU99",
+   "ath": 16,
+   "d": "#GVJLJJYQ0",
+   "dth": 16,
+   "dur": 131,
+   "o": 46,
+   "p": 70,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#PJ2U0CU99",
+   "ath": 16,
+   "d": "#LV0Y9RRG",
+   "dth": 16,
+   "dur": 135,
+   "o": 47,
+   "p": 76,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -717,7 +739,7 @@
  },
  "end": "20261216T190841.000Z",
  "opponent": {
-  "destruction": 13.2,
+  "destruction": 17.37143,
   "members": [
    {
     "name": "Basanta1.0",
@@ -931,7 +953,7 @@
    }
   ],
   "name": "GREAT CHITWAN",
-  "stars": 11,
+  "stars": 14,
   "tag": "#2LRPQPV8R"
  },
  "start": "20261215T190841.000Z",
