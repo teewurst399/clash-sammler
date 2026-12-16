@@ -1011,11 +1011,44 @@
    "p": 81,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#9PU8LQYQ",
+   "ath": 19,
+   "d": "#YQ0R2Y08C",
+   "dth": 19,
+   "dur": 138,
+   "o": 93,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9PU8LQYQ",
+   "ath": 19,
+   "d": "#QQQRUCP9L",
+   "dth": 19,
+   "dur": 145,
+   "o": 94,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2GYCRLQ0P",
+   "ath": 19,
+   "d": "#G9GPGRQ00",
+   "dth": 19,
+   "dur": 136,
+   "o": 95,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 58.733334,
+  "destruction": 61.0,
   "members": [
    {
     "name": "MOZ.ART",
@@ -1289,12 +1322,12 @@
    }
   ],
   "name": "Firstzone",
-  "stars": 74,
+  "stars": 78,
   "tag": "#2YQQ80QGL"
  },
  "end": "20261216T185905.000Z",
  "opponent": {
-  "destruction": 99.55556,
+  "destruction": 99.977776,
   "members": [
    {
     "name": "<--CRUSHER-->",
@@ -1568,7 +1601,7 @@
    }
   ],
   "name": "IronSky",
-  "stars": 133,
+  "stars": 134,
   "tag": "#9C9QQJPJ"
  },
  "start": "20261215T185905.000Z",
