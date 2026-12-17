@@ -1121,11 +1121,44 @@
    "p": 11,
    "s": 1,
    "side": "gegner"
+  },
+  {
+   "a": "#GRJYGR8Q",
+   "ath": 19,
+   "d": "#PJ9G289U9",
+   "dth": 19,
+   "dur": 170,
+   "o": 103,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GRJYGR8Q",
+   "ath": 19,
+   "d": "#QR89GVQGL",
+   "dth": 19,
+   "dur": 131,
+   "o": 104,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#28GCRC098",
+   "ath": 19,
+   "d": "#YV22GGG02",
+   "dth": 19,
+   "dur": 180,
+   "o": 105,
+   "p": 95,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 95.0,
+  "destruction": 100.0,
   "members": [
    {
     "name": "SRG⭐️Leo",
@@ -1369,7 +1402,7 @@
    }
   ],
   "name": "Throne_of_SRG",
-  "stars": 114,
+  "stars": 120,
   "tag": "#2CU98J0CU"
  },
  "end": "20261217T171835.000Z",
