@@ -1099,6 +1099,116 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#2C0RRU0VQ",
+   "ath": 19,
+   "d": "#2P990R98Q",
+   "dth": 19,
+   "dur": 180,
+   "o": 101,
+   "p": 98,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#2C0RRU0VQ",
+   "ath": 19,
+   "d": "#89LQGR2R",
+   "dth": 19,
+   "dur": 180,
+   "o": 102,
+   "p": 93,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#QJUYR9VV",
+   "ath": 19,
+   "d": "#9UYLRRQL",
+   "dth": 19,
+   "dur": 5,
+   "o": 103,
+   "p": 6,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#QJUYR9VV",
+   "ath": 19,
+   "d": "#P2PY8VJL",
+   "dth": 19,
+   "dur": 15,
+   "o": 104,
+   "p": 20,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#22U2YYY0",
+   "ath": 19,
+   "d": "#20L80R2RR",
+   "dth": 19,
+   "dur": 117,
+   "o": 105,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YQYGCQGRL",
+   "ath": 19,
+   "d": "#9UYLRRQL",
+   "dth": 19,
+   "dur": 16,
+   "o": 106,
+   "p": 7,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#YQYGCQGRL",
+   "ath": 19,
+   "d": "#22U2YYY0",
+   "dth": 19,
+   "dur": 41,
+   "o": 107,
+   "p": 24,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#P002G8YJ0",
+   "ath": 19,
+   "d": "#CU9LQL9J",
+   "dth": 19,
+   "dur": 113,
+   "o": 108,
+   "p": 73,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#P002G8YJ0",
+   "ath": 19,
+   "d": "#220YGP9CC",
+   "dth": 19,
+   "dur": 158,
+   "o": 109,
+   "p": 92,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#P99L9VGG",
+   "ath": 19,
+   "d": "#LYR2QYVJQ",
+   "dth": 19,
+   "dur": 157,
+   "o": 110,
+   "p": 79,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1322,7 +1432,7 @@
  },
  "end": "20261217T191535.000Z",
  "opponent": {
-  "destruction": 94.91428,
+  "destruction": 98.314285,
   "members": [
    {
     "name": "ede",
@@ -1536,7 +1646,7 @@
    }
   ],
   "name": "Jimmy&Charly",
-  "stars": 97,
+  "stars": 100,
   "tag": "#9J2R8RL8"
  },
  "start": "20261216T191535.000Z",

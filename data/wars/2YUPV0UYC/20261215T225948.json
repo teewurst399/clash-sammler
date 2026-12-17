@@ -1198,6 +1198,50 @@
    "p": 7,
    "s": 1,
    "side": "clan"
+  },
+  {
+   "a": "#2GRRCRGCL",
+   "ath": 19,
+   "d": "#8VPP22U2",
+   "dth": 19,
+   "dur": 4,
+   "o": 110,
+   "p": 5,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#2GRRCRGCL",
+   "ath": 19,
+   "d": "#292PCPYQU",
+   "dth": 19,
+   "dur": 5,
+   "o": 111,
+   "p": 9,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#PJ0C9R00U",
+   "ath": 19,
+   "d": "#809LY0PCG",
+   "dth": 19,
+   "dur": 152,
+   "o": 112,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PJ0C9R00U",
+   "ath": 19,
+   "d": "#RLLUCYC0",
+   "dth": 19,
+   "dur": 134,
+   "o": 113,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1481,7 +1525,7 @@
  },
  "end": "20261217T215948.000Z",
  "opponent": {
-  "destruction": 97.68889,
+  "destruction": 100.0,
   "members": [
    {
     "name": "huk",
@@ -1755,7 +1799,7 @@
    }
   ],
   "name": "Obstgarten",
-  "stars": 130,
+  "stars": 135,
   "tag": "#2U08QGR9U"
  },
  "start": "20261216T215948.000Z",
