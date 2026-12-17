@@ -1275,6 +1275,39 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#9U8P002R2",
+   "ath": 19,
+   "d": "#UCGCYV8J",
+   "dth": 19,
+   "dur": 20,
+   "o": 117,
+   "p": 19,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#9U8P002R2",
+   "ath": 19,
+   "d": "#U8PQ8JCG",
+   "dth": 19,
+   "dur": 12,
+   "o": 118,
+   "p": 5,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#CVJYJRPU",
+   "ath": 19,
+   "d": "#9QRCJP29",
+   "dth": 19,
+   "dur": 147,
+   "o": 119,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1498,7 +1531,7 @@
  },
  "end": "20261217T192425.000Z",
  "opponent": {
-  "destruction": 99.85714,
+  "destruction": 100.0,
   "members": [
    {
     "name": "SV Jupp",
@@ -1712,7 +1745,7 @@
    }
   ],
   "name": "Monstergas jr.",
-  "stars": 104,
+  "stars": 105,
   "tag": "#29CV02VC"
  },
  "start": "20261216T192425.000Z",
