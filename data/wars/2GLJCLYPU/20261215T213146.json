@@ -483,6 +483,28 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#9Y82LU88",
+   "ath": 19,
+   "d": "#C92CGVCQ",
+   "dth": 19,
+   "dur": 81,
+   "o": 45,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#908LJRQ0",
+   "ath": 19,
+   "d": "#LUJPLCYR",
+   "dth": 19,
+   "dur": 139,
+   "o": 46,
+   "p": 58,
+   "s": 1,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -736,7 +758,7 @@
  },
  "end": "20261217T203146.000Z",
  "opponent": {
-  "destruction": 58.875,
+  "destruction": 62.825,
   "members": [
    {
     "name": "앙마",
@@ -980,7 +1002,7 @@
    }
   ],
   "name": "파밍 약탈",
-  "stars": 63,
+  "stars": 67,
   "tag": "#PVY99RYR"
  },
  "start": "20261216T203146.000Z",

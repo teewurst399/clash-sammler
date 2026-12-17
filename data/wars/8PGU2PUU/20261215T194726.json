@@ -868,6 +868,50 @@
    "p": 90,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#YJYGU9Y2G",
+   "ath": 19,
+   "d": "#90Q0VCPGU",
+   "dth": 18,
+   "dur": 134,
+   "o": 80,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#98PC0Q98R",
+   "ath": 19,
+   "d": "#8GU9GV22C",
+   "dth": 19,
+   "dur": 158,
+   "o": 81,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LR9LJPU8Q",
+   "ath": 19,
+   "d": "#8GU9GV22C",
+   "dth": 19,
+   "dur": 151,
+   "o": 82,
+   "p": 83,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#LR9LJPU8Q",
+   "ath": 19,
+   "d": "#URVRQ20Q",
+   "dth": 19,
+   "dur": 180,
+   "o": 83,
+   "p": 90,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1121,7 +1165,7 @@
  },
  "end": "20261217T184726.000Z",
  "opponent": {
-  "destruction": 99.4,
+  "destruction": 100.0,
   "members": [
    {
     "name": "مسعود",
@@ -1365,7 +1409,7 @@
    }
   ],
   "name": "champions clash",
-  "stars": 119,
+  "stars": 120,
   "tag": "#YQPJCPVL"
  },
  "start": "20261216T184726.000Z",

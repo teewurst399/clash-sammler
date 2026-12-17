@@ -923,6 +923,61 @@
    "p": 89,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#G28G9CCU2",
+   "ath": 19,
+   "d": "#8YL2J9GRJ",
+   "dth": 19,
+   "dur": 137,
+   "o": 85,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#G28G9CCU2",
+   "ath": 19,
+   "d": "#9GJJPRRQJ",
+   "dth": 19,
+   "dur": 137,
+   "o": 86,
+   "p": 75,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#YVQVRGVY",
+   "ath": 19,
+   "d": "#9PPUR9RL",
+   "dth": 19,
+   "dur": 110,
+   "o": 87,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YPRY8JV9C",
+   "ath": 19,
+   "d": "#L9Q90RPU2",
+   "dth": 19,
+   "dur": 176,
+   "o": 88,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YPRY8JV9C",
+   "ath": 19,
+   "d": "#9Y9VLGGY8",
+   "dth": 19,
+   "dur": 180,
+   "o": 89,
+   "p": 97,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1176,7 +1231,7 @@
  },
  "end": "20261217T181816.000Z",
  "opponent": {
-  "destruction": 85.6,
+  "destruction": 94.925,
   "members": [
    {
     "name": "SK Hasan/2",
@@ -1420,7 +1475,7 @@
    }
   ],
   "name": "Fever Pitch",
-  "stars": 100,
+  "stars": 111,
   "tag": "#28Q0V2PV0"
  },
  "start": "20261216T181816.000Z",
