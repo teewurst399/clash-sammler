@@ -989,6 +989,39 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#LU9V2YYRY",
+   "ath": 19,
+   "d": "#YLCRV998",
+   "dth": 19,
+   "dur": 139,
+   "o": 91,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8JQGCPQQQ",
+   "ath": 19,
+   "d": "#Y82VU8LP",
+   "dth": 19,
+   "dur": 20,
+   "o": 92,
+   "p": 21,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#8JQGCPQQQ",
+   "ath": 19,
+   "d": "#29L0YRYJY",
+   "dth": 19,
+   "dur": 5,
+   "o": 93,
+   "p": 9,
+   "s": 1,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
@@ -1152,7 +1185,7 @@
  },
  "end": "20261217T170346.000Z",
  "opponent": {
-  "destruction": 89.4,
+  "destruction": 89.76,
   "members": [
    {
     "name": "マーサ",
@@ -1306,11 +1339,11 @@
    }
   ],
   "name": "BAD GIRLs 2",
-  "stars": 62,
+  "stars": 63,
   "tag": "#2LY0VP2G9"
  },
  "start": "20261216T170346.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 25,
  "type": "krieg"
 }

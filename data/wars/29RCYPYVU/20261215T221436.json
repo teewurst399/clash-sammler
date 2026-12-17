@@ -483,6 +483,39 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#PJ0VR2UYJ",
+   "ath": 19,
+   "d": "#YJPUQVUJL",
+   "dth": 19,
+   "dur": 180,
+   "o": 45,
+   "p": 98,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#8029GLUL8",
+   "ath": 19,
+   "d": "#PJC9VU2UG",
+   "dth": 19,
+   "dur": 180,
+   "o": 46,
+   "p": 76,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#PJ0VR2UYJ",
+   "ath": 19,
+   "d": "#GCC8LVL",
+   "dth": 19,
+   "dur": 161,
+   "o": 47,
+   "p": 91,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -616,7 +649,7 @@
  },
  "end": "20261217T211436.000Z",
  "opponent": {
-  "destruction": 92.95,
+  "destruction": 94.7,
   "members": [
    {
     "name": "DanielDiego",

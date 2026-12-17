@@ -978,6 +978,72 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#20LCJ9YYV",
+   "ath": 19,
+   "d": "#P0QRCQGCQ",
+   "dth": 19,
+   "dur": 128,
+   "o": 90,
+   "p": 75,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#20LCJ9YYV",
+   "ath": 19,
+   "d": "#2QLJC00JG",
+   "dth": 19,
+   "dur": 126,
+   "o": 91,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#209C9CCP",
+   "ath": 19,
+   "d": "#20QCQGRJ",
+   "dth": 19,
+   "dur": 138,
+   "o": 92,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#L90UU9LVG",
+   "ath": 19,
+   "d": "#P0QRCQGCQ",
+   "dth": 19,
+   "dur": 121,
+   "o": 93,
+   "p": 82,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#L90UU9LVG",
+   "ath": 19,
+   "d": "#Y9V0GLRV2",
+   "dth": 19,
+   "dur": 158,
+   "o": 94,
+   "p": 86,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#QGQC9GUR",
+   "ath": 19,
+   "d": "#P0QRCQGCQ",
+   "dth": 19,
+   "dur": 115,
+   "o": 95,
+   "p": 83,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1231,7 +1297,7 @@
  },
  "end": "20261217T204706.000Z",
  "opponent": {
-  "destruction": 99.1,
+  "destruction": 99.6,
   "members": [
    {
     "name": "Nitro",
@@ -1475,7 +1541,7 @@
    }
   ],
   "name": "For Oss Voksne",
-  "stars": 117,
+  "stars": 119,
   "tag": "#2J2002GY"
  },
  "start": "20261216T204706.000Z",
