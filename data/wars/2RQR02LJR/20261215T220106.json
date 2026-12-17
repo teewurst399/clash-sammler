@@ -879,6 +879,17 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#2CC9U0QP",
+   "ath": 19,
+   "d": "#9GCCGQ0G8",
+   "dth": 19,
+   "dur": 159,
+   "o": 81,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1132,7 +1143,7 @@
  },
  "end": "20261217T210106.000Z",
  "opponent": {
-  "destruction": 98.9,
+  "destruction": 99.175,
   "members": [
    {
     "name": "TheDeadKenny",
@@ -1376,7 +1387,7 @@
    }
   ],
   "name": "Team Winter X",
-  "stars": 116,
+  "stars": 117,
   "tag": "#2JPVV99RP"
  },
  "start": "20261216T210106.000Z",
