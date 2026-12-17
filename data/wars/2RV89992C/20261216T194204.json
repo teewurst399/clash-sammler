@@ -153,11 +153,110 @@
    "p": 79,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#YRYQ2V8R8",
+   "ath": 17,
+   "d": "#80ULVRJ8J",
+   "dth": 17,
+   "dur": 103,
+   "o": 15,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#JR0R0LC9",
+   "ath": 16,
+   "d": "#PY2J0JPRJ",
+   "dth": 19,
+   "dur": 180,
+   "o": 16,
+   "p": 77,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#LRU9G9G80",
+   "ath": 18,
+   "d": "#GG0QY2QRQ",
+   "dth": 18,
+   "dur": 115,
+   "o": 17,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8U2P09JC2",
+   "ath": 19,
+   "d": "#GRVQG8RLQ",
+   "dth": 19,
+   "dur": 97,
+   "o": 18,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#JR0R0LC9",
+   "ath": 16,
+   "d": "#2G2VCJGRG",
+   "dth": 16,
+   "dur": 176,
+   "o": 19,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GJYJCJ8UY",
+   "ath": 16,
+   "d": "#R0QCP9RC9",
+   "dth": 16,
+   "dur": 79,
+   "o": 20,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2G2G02LG",
+   "ath": 19,
+   "d": "#VPRRPVRQ",
+   "dth": 19,
+   "dur": 131,
+   "o": 21,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GJYJCJ8UY",
+   "ath": 16,
+   "d": "#P0GUC880G",
+   "dth": 16,
+   "dur": 83,
+   "o": 22,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LJVLYJJQU",
+   "ath": 19,
+   "d": "#JVUQRUP",
+   "dth": 19,
+   "dur": 168,
+   "o": 23,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 26.666666,
+  "destruction": 39.233334,
   "members": [
    {
     "name": "Dschini -L-",
@@ -341,12 +440,12 @@
    }
   ],
   "name": "FruchtLabor V",
-  "stars": 24,
+  "stars": 35,
   "tag": "#2RV89992C"
  },
  "end": "20261218T184204.000Z",
  "opponent": {
-  "destruction": 15.966666,
+  "destruction": 30.0,
   "members": [
    {
     "name": "crizz",
@@ -530,7 +629,7 @@
    }
   ],
   "name": "War Estrategica",
-  "stars": 14,
+  "stars": 27,
   "tag": "#LCCQQU8R"
  },
  "start": "20261217T184204.000Z",

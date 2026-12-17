@@ -76,11 +76,99 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#CLP8QPQ8",
+   "ath": 19,
+   "d": "#208CY00UV",
+   "dth": 19,
+   "dur": 117,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GLL8GVCUV",
+   "ath": 19,
+   "d": "#G2GRRJ9L",
+   "dth": 19,
+   "dur": 117,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#V9980LVL",
+   "ath": 19,
+   "d": "#2JCGC8GLQ",
+   "dth": 19,
+   "dur": 157,
+   "o": 10,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QP8CCQRYY",
+   "ath": 19,
+   "d": "#CLP8QPQ8",
+   "dth": 19,
+   "dur": 124,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#CLP8QPQ8",
+   "ath": 19,
+   "d": "#8Q8VUVP2",
+   "dth": 19,
+   "dur": 134,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GLL8GVCUV",
+   "ath": 19,
+   "d": "#J920UY2V",
+   "dth": 19,
+   "dur": 134,
+   "o": 13,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#V9980LVL",
+   "ath": 19,
+   "d": "#PLJ29CRUG",
+   "dth": 19,
+   "dur": 135,
+   "o": 14,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2Q82PU98Y",
+   "ath": 19,
+   "d": "#PQQ99QRP",
+   "dth": 19,
+   "dur": 152,
+   "o": 15,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 10.0,
+  "destruction": 15.0,
   "members": [
    {
     "name": "GL™ notice",
@@ -324,12 +412,12 @@
    }
   ],
   "name": "GNADENLOS™",
-  "stars": 12,
+  "stars": 18,
   "tag": "#U2JVY229"
  },
  "end": "20261218T193950.000Z",
  "opponent": {
-  "destruction": 5.0,
+  "destruction": 20.0,
   "members": [
    {
     "name": "Pega Qarah",
@@ -573,7 +661,7 @@
    }
   ],
   "name": "Made in France²",
-  "stars": 6,
+  "stars": 24,
   "tag": "#L8URQGJ"
  },
  "start": "20261217T193950.000Z",

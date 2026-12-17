@@ -186,6 +186,17 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#99C9JGU0",
+   "ath": 19,
+   "d": "#2UJ2JG9Y0",
+   "dth": 19,
+   "dur": 145,
+   "o": 18,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -379,7 +390,7 @@
  },
  "end": "20261218T183354.000Z",
  "opponent": {
-  "destruction": 16.666666,
+  "destruction": 20.0,
   "members": [
    {
     "name": "Jaden",
@@ -563,7 +574,7 @@
    }
   ],
   "name": "BloodLust",
-  "stars": 15,
+  "stars": 18,
   "tag": "#YGUC0L0J"
  },
  "start": "20261217T183354.000Z",

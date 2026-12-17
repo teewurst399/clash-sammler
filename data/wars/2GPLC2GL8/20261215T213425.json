@@ -241,6 +241,28 @@
    "p": 74,
    "s": 1,
    "side": "gegner"
+  },
+  {
+   "a": "#R8YVVLYUQ",
+   "ath": 16,
+   "d": "#G9C2V89C8",
+   "dth": 6,
+   "dur": 52,
+   "o": 23,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#R8YVVLYUQ",
+   "ath": 16,
+   "d": "#QUVCR80GL",
+   "dth": 14,
+   "dur": 110,
+   "o": 24,
+   "p": 64,
+   "s": 1,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -314,7 +336,7 @@
  },
  "end": "20261217T203425.000Z",
  "opponent": {
-  "destruction": 77.3,
+  "destruction": 87.3,
   "members": [
    {
     "name": "Davide",
@@ -378,11 +400,11 @@
    }
   ],
   "name": "I Toddlers",
-  "stars": 21,
+  "stars": 24,
   "tag": "#2QGLGYU09"
  },
  "start": "20261216T203425.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 10,
  "type": "krieg"
 }
