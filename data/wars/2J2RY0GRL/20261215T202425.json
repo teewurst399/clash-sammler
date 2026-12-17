@@ -1000,6 +1000,72 @@
    "p": 95,
    "s": 1,
    "side": "gegner"
+  },
+  {
+   "a": "#RYCC08QR",
+   "ath": 19,
+   "d": "#Q0R229UVC",
+   "dth": 18,
+   "dur": 128,
+   "o": 92,
+   "p": 93,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#LJY00RRUR",
+   "ath": 19,
+   "d": "#22QQVVQP",
+   "dth": 19,
+   "dur": 125,
+   "o": 93,
+   "p": 61,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2UGVR8V0",
+   "ath": 19,
+   "d": "#PUU2RVRUG",
+   "dth": 19,
+   "dur": 104,
+   "o": 94,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#29QV2CCPY",
+   "ath": 19,
+   "d": "#Q0R229UVC",
+   "dth": 18,
+   "dur": 109,
+   "o": 95,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#99PJL8080",
+   "ath": 19,
+   "d": "#22QQVVQP",
+   "dth": 19,
+   "dur": 173,
+   "o": 96,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#RYCC08QR",
+   "ath": 19,
+   "d": "#9QRCJP29",
+   "dth": 19,
+   "dur": 117,
+   "o": 97,
+   "p": 93,
+   "s": 1,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1223,7 +1289,7 @@
  },
  "end": "20261217T192425.000Z",
  "opponent": {
-  "destruction": 95.942856,
+  "destruction": 99.8,
   "members": [
    {
     "name": "SV Jupp",
@@ -1437,7 +1503,7 @@
    }
   ],
   "name": "Monstergas jr.",
-  "stars": 99,
+  "stars": 103,
   "tag": "#29CV02VC"
  },
  "start": "20261216T192425.000Z",

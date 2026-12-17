@@ -1132,11 +1132,99 @@
    "p": 54,
    "s": 2,
    "side": "clan"
+  },
+  {
+   "a": "#QPPR8LL8Q",
+   "ath": 19,
+   "d": "#LQG0YQ90Q",
+   "dth": 19,
+   "dur": 180,
+   "o": 104,
+   "p": 91,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#QPPR8LL8Q",
+   "ath": 19,
+   "d": "#98PC0Q98R",
+   "dth": 19,
+   "dur": 178,
+   "o": 105,
+   "p": 94,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#8GU9GV22C",
+   "ath": 19,
+   "d": "#C0GP0Q8Y",
+   "dth": 19,
+   "dur": 136,
+   "o": 106,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8UCPUGVJ0",
+   "ath": 19,
+   "d": "#289JPP2J",
+   "dth": 19,
+   "dur": 180,
+   "o": 107,
+   "p": 99,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#LJV2QJJUQ",
+   "ath": 19,
+   "d": "#8GU9GV22C",
+   "dth": 19,
+   "dur": 38,
+   "o": 108,
+   "p": 5,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#RULP00R",
+   "ath": 19,
+   "d": "#2J9RUGV9R",
+   "dth": 19,
+   "dur": 180,
+   "o": 109,
+   "p": 99,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#LJV2QJJUQ",
+   "ath": 19,
+   "d": "#JUUCYRRQ",
+   "dth": 19,
+   "dur": 13,
+   "o": 110,
+   "p": 12,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#RULP00R",
+   "ath": 19,
+   "d": "#289JPP2J",
+   "dth": 19,
+   "dur": 124,
+   "o": 111,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 68.725,
+  "destruction": 76.2,
   "members": [
    {
     "name": "Platanium",
@@ -1380,7 +1468,7 @@
    }
   ],
   "name": "Warriors!",
-  "stars": 78,
+  "stars": 86,
   "tag": "#8PGU2PUU"
  },
  "end": "20261217T184726.000Z",

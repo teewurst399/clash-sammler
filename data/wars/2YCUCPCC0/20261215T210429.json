@@ -758,6 +758,61 @@
    "p": 24,
    "s": 1,
    "side": "clan"
+  },
+  {
+   "a": "#QJVPJP00R",
+   "ath": 17,
+   "d": "#YLJY8Q2QV",
+   "dth": 19,
+   "dur": 120,
+   "o": 70,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QJVPJP00R",
+   "ath": 17,
+   "d": "#8LR9CGCQ9",
+   "dth": 19,
+   "dur": 158,
+   "o": 71,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PQGCP9QP",
+   "ath": 18,
+   "d": "#8PY8CRYPU",
+   "dth": 18,
+   "dur": 128,
+   "o": 72,
+   "p": 69,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#QYVC8UV90",
+   "ath": 19,
+   "d": "#YUQCCRPJ2",
+   "dth": 19,
+   "dur": 111,
+   "o": 73,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#80CULPPUY",
+   "ath": 19,
+   "d": "#LGCPRQYJ",
+   "dth": 19,
+   "dur": 90,
+   "o": 74,
+   "p": 52,
+   "s": 1,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -951,7 +1006,7 @@
  },
  "end": "20261217T200429.000Z",
  "opponent": {
-  "destruction": 66.333336,
+  "destruction": 69.666664,
   "members": [
    {
     "name": "بانو نیایش",
@@ -1135,7 +1190,7 @@
    }
   ],
   "name": "سیاپوشان هیرمند",
-  "stars": 55,
+  "stars": 58,
   "tag": "#RVPJ0RQ8"
  },
  "start": "20261216T200429.000Z",

@@ -923,11 +923,121 @@
    "p": 81,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#VL8QRGG",
+   "ath": 19,
+   "d": "#9G2PPPGC",
+   "dth": 19,
+   "dur": 136,
+   "o": 85,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#VL8QRGG",
+   "ath": 19,
+   "d": "#8UY882YU2",
+   "dth": 19,
+   "dur": 134,
+   "o": 86,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GUJQ0LYP",
+   "ath": 19,
+   "d": "#2YU82CJ9P",
+   "dth": 19,
+   "dur": 160,
+   "o": 87,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GUJQ0LYP",
+   "ath": 19,
+   "d": "#J298YVJ9",
+   "dth": 19,
+   "dur": 132,
+   "o": 88,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#VCJCLG28",
+   "ath": 19,
+   "d": "#UJ028R80",
+   "dth": 19,
+   "dur": 180,
+   "o": 89,
+   "p": 98,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#VCJCLG28",
+   "ath": 19,
+   "d": "#YLQ9VR992",
+   "dth": 19,
+   "dur": 180,
+   "o": 90,
+   "p": 80,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#GP008J22",
+   "ath": 19,
+   "d": "#908LJRQ0",
+   "dth": 19,
+   "dur": 146,
+   "o": 91,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2YU82CJ9P",
+   "ath": 19,
+   "d": "#LUJPLCYR",
+   "dth": 19,
+   "dur": 69,
+   "o": 92,
+   "p": 50,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#GP008J22",
+   "ath": 19,
+   "d": "#JL20PUJV",
+   "dth": 19,
+   "dur": 127,
+   "o": 93,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2YU82CJ9P",
+   "ath": 19,
+   "d": "#PRLPQPYJ",
+   "dth": 19,
+   "dur": 68,
+   "o": 94,
+   "p": 70,
+   "s": 1,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 86.125,
+  "destruction": 96.125,
   "members": [
    {
     "name": "Nils^_^",
@@ -1171,12 +1281,12 @@
    }
   ],
   "name": "Northfront",
-  "stars": 103,
+  "stars": 115,
   "tag": "#2GLJCLYPU"
  },
  "end": "20261217T203146.000Z",
  "opponent": {
-  "destruction": 81.425,
+  "destruction": 86.025,
   "members": [
    {
     "name": "앙마",
@@ -1420,7 +1530,7 @@
    }
   ],
   "name": "파밍 약탈",
-  "stars": 89,
+  "stars": 97,
   "tag": "#PVY99RYR"
  },
  "start": "20261216T203146.000Z",
