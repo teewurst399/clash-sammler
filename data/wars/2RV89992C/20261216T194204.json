@@ -296,11 +296,66 @@
    "p": 86,
    "s": 2,
    "side": "clan"
+  },
+  {
+   "a": "#GU0R002JC",
+   "ath": 19,
+   "d": "#GQQ2Q2V2Y",
+   "dth": 19,
+   "dur": 91,
+   "o": 28,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q2GUJ2Y88",
+   "ath": 17,
+   "d": "#LGR2PCPVQ",
+   "dth": 17,
+   "dur": 136,
+   "o": 29,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Q2GUJ2Y88",
+   "ath": 17,
+   "d": "#LRU9G9G80",
+   "dth": 18,
+   "dur": 118,
+   "o": 30,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#80ULVRJ8J",
+   "ath": 17,
+   "d": "#YRYQ2V8R8",
+   "dth": 17,
+   "dur": 107,
+   "o": 31,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LJUL8GQJC",
+   "ath": 18,
+   "d": "#2GY0QC80R",
+   "dth": 18,
+   "dur": 122,
+   "o": 32,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 51.733334,
+  "destruction": 58.4,
   "members": [
    {
     "name": "Dschini -L-",
@@ -484,12 +539,12 @@
    }
   ],
   "name": "FruchtLabor V",
-  "stars": 44,
+  "stars": 50,
   "tag": "#2RV89992C"
  },
  "end": "20261218T184204.000Z",
  "opponent": {
-  "destruction": 30.0,
+  "destruction": 40.0,
   "members": [
    {
     "name": "crizz",
@@ -673,7 +728,7 @@
    }
   ],
   "name": "War Estrategica",
-  "stars": 27,
+  "stars": 36,
   "tag": "#LCCQQU8R"
  },
  "start": "20261217T184204.000Z",
