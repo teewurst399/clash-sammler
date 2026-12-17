@@ -780,6 +780,39 @@
    "p": 91,
    "s": 1,
    "side": "clan"
+  },
+  {
+   "a": "#2R2YJY9JL",
+   "ath": 19,
+   "d": "#8GU9GV22C",
+   "dth": 19,
+   "dur": 83,
+   "o": 72,
+   "p": 54,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2R2YJY9JL",
+   "ath": 19,
+   "d": "#URVRQ20Q",
+   "dth": 19,
+   "dur": 53,
+   "o": 73,
+   "p": 28,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#2J9RUGV9R",
+   "ath": 19,
+   "d": "#QGGPGGQY",
+   "dth": 19,
+   "dur": 123,
+   "o": 74,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1033,7 +1066,7 @@
  },
  "end": "20261217T184726.000Z",
  "opponent": {
-  "destruction": 95.35,
+  "destruction": 95.375,
   "members": [
    {
     "name": "مسعود",
@@ -1277,7 +1310,7 @@
    }
   ],
   "name": "champions clash",
-  "stars": 112,
+  "stars": 113,
   "tag": "#YQPJCPVL"
  },
  "start": "20261216T184726.000Z",
