@@ -395,6 +395,28 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#98PY2CP0",
+   "ath": 19,
+   "d": "#88U9VULJ8",
+   "dth": 19,
+   "dur": 180,
+   "o": 37,
+   "p": 90,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#98PY2CP0",
+   "ath": 19,
+   "d": "#YU0LRYY08",
+   "dth": 19,
+   "dur": 180,
+   "o": 38,
+   "p": 91,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -648,7 +670,7 @@
  },
  "end": "20261217T203146.000Z",
  "opponent": {
-  "destruction": 42.1,
+  "destruction": 46.625,
   "members": [
    {
     "name": "앙마",
@@ -892,7 +914,7 @@
    }
   ],
   "name": "파밍 약탈",
-  "stars": 46,
+  "stars": 50,
   "tag": "#PVY99RYR"
  },
  "start": "20261216T203146.000Z",
