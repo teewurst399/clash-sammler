@@ -747,11 +747,22 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#PLC9GRCQL",
+   "ath": 19,
+   "d": "#8JUR999VU",
+   "dth": 19,
+   "dur": 161,
+   "o": 69,
+   "p": 87,
+   "s": 1,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 27.5,
+  "destruction": 29.675,
   "members": [
    {
     "name": "Gsälzbrot",
@@ -995,7 +1006,7 @@
    }
   ],
   "name": "headstart",
-  "stars": 33,
+  "stars": 34,
   "tag": "#RLQC8QQY"
  },
  "end": "20261217T204706.000Z",

@@ -1044,11 +1044,77 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#QV8YG2UL",
+   "ath": 19,
+   "d": "#9L80QY0JY",
+   "dth": 19,
+   "dur": 125,
+   "o": 96,
+   "p": 75,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#9UGLUY9Y0",
+   "ath": 19,
+   "d": "#G22VYVVLY",
+   "dth": 19,
+   "dur": 148,
+   "o": 97,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9LLV0P",
+   "ath": 19,
+   "d": "#GY29L92G8",
+   "dth": 19,
+   "dur": 139,
+   "o": 98,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9GYVGLVUC",
+   "ath": 19,
+   "d": "#9L80QY0JY",
+   "dth": 19,
+   "dur": 124,
+   "o": 99,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#L9GYJ8RQ9",
+   "ath": 19,
+   "d": "#QQJ822VUJ",
+   "dth": 19,
+   "dur": 18,
+   "o": 100,
+   "p": 14,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#L9GYJ8RQ9",
+   "ath": 19,
+   "d": "#8Y2UGCYJ",
+   "dth": 19,
+   "dur": 20,
+   "o": 101,
+   "p": 11,
+   "s": 1,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 99.675,
+  "destruction": 100.0,
   "members": [
    {
     "name": "DTA Insomniac",
@@ -1292,12 +1358,12 @@
    }
   ],
   "name": "Beerenbrüder",
-  "stars": 119,
+  "stars": 120,
   "tag": "#2YGLUYJPR"
  },
  "end": "20261217T193646.000Z",
  "opponent": {
-  "destruction": 87.05,
+  "destruction": 92.05,
   "members": [
    {
     "name": "MR.C",
@@ -1541,7 +1607,7 @@
    }
   ],
   "name": "Immortals",
-  "stars": 103,
+  "stars": 109,
   "tag": "#289RYR882"
  },
  "start": "20261216T193646.000Z",
