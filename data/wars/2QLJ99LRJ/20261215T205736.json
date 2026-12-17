@@ -615,11 +615,66 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#Q808CUJYG",
+   "ath": 15,
+   "d": "#QGR00G2JL",
+   "dth": 12,
+   "dur": 38,
+   "o": 57,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Q808CUJYG",
+   "ath": 15,
+   "d": "#G0LLRGG29",
+   "dth": 12,
+   "dur": 37,
+   "o": 58,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GJ98VJQQR",
+   "ath": 13,
+   "d": "#QVUYLC8RL",
+   "dth": 12,
+   "dur": 60,
+   "o": 59,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GJ98VJQQR",
+   "ath": 13,
+   "d": "#82R8LL8R8",
+   "dth": 10,
+   "dur": 70,
+   "o": 60,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GCJV0PY09",
+   "ath": 10,
+   "d": "#QJLCCG0G9",
+   "dth": 8,
+   "dur": 38,
+   "o": 61,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 83.16,
+  "destruction": 100.0,
   "members": [
    {
     "name": "❗️B༏g BaསG❗️",
@@ -773,7 +828,7 @@
    }
   ],
   "name": "Betazone",
-  "stars": 62,
+  "stars": 75,
   "tag": "#2QLJ99LRJ"
  },
  "end": "20261217T195736.000Z",
@@ -936,7 +991,7 @@
   "tag": "#8PL2RU9Q"
  },
  "start": "20261216T195736.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 25,
  "type": "krieg"
 }

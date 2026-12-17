@@ -197,11 +197,55 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#LJ2PVY9VU",
+   "ath": 19,
+   "d": "#JCC82QGQ",
+   "dth": 18,
+   "dur": 139,
+   "o": 19,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LJ2PVY9VU",
+   "ath": 19,
+   "d": "#GVGP0LCGY",
+   "dth": 16,
+   "dur": 29,
+   "o": 20,
+   "p": 30,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#R2QQGQU8J",
+   "ath": 14,
+   "d": "#QUJLC9CY9",
+   "dth": 12,
+   "dur": 107,
+   "o": 21,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#R2QQGQU8J",
+   "ath": 14,
+   "d": "#QUVCR80GL",
+   "dth": 14,
+   "dur": 130,
+   "o": 22,
+   "p": 74,
+   "s": 1,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 95.1,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Arktos",
@@ -265,12 +309,12 @@
    }
   ],
   "name": "Anthrazit",
-  "stars": 28,
+  "stars": 30,
   "tag": "#2GPLC2GL8"
  },
  "end": "20261217T203425.000Z",
  "opponent": {
-  "destruction": 59.9,
+  "destruction": 77.3,
   "members": [
    {
     "name": "Davide",
@@ -334,7 +378,7 @@
    }
   ],
   "name": "I Toddlers",
-  "stars": 17,
+  "stars": 21,
   "tag": "#2QGLGYU09"
  },
  "start": "20261216T203425.000Z",
