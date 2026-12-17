@@ -1176,6 +1176,171 @@
    "p": 84,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#2LG0YC0Q",
+   "ath": 19,
+   "d": "#RP8CRQYJ",
+   "dth": 19,
+   "dur": 13,
+   "o": 108,
+   "p": 3,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#2LG0YC0Q",
+   "ath": 19,
+   "d": "#P9UCPJUGY",
+   "dth": 19,
+   "dur": 9,
+   "o": 109,
+   "p": 2,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#280JY08RQ",
+   "ath": 19,
+   "d": "#82908L9LL",
+   "dth": 19,
+   "dur": 180,
+   "o": 110,
+   "p": 95,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#202QCUGLC",
+   "ath": 19,
+   "d": "#2PUCJUVQ0",
+   "dth": 19,
+   "dur": 128,
+   "o": 111,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YCU0RGUL",
+   "ath": 19,
+   "d": "#P9UCPJUGY",
+   "dth": 19,
+   "dur": 9,
+   "o": 112,
+   "p": 8,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#22Y2L0U0Q",
+   "ath": 19,
+   "d": "#RP8CRQYJ",
+   "dth": 19,
+   "dur": 11,
+   "o": 113,
+   "p": 3,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#22Y2L0U0Q",
+   "ath": 19,
+   "d": "#P9UCPJUGY",
+   "dth": 19,
+   "dur": 9,
+   "o": 114,
+   "p": 2,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#YCU0RGUL",
+   "ath": 19,
+   "d": "#RP88L0YJ",
+   "dth": 19,
+   "dur": 10,
+   "o": 115,
+   "p": 4,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#RP8CRQYJ",
+   "ath": 19,
+   "d": "#2LG0YC0Q",
+   "dth": 19,
+   "dur": 126,
+   "o": 116,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#28LQYUYV9",
+   "ath": 19,
+   "d": "#2Y0YJ0UJY",
+   "dth": 19,
+   "dur": 121,
+   "o": 117,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2YLPJ9UUU",
+   "ath": 19,
+   "d": "#JVJJLJC2",
+   "dth": 19,
+   "dur": 123,
+   "o": 118,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#28LQYUYV9",
+   "ath": 19,
+   "d": "#82908L9LL",
+   "dth": 19,
+   "dur": 125,
+   "o": 119,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#RP8CRQYJ",
+   "ath": 19,
+   "d": "#2J2URURQL",
+   "dth": 19,
+   "dur": 118,
+   "o": 120,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2YLPJ9UUU",
+   "ath": 19,
+   "d": "#Q0QG0Q2V2",
+   "dth": 9,
+   "dur": 62,
+   "o": 121,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GGGYYQVQ",
+   "ath": 18,
+   "d": "#G9Y2P0Q02",
+   "dth": 4,
+   "dur": 11,
+   "o": 122,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1429,7 +1594,7 @@
  },
  "end": "20261217T202036.000Z",
  "opponent": {
-  "destruction": 91.4,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Warrox",
@@ -1673,7 +1838,7 @@
    }
   ],
   "name": "DICOVIA",
-  "stars": 106,
+  "stars": 120,
   "tag": "#2Q0PRG90"
  },
  "start": "20261216T202036.000Z",

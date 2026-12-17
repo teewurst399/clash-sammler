@@ -1132,6 +1132,61 @@
    "p": 12,
    "s": 1,
    "side": "clan"
+  },
+  {
+   "a": "#LQ9YVU2PL",
+   "ath": 19,
+   "d": "#YYJJ99RG",
+   "dth": 19,
+   "dur": 161,
+   "o": 104,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LQ9YVU2PL",
+   "ath": 19,
+   "d": "#LG9P09GV0",
+   "dth": 19,
+   "dur": 74,
+   "o": 105,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GYCLYGYVP",
+   "ath": 17,
+   "d": "#YYJJ99RG",
+   "dth": 19,
+   "dur": 22,
+   "o": 106,
+   "p": 4,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#GYCLYGYVP",
+   "ath": 17,
+   "d": "#QJ9VPRRG2",
+   "dth": 19,
+   "dur": 36,
+   "o": 107,
+   "p": 5,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#2GYJV2QP",
+   "ath": 19,
+   "d": "#GYCLYGYVP",
+   "dth": 17,
+   "dur": 137,
+   "o": 108,
+   "p": 85,
+   "s": 1,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1355,7 +1410,7 @@
  },
  "end": "20261217T193035.000Z",
  "opponent": {
-  "destruction": 92.542854,
+  "destruction": 93.171425,
   "members": [
    {
     "name": "PASA_ST_02",
