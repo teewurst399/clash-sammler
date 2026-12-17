@@ -593,6 +593,39 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#8VPP22U2",
+   "ath": 19,
+   "d": "#LLUGJP800",
+   "dth": 19,
+   "dur": 125,
+   "o": 55,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8R9PP0020",
+   "ath": 19,
+   "d": "#PG02UC2G",
+   "dth": 19,
+   "dur": 142,
+   "o": 56,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QP8CRC9L",
+   "ath": 19,
+   "d": "#YP0UCU09",
+   "dth": 19,
+   "dur": 106,
+   "o": 57,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -876,7 +909,7 @@
  },
  "end": "20261217T215948.000Z",
  "opponent": {
-  "destruction": 42.22222,
+  "destruction": 48.88889,
   "members": [
    {
     "name": "huk",
@@ -1150,7 +1183,7 @@
    }
   ],
   "name": "Obstgarten",
-  "stars": 57,
+  "stars": 66,
   "tag": "#2U08QGR9U"
  },
  "start": "20261216T215948.000Z",

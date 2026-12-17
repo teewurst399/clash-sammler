@@ -637,11 +637,55 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#P0QVQCVJC",
+   "ath": 19,
+   "d": "#8UQJLVUU0",
+   "dth": 19,
+   "dur": 180,
+   "o": 59,
+   "p": 99,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#9PJJV29Y8",
+   "ath": 19,
+   "d": "#PJYCYQCJG",
+   "dth": 19,
+   "dur": 163,
+   "o": 60,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QQGQ9Q8U2",
+   "ath": 19,
+   "d": "#90YVGCPR",
+   "dth": 19,
+   "dur": 151,
+   "o": 61,
+   "p": 84,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2PPVY90R0",
+   "ath": 18,
+   "d": "#9YV8YP92U",
+   "dth": 19,
+   "dur": 148,
+   "o": 62,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 79.171425,
+  "destruction": 85.11429,
   "members": [
    {
     "name": "Nocciolo",
@@ -855,12 +899,12 @@
    }
   ],
   "name": "italia.1",
-  "stars": 82,
+  "stars": 88,
   "tag": "#2VYU0CR"
  },
  "end": "20261217T222745.000Z",
  "opponent": {
-  "destruction": 58.914288,
+  "destruction": 61.314285,
   "members": [
    {
     "name": "Tiến Thuận ❤",
@@ -1074,7 +1118,7 @@
    }
   ],
   "name": "BANG HỘI_VN",
-  "stars": 60,
+  "stars": 62,
   "tag": "#2QQJG88CJ"
  },
  "start": "20261216T222745.000Z",
