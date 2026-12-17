@@ -813,6 +813,17 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#2J9RUGV9R",
+   "ath": 19,
+   "d": "#RULP00R",
+   "dth": 19,
+   "dur": 99,
+   "o": 75,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1066,7 +1077,7 @@
  },
  "end": "20261217T184726.000Z",
  "opponent": {
-  "destruction": 95.375,
+  "destruction": 95.525,
   "members": [
    {
     "name": "مسعود",
@@ -1310,7 +1321,7 @@
    }
   ],
   "name": "champions clash",
-  "stars": 113,
+  "stars": 114,
   "tag": "#YQPJCPVL"
  },
  "start": "20261216T184726.000Z",

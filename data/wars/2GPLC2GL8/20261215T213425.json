@@ -21,6 +21,28 @@
    "p": 56,
    "s": 1,
    "side": "clan"
+  },
+  {
+   "a": "#JCC82QGQ",
+   "ath": 18,
+   "d": "#LJ2PVY9VU",
+   "dth": 19,
+   "dur": 88,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#JCC82QGQ",
+   "ath": 18,
+   "d": "#Q8RC2J8Q8",
+   "dth": 16,
+   "dur": 180,
+   "o": 4,
+   "p": 99,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -94,7 +116,7 @@
  },
  "end": "20261217T203425.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 19.9,
   "members": [
    {
     "name": "Davide",
@@ -158,7 +180,7 @@
    }
   ],
   "name": "I Toddlers",
-  "stars": 0,
+  "stars": 5,
   "tag": "#2QGLGYU09"
  },
  "start": "20261216T203425.000Z",

@@ -340,6 +340,61 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#200QYR2CP",
+   "ath": 19,
+   "d": "#JQQLYP8V",
+   "dth": 19,
+   "dur": 180,
+   "o": 32,
+   "p": 98,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#Y2CLG02LJ",
+   "ath": 18,
+   "d": "#U0YUCQUQ",
+   "dth": 19,
+   "dur": 87,
+   "o": 33,
+   "p": 63,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#200QYR2CP",
+   "ath": 19,
+   "d": "#2YV9VC022",
+   "dth": 19,
+   "dur": 180,
+   "o": 34,
+   "p": 92,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#QJ9VPRRG2",
+   "ath": 19,
+   "d": "#U0YUCQUQ",
+   "dth": 19,
+   "dur": 123,
+   "o": 35,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QJ9VPRRG2",
+   "ath": 19,
+   "d": "#2LPGR202",
+   "dth": 19,
+   "dur": 171,
+   "o": 36,
+   "p": 98,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -563,7 +618,7 @@
  },
  "end": "20261217T193035.000Z",
  "opponent": {
-  "destruction": 17.028572,
+  "destruction": 28.114286,
   "members": [
    {
     "name": "PASA_ST_02",
@@ -777,7 +832,7 @@
    }
   ],
   "name": "ACE of TURKS",
-  "stars": 17,
+  "stars": 26,
   "tag": "#PYYLGC20"
  },
  "start": "20261216T193035.000Z",
