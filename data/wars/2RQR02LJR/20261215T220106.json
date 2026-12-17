@@ -1088,11 +1088,154 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#LQR9GC2J8",
+   "ath": 19,
+   "d": "#YGUU9U8Q",
+   "dth": 19,
+   "dur": 130,
+   "o": 100,
+   "p": 90,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#LQR9GC2J8",
+   "ath": 19,
+   "d": "#8J0YQQRL0",
+   "dth": 19,
+   "dur": 129,
+   "o": 101,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#898Q82VP9",
+   "ath": 19,
+   "d": "#90RV8RGU",
+   "dth": 19,
+   "dur": 123,
+   "o": 102,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QJ0QYVC",
+   "ath": 19,
+   "d": "#Y9CLLRJYU",
+   "dth": 19,
+   "dur": 121,
+   "o": 103,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#898Q82VP9",
+   "ath": 19,
+   "d": "#GJ0R9P92Y",
+   "dth": 19,
+   "dur": 154,
+   "o": 104,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#G029U88V2",
+   "ath": 19,
+   "d": "#GCY282PU0",
+   "dth": 18,
+   "dur": 159,
+   "o": 105,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QJ0QYVC",
+   "ath": 19,
+   "d": "#GQYUYUV98",
+   "dth": 18,
+   "dur": 116,
+   "o": 106,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QRR0YY0U9",
+   "ath": 19,
+   "d": "#2PLJ0RVU",
+   "dth": 19,
+   "dur": 4,
+   "o": 107,
+   "p": 9,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#QRR0YY0U9",
+   "ath": 19,
+   "d": "#L9JQLPY00",
+   "dth": 19,
+   "dur": 9,
+   "o": 108,
+   "p": 7,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#GPCV2QLQQ",
+   "ath": 19,
+   "d": "#2PLJ0RVU",
+   "dth": 19,
+   "dur": 5,
+   "o": 109,
+   "p": 6,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#GPCV2QLQQ",
+   "ath": 19,
+   "d": "#L9JQLPY00",
+   "dth": 19,
+   "dur": 6,
+   "o": 110,
+   "p": 7,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#QCR2RJPJG",
+   "ath": 19,
+   "d": "#2PLJ0RVU",
+   "dth": 19,
+   "dur": 4,
+   "o": 111,
+   "p": 6,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#QCR2RJPJG",
+   "ath": 19,
+   "d": "#L9JQLPY00",
+   "dth": 19,
+   "dur": 5,
+   "o": 112,
+   "p": 7,
+   "s": 1,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 87.5,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Yan",
@@ -1336,7 +1479,7 @@
    }
   ],
   "name": "Legacy",
-  "stars": 105,
+  "stars": 120,
   "tag": "#2RQR02LJR"
  },
  "end": "20261217T210106.000Z",

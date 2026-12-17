@@ -1506,11 +1506,88 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#20P029Y0R",
+   "ath": 19,
+   "d": "#QL8YLPJYL",
+   "dth": 19,
+   "dur": 113,
+   "o": 138,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PR8R0L29U",
+   "ath": 19,
+   "d": "#LYP2Q9VL2",
+   "dth": 19,
+   "dur": 130,
+   "o": 139,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PR8R0L29U",
+   "ath": 19,
+   "d": "#8LCQPQP2",
+   "dth": 18,
+   "dur": 91,
+   "o": 140,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#28220L22C",
+   "ath": 19,
+   "d": "#8YV08VV0U",
+   "dth": 19,
+   "dur": 129,
+   "o": 141,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GLGJCJGR0",
+   "ath": 19,
+   "d": "#PGUVGLLP",
+   "dth": 19,
+   "dur": 180,
+   "o": 142,
+   "p": 99,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#P8JVJ802J",
+   "ath": 19,
+   "d": "#PGUVGLLP",
+   "dth": 19,
+   "dur": 180,
+   "o": 143,
+   "p": 68,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#V0VUVLV",
+   "ath": 19,
+   "d": "#PGUVGLLP",
+   "dth": 19,
+   "dur": 102,
+   "o": 144,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 99.022224,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Saheb",
@@ -1784,7 +1861,7 @@
    }
   ],
   "name": "Secondzone",
-  "stars": 131,
+  "stars": 135,
   "tag": "#2QQPYRRCU"
  },
  "end": "20261217T201648.000Z",

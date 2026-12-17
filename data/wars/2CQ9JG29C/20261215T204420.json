@@ -1088,11 +1088,88 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#L8V2L92UG",
+   "ath": 19,
+   "d": "#QVCLY8PL",
+   "dth": 19,
+   "dur": 141,
+   "o": 100,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#L8V2L92UG",
+   "ath": 19,
+   "d": "#8G0L9JL02",
+   "dth": 19,
+   "dur": 12,
+   "o": 101,
+   "p": 5,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#QVCLY8PL",
+   "ath": 19,
+   "d": "#8UR2LJ8G",
+   "dth": 19,
+   "dur": 119,
+   "o": 102,
+   "p": 72,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#G0CV0PRY8",
+   "ath": 19,
+   "d": "#8G0L9JL02",
+   "dth": 19,
+   "dur": 7,
+   "o": 103,
+   "p": 9,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#8PVLGC88",
+   "ath": 19,
+   "d": "#G0CV0PRY8",
+   "dth": 19,
+   "dur": 145,
+   "o": 104,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#G0CV0PRY8",
+   "ath": 19,
+   "d": "#20UU090C8",
+   "dth": 19,
+   "dur": 20,
+   "o": 105,
+   "p": 12,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#8PVLGC88",
+   "ath": 19,
+   "d": "#P0QLQC2V",
+   "dth": 18,
+   "dur": 158,
+   "o": 106,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 98.7,
+  "destruction": 100.0,
   "members": [
    {
     "name": "OblatensalatF2P",
@@ -1276,7 +1353,7 @@
    }
   ],
   "name": "KiwiKartell",
-  "stars": 89,
+  "stars": 90,
   "tag": "#2CQ9JG29C"
  },
  "end": "20261217T194420.000Z",

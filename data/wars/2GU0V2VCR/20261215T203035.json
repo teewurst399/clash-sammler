@@ -1187,6 +1187,182 @@
    "p": 85,
    "s": 1,
    "side": "gegner"
+  },
+  {
+   "a": "#9QPJVL89J",
+   "ath": 19,
+   "d": "#LG9P09GV0",
+   "dth": 19,
+   "dur": 120,
+   "o": 109,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9QPJVL89J",
+   "ath": 19,
+   "d": "#9GLUVG28",
+   "dth": 19,
+   "dur": 138,
+   "o": 110,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#L8ULPU9JV",
+   "ath": 19,
+   "d": "#L0JLR2JQC",
+   "dth": 19,
+   "dur": 155,
+   "o": 111,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#L8ULPU9JV",
+   "ath": 19,
+   "d": "#YYJJ99RG",
+   "dth": 19,
+   "dur": 4,
+   "o": 112,
+   "p": 11,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#9PCRY9CU0",
+   "ath": 18,
+   "d": "#G098J99GJ",
+   "dth": 19,
+   "dur": 180,
+   "o": 113,
+   "p": 90,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#Y28J2QG2V",
+   "ath": 19,
+   "d": "#PQUYPJLQP",
+   "dth": 19,
+   "dur": 151,
+   "o": 114,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GGVURUP80",
+   "ath": 18,
+   "d": "#VCL2QUV",
+   "dth": 18,
+   "dur": 154,
+   "o": 115,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Y28J2QG2V",
+   "ath": 19,
+   "d": "#G098J99GJ",
+   "dth": 19,
+   "dur": 170,
+   "o": 116,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9PCRY9CU0",
+   "ath": 18,
+   "d": "#VQYR0V9G",
+   "dth": 18,
+   "dur": 161,
+   "o": 117,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QGRCVJVGJ",
+   "ath": 18,
+   "d": "#YYJJ99RG",
+   "dth": 19,
+   "dur": 17,
+   "o": 118,
+   "p": 4,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#QGRCVJVGJ",
+   "ath": 18,
+   "d": "#QJ9VPRRG2",
+   "dth": 19,
+   "dur": 12,
+   "o": 119,
+   "p": 4,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#QJCCCV20",
+   "ath": 19,
+   "d": "#2QV2YCLVG",
+   "dth": 18,
+   "dur": 117,
+   "o": 120,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#L8PLQJ0J",
+   "ath": 19,
+   "d": "#QGRCVJVGJ",
+   "dth": 18,
+   "dur": 173,
+   "o": 121,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#G9UP2JY8Y",
+   "ath": 19,
+   "d": "#GVRJQJLQL",
+   "dth": 13,
+   "dur": 113,
+   "o": 122,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#G9UP2JY8Y",
+   "ath": 19,
+   "d": "#J2922RR0",
+   "dth": 15,
+   "dur": 109,
+   "o": 123,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GGVURUP80",
+   "ath": 18,
+   "d": "#GYCLYGYVP",
+   "dth": 17,
+   "dur": 126,
+   "o": 124,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1410,7 +1586,7 @@
  },
  "end": "20261217T193035.000Z",
  "opponent": {
-  "destruction": 93.171425,
+  "destruction": 98.22857,
   "members": [
    {
     "name": "PASA_ST_02",
@@ -1624,11 +1800,11 @@
    }
   ],
   "name": "ACE of TURKS",
-  "stars": 91,
+  "stars": 103,
   "tag": "#PYYLGC20"
  },
  "start": "20261216T193035.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 35,
  "type": "krieg"
 }
