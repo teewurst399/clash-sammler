@@ -604,11 +604,44 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#P9URU9Q2",
+   "ath": 19,
+   "d": "#2RCCY0V2P",
+   "dth": 19,
+   "dur": 139,
+   "o": 56,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2PGVQV22U",
+   "ath": 19,
+   "d": "#RYRUCLYP",
+   "dth": 19,
+   "dur": 129,
+   "o": 57,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PQCLJPU",
+   "ath": 19,
+   "d": "#PLC9GRCQL",
+   "dth": 19,
+   "dur": 161,
+   "o": 58,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 19.8,
+  "destruction": 22.3,
   "members": [
    {
     "name": "Gsälzbrot",
@@ -852,12 +885,12 @@
    }
   ],
   "name": "headstart",
-  "stars": 23,
+  "stars": 26,
   "tag": "#RLQC8QQY"
  },
  "end": "20261217T204706.000Z",
  "opponent": {
-  "destruction": 83.425,
+  "destruction": 88.425,
   "members": [
    {
     "name": "Nitro",
@@ -1101,7 +1134,7 @@
    }
   ],
   "name": "For Oss Voksne",
-  "stars": 94,
+  "stars": 100,
   "tag": "#2J2002GY"
  },
  "start": "20261216T204706.000Z",

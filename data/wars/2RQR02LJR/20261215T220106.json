@@ -802,11 +802,66 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#VL9YCRLG",
+   "ath": 19,
+   "d": "#9GCCGQ0G8",
+   "dth": 19,
+   "dur": 178,
+   "o": 74,
+   "p": 89,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#VL9YCRLG",
+   "ath": 19,
+   "d": "#C892GPCY",
+   "dth": 19,
+   "dur": 143,
+   "o": 75,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#C892GPCY",
+   "ath": 19,
+   "d": "#PUGGGC20U",
+   "dth": 19,
+   "dur": 119,
+   "o": 76,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#C892GPCY",
+   "ath": 19,
+   "d": "#9UVVR8QL",
+   "dth": 19,
+   "dur": 130,
+   "o": 77,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#G98V8P9J",
+   "ath": 19,
+   "d": "#9GCCGQ0G8",
+   "dth": 19,
+   "dur": 112,
+   "o": 78,
+   "p": 77,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 70.0,
+  "destruction": 75.0,
   "members": [
    {
     "name": "Yan",
@@ -1050,12 +1105,12 @@
    }
   ],
   "name": "Legacy",
-  "stars": 84,
+  "stars": 90,
   "tag": "#2RQR02LJR"
  },
  "end": "20261217T210106.000Z",
  "opponent": {
-  "destruction": 96.375,
+  "destruction": 98.9,
   "members": [
    {
     "name": "TheDeadKenny",
@@ -1299,7 +1354,7 @@
    }
   ],
   "name": "Team Winter X",
-  "stars": 113,
+  "stars": 116,
   "tag": "#2JPVV99RP"
  },
  "start": "20261216T210106.000Z",

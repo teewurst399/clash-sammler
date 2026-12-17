@@ -582,11 +582,154 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#PRR89P888",
+   "ath": 19,
+   "d": "#Y2CLG02LJ",
+   "dth": 18,
+   "dur": 117,
+   "o": 54,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QJL82YPC",
+   "ath": 19,
+   "d": "#LQJR9CCVL",
+   "dth": 19,
+   "dur": 92,
+   "o": 55,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LGYQLCGGY",
+   "ath": 19,
+   "d": "#PRR89P888",
+   "dth": 19,
+   "dur": 133,
+   "o": 56,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GP8JJ2QYU",
+   "ath": 18,
+   "d": "#9UVRUY8U",
+   "dth": 14,
+   "dur": 94,
+   "o": 57,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#UGY9VV98",
+   "ath": 19,
+   "d": "#2GYJV2QP",
+   "dth": 19,
+   "dur": 90,
+   "o": 58,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PRR89P888",
+   "ath": 19,
+   "d": "#GGVURUP80",
+   "dth": 18,
+   "dur": 127,
+   "o": 59,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LGYQLCGGY",
+   "ath": 19,
+   "d": "#QY29929J9",
+   "dth": 19,
+   "dur": 120,
+   "o": 60,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GP8JJ2QYU",
+   "ath": 18,
+   "d": "#8U2LLPC2Q",
+   "dth": 19,
+   "dur": 131,
+   "o": 61,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GVRJQJLQL",
+   "ath": 13,
+   "d": "#Q0G0GQL2P",
+   "dth": 14,
+   "dur": 126,
+   "o": 62,
+   "p": 85,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#U8C2JPUV",
+   "ath": 19,
+   "d": "#QJ9VPRRG2",
+   "dth": 19,
+   "dur": 180,
+   "o": 63,
+   "p": 87,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#PUYLLGQYP",
+   "ath": 19,
+   "d": "#YYJJ99RG",
+   "dth": 19,
+   "dur": 8,
+   "o": 64,
+   "p": 3,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#PUYLLGQYP",
+   "ath": 19,
+   "d": "#QJ9VPRRG2",
+   "dth": 19,
+   "dur": 7,
+   "o": 65,
+   "p": 2,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#29J9Y0YPR",
+   "ath": 17,
+   "d": "#GU2298VC2",
+   "dth": 17,
+   "dur": 70,
+   "o": 66,
+   "p": 56,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 82.85714,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Monkey D. Luffy",
@@ -800,12 +943,12 @@
    }
   ],
   "name": "Fourthzone",
-  "stars": 87,
+  "stars": 105,
   "tag": "#2GU0V2VCR"
  },
  "end": "20261217T193035.000Z",
  "opponent": {
-  "destruction": 36.885715,
+  "destruction": 46.62857,
   "members": [
    {
     "name": "PASA_ST_02",
@@ -1019,7 +1162,7 @@
    }
   ],
   "name": "ACE of TURKS",
-  "stars": 38,
+  "stars": 47,
   "tag": "#PYYLGC20"
  },
  "start": "20261216T193035.000Z",
