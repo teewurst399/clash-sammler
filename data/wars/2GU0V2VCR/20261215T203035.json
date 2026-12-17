@@ -868,6 +868,28 @@
    "p": 63,
    "s": 1,
    "side": "gegner"
+  },
+  {
+   "a": "#L0JLR2JQC",
+   "ath": 19,
+   "d": "#G9UP2JY8Y",
+   "dth": 19,
+   "dur": 73,
+   "o": 80,
+   "p": 61,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#28CJJC29U",
+   "ath": 19,
+   "d": "#2GYJV2QP",
+   "dth": 19,
+   "dur": 81,
+   "o": 81,
+   "p": 74,
+   "s": 1,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
@@ -1091,7 +1113,7 @@
  },
  "end": "20261217T193035.000Z",
  "opponent": {
-  "destruction": 59.685715,
+  "destruction": 61.42857,
   "members": [
    {
     "name": "PASA_ST_02",
@@ -1305,7 +1327,7 @@
    }
   ],
   "name": "ACE of TURKS",
-  "stars": 60,
+  "stars": 62,
   "tag": "#PYYLGC20"
  },
  "start": "20261216T193035.000Z",

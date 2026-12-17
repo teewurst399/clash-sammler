@@ -1308,6 +1308,17 @@
    "p": 14,
    "s": 1,
    "side": "clan"
+  },
+  {
+   "a": "#28LRRL02J",
+   "ath": 19,
+   "d": "#LYJ00U0R9",
+   "dth": 19,
+   "dur": 180,
+   "o": 120,
+   "p": 99,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1561,7 +1572,7 @@
  },
  "end": "20261217T181816.000Z",
  "opponent": {
-  "destruction": 99.275,
+  "destruction": 99.525,
   "members": [
    {
     "name": "SK Hasan/2",

@@ -1275,6 +1275,50 @@
    "p": 91,
    "s": 1,
    "side": "clan"
+  },
+  {
+   "a": "#PR9UU0UCR",
+   "ath": 19,
+   "d": "#QUJY9UQ8Y",
+   "dth": 19,
+   "dur": 180,
+   "o": 117,
+   "p": 90,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#R89R2VLG",
+   "ath": 19,
+   "d": "#JC8CRYRV",
+   "dth": 19,
+   "dur": 122,
+   "o": 118,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2Y2RP89GU",
+   "ath": 19,
+   "d": "#QUJY9UQ8Y",
+   "dth": 19,
+   "dur": 168,
+   "o": 119,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9LC8Q9QC0",
+   "ath": 19,
+   "d": "#GGV0VVL0C",
+   "dth": 19,
+   "dur": 142,
+   "o": 120,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1558,7 +1602,7 @@
  },
  "end": "20261217T190217.000Z",
  "opponent": {
-  "destruction": 99.977776,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Muhammed",
@@ -1832,7 +1876,7 @@
    }
   ],
   "name": "#Turkish'Üstad",
-  "stars": 134,
+  "stars": 135,
   "tag": "#2P9C8JYV"
  },
  "start": "20261216T190217.000Z",
