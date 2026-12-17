@@ -769,11 +769,44 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#QJQYVRRVJ",
+   "ath": 19,
+   "d": "#CY9YPYP",
+   "dth": 19,
+   "dur": 126,
+   "o": 71,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#G8LVRJ9PG",
+   "ath": 19,
+   "d": "#CY9YPYP",
+   "dth": 19,
+   "dur": 12,
+   "o": 72,
+   "p": 53,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#9CYRGRG9",
+   "ath": 19,
+   "d": "#Q22Y89L0",
+   "dth": 19,
+   "dur": 153,
+   "o": 73,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 68.25714,
+  "destruction": 71.11429,
   "members": [
    {
     "name": "Louis",
@@ -987,7 +1020,7 @@
    }
   ],
   "name": "Pokerzone",
-  "stars": 70,
+  "stars": 73,
   "tag": "#2JPJ8J8CQ"
  },
  "end": "20261217T193335.000Z",

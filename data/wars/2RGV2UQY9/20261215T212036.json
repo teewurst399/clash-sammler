@@ -626,11 +626,121 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#2P9QJRRC",
+   "ath": 19,
+   "d": "#20UGQ2LQ9",
+   "dth": 19,
+   "dur": 131,
+   "o": 58,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#P2JC0VCCC",
+   "ath": 19,
+   "d": "#8CRJCLYUY",
+   "dth": 19,
+   "dur": 127,
+   "o": 59,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2P9QJRRC",
+   "ath": 19,
+   "d": "#29YUPG8L2",
+   "dth": 19,
+   "dur": 140,
+   "o": 60,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#P2JC0VCCC",
+   "ath": 19,
+   "d": "#L202VGU22",
+   "dth": 19,
+   "dur": 130,
+   "o": 61,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#VPQ9GRCR",
+   "ath": 19,
+   "d": "#CQR0U8VV",
+   "dth": 19,
+   "dur": 162,
+   "o": 62,
+   "p": 91,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2PUCJUVQ0",
+   "ath": 19,
+   "d": "#2GJP0929P",
+   "dth": 19,
+   "dur": 180,
+   "o": 63,
+   "p": 73,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#VPQ9GRCR",
+   "ath": 19,
+   "d": "#QQJCJ8C9G",
+   "dth": 19,
+   "dur": 128,
+   "o": 64,
+   "p": 79,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2PUCJUVQ0",
+   "ath": 19,
+   "d": "#P2JC0VCCC",
+   "dth": 19,
+   "dur": 145,
+   "o": 65,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QQJCJ8C9G",
+   "ath": 19,
+   "d": "#2LVQJ0CVR",
+   "dth": 19,
+   "dur": 119,
+   "o": 66,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9GQGG08QP",
+   "ath": 19,
+   "d": "#28LQYUYV9",
+   "dth": 19,
+   "dur": 180,
+   "o": 67,
+   "p": 88,
+   "s": 1,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 67.5,
+  "destruction": 81.525,
   "members": [
    {
     "name": "pAx",
@@ -874,12 +984,12 @@
    }
   ],
   "name": "FruchtLabor III",
-  "stars": 81,
+  "stars": 95,
   "tag": "#2RGV2UQY9"
  },
  "end": "20261217T202036.000Z",
  "opponent": {
-  "destruction": 52.0,
+  "destruction": 54.1,
   "members": [
    {
     "name": "Warrox",
@@ -1123,7 +1233,7 @@
    }
   ],
   "name": "DICOVIA",
-  "stars": 51,
+  "stars": 56,
   "tag": "#2Q0PRG90"
  },
  "start": "20261216T202036.000Z",

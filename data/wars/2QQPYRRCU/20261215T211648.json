@@ -868,11 +868,99 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#L0PV2R2L0",
+   "ath": 19,
+   "d": "#PU9VG808Q",
+   "dth": 19,
+   "dur": 101,
+   "o": 80,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#L0PV2R2L0",
+   "ath": 19,
+   "d": "#LVLRC02UY",
+   "dth": 19,
+   "dur": 124,
+   "o": 81,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2GCC0U80",
+   "ath": 19,
+   "d": "#LRGL8RCQG",
+   "dth": 19,
+   "dur": 127,
+   "o": 82,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LYP2Q9VL2",
+   "ath": 19,
+   "d": "#YRRYV0VP",
+   "dth": 19,
+   "dur": 124,
+   "o": 83,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LYP2Q9VL2",
+   "ath": 19,
+   "d": "#GV0RJ0082",
+   "dth": 18,
+   "dur": 140,
+   "o": 84,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2GCC0U80",
+   "ath": 19,
+   "d": "#GLUVJCP2P",
+   "dth": 18,
+   "dur": 105,
+   "o": 85,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GV0RJ0082",
+   "ath": 18,
+   "d": "#8LCQPQP2",
+   "dth": 18,
+   "dur": 108,
+   "o": 86,
+   "p": 92,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#GV0RJ0082",
+   "ath": 18,
+   "d": "#8YV08VV0U",
+   "dth": 19,
+   "dur": 144,
+   "o": 87,
+   "p": 90,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 60.333332,
+  "destruction": 64.37778,
   "members": [
    {
     "name": "Saheb",
@@ -1146,12 +1234,12 @@
    }
   ],
   "name": "Secondzone",
-  "stars": 77,
+  "stars": 81,
   "tag": "#2QQPYRRCU"
  },
  "end": "20261217T201648.000Z",
  "opponent": {
-  "destruction": 90.46667,
+  "destruction": 100.0,
   "members": [
    {
     "name": "lustucru",
@@ -1425,7 +1513,7 @@
    }
   ],
   "name": "WestLife",
-  "stars": 121,
+  "stars": 135,
   "tag": "#QR8RQJGV"
  },
  "start": "20261216T201648.000Z",
