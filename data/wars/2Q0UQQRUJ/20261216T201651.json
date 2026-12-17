@@ -87,6 +87,17 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#QG9RLLY90",
+   "ath": 17,
+   "d": "#PLLLG2YRY",
+   "dth": 19,
+   "dur": 122,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -250,7 +261,7 @@
  },
  "end": "20261218T191651.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 4.0,
   "members": [
    {
     "name": "KillerSniper23",
@@ -404,7 +415,7 @@
    }
   ],
   "name": "Joy",
-  "stars": 0,
+  "stars": 3,
   "tag": "#2QCYQGVY9"
  },
  "start": "20261217T191651.000Z",

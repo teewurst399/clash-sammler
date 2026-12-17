@@ -285,6 +285,28 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#2GCLLCUVU",
+   "ath": 19,
+   "d": "#9PYLJUUY2",
+   "dth": 19,
+   "dur": 106,
+   "o": 27,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2GCLLCUVU",
+   "ath": 19,
+   "d": "#VG9PPGUR",
+   "dth": 19,
+   "dur": 110,
+   "o": 28,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -478,7 +500,7 @@
  },
  "end": "20261218T183354.000Z",
  "opponent": {
-  "destruction": 46.5,
+  "destruction": 53.166668,
   "members": [
    {
     "name": "Jaden",
@@ -662,7 +684,7 @@
    }
   ],
   "name": "BloodLust",
-  "stars": 40,
+  "stars": 46,
   "tag": "#YGUC0L0J"
  },
  "start": "20261217T183354.000Z",
