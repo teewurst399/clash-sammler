@@ -384,6 +384,28 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#9GPCQYRVG",
+   "ath": 18,
+   "d": "#GC9VGU0LL",
+   "dth": 18,
+   "dur": 131,
+   "o": 36,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9GPCQYRVG",
+   "ath": 18,
+   "d": "#GC2CURPRP",
+   "dth": 18,
+   "dur": 90,
+   "o": 37,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -577,7 +599,7 @@
  },
  "end": "20261218T184204.000Z",
  "opponent": {
-  "destruction": 46.666668,
+  "destruction": 53.333332,
   "members": [
    {
     "name": "crizz",
@@ -761,7 +783,7 @@
    }
   ],
   "name": "War Estrategica",
-  "stars": 42,
+  "stars": 48,
   "tag": "#LCCQQU8R"
  },
  "start": "20261217T184204.000Z",
