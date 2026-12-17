@@ -318,11 +318,66 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#JLGRR9YU",
+   "ath": 19,
+   "d": "#8V92UPG9L",
+   "dth": 19,
+   "dur": 146,
+   "o": 30,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#JLGRR9YU",
+   "ath": 19,
+   "d": "#VCUQ8C8P",
+   "dth": 19,
+   "dur": 116,
+   "o": 31,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9RYY8P2Q",
+   "ath": 19,
+   "d": "#JLGRR9YU",
+   "dth": 19,
+   "dur": 143,
+   "o": 32,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9RYY8P2Q",
+   "ath": 19,
+   "d": "#VG9G098C",
+   "dth": 19,
+   "dur": 117,
+   "o": 33,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#20VVQV208",
+   "ath": 19,
+   "d": "#8VL0C0YRQ",
+   "dth": 19,
+   "dur": 158,
+   "o": 34,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 14.285714,
+  "destruction": 20.0,
   "members": [
    {
     "name": "Louis Vuitton",
@@ -536,12 +591,12 @@
    }
   ],
   "name": "Confusion",
-  "stars": 15,
+  "stars": 21,
   "tag": "#2QU9JJYP"
  },
  "end": "20261217T220815.000Z",
  "opponent": {
-  "destruction": 64.0,
+  "destruction": 70.02857,
   "members": [
    {
     "name": "돕니",
@@ -755,7 +810,7 @@
    }
   ],
   "name": "+19 HEROS",
-  "stars": 64,
+  "stars": 71,
   "tag": "#LJLVGPU0"
  },
  "start": "20261216T220815.000Z",

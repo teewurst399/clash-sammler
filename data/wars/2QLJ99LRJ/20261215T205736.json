@@ -131,6 +131,28 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#G2VVQUCCL",
+   "ath": 19,
+   "d": "#C9VP88Y8",
+   "dth": 19,
+   "dur": 85,
+   "o": 13,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#G2VVQUCCL",
+   "ath": 19,
+   "d": "#9CCJGGL9J",
+   "dth": 19,
+   "dur": 89,
+   "o": 14,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -294,7 +316,7 @@
  },
  "end": "20261217T195736.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 8.0,
   "members": [
    {
     "name": "Zik",
@@ -448,7 +470,7 @@
    }
   ],
   "name": "Clan_Vassermano",
-  "stars": 0,
+  "stars": 6,
   "tag": "#8PL2RU9Q"
  },
  "start": "20261216T195736.000Z",
