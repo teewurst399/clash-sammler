@@ -560,6 +560,61 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#QVLLQUQR",
+   "ath": 19,
+   "d": "#G0CV0PRY8",
+   "dth": 19,
+   "dur": 125,
+   "o": 52,
+   "p": 87,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#280C2LLJJ",
+   "ath": 17,
+   "d": "#QUP80RLYU",
+   "dth": 18,
+   "dur": 167,
+   "o": 53,
+   "p": 92,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#280C2LLJJ",
+   "ath": 17,
+   "d": "#GGU0RJYVR",
+   "dth": 19,
+   "dur": 127,
+   "o": 54,
+   "p": 81,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#YQU90UQ90",
+   "ath": 17,
+   "d": "#QUP80RLYU",
+   "dth": 18,
+   "dur": 171,
+   "o": 55,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YQU90UQ90",
+   "ath": 17,
+   "d": "#GGU0RJYVR",
+   "dth": 19,
+   "dur": 180,
+   "o": 56,
+   "p": 73,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -753,7 +808,7 @@
  },
  "end": "20261217T194420.000Z",
  "opponent": {
-  "destruction": 92.3,
+  "destruction": 95.433334,
   "members": [
    {
     "name": "☆☆☆Tche☆☆☆",
@@ -937,7 +992,7 @@
    }
   ],
   "name": "BelgiumFamily 2",
-  "stars": 81,
+  "stars": 84,
   "tag": "#VU8U0JQY"
  },
  "start": "20261216T194420.000Z",

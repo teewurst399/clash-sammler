@@ -879,6 +879,28 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#GJC22CV2",
+   "ath": 19,
+   "d": "#Q0R229UVC",
+   "dth": 18,
+   "dur": 180,
+   "o": 81,
+   "p": 90,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#GJC22CV2",
+   "ath": 19,
+   "d": "#2R0RQPC9R",
+   "dth": 19,
+   "dur": 99,
+   "o": 82,
+   "p": 73,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1102,7 +1124,7 @@
  },
  "end": "20261217T192425.000Z",
  "opponent": {
-  "destruction": 93.74286,
+  "destruction": 94.48572,
   "members": [
    {
     "name": "SV Jupp",
