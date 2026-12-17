@@ -1132,6 +1132,94 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#9GYVGLVUC",
+   "ath": 19,
+   "d": "#QQJ822VUJ",
+   "dth": 19,
+   "dur": 133,
+   "o": 104,
+   "p": 90,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#2L0PLCLVU",
+   "ath": 19,
+   "d": "#G0Y88PR8U",
+   "dth": 19,
+   "dur": 125,
+   "o": 105,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#UPY0UU2C",
+   "ath": 19,
+   "d": "#9CLJVLUP8",
+   "dth": 19,
+   "dur": 180,
+   "o": 106,
+   "p": 84,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#L08UPUJQ",
+   "ath": 19,
+   "d": "#2YVY9QLYY",
+   "dth": 19,
+   "dur": 165,
+   "o": 107,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#JGQ9CUUG",
+   "ath": 19,
+   "d": "#QQJ822VUJ",
+   "dth": 19,
+   "dur": 16,
+   "o": 108,
+   "p": 14,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#JGQ9CUUG",
+   "ath": 19,
+   "d": "#8Y2UGCYJ",
+   "dth": 19,
+   "dur": 15,
+   "o": 109,
+   "p": 31,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#L08UPUJQ",
+   "ath": 19,
+   "d": "#9CLJVLUP8",
+   "dth": 19,
+   "dur": 151,
+   "o": 110,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#UPY0UU2C",
+   "ath": 19,
+   "d": "#PJRVVP9QG",
+   "dth": 18,
+   "dur": 118,
+   "o": 111,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1385,7 +1473,7 @@
  },
  "end": "20261217T193646.000Z",
  "opponent": {
-  "destruction": 92.05,
+  "destruction": 97.5,
   "members": [
    {
     "name": "MR.C",
@@ -1629,7 +1717,7 @@
    }
   ],
   "name": "Immortals",
-  "stars": 109,
+  "stars": 117,
   "tag": "#289RYR882"
  },
  "start": "20261216T193646.000Z",

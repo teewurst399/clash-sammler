@@ -758,11 +758,55 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#LCJG98VRJ",
+   "ath": 19,
+   "d": "#8QLCJRPJ9",
+   "dth": 19,
+   "dur": 133,
+   "o": 70,
+   "p": 85,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#9J9UJRVQ",
+   "ath": 19,
+   "d": "#9CY0P0VYJ",
+   "dth": 19,
+   "dur": 134,
+   "o": 71,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9J9UJRVQ",
+   "ath": 19,
+   "d": "#2RRR0LV8C",
+   "dth": 19,
+   "dur": 180,
+   "o": 72,
+   "p": 98,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#PUJ0Y2CLC",
+   "ath": 19,
+   "d": "#2G0J8VU2",
+   "dth": 19,
+   "dur": 163,
+   "o": 73,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 96.0,
+  "destruction": 99.4,
   "members": [
    {
     "name": "Sensei Wu",
@@ -916,7 +960,7 @@
    }
   ],
   "name": "Get Oiled!",
-  "stars": 72,
+  "stars": 73,
   "tag": "#2J2YC22G2"
  },
  "end": "20261217T190636.000Z",

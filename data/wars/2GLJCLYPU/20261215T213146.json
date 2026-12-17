@@ -1088,6 +1088,94 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#29VLLPLPU",
+   "ath": 19,
+   "d": "#PRLPQPYJ",
+   "dth": 19,
+   "dur": 161,
+   "o": 100,
+   "p": 73,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#C2UR2J00",
+   "ath": 19,
+   "d": "#LPJVPJQCL",
+   "dth": 19,
+   "dur": 122,
+   "o": 101,
+   "p": 74,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#9JJVVU0U",
+   "ath": 19,
+   "d": "#2RYYPPUP",
+   "dth": 19,
+   "dur": 85,
+   "o": 102,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9JJVVU0U",
+   "ath": 19,
+   "d": "#LPJVPJQCL",
+   "dth": 19,
+   "dur": 161,
+   "o": 103,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#908LJRQ0",
+   "ath": 19,
+   "d": "#9GY98LQLQ",
+   "dth": 19,
+   "dur": 134,
+   "o": 104,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#J0R0JR98",
+   "ath": 19,
+   "d": "#2QUGY8LLQ",
+   "dth": 19,
+   "dur": 180,
+   "o": 105,
+   "p": 93,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#C2UR2J00",
+   "ath": 19,
+   "d": "#PRLPQPYJ",
+   "dth": 19,
+   "dur": 120,
+   "o": 106,
+   "p": 57,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#J0R0JR98",
+   "ath": 19,
+   "d": "#LUJPLCYR",
+   "dth": 19,
+   "dur": 163,
+   "o": 107,
+   "p": 84,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1341,7 +1429,7 @@
  },
  "end": "20261217T203146.000Z",
  "opponent": {
-  "destruction": 91.925,
+  "destruction": 94.75,
   "members": [
    {
     "name": "앙마",
@@ -1585,7 +1673,7 @@
    }
   ],
   "name": "파밍 약탈",
-  "stars": 104,
+  "stars": 107,
   "tag": "#PVY99RYR"
  },
  "start": "20261216T203146.000Z",

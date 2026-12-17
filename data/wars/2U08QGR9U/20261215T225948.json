@@ -912,11 +912,77 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#LGGQL82LG",
+   "ath": 19,
+   "d": "#29U2C9CJY",
+   "dth": 19,
+   "dur": 127,
+   "o": 84,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LGGQL82LG",
+   "ath": 19,
+   "d": "#2GVG8QPV0",
+   "dth": 19,
+   "dur": 138,
+   "o": 85,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LL8YPYVLY",
+   "ath": 19,
+   "d": "#QPVU09VYG",
+   "dth": 19,
+   "dur": 96,
+   "o": 86,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LL8YPYVLY",
+   "ath": 19,
+   "d": "#8VPP22U2",
+   "dth": 19,
+   "dur": 17,
+   "o": 87,
+   "p": 2,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#PG02UC2G",
+   "ath": 19,
+   "d": "#8VPP22U2",
+   "dth": 19,
+   "dur": 14,
+   "o": 88,
+   "p": 11,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#PG02UC2G",
+   "ath": 19,
+   "d": "#292PCPYQU",
+   "dth": 19,
+   "dur": 10,
+   "o": 89,
+   "p": 10,
+   "s": 1,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 68.888885,
+  "destruction": 73.333336,
   "members": [
    {
     "name": "huk",
@@ -1190,12 +1256,12 @@
    }
   ],
   "name": "Obstgarten",
-  "stars": 93,
+  "stars": 99,
   "tag": "#2U08QGR9U"
  },
  "end": "20261217T215948.000Z",
  "opponent": {
-  "destruction": 97.77778,
+  "destruction": 100.0,
   "members": [
    {
     "name": "LOST☆stefan",
@@ -1469,7 +1535,7 @@
    }
   ],
   "name": "LOST 3",
-  "stars": 132,
+  "stars": 135,
   "tag": "#2YUPV0UYC"
  },
  "start": "20261216T215948.000Z",
