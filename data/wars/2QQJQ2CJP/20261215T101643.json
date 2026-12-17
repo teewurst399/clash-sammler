@@ -648,6 +648,50 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#CYV89UVL",
+   "ath": 19,
+   "d": "#GP98L00P9",
+   "dth": 19,
+   "dur": 155,
+   "o": 60,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#CYV89UVL",
+   "ath": 19,
+   "d": "#PVLRVQPRR",
+   "dth": 19,
+   "dur": 177,
+   "o": 61,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8822V8URL",
+   "ath": 19,
+   "d": "#LC82P9PU",
+   "dth": 18,
+   "dur": 138,
+   "o": 62,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8822V8URL",
+   "ath": 19,
+   "d": "#QUQJUVP9",
+   "dth": 19,
+   "dur": 136,
+   "o": 63,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -781,7 +825,7 @@
  },
  "end": "20261217T091643.000Z",
  "opponent": {
-  "destruction": 88.3,
+  "destruction": 100.0,
   "members": [
    {
     "name": "CHRYKAI",
@@ -905,7 +949,7 @@
    }
   ],
   "name": "Noobs",
-  "stars": 52,
+  "stars": 60,
   "tag": "#9LJVUCVQ"
  },
  "start": "20261216T091643.000Z",
