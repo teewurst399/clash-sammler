@@ -1088,11 +1088,66 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#9RYVQCY02",
+   "ath": 19,
+   "d": "#QY8VUV9G",
+   "dth": 19,
+   "dur": 180,
+   "o": 100,
+   "p": 94,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#9G2L9LYQR",
+   "ath": 19,
+   "d": "#2GCL8LRP",
+   "dth": 19,
+   "dur": 142,
+   "o": 101,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9G2L9LYQR",
+   "ath": 19,
+   "d": "#PL8C0CG2P",
+   "dth": 18,
+   "dur": 81,
+   "o": 102,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2GCL8LRP",
+   "ath": 19,
+   "d": "#QY8VUV9G",
+   "dth": 19,
+   "dur": 145,
+   "o": 103,
+   "p": 88,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#YCUC8P2C",
+   "ath": 19,
+   "d": "#QY8VUV9G",
+   "dth": 19,
+   "dur": 118,
+   "o": 104,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 99.86667,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Im_D⚡️Phönix",
@@ -1366,12 +1421,12 @@
    }
   ],
   "name": "Eiskalte Engel",
-  "stars": 134,
+  "stars": 135,
   "tag": "#9UCL90RP"
  },
  "end": "20261218T200201.000Z",
  "opponent": {
-  "destruction": 93.333336,
+  "destruction": 97.77778,
   "members": [
    {
     "name": "⛩️Neͥxuͣsͫᴳᵒᵈ⚡️",
@@ -1645,7 +1700,7 @@
    }
   ],
   "name": "Legione Cosmica",
-  "stars": 126,
+  "stars": 132,
   "tag": "#2PUVG8QGG"
  },
  "start": "20261217T200201.000Z",
