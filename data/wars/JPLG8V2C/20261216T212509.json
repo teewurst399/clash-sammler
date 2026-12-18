@@ -692,11 +692,77 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#Q8LRRGCY",
+   "ath": 19,
+   "d": "#22YVUY8P2",
+   "dth": 19,
+   "dur": 125,
+   "o": 64,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PVQUQ29L",
+   "ath": 19,
+   "d": "#Q8LRRGCY",
+   "dth": 19,
+   "dur": 143,
+   "o": 65,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PVQUQ29L",
+   "ath": 19,
+   "d": "#PC82JJJU",
+   "dth": 19,
+   "dur": 108,
+   "o": 66,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GUY2YLLV",
+   "ath": 19,
+   "d": "#V29090R0",
+   "dth": 19,
+   "dur": 100,
+   "o": 67,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q8LRRGCY",
+   "ath": 19,
+   "d": "#8R0G9RY2",
+   "dth": 19,
+   "dur": 100,
+   "o": 68,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8UCUJ00Q2",
+   "ath": 19,
+   "d": "#GQQ8QVQ",
+   "dth": 19,
+   "dur": 180,
+   "o": 69,
+   "p": 92,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 68.057144,
+  "destruction": 71.02857,
   "members": [
    {
     "name": "Der Checker",
@@ -910,12 +976,12 @@
    }
   ],
   "name": "GhostZone",
-  "stars": 69,
+  "stars": 73,
   "tag": "#JPLG8V2C"
  },
  "end": "20261218T202509.000Z",
  "opponent": {
-  "destruction": 93.37143,
+  "destruction": 99.6,
   "members": [
    {
     "name": "Tasmanian Devil",
@@ -1129,7 +1195,7 @@
    }
   ],
   "name": "The Coup",
-  "stars": 95,
+  "stars": 102,
   "tag": "#89U08U8P"
  },
  "start": "20261217T202509.000Z",
