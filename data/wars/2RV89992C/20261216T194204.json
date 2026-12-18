@@ -659,11 +659,44 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#QJYQ82QUC",
+   "ath": 18,
+   "d": "#YV8P0R09U",
+   "dth": 18,
+   "dur": 180,
+   "o": 61,
+   "p": 88,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#GC2CURPRP",
+   "ath": 18,
+   "d": "#RJVULL2Y",
+   "dth": 18,
+   "dur": 180,
+   "o": 62,
+   "p": 97,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#GC2CURPRP",
+   "ath": 18,
+   "d": "#QJYQ82QUC",
+   "dth": 18,
+   "dur": 168,
+   "o": 63,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 85.5,
+  "destruction": 92.066666,
   "members": [
    {
     "name": "Dschini -L-",
@@ -847,7 +880,7 @@
    }
   ],
   "name": "FruchtLabor V",
-  "stars": 74,
+  "stars": 79,
   "tag": "#2RV89992C"
  },
  "end": "20261218T184204.000Z",
