@@ -549,11 +549,55 @@
    "p": 94,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#JPU0YRV",
+   "ath": 19,
+   "d": "#LJR900RQ8",
+   "dth": 19,
+   "dur": 158,
+   "o": 51,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2P0CJ8YR2",
+   "ath": 19,
+   "d": "#JPU0YRV",
+   "dth": 19,
+   "dur": 140,
+   "o": 52,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#JPU0YRV",
+   "ath": 19,
+   "d": "#Q2RGJQL0",
+   "dth": 19,
+   "dur": 146,
+   "o": 53,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2P0CJ8YR2",
+   "ath": 19,
+   "d": "#L8VYGYLY",
+   "dth": 19,
+   "dur": 124,
+   "o": 54,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 46.075,
+  "destruction": 51.075,
   "members": [
    {
     "name": "FL • Kaiser",
@@ -797,12 +841,12 @@
    }
   ],
   "name": "Der Obstorden",
-  "stars": 51,
+  "stars": 57,
   "tag": "#2Q8QPCUCU"
  },
  "end": "20261219T185525.000Z",
  "opponent": {
-  "destruction": 67.075,
+  "destruction": 72.075,
   "members": [
    {
     "name": "Mjo",
@@ -1046,7 +1090,7 @@
    }
   ],
   "name": "The Legends 1",
-  "stars": 79,
+  "stars": 85,
   "tag": "#2PGPL8CGR"
  },
  "start": "20261218T185525.000Z",

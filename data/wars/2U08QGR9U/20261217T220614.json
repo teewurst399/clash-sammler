@@ -65,11 +65,99 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#9Y82P9YP",
+   "ath": 19,
+   "d": "#8VPP22U2",
+   "dth": 19,
+   "dur": 161,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GR9QCPVC",
+   "ath": 19,
+   "d": "#UY8GGGV9",
+   "dth": 19,
+   "dur": 128,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GCYCU9RV",
+   "ath": 19,
+   "d": "#292PCPYQU",
+   "dth": 19,
+   "dur": 125,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9Y82P9YP",
+   "ath": 19,
+   "d": "#GR9QCPVC",
+   "dth": 19,
+   "dur": 163,
+   "o": 10,
+   "p": 96,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#GR9QCPVC",
+   "ath": 19,
+   "d": "#GJ00QPR2Y",
+   "dth": 19,
+   "dur": 180,
+   "o": 11,
+   "p": 98,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#GCYCU9RV",
+   "ath": 19,
+   "d": "#GR9QCPVC",
+   "dth": 19,
+   "dur": 180,
+   "o": 12,
+   "p": 97,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#PJVGP8JC8",
+   "ath": 19,
+   "d": "#22VV098YR",
+   "dth": 19,
+   "dur": 148,
+   "o": 13,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PJVGP8JC8",
+   "ath": 19,
+   "d": "#J2RUY9LV",
+   "dth": 19,
+   "dur": 138,
+   "o": 14,
+   "p": 99,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 13.066667,
+  "destruction": 17.466667,
   "members": [
    {
     "name": "huk",
@@ -343,12 +431,12 @@
    }
   ],
   "name": "Obstgarten",
-  "stars": 16,
+  "stars": 21,
   "tag": "#2U08QGR9U"
  },
  "end": "20261219T210614.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 11.0222225,
   "members": [
    {
     "name": "Jehovah Sabaoth",
@@ -622,7 +710,7 @@
    }
   ],
   "name": "ᴀʙᴏᴠᴇ ɴ ʙᴇʏᴏɴᴅ",
-  "stars": 0,
+  "stars": 13,
   "tag": "#2YCL0YCJP"
  },
  "start": "20261218T210614.000Z",
