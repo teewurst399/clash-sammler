@@ -582,11 +582,77 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#2802CGQRR",
+   "ath": 19,
+   "d": "#2CGLPRGQU",
+   "dth": 19,
+   "dur": 153,
+   "o": 54,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#G9JPJJY0C",
+   "ath": 19,
+   "d": "#PUGJV8R8",
+   "dth": 19,
+   "dur": 150,
+   "o": 55,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YYU8Y28QC",
+   "ath": 19,
+   "d": "#YRCGQ9GLG",
+   "dth": 19,
+   "dur": 141,
+   "o": 56,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YYU8Y28QC",
+   "ath": 19,
+   "d": "#Q8RPYQ9VC",
+   "dth": 19,
+   "dur": 140,
+   "o": 57,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YRCGQ9GLG",
+   "ath": 19,
+   "d": "#G8Q28R8Q",
+   "dth": 19,
+   "dur": 135,
+   "o": 58,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YRCGQ9GLG",
+   "ath": 19,
+   "d": "#2QVGUVRQ",
+   "dth": 19,
+   "dur": 173,
+   "o": 59,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 40.0,
+  "destruction": 45.0,
   "members": [
    {
     "name": "xXStelioXx",
@@ -830,12 +896,12 @@
    }
   ],
   "name": "Endzone",
-  "stars": 48,
+  "stars": 54,
   "tag": "#2YPY9PLUU"
  },
  "end": "20261218T203630.000Z",
  "opponent": {
-  "destruction": 77.25,
+  "destruction": 85.0,
   "members": [
    {
     "name": "₥ØØ₦₴₮₳Ɽ",
@@ -1079,7 +1145,7 @@
    }
   ],
   "name": "Kreuzritter",
-  "stars": 92,
+  "stars": 102,
   "tag": "#8GCU2QC"
  },
  "start": "20261217T203630.000Z",
