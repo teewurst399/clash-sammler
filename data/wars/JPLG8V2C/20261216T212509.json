@@ -604,6 +604,17 @@
    "p": 85,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#GLVPP0",
+   "ath": 19,
+   "d": "#8JV2LVVRV",
+   "dth": 19,
+   "dur": 116,
+   "o": 56,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -827,7 +838,7 @@
  },
  "end": "20261218T202509.000Z",
  "opponent": {
-  "destruction": 81.37143,
+  "destruction": 81.42857,
   "members": [
    {
     "name": "Tasmanian Devil",
@@ -1041,7 +1052,7 @@
    }
   ],
   "name": "The Coup",
-  "stars": 81,
+  "stars": 82,
   "tag": "#89U08U8P"
  },
  "start": "20261217T202509.000Z",
