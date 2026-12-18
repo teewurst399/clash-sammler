@@ -373,11 +373,44 @@
    "p": 99,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#2JURVPRC",
+   "ath": 19,
+   "d": "#GQPPUCJJ",
+   "dth": 19,
+   "dur": 106,
+   "o": 35,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2JURVPRC",
+   "ath": 19,
+   "d": "#2GJVPCV9",
+   "dth": 19,
+   "dur": 89,
+   "o": 36,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8LCG0Q9C",
+   "ath": 19,
+   "d": "#RL2QGCUP",
+   "dth": 19,
+   "dur": 161,
+   "o": 37,
+   "p": 90,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 47.5,
+  "destruction": 52.5,
   "members": [
    {
     "name": "Marius",
@@ -621,12 +654,12 @@
    }
   ],
   "name": "Get Buttered!",
-  "stars": 57,
+  "stars": 63,
   "tag": "#2R98Y8YUJ"
  },
  "end": "20261219T193205.000Z",
  "opponent": {
-  "destruction": 29.475,
+  "destruction": 31.725,
   "members": [
    {
     "name": "LeroyT",
@@ -870,7 +903,7 @@
    }
   ],
   "name": "Class of Clans!",
-  "stars": 33,
+  "stars": 35,
   "tag": "#2G9QQVV2"
  },
  "start": "20261218T193205.000Z",

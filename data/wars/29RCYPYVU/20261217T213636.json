@@ -21,11 +21,55 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#282L89PQC",
+   "ath": 19,
+   "d": "#8CUYY0V2U",
+   "dth": 19,
+   "dur": 99,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#L8QVYL9YP",
+   "ath": 19,
+   "d": "#P0L8LC828",
+   "dth": 19,
+   "dur": 167,
+   "o": 4,
+   "p": 85,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#9Y982UC0",
+   "ath": 19,
+   "d": "#P0L8LC828",
+   "dth": 19,
+   "dur": 110,
+   "o": 5,
+   "p": 80,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2JYL20PRY",
+   "ath": 19,
+   "d": "#G2982PY8",
+   "dth": 19,
+   "dur": 108,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 4.0,
   "members": [
    {
     "name": "Herold",
@@ -179,12 +223,12 @@
    }
   ],
   "name": "German⚡️Elite™️",
-  "stars": 0,
+  "stars": 3,
   "tag": "#29RCYPYVU"
  },
  "end": "20261219T203636.000Z",
  "opponent": {
-  "destruction": 8.0,
+  "destruction": 15.4,
   "members": [
    {
     "name": "jaimex",
@@ -338,7 +382,7 @@
    }
   ],
   "name": "!! LA KIMERA !!",
-  "stars": 6,
+  "stars": 11,
   "tag": "#80QJVCC0"
  },
  "start": "20261218T203636.000Z",
