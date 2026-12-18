@@ -1,8 +1,284 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#R228UPP89",
+   "ath": 9,
+   "d": "#29J9LVR2L",
+   "dth": 7,
+   "dur": 56,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GV0JGVCUP",
+   "ath": 18,
+   "d": "#GLRQJV2P8",
+   "dth": 19,
+   "dur": 148,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GV0JGVCUP",
+   "ath": 18,
+   "d": "#QYGL8Q929",
+   "dth": 19,
+   "dur": 127,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LR2RUUYL8",
+   "ath": 19,
+   "d": "#9VG2PR8C0",
+   "dth": 19,
+   "dur": 172,
+   "o": 4,
+   "p": 92,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#LR2RUUYL8",
+   "ath": 19,
+   "d": "#2UCVU9YY9",
+   "dth": 19,
+   "dur": 180,
+   "o": 5,
+   "p": 79,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2CRLGL2JR",
+   "ath": 19,
+   "d": "#8PLVR82QC",
+   "dth": 19,
+   "dur": 155,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2CRLGL2JR",
+   "ath": 19,
+   "d": "#C0LGVRRL",
+   "dth": 19,
+   "dur": 135,
+   "o": 7,
+   "p": 78,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#J8RLRJGQ",
+   "ath": 19,
+   "d": "#C0LGVRRL",
+   "dth": 19,
+   "dur": 142,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#J8RLRJGQ",
+   "ath": 19,
+   "d": "#QPL9P2CY",
+   "dth": 19,
+   "dur": 110,
+   "o": 9,
+   "p": 77,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#QRYLYL9PL",
+   "ath": 18,
+   "d": "#9UPPVGYP",
+   "dth": 17,
+   "dur": 124,
+   "o": 10,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8PLVR82QC",
+   "ath": 19,
+   "d": "#8C8UV9YP",
+   "dth": 19,
+   "dur": 127,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QRYLYL9PL",
+   "ath": 18,
+   "d": "#909LUC88U",
+   "dth": 17,
+   "dur": 110,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YU92LVVC",
+   "ath": 19,
+   "d": "#2CRLGL2JR",
+   "dth": 19,
+   "dur": 137,
+   "o": 13,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GJP9VL98Y",
+   "ath": 19,
+   "d": "#YR09QJQ2",
+   "dth": 19,
+   "dur": 164,
+   "o": 14,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8PLVR82QC",
+   "ath": 19,
+   "d": "#2YU9GY8C0",
+   "dth": 19,
+   "dur": 147,
+   "o": 15,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GJP9VL98Y",
+   "ath": 19,
+   "d": "#R2LQLJ0LR",
+   "dth": 19,
+   "dur": 126,
+   "o": 16,
+   "p": 88,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#YU92LVVC",
+   "ath": 19,
+   "d": "#2PP9QJ2YV",
+   "dth": 19,
+   "dur": 121,
+   "o": 17,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QG2QLJJQJ",
+   "ath": 18,
+   "d": "#R2LQLJ0LR",
+   "dth": 19,
+   "dur": 116,
+   "o": 18,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GLRQJV2P8",
+   "ath": 19,
+   "d": "#2UCVU9YY9",
+   "dth": 19,
+   "dur": 118,
+   "o": 19,
+   "p": 77,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#GLRQJV2P8",
+   "ath": 19,
+   "d": "#9VG2PR8C0",
+   "dth": 19,
+   "dur": 137,
+   "o": 20,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QG2QLJJQJ",
+   "ath": 18,
+   "d": "#GV0JGVCUP",
+   "dth": 18,
+   "dur": 127,
+   "o": 21,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QVL9LV8YJ",
+   "ath": 19,
+   "d": "#YQCLCGVYV",
+   "dth": 19,
+   "dur": 141,
+   "o": 22,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QVL9LV8YJ",
+   "ath": 19,
+   "d": "#RQYGYC0P",
+   "dth": 19,
+   "dur": 171,
+   "o": 23,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2P2V02GC9",
+   "ath": 19,
+   "d": "#J8RLRJGQ",
+   "dth": 19,
+   "dur": 150,
+   "o": 24,
+   "p": 76,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#2P2V02GC9",
+   "ath": 19,
+   "d": "#U92RR82Y",
+   "dth": 19,
+   "dur": 139,
+   "o": 25,
+   "p": 90,
+   "s": 1,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 25.533333,
   "members": [
    {
     "name": "vllo",
@@ -186,12 +462,12 @@
    }
   ],
   "name": "Rising Phoenix",
-  "stars": 0,
+  "stars": 21,
   "tag": "#Y9VU09JL"
  },
  "end": "20261219T114717.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 41.866665,
   "members": [
    {
     "name": "ANT-MAN",
@@ -375,7 +651,7 @@
    }
   ],
   "name": "JAKA BARING OPI",
-  "stars": 0,
+  "stars": 37,
   "tag": "#2QRC0UVPP"
  },
  "start": "20261218T114717.000Z",
