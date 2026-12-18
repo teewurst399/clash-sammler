@@ -1022,11 +1022,110 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#Q2QCQ200",
+   "ath": 19,
+   "d": "#G22YJPLJ",
+   "dth": 19,
+   "dur": 156,
+   "o": 94,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#98CP8L2U2",
+   "ath": 19,
+   "d": "#YRPG8LLY",
+   "dth": 19,
+   "dur": 91,
+   "o": 95,
+   "p": 56,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#GCRGG08L",
+   "ath": 19,
+   "d": "#LVJGY22PL",
+   "dth": 19,
+   "dur": 95,
+   "o": 96,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Q2QCQ200",
+   "ath": 19,
+   "d": "#YRQJJ0L0",
+   "dth": 19,
+   "dur": 134,
+   "o": 97,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GCRGG08L",
+   "ath": 19,
+   "d": "#YRPG8LLY",
+   "dth": 19,
+   "dur": 136,
+   "o": 98,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#L8C0PP09J",
+   "ath": 19,
+   "d": "#2GCLLCUVU",
+   "dth": 19,
+   "dur": 15,
+   "o": 99,
+   "p": 51,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#L8C0PP09J",
+   "ath": 19,
+   "d": "#29P9Y9PV",
+   "dth": 19,
+   "dur": 16,
+   "o": 100,
+   "p": 54,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#LL2U0UQPV",
+   "ath": 19,
+   "d": "#U9VR98U2",
+   "dth": 19,
+   "dur": 11,
+   "o": 101,
+   "p": 51,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#LL2U0UQPV",
+   "ath": 19,
+   "d": "#2GCLLCUVU",
+   "dth": 19,
+   "dur": 11,
+   "o": 102,
+   "p": 50,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 99.8,
+  "destruction": 100.0,
   "members": [
    {
     "name": "×ºkͥyuͣuͫº×",
@@ -1210,7 +1309,7 @@
    }
   ],
   "name": "Thirdzone",
-  "stars": 88,
+  "stars": 90,
   "tag": "#2GCQLVPR9"
  },
  "end": "20261218T183354.000Z",
@@ -1403,7 +1502,7 @@
   "tag": "#YGUC0L0J"
  },
  "start": "20261217T183354.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 30,
  "type": "krieg"
 }

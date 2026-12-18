@@ -1187,11 +1187,88 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#JRVPR0VP",
+   "ath": 19,
+   "d": "#29QJQRV9P",
+   "dth": 19,
+   "dur": 148,
+   "o": 109,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#JRVPR0VP",
+   "ath": 19,
+   "d": "#PV8QP8QV",
+   "dth": 19,
+   "dur": 133,
+   "o": 110,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2YRYUVR99",
+   "ath": 19,
+   "d": "#PPQQPLUJG",
+   "dth": 19,
+   "dur": 137,
+   "o": 111,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8JV2LVVRV",
+   "ath": 19,
+   "d": "#QL2U9VY8",
+   "dth": 19,
+   "dur": 19,
+   "o": 112,
+   "p": 15,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#8JV2LVVRV",
+   "ath": 19,
+   "d": "#828P9P9P0",
+   "dth": 19,
+   "dur": 5,
+   "o": 113,
+   "p": 5,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#2YRYUVR99",
+   "ath": 19,
+   "d": "#YGC98Q8",
+   "dth": 19,
+   "dur": 23,
+   "o": 114,
+   "p": 20,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#2UVGVRQP",
+   "ath": 19,
+   "d": "#QL2U9VY8",
+   "dth": 19,
+   "dur": 17,
+   "o": 115,
+   "p": 5,
+   "s": 1,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 99.65714,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Der Checker",
@@ -1405,7 +1482,7 @@
    }
   ],
   "name": "GhostZone",
-  "stars": 102,
+  "stars": 105,
   "tag": "#JPLG8V2C"
  },
  "end": "20261218T202509.000Z",
