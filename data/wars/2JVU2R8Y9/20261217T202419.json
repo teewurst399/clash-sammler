@@ -274,11 +274,66 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#8JQGCPQQQ",
+   "ath": 19,
+   "d": "#9VV0R8U9Y",
+   "dth": 19,
+   "dur": 180,
+   "o": 26,
+   "p": 98,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#8JQGCPQQQ",
+   "ath": 19,
+   "d": "#8JYUJ88UR",
+   "dth": 19,
+   "dur": 152,
+   "o": 27,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9JCUVQ08",
+   "ath": 19,
+   "d": "#98G9CJ8",
+   "dth": 19,
+   "dur": 117,
+   "o": 28,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2ULU0QY9",
+   "ath": 19,
+   "d": "#2U20C2VQU",
+   "dth": 19,
+   "dur": 153,
+   "o": 29,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9JCUVQ08",
+   "ath": 19,
+   "d": "#UCQVV2PQ",
+   "dth": 19,
+   "dur": 101,
+   "o": 30,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 35.566666,
+  "destruction": 48.833332,
   "members": [
    {
     "name": "Luc",
@@ -462,12 +517,12 @@
    }
   ],
   "name": "HolzFrucht",
-  "stars": 27,
+  "stars": 38,
   "tag": "#2JVU2R8Y9"
  },
  "end": "20261219T192419.000Z",
  "opponent": {
-  "destruction": 35.3,
+  "destruction": 38.633335,
   "members": [
    {
     "name": "Sadık",
@@ -651,7 +706,7 @@
    }
   ],
   "name": "Freedom Warrior",
-  "stars": 31,
+  "stars": 34,
   "tag": "#QU2P02P"
  },
  "start": "20261218T192419.000Z",

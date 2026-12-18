@@ -65,11 +65,66 @@
    "p": 83,
    "s": 1,
    "side": "gegner"
+  },
+  {
+   "a": "#2QRV2YLCU",
+   "ath": 18,
+   "d": "#JLU02GYG",
+   "dth": 18,
+   "dur": 147,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2QRV2YLCU",
+   "ath": 18,
+   "d": "#9RY08YGRG",
+   "dth": 18,
+   "dur": 137,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2CJYV8L",
+   "ath": 19,
+   "d": "#888R2CJ9R",
+   "dth": 19,
+   "dur": 165,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#90YVGCPR",
+   "ath": 19,
+   "d": "#VGRYCGYQ",
+   "dth": 19,
+   "dur": 124,
+   "o": 10,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2CJYV8L",
+   "ath": 19,
+   "d": "#8CP22GV90",
+   "dth": 19,
+   "dur": 162,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 2.8285713,
+  "destruction": 14.285714,
   "members": [
    {
     "name": "Nocciolo",
@@ -283,7 +338,7 @@
    }
   ],
   "name": "italia.1",
-  "stars": 2,
+  "stars": 15,
   "tag": "#2VYU0CR"
  },
  "end": "20261219T213643.000Z",
