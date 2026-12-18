@@ -1099,11 +1099,110 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#LJC2JUR",
+   "ath": 19,
+   "d": "#8R2GU0892",
+   "dth": 19,
+   "dur": 163,
+   "o": 101,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2GQVPR2UY",
+   "ath": 19,
+   "d": "#9PYJ0PJUY",
+   "dth": 19,
+   "dur": 171,
+   "o": 102,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9JQGJLGY8",
+   "ath": 19,
+   "d": "#UC9C809",
+   "dth": 19,
+   "dur": 40,
+   "o": 103,
+   "p": 24,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#9P89JJ0QJ",
+   "ath": 19,
+   "d": "#UC9C809",
+   "dth": 19,
+   "dur": 29,
+   "o": 104,
+   "p": 22,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#LJC2JUR",
+   "ath": 19,
+   "d": "#UC9C809",
+   "dth": 19,
+   "dur": 16,
+   "o": 105,
+   "p": 16,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#R929PCUQ",
+   "ath": 19,
+   "d": "#RJRLPRPL",
+   "dth": 19,
+   "dur": 147,
+   "o": 106,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#R929PCUQ",
+   "ath": 19,
+   "d": "#YJQ2PRPVJ",
+   "dth": 18,
+   "dur": 129,
+   "o": 107,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Q09JG922C",
+   "ath": 19,
+   "d": "#R8QYCJ02",
+   "dth": 19,
+   "dur": 8,
+   "o": 108,
+   "p": 3,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#Q09JG922C",
+   "ath": 19,
+   "d": "#2PC2YY99C",
+   "dth": 19,
+   "dur": 5,
+   "o": 109,
+   "p": 4,
+   "s": 1,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 99.14286,
+  "destruction": 100.0,
   "members": [
    {
     "name": "THRON",
@@ -1317,12 +1416,12 @@
    }
   ],
   "name": "SteinFrucht",
-  "stars": 103,
+  "stars": 105,
   "tag": "#2JU9URU2L"
  },
  "end": "20261218T190138.000Z",
  "opponent": {
-  "destruction": 99.828575,
+  "destruction": 100.0,
   "members": [
    {
     "name": "MasterPHô",
@@ -1536,7 +1635,7 @@
    }
   ],
   "name": "shark 55",
-  "stars": 103,
+  "stars": 105,
   "tag": "#LYJUQ98J"
  },
  "start": "20261217T190138.000Z",
