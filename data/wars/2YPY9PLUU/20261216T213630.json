@@ -989,11 +989,143 @@
    "p": 7,
    "s": 1,
    "side": "gegner"
+  },
+  {
+   "a": "#G8Q28R8Q",
+   "ath": 19,
+   "d": "#22PUVQU29",
+   "dth": 19,
+   "dur": 140,
+   "o": 91,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#G8Q28R8Q",
+   "ath": 19,
+   "d": "#9QJ02PYY",
+   "dth": 19,
+   "dur": 152,
+   "o": 92,
+   "p": 93,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2QV0QG8CU",
+   "ath": 19,
+   "d": "#8JQRPCJP",
+   "dth": 19,
+   "dur": 140,
+   "o": 93,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2QV0QG8CU",
+   "ath": 19,
+   "d": "#9JYVRCVPQ",
+   "dth": 19,
+   "dur": 154,
+   "o": 94,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Y9Q2JUL9",
+   "ath": 19,
+   "d": "#LUJVP8CY9",
+   "dth": 19,
+   "dur": 126,
+   "o": 95,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Y9Q2JUL9",
+   "ath": 19,
+   "d": "#RQ080L9C",
+   "dth": 19,
+   "dur": 102,
+   "o": 96,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#202GL9VQ8",
+   "ath": 19,
+   "d": "#2PQYPPY8J",
+   "dth": 19,
+   "dur": 165,
+   "o": 97,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#202GL9VQ8",
+   "ath": 19,
+   "d": "#LGUCLPVL0",
+   "dth": 19,
+   "dur": 7,
+   "o": 98,
+   "p": 13,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#8J08VJVLQ",
+   "ath": 19,
+   "d": "#LGUCLPVL0",
+   "dth": 19,
+   "dur": 9,
+   "o": 99,
+   "p": 15,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#8J08VJVLQ",
+   "ath": 19,
+   "d": "#UG02UYC",
+   "dth": 19,
+   "dur": 19,
+   "o": 100,
+   "p": 23,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#PL292QGG",
+   "ath": 19,
+   "d": "#LGUCLPVL0",
+   "dth": 19,
+   "dur": 25,
+   "o": 101,
+   "p": 76,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#PL292QGG",
+   "ath": 19,
+   "d": "#2LY9PVVVJ",
+   "dth": 19,
+   "dur": 34,
+   "o": 102,
+   "p": 71,
+   "s": 1,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 87.5,
+  "destruction": 100.0,
   "members": [
    {
     "name": "xXStelioXx",
@@ -1237,7 +1369,7 @@
    }
   ],
   "name": "Endzone",
-  "stars": 105,
+  "stars": 120,
   "tag": "#2YPY9PLUU"
  },
  "end": "20261218T203630.000Z",
