@@ -1220,6 +1220,50 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#8P2R0PJCU",
+   "ath": 19,
+   "d": "#LQU0UJGG8",
+   "dth": 19,
+   "dur": 112,
+   "o": 112,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LQCGLUCQ",
+   "ath": 19,
+   "d": "#QG2L0JC8",
+   "dth": 19,
+   "dur": 175,
+   "o": 113,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8P2R0PJCU",
+   "ath": 19,
+   "d": "#9GUJG9QR",
+   "dth": 19,
+   "dur": 108,
+   "o": 114,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LQCGLUCQ",
+   "ath": 19,
+   "d": "#2QRYPCV8P",
+   "dth": 19,
+   "dur": 180,
+   "o": 115,
+   "p": 98,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1503,7 +1547,7 @@
  },
  "end": "20261218T190701.000Z",
  "opponent": {
-  "destruction": 94.6,
+  "destruction": 99.111115,
   "members": [
    {
     "name": "MOZ.ART",
@@ -1777,7 +1821,7 @@
    }
   ],
   "name": "Firstzone",
-  "stars": 125,
+  "stars": 132,
   "tag": "#2YQQ80QGL"
  },
  "start": "20261217T190701.000Z",
