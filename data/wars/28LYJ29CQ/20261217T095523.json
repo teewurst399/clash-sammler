@@ -934,11 +934,143 @@
    "p": 94,
    "s": 1,
    "side": "gegner"
+  },
+  {
+   "a": "#29GVCULQR",
+   "ath": 19,
+   "d": "#QGVQJGVLL",
+   "dth": 19,
+   "dur": 160,
+   "o": 86,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#29GVCULQR",
+   "ath": 19,
+   "d": "#PURP0RY0R",
+   "dth": 19,
+   "dur": 133,
+   "o": 87,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2P9Q2UPG0",
+   "ath": 19,
+   "d": "#RGV9JLYY",
+   "dth": 19,
+   "dur": 117,
+   "o": 88,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2P9Q2UPG0",
+   "ath": 19,
+   "d": "#22QC800Q",
+   "dth": 19,
+   "dur": 117,
+   "o": 89,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8LQGYYVP",
+   "ath": 19,
+   "d": "#J9V0V0JQ",
+   "dth": 19,
+   "dur": 142,
+   "o": 90,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2YU8GLY8",
+   "ath": 19,
+   "d": "#UVL8J0R9",
+   "dth": 19,
+   "dur": 161,
+   "o": 91,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8LQGYYVP",
+   "ath": 19,
+   "d": "#RRQC9L2",
+   "dth": 19,
+   "dur": 144,
+   "o": 92,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PGJ20QCLR",
+   "ath": 19,
+   "d": "#YJG22GP8",
+   "dth": 19,
+   "dur": 14,
+   "o": 93,
+   "p": 8,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#PGJ20QCLR",
+   "ath": 19,
+   "d": "#2LR2QG22",
+   "dth": 19,
+   "dur": 20,
+   "o": 94,
+   "p": 17,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#UVL8J0R9",
+   "ath": 19,
+   "d": "#28L9YV8L",
+   "dth": 19,
+   "dur": 79,
+   "o": 95,
+   "p": 74,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#2YU8GLY8",
+   "ath": 19,
+   "d": "#YLRR0LQPY",
+   "dth": 19,
+   "dur": 165,
+   "o": 96,
+   "p": 79,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#UVL8J0R9",
+   "ath": 19,
+   "d": "#PURP0RY0R",
+   "dth": 19,
+   "dur": 121,
+   "o": 97,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 85.0,
+  "destruction": 100.0,
   "members": [
    {
     "name": "FL • SKINNYJIMM",
@@ -1182,12 +1314,12 @@
    }
   ],
   "name": "FruchtLabor",
-  "stars": 102,
+  "stars": 120,
   "tag": "#28LYJ29CQ"
  },
  "end": "20261219T085523.000Z",
  "opponent": {
-  "destruction": 97.275,
+  "destruction": 99.775,
   "members": [
    {
     "name": "ploooze",
@@ -1431,7 +1563,7 @@
    }
   ],
   "name": "Southern Cross",
-  "stars": 114,
+  "stars": 117,
   "tag": "#P0YJRJ0G"
  },
  "start": "20261218T085523.000Z",

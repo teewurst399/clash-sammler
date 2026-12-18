@@ -98,11 +98,22 @@
    "p": 98,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#22UUU0VCR",
+   "ath": 19,
+   "d": "#80U0QV2RU",
+   "dth": 19,
+   "dur": 180,
+   "o": 10,
+   "p": 99,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 1,
  "clan": {
-  "destruction": 74.2,
+  "destruction": 94.0,
   "members": [
    {
     "name": "LUX Paul",
@@ -136,7 +147,7 @@
    }
   ],
   "name": "LuxA Esports",
-  "stars": 9,
+  "stars": 11,
   "tag": "#2QQ8P2QUR"
  },
  "end": "20261218T205048.000Z",
@@ -179,7 +190,7 @@
   "tag": "#2Y9V8CYU9"
  },
  "start": "20261218T200548.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 5,
  "type": "krieg"
 }
