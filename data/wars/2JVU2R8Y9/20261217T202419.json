@@ -43,11 +43,154 @@
    "p": 97,
    "s": 2,
    "side": "clan"
+  },
+  {
+   "a": "#YU908JR9C",
+   "ath": 19,
+   "d": "#G0Y9U2Y2V",
+   "dth": 19,
+   "dur": 147,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GQ92Y99YV",
+   "ath": 19,
+   "d": "#20QLRCUQQ",
+   "dth": 19,
+   "dur": 157,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#98G9CJ8",
+   "ath": 19,
+   "d": "#9RYCR0CV8",
+   "dth": 19,
+   "dur": 143,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#G2QL02U8",
+   "ath": 19,
+   "d": "#292RYL9JR",
+   "dth": 19,
+   "dur": 83,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GG8VGGLJL",
+   "ath": 19,
+   "d": "#PV9RUQYCY",
+   "dth": 19,
+   "dur": 163,
+   "o": 9,
+   "p": 89,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#98G9CJ8",
+   "ath": 19,
+   "d": "#Q8LVJL0R8",
+   "dth": 19,
+   "dur": 162,
+   "o": 10,
+   "p": 91,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#GG8VGGLJL",
+   "ath": 19,
+   "d": "#YGLRCRC",
+   "dth": 19,
+   "dur": 131,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#G2QL02U8",
+   "ath": 19,
+   "d": "#Q8LVJL0R8",
+   "dth": 19,
+   "dur": 128,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#P80PR2UYV",
+   "ath": 19,
+   "d": "#202RU8GJG",
+   "dth": 19,
+   "dur": 152,
+   "o": 13,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#P80PR2UYV",
+   "ath": 19,
+   "d": "#CGRUP2R0",
+   "dth": 19,
+   "dur": 180,
+   "o": 14,
+   "p": 97,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#UJ2LLJL8",
+   "ath": 19,
+   "d": "#8VUL8RJY",
+   "dth": 19,
+   "dur": 164,
+   "o": 15,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#UJ2LLJL8",
+   "ath": 19,
+   "d": "#LQLGJ92R",
+   "dth": 19,
+   "dur": 135,
+   "o": 16,
+   "p": 94,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#GPCGCG0U",
+   "ath": 19,
+   "d": "#YU908JR9C",
+   "dth": 19,
+   "dur": 82,
+   "o": 17,
+   "p": 62,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 12.866667,
+  "destruction": 26.0,
   "members": [
    {
     "name": "Luc",
@@ -231,12 +374,12 @@
    }
   ],
   "name": "HolzFrucht",
-  "stars": 9,
+  "stars": 20,
   "tag": "#2JVU2R8Y9"
  },
  "end": "20261219T192419.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 18.633333,
   "members": [
    {
     "name": "Sadık",
@@ -420,7 +563,7 @@
    }
   ],
   "name": "Freedom Warrior",
-  "stars": 0,
+  "stars": 16,
   "tag": "#QU2P02P"
  },
  "start": "20261218T192419.000Z",

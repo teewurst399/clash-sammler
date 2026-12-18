@@ -208,11 +208,77 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#2QYQY990",
+   "ath": 19,
+   "d": "#2RG8YUJGJ",
+   "dth": 19,
+   "dur": 121,
+   "o": 20,
+   "p": 89,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#2QYQY990",
+   "ath": 19,
+   "d": "#LGLCG92GJ",
+   "dth": 19,
+   "dur": 100,
+   "o": 21,
+   "p": 74,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#9YCLQR0CQ",
+   "ath": 19,
+   "d": "#9VQVQVRQ",
+   "dth": 19,
+   "dur": 110,
+   "o": 22,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#CJRL9QR",
+   "ath": 19,
+   "d": "#2LUGR0202",
+   "dth": 19,
+   "dur": 140,
+   "o": 23,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9YCLQR0CQ",
+   "ath": 19,
+   "d": "#22RLJ00JV",
+   "dth": 19,
+   "dur": 124,
+   "o": 24,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#CJRL9QR",
+   "ath": 19,
+   "d": "#2L09CC8JQ",
+   "dth": 19,
+   "dur": 164,
+   "o": 25,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 22.5,
+  "destruction": 31.575,
   "members": [
    {
     "name": "SRG⭐️Leo",
@@ -456,12 +522,12 @@
    }
   ],
   "name": "Throne_of_SRG",
-  "stars": 27,
+  "stars": 37,
   "tag": "#2CU98J0CU"
  },
  "end": "20261219T185235.000Z",
  "opponent": {
-  "destruction": 20.0,
+  "destruction": 25.0,
   "members": [
    {
     "name": "varun",
@@ -705,7 +771,7 @@
    }
   ],
   "name": "fire nation",
-  "stars": 24,
+  "stars": 30,
   "tag": "#2CGU9YVLC"
  },
  "start": "20261218T185235.000Z",

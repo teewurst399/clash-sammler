@@ -1,8 +1,119 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#YL0RC0UJL",
+   "ath": 19,
+   "d": "#2VVU0VGJU",
+   "dth": 18,
+   "dur": 148,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#UGY9VV98",
+   "ath": 19,
+   "d": "#98CUUQRP0",
+   "dth": 19,
+   "dur": 91,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9Q20P8LY9",
+   "ath": 19,
+   "d": "#8GQCQGGJR",
+   "dth": 19,
+   "dur": 112,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#UGY9VV98",
+   "ath": 19,
+   "d": "#98Y8YCGV",
+   "dth": 19,
+   "dur": 180,
+   "o": 4,
+   "p": 89,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#Q0G0GQL2P",
+   "ath": 14,
+   "d": "#R9LURGYRC",
+   "dth": 12,
+   "dur": 46,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#U90RUG9C",
+   "ath": 19,
+   "d": "#LQ9YVU2PL",
+   "dth": 19,
+   "dur": 163,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2YV9VC022",
+   "ath": 19,
+   "d": "#PVLQ888Y",
+   "dth": 19,
+   "dur": 148,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#U90RUG9C",
+   "ath": 19,
+   "d": "#QRJJ8QQ2Q",
+   "dth": 19,
+   "dur": 121,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2YV9VC022",
+   "ath": 19,
+   "d": "#U90RUG9C",
+   "dth": 19,
+   "dur": 167,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9CCGL2008",
+   "ath": 19,
+   "d": "#9QPJVL89J",
+   "dth": 19,
+   "dur": 118,
+   "o": 10,
+   "p": 98,
+   "s": 2,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 19.685715,
   "members": [
    {
     "name": "Monkey D. Luffy",
@@ -216,12 +327,12 @@
    }
   ],
   "name": "Fourthzone",
-  "stars": 0,
+  "stars": 20,
   "tag": "#2GU0V2VCR"
  },
  "end": "20261219T192812.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 8.514286,
   "members": [
    {
     "name": "dane",
@@ -435,7 +546,7 @@
    }
   ],
   "name": "DONATION CLAN",
-  "stars": 0,
+  "stars": 8,
   "tag": "#2YY2QVCY8"
  },
  "start": "20261218T192812.000Z",
