@@ -43,6 +43,28 @@
    "p": 91,
    "s": 2,
    "side": "clan"
+  },
+  {
+   "a": "#QCRPLVYGJ",
+   "ath": 19,
+   "d": "#Y9V0GLRV2",
+   "dth": 19,
+   "dur": 139,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QCRPLVYGJ",
+   "ath": 19,
+   "d": "#2PGVQV22U",
+   "dth": 19,
+   "dur": 180,
+   "o": 6,
+   "p": 94,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -266,7 +288,7 @@
  },
  "end": "20261219T212933.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 5.542857,
   "members": [
    {
     "name": "LLInLLIkiN",
@@ -480,7 +502,7 @@
    }
   ],
   "name": "沐雪樱花落",
-  "stars": 0,
+  "stars": 5,
   "tag": "#2YU0LR22U"
  },
  "start": "20261218T212933.000Z",

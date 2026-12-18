@@ -274,11 +274,165 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#YU0LRYY08",
+   "ath": 19,
+   "d": "#QJ8208U2R",
+   "dth": 19,
+   "dur": 118,
+   "o": 26,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#22Q9RYPPP",
+   "ath": 19,
+   "d": "#9G2PPPGC",
+   "dth": 19,
+   "dur": 156,
+   "o": 27,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#P8C2CYG22",
+   "ath": 19,
+   "d": "#LCC8V2P",
+   "dth": 19,
+   "dur": 113,
+   "o": 28,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#RPUGV8VV",
+   "ath": 19,
+   "d": "#PLLCUV2Q",
+   "dth": 19,
+   "dur": 158,
+   "o": 29,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Q2CUJQVVP",
+   "ath": 19,
+   "d": "#8RV0JGCCJ",
+   "dth": 19,
+   "dur": 162,
+   "o": 30,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Q2802G0Y9",
+   "ath": 19,
+   "d": "#9LJUL9J2R",
+   "dth": 19,
+   "dur": 80,
+   "o": 31,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YLRRQLQ09",
+   "ath": 19,
+   "d": "#R8VCCYR8J",
+   "dth": 19,
+   "dur": 69,
+   "o": 32,
+   "p": 63,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#RPUGV8VV",
+   "ath": 19,
+   "d": "#PQR8Y29U",
+   "dth": 19,
+   "dur": 179,
+   "o": 33,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Q2802G0Y9",
+   "ath": 19,
+   "d": "#2QUGY8LLQ",
+   "dth": 19,
+   "dur": 96,
+   "o": 34,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YLRRQLQ09",
+   "ath": 19,
+   "d": "#Q98Q82RGP",
+   "dth": 19,
+   "dur": 91,
+   "o": 35,
+   "p": 48,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#Q2CUJQVVP",
+   "ath": 19,
+   "d": "#29LCY8UGL",
+   "dth": 19,
+   "dur": 180,
+   "o": 36,
+   "p": 97,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#9YRJ2QUG",
+   "ath": 19,
+   "d": "#LVGVCP2U",
+   "dth": 19,
+   "dur": 98,
+   "o": 37,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8QJQCYUG9",
+   "ath": 19,
+   "d": "#P8PR2292V",
+   "dth": 19,
+   "dur": 162,
+   "o": 38,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9YRJ2QUG",
+   "ath": 19,
+   "d": "#LR892PRCC",
+   "dth": 19,
+   "dur": 123,
+   "o": 39,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 29.55,
+  "destruction": 49.75,
   "members": [
    {
     "name": "Nils^_^",
@@ -522,12 +676,12 @@
    }
   ],
   "name": "Northfront",
-  "stars": 32,
+  "stars": 55,
   "tag": "#2GLJCLYPU"
  },
  "end": "20261219T211435.000Z",
  "opponent": {
-  "destruction": 30.0,
+  "destruction": 42.5,
   "members": [
    {
     "name": "luc",
@@ -771,7 +925,7 @@
    }
   ],
   "name": "Team Winter",
-  "stars": 36,
+  "stars": 51,
   "tag": "#2LU2U00QJ"
  },
  "start": "20261218T211435.000Z",

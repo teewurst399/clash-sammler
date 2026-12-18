@@ -87,11 +87,121 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#GPP9VP9QU",
+   "ath": 19,
+   "d": "#8YYYV28C",
+   "dth": 19,
+   "dur": 101,
+   "o": 9,
+   "p": 66,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#8UGVCY0G2",
+   "ath": 19,
+   "d": "#GPJGVRLVL",
+   "dth": 19,
+   "dur": 180,
+   "o": 10,
+   "p": 72,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#LJVGPVYQL",
+   "ath": 16,
+   "d": "#GUU8CPCQU",
+   "dth": 16,
+   "dur": 136,
+   "o": 11,
+   "p": 93,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#GPP9VP9QU",
+   "ath": 19,
+   "d": "#GPJGVRLVL",
+   "dth": 19,
+   "dur": 141,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LJVGPVYQL",
+   "ath": 16,
+   "d": "#R0Q0GQJY0",
+   "dth": 16,
+   "dur": 176,
+   "o": 13,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GPJGVRLVL",
+   "ath": 19,
+   "d": "#8UGVCY0G2",
+   "dth": 19,
+   "dur": 135,
+   "o": 14,
+   "p": 92,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#GUU2CYQU2",
+   "ath": 16,
+   "d": "#LLQ2989",
+   "dth": 16,
+   "dur": 107,
+   "o": 15,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QVVPY0VVP",
+   "ath": 19,
+   "d": "#Y9GLULJJ0",
+   "dth": 19,
+   "dur": 122,
+   "o": 16,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GUU2CYQU2",
+   "ath": 16,
+   "d": "#JV00PJPU",
+   "dth": 17,
+   "dur": 171,
+   "o": 17,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2UGVY82YR",
+   "ath": 18,
+   "d": "#GUU2CYQU2",
+   "dth": 16,
+   "dur": 140,
+   "o": 18,
+   "p": 84,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 9.65,
+  "destruction": 33.1,
   "members": [
    {
     "name": "Rediza2",
@@ -215,12 +325,12 @@
    }
   ],
   "name": "Beta-Beeren",
-  "stars": 5,
+  "stars": 17,
   "tag": "#2LQJP2L0P"
  },
  "end": "20261219T202155.000Z",
  "opponent": {
-  "destruction": 24.95,
+  "destruction": 39.95,
   "members": [
    {
     "name": "Monkey●D●Luffy",
@@ -344,7 +454,7 @@
    }
   ],
   "name": "OLIMP",
-  "stars": 14,
+  "stars": 23,
   "tag": "#2JGLQYQJY"
  },
  "start": "20261218T202155.000Z",

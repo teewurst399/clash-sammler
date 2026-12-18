@@ -329,6 +329,50 @@
    "p": 40,
    "s": 1,
    "side": "gegner"
+  },
+  {
+   "a": "#RLLP2QQU",
+   "ath": 19,
+   "d": "#8UYRVJ88",
+   "dth": 19,
+   "dur": 149,
+   "o": 31,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8QCUQRPQR",
+   "ath": 19,
+   "d": "#20QCY98U2",
+   "dth": 19,
+   "dur": 120,
+   "o": 32,
+   "p": 85,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#RLLP2QQU",
+   "ath": 19,
+   "d": "#82VGUC280",
+   "dth": 19,
+   "dur": 92,
+   "o": 33,
+   "p": 76,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#8QCUQRPQR",
+   "ath": 19,
+   "d": "#U2JPGRL",
+   "dth": 19,
+   "dur": 159,
+   "o": 34,
+   "p": 85,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -522,7 +566,7 @@
  },
  "end": "20261219T193709.000Z",
  "opponent": {
-  "destruction": 32.8,
+  "destruction": 40.166668,
   "members": [
    {
     "name": "luffy221",
@@ -706,7 +750,7 @@
    }
   ],
   "name": "Die Alten",
-  "stars": 27,
+  "stars": 33,
   "tag": "#PQRPUPJ"
  },
  "start": "20261218T193709.000Z",
