@@ -219,6 +219,28 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#R0Q0GQJY0",
+   "ath": 16,
+   "d": "#LJVGPVYQL",
+   "dth": 16,
+   "dur": 126,
+   "o": 21,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GUU8CPCQU",
+   "ath": 16,
+   "d": "#2PCGYPVYY",
+   "dth": 16,
+   "dur": 113,
+   "o": 22,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -352,7 +374,7 @@
  },
  "end": "20261219T202155.000Z",
  "opponent": {
-  "destruction": 40.0,
+  "destruction": 50.0,
   "members": [
    {
     "name": "Monkey●D●Luffy",
@@ -476,7 +498,7 @@
    }
   ],
   "name": "OLIMP",
-  "stars": 24,
+  "stars": 30,
   "tag": "#2JGLQYQJY"
  },
  "start": "20261218T202155.000Z",

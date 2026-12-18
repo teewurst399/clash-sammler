@@ -1,5 +1,28 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#R2V9URC99",
+   "ath": 12,
+   "d": "#LRRLVGC92",
+   "dth": 18,
+   "dur": 137,
+   "o": 1,
+   "p": 82,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#R2V9URC99",
+   "ath": 12,
+   "d": "#R9Y089CCC",
+   "dth": 11,
+   "dur": 61,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": 2,
  "clan": {
   "destruction": 0.0,
@@ -191,7 +214,7 @@
  },
  "end": "20261219T215939.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 6.0666666,
   "members": [
    {
     "name": "︵✰Tú Cɑ︵⁸⁸✪",
@@ -375,7 +398,7 @@
    }
   ],
   "name": "BẤT TỬ ĐIỂU",
-  "stars": 0,
+  "stars": 5,
   "tag": "#2P2V9JG8L"
  },
  "start": "20261218T215939.000Z",

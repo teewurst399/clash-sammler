@@ -483,11 +483,33 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#J00G9GC",
+   "ath": 19,
+   "d": "#20L8VQ28U",
+   "dth": 19,
+   "dur": 180,
+   "o": 45,
+   "p": 91,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#LLL090RCY",
+   "ath": 19,
+   "d": "#UL2RGLVQ",
+   "dth": 19,
+   "dur": 98,
+   "o": 46,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 48.285713,
+  "destruction": 48.314285,
   "members": [
    {
     "name": "Louis",
@@ -701,12 +723,12 @@
    }
   ],
   "name": "Pokerzone",
-  "stars": 49,
+  "stars": 50,
   "tag": "#2JPJ8J8CQ"
  },
  "end": "20261219T184352.000Z",
  "opponent": {
-  "destruction": 56.342857,
+  "destruction": 59.2,
   "members": [
    {
     "name": "GIRU",
@@ -920,7 +942,7 @@
    }
   ],
   "name": "SAMBALADO",
-  "stars": 57,
+  "stars": 60,
   "tag": "#828UPJ0Y"
  },
  "start": "20261218T184352.000Z",
