@@ -505,11 +505,66 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#GJQC0Y2L8",
+   "ath": 19,
+   "d": "#8RVYPQCRG",
+   "dth": 19,
+   "dur": 168,
+   "o": 47,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GJQC0Y2L8",
+   "ath": 19,
+   "d": "#82VQGLC8",
+   "dth": 19,
+   "dur": 166,
+   "o": 48,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8RVYPQCRG",
+   "ath": 19,
+   "d": "#PP0VYU89C",
+   "dth": 19,
+   "dur": 140,
+   "o": 49,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8RVYPQCRG",
+   "ath": 19,
+   "d": "#L2GYYLCQR",
+   "dth": 19,
+   "dur": 146,
+   "o": 50,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Q0V9QV8L",
+   "ath": 19,
+   "d": "#L92Y8UGG",
+   "dth": 19,
+   "dur": 112,
+   "o": 51,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 29.166666,
+  "destruction": 39.166668,
   "members": [
    {
     "name": "×ºkͥyuͣuͫº×",
@@ -693,12 +748,12 @@
    }
   ],
   "name": "Thirdzone",
-  "stars": 24,
+  "stars": 33,
   "tag": "#2GCQLVPR9"
  },
  "end": "20261218T183354.000Z",
  "opponent": {
-  "destruction": 99.76667,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Jaden",
@@ -882,7 +937,7 @@
    }
   ],
   "name": "BloodLust",
-  "stars": 88,
+  "stars": 90,
   "tag": "#YGUC0L0J"
  },
  "start": "20261217T183354.000Z",

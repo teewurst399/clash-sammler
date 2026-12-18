@@ -582,6 +582,28 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#LQGV0UVVP",
+   "ath": 19,
+   "d": "#2GYQLVJL",
+   "dth": 19,
+   "dur": 94,
+   "o": 54,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LQGV0UVVP",
+   "ath": 19,
+   "d": "#LRVL0LGVP",
+   "dth": 19,
+   "dur": 158,
+   "o": 55,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -805,7 +827,7 @@
  },
  "end": "20261218T200039.000Z",
  "opponent": {
-  "destruction": 96.88571,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Krax mini",
@@ -1019,7 +1041,7 @@
    }
   ],
   "name": "espada",
-  "stars": 100,
+  "stars": 105,
   "tag": "#2GLL8JJLL"
  },
  "start": "20261217T200039.000Z",
