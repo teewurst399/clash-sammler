@@ -615,11 +615,55 @@
    "p": 8,
    "s": 1,
    "side": "gegner"
+  },
+  {
+   "a": "#92CLU9JPP",
+   "ath": 19,
+   "d": "#R2JUURGGC",
+   "dth": 10,
+   "dur": 69,
+   "o": 57,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#92CLU9JPP",
+   "ath": 19,
+   "d": "#GLCVJJP8G",
+   "dth": 19,
+   "dur": 121,
+   "o": 58,
+   "p": 74,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#GP92URVP0",
+   "ath": 17,
+   "d": "#LJ8UQ2LRP",
+   "dth": 15,
+   "dur": 98,
+   "o": 59,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GP92URVP0",
+   "ath": 17,
+   "d": "#92CLU9JPP",
+   "dth": 19,
+   "dur": 30,
+   "o": 60,
+   "p": 5,
+   "s": 1,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 99.6,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Brooly",
@@ -773,12 +817,12 @@
    }
   ],
   "name": "Sigmazone",
-  "stars": 74,
+  "stars": 75,
   "tag": "#2Q0UQQRUJ"
  },
  "end": "20261218T191651.000Z",
  "opponent": {
-  "destruction": 96.0,
+  "destruction": 100.0,
   "members": [
    {
     "name": "KillerSniper23",
@@ -932,7 +976,7 @@
    }
   ],
   "name": "Joy",
-  "stars": 72,
+  "stars": 75,
   "tag": "#2QCYQGVY9"
  },
  "start": "20261217T191651.000Z",
