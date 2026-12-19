@@ -879,11 +879,77 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#P8V0VUPRU",
+   "ath": 19,
+   "d": "#R0G8LGJCJ",
+   "dth": 16,
+   "dur": 108,
+   "o": 81,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#CR998PY8",
+   "ath": 19,
+   "d": "#UCPJ2QPL",
+   "dth": 19,
+   "dur": 180,
+   "o": 82,
+   "p": 96,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#QG8GY8QG8",
+   "ath": 19,
+   "d": "#L9JGJQRV",
+   "dth": 19,
+   "dur": 110,
+   "o": 83,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8PG29YURP",
+   "ath": 19,
+   "d": "#QG8GY8QG8",
+   "dth": 19,
+   "dur": 164,
+   "o": 84,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8PG29YURP",
+   "ath": 19,
+   "d": "#YJQGGJ0JL",
+   "dth": 19,
+   "dur": 180,
+   "o": 85,
+   "p": 95,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#CR998PY8",
+   "ath": 19,
+   "d": "#9GUJG9QR",
+   "dth": 19,
+   "dur": 167,
+   "o": 86,
+   "p": 79,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 63.52,
+  "destruction": 69.42,
   "members": [
    {
     "name": "G!B『ᴬⁿᵐᵘᵈᵉᴿᵉ』",
@@ -1187,12 +1253,12 @@
    }
   ],
   "name": "Get Dazed!",
-  "stars": 93,
+  "stars": 100,
   "tag": "#2JQ09R8PG"
  },
  "end": "20261220T193243.000Z",
  "opponent": {
-  "destruction": 74.0,
+  "destruction": 79.5,
   "members": [
    {
     "name": "✨ Shokoufeh ✨",
@@ -1496,7 +1562,7 @@
    }
   ],
   "name": "persian warrior",
-  "stars": 111,
+  "stars": 118,
   "tag": "#QGCPYV8V"
  },
  "start": "20261219T193243.000Z",
