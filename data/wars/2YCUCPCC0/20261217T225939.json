@@ -109,11 +109,44 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#L88J28P9V",
+   "ath": 17,
+   "d": "#L2G9GPULV",
+   "dth": 16,
+   "dur": 147,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GY99UQ9YR",
+   "ath": 15,
+   "d": "#R0U9JJUGU",
+   "dth": 15,
+   "dur": 180,
+   "o": 12,
+   "p": 96,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#GY99UQ9YR",
+   "ath": 15,
+   "d": "#PJJVPLPRP",
+   "dth": 13,
+   "dur": 120,
+   "o": 13,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 10.0,
+  "destruction": 13.333333,
   "members": [
    {
     "name": "Engelmacher",
@@ -297,12 +330,12 @@
    }
   ],
   "name": "Alphazone",
-  "stars": 9,
+  "stars": 12,
   "tag": "#2YCUCPCC0"
  },
  "end": "20261219T215939.000Z",
  "opponent": {
-  "destruction": 19.4,
+  "destruction": 25.933332,
   "members": [
    {
     "name": "︵✰Tú Cɑ︵⁸⁸✪",
@@ -486,7 +519,7 @@
    }
   ],
   "name": "BẤT TỬ ĐIỂU",
-  "stars": 17,
+  "stars": 21,
   "tag": "#2P2V9JG8L"
  },
  "start": "20261218T215939.000Z",

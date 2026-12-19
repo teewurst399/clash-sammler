@@ -846,11 +846,77 @@
    "p": 99,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#QY0V0Q0L2",
+   "ath": 19,
+   "d": "#QPVPQ80UC",
+   "dth": 19,
+   "dur": 156,
+   "o": 78,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#UCRQ0Y8C",
+   "ath": 19,
+   "d": "#9U28220R",
+   "dth": 19,
+   "dur": 175,
+   "o": 79,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QY0V0Q0L2",
+   "ath": 19,
+   "d": "#2YGPGCUR8",
+   "dth": 19,
+   "dur": 180,
+   "o": 80,
+   "p": 89,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#UCRQ0Y8C",
+   "ath": 19,
+   "d": "#QJV9U9VCP",
+   "dth": 19,
+   "dur": 158,
+   "o": 81,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#28RCU2QYR",
+   "ath": 19,
+   "d": "#VUPQU29Y",
+   "dth": 19,
+   "dur": 146,
+   "o": 82,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LQRG2JV2C",
+   "ath": 19,
+   "d": "#2GUVUPU9",
+   "dth": 19,
+   "dur": 144,
+   "o": 83,
+   "p": 77,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 99.02857,
+  "destruction": 99.057144,
   "members": [
    {
     "name": "Hektor",
@@ -1064,12 +1130,12 @@
    }
   ],
   "name": "Hamburg",
-  "stars": 99,
+  "stars": 101,
   "tag": "#28Y20YUQ8"
  },
  "end": "20261219T103951.000Z",
  "opponent": {
-  "destruction": 87.2,
+  "destruction": 95.62857,
   "members": [
    {
     "name": "구름",
@@ -1283,7 +1349,7 @@
    }
   ],
   "name": "꽃하마",
-  "stars": 85,
+  "stars": 95,
   "tag": "#9UJ8JRUP"
  },
  "start": "20261218T103951.000Z",
