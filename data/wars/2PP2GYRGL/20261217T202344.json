@@ -1187,11 +1187,77 @@
    "p": 3,
    "s": 1,
    "side": "gegner"
+  },
+  {
+   "a": "#Y8C0PY2UR",
+   "ath": 19,
+   "d": "#L9CCUV2C8",
+   "dth": 19,
+   "dur": 29,
+   "o": 109,
+   "p": 7,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#29Q9Q00UR",
+   "ath": 19,
+   "d": "#Y8C0PY2UR",
+   "dth": 19,
+   "dur": 150,
+   "o": 110,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Q8VPUVP8C",
+   "ath": 19,
+   "d": "#Y898YJY",
+   "dth": 19,
+   "dur": 10,
+   "o": 111,
+   "p": 3,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q8VPUVP8C",
+   "ath": 19,
+   "d": "#L9CCUV2C8",
+   "dth": 19,
+   "dur": 12,
+   "o": 112,
+   "p": 2,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#LCRCY82G2",
+   "ath": 19,
+   "d": "#LJ8CJ8QJ",
+   "dth": 19,
+   "dur": 155,
+   "o": 113,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LCRCY82G2",
+   "ath": 19,
+   "d": "#Y898YJY",
+   "dth": 19,
+   "dur": 125,
+   "o": 114,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 96.4,
+  "destruction": 98.62222,
   "members": [
    {
     "name": "Salih",
@@ -1465,7 +1531,7 @@
    }
   ],
   "name": "Hoher Geheimrat",
-  "stars": 128,
+  "stars": 131,
   "tag": "#2PP2GYRGL"
  },
  "end": "20261219T192344.000Z",

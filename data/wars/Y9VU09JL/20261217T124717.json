@@ -978,6 +978,39 @@
    "p": 73,
    "s": 2,
    "side": "clan"
+  },
+  {
+   "a": "#QYGL8Q929",
+   "ath": 19,
+   "d": "#P8URCGU9",
+   "dth": 19,
+   "dur": 162,
+   "o": 90,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QC08GCC8G",
+   "ath": 19,
+   "d": "#8PLVR82QC",
+   "dth": 19,
+   "dur": 116,
+   "o": 91,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QPL9P2CY",
+   "ath": 19,
+   "d": "#2PP9QJ2YV",
+   "dth": 19,
+   "dur": 123,
+   "o": 92,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
@@ -1171,7 +1204,7 @@
  },
  "end": "20261219T114717.000Z",
  "opponent": {
-  "destruction": 99.46667,
+  "destruction": 100.0,
   "members": [
    {
     "name": "ANT-MAN",
@@ -1355,7 +1388,7 @@
    }
   ],
   "name": "JAKA BARING OPI",
-  "stars": 89,
+  "stars": 90,
   "tag": "#2QRC0UVPP"
  },
  "start": "20261218T114717.000Z",
