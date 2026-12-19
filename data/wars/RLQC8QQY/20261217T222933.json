@@ -659,11 +659,77 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#YGQJ8JVJ",
+   "ath": 19,
+   "d": "#LUP0YLQ80",
+   "dth": 19,
+   "dur": 174,
+   "o": 61,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QULVLCVP9",
+   "ath": 19,
+   "d": "#Y9V0GLRV2",
+   "dth": 19,
+   "dur": 93,
+   "o": 62,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9G8LCRLVL",
+   "ath": 19,
+   "d": "#Y9V0GLRV2",
+   "dth": 19,
+   "dur": 27,
+   "o": 63,
+   "p": 36,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#9G8LCRLVL",
+   "ath": 19,
+   "d": "#LG8JJV20G",
+   "dth": 19,
+   "dur": 9,
+   "o": 64,
+   "p": 6,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#QULVLCVP9",
+   "ath": 19,
+   "d": "#2PGVQV22U",
+   "dth": 19,
+   "dur": 123,
+   "o": 65,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#JJ9QP9LP",
+   "ath": 19,
+   "d": "#QULVLCVP9",
+   "dth": 19,
+   "dur": 166,
+   "o": 66,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 36.25714,
+  "destruction": 41.971428,
   "members": [
    {
     "name": "Gsälzbrot",
@@ -877,7 +943,7 @@
    }
   ],
   "name": "headstart",
-  "stars": 36,
+  "stars": 42,
   "tag": "#RLQC8QQY"
  },
  "end": "20261219T212933.000Z",

@@ -1396,6 +1396,116 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#9RPGPC0J",
+   "ath": 18,
+   "d": "#GRG9QPJ2R",
+   "dth": 8,
+   "dur": 47,
+   "o": 128,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#RV20802R",
+   "ath": 19,
+   "d": "#P00RLV9Q",
+   "dth": 19,
+   "dur": 125,
+   "o": 129,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8CRV9PG2",
+   "ath": 19,
+   "d": "#P00RLV9Q",
+   "dth": 19,
+   "dur": 180,
+   "o": 130,
+   "p": 81,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#98Y80PGPU",
+   "ath": 19,
+   "d": "#P00RLV9Q",
+   "dth": 19,
+   "dur": 180,
+   "o": 131,
+   "p": 74,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#98Y80PGPU",
+   "ath": 19,
+   "d": "#LYPLRGLQ",
+   "dth": 19,
+   "dur": 167,
+   "o": 132,
+   "p": 86,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#8U82PRRLG",
+   "ath": 19,
+   "d": "#888R2LQ8C",
+   "dth": 19,
+   "dur": 117,
+   "o": 133,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8U82PRRLG",
+   "ath": 19,
+   "d": "#GJ0PCGRY",
+   "dth": 19,
+   "dur": 138,
+   "o": 134,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QJLRC2JU8",
+   "ath": 19,
+   "d": "#P00RLV9Q",
+   "dth": 19,
+   "dur": 140,
+   "o": 135,
+   "p": 94,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#29QR02VPR",
+   "ath": 19,
+   "d": "#888R2LQ8C",
+   "dth": 19,
+   "dur": 7,
+   "o": 136,
+   "p": 3,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#29QR02VPR",
+   "ath": 19,
+   "d": "#GJ0PCGRY",
+   "dth": 19,
+   "dur": 163,
+   "o": 137,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
@@ -1679,7 +1789,7 @@
  },
  "end": "20261219T201114.000Z",
  "opponent": {
-  "destruction": 97.77778,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Albythebest",
@@ -1953,7 +2063,7 @@
    }
   ],
   "name": "i Leggendari",
-  "stars": 132,
+  "stars": 135,
   "tag": "#GR22VGGV"
  },
  "start": "20261218T201114.000Z",

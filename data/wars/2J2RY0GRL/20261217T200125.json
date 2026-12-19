@@ -1099,11 +1099,55 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#8G9CRU0UC",
+   "ath": 19,
+   "d": "#2QVCQLU0P",
+   "dth": 19,
+   "dur": 156,
+   "o": 101,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#290G8VLRP",
+   "ath": 19,
+   "d": "#98QR902CQ",
+   "dth": 19,
+   "dur": 136,
+   "o": 102,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8G9CRU0UC",
+   "ath": 19,
+   "d": "#PJRYPRUU",
+   "dth": 19,
+   "dur": 114,
+   "o": 103,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#RGPQ29UQ",
+   "ath": 19,
+   "d": "#2Q90LUU9",
+   "dth": 19,
+   "dur": 130,
+   "o": 104,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 99.975,
+  "destruction": 100.0,
   "members": [
    {
     "name": "PaPaPatrick",
@@ -1347,12 +1391,12 @@
    }
   ],
   "name": "Confusion II",
-  "stars": 119,
+  "stars": 120,
   "tag": "#2J2RY0GRL"
  },
  "end": "20261219T190125.000Z",
  "opponent": {
-  "destruction": 91.625,
+  "destruction": 96.875,
   "members": [
    {
     "name": "Slumdoq",
@@ -1596,7 +1640,7 @@
    }
   ],
   "name": "GÜN IŞIĞI ✨✨",
-  "stars": 107,
+  "stars": 115,
   "tag": "#2Y2RUVRV9"
  },
  "start": "20261218T190125.000Z",
