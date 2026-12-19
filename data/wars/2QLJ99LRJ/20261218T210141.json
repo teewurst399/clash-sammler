@@ -21,11 +21,66 @@
    "p": 73,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#LRJJQU0Q9",
+   "ath": 19,
+   "d": "#LQLU9G9C",
+   "dth": 19,
+   "dur": 152,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LRJJQU0Q9",
+   "ath": 19,
+   "d": "#RJPL2QPL",
+   "dth": 19,
+   "dur": 149,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PRUYQPLY2",
+   "ath": 18,
+   "d": "#8QYV8VULV",
+   "dth": 18,
+   "dur": 81,
+   "o": 5,
+   "p": 63,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#GV2JJJ8P2",
+   "ath": 15,
+   "d": "#22V9U90U",
+   "dth": 13,
+   "dur": 87,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GV2JJJ8P2",
+   "ath": 15,
+   "d": "#GJ98VJQQR",
+   "dth": 13,
+   "dur": 88,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 10.0,
   "members": [
    {
     "name": "❗️B༏g BaསG❗️",
@@ -149,12 +204,12 @@
    }
   ],
   "name": "Betazone",
-  "stars": 0,
+  "stars": 6,
   "tag": "#2QLJ99LRJ"
  },
  "end": "20261220T200141.000Z",
  "opponent": {
-  "destruction": 8.65,
+  "destruction": 21.8,
   "members": [
    {
     "name": "MaDDou",
@@ -278,7 +333,7 @@
    }
   ],
   "name": "4M +1",
-  "stars": 5,
+  "stars": 13,
   "tag": "#2JPRRJVG8"
  },
  "start": "20261219T200141.000Z",
