@@ -824,11 +824,110 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#RJCUR2GQ",
+   "ath": 19,
+   "d": "#QJL9L0CLR",
+   "dth": 19,
+   "dur": 158,
+   "o": 76,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#RL9JYPP2",
+   "ath": 19,
+   "d": "#PCPGJ2CR",
+   "dth": 19,
+   "dur": 98,
+   "o": 77,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#UL2RGLVQ",
+   "ath": 19,
+   "d": "#20L8VQ28U",
+   "dth": 19,
+   "dur": 122,
+   "o": 78,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LCRVUQYRJ",
+   "ath": 19,
+   "d": "#9UC9GL8Q8",
+   "dth": 19,
+   "dur": 152,
+   "o": 79,
+   "p": 92,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#RL9JYPP2",
+   "ath": 19,
+   "d": "#LCRVUQYRJ",
+   "dth": 19,
+   "dur": 84,
+   "o": 80,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#UL2RGLVQ",
+   "ath": 19,
+   "d": "#8JYJJ9PPQ",
+   "dth": 19,
+   "dur": 141,
+   "o": 81,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#G2R0V8JG8",
+   "ath": 19,
+   "d": "#8R2Q00JVG",
+   "dth": 19,
+   "dur": 160,
+   "o": 82,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#G2R0V8JG8",
+   "ath": 19,
+   "d": "#V209UL28",
+   "dth": 19,
+   "dur": 180,
+   "o": 83,
+   "p": 98,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#8PRV0Q0RU",
+   "ath": 19,
+   "d": "#V209UL28",
+   "dth": 19,
+   "dur": 118,
+   "o": 84,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 87.25714,
+  "destruction": 97.14286,
   "members": [
    {
     "name": "Louis",
@@ -1042,12 +1141,12 @@
    }
   ],
   "name": "Pokerzone",
-  "stars": 90,
+  "stars": 102,
   "tag": "#2JPJ8J8CQ"
  },
  "end": "20261219T184352.000Z",
  "opponent": {
-  "destruction": 92.88571,
+  "destruction": 95.74286,
   "members": [
    {
     "name": "GIRU",
@@ -1261,7 +1360,7 @@
    }
   ],
   "name": "SAMBALADO",
-  "stars": 94,
+  "stars": 97,
   "tag": "#828UPJ0Y"
  },
  "start": "20261218T184352.000Z",

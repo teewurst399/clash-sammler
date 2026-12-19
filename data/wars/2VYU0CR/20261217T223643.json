@@ -428,11 +428,77 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#28RRL0GRL",
+   "ath": 19,
+   "d": "#PLVCU8JRV",
+   "dth": 19,
+   "dur": 180,
+   "o": 40,
+   "p": 96,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#28RRL0GRL",
+   "ath": 19,
+   "d": "#QRQPPCC9",
+   "dth": 19,
+   "dur": 166,
+   "o": 41,
+   "p": 94,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#YRGU0GR9",
+   "ath": 18,
+   "d": "#2YRR2G0CL",
+   "dth": 18,
+   "dur": 176,
+   "o": 42,
+   "p": 95,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#8CP22GV90",
+   "ath": 19,
+   "d": "#L0GJQGQ",
+   "dth": 19,
+   "dur": 115,
+   "o": 43,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8CP22GV90",
+   "ath": 19,
+   "d": "#2UV88R82J",
+   "dth": 19,
+   "dur": 119,
+   "o": 44,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PGVG8JPG",
+   "ath": 19,
+   "d": "#GPG92VLCC",
+   "dth": 19,
+   "dur": 126,
+   "o": 45,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 65.22857,
+  "destruction": 70.8,
   "members": [
    {
     "name": "Nocciolo",
@@ -646,12 +712,12 @@
    }
   ],
   "name": "italia.1",
-  "stars": 66,
+  "stars": 71,
   "tag": "#2VYU0CR"
  },
  "end": "20261219T213643.000Z",
  "opponent": {
-  "destruction": 35.142857,
+  "destruction": 46.285713,
   "members": [
    {
     "name": "Vlad",
@@ -865,7 +931,7 @@
    }
   ],
   "name": "Team israel™",
-  "stars": 32,
+  "stars": 42,
   "tag": "#8QP90Y2P"
  },
  "start": "20261218T213643.000Z",
