@@ -54,6 +54,28 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#GC9UPQCC2",
+   "ath": 15,
+   "d": "#QYQJRQ2CV",
+   "dth": 16,
+   "dur": 66,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8VJJGCLQ0",
+   "ath": 16,
+   "d": "#QLJPQJC2G",
+   "dth": 14,
+   "dur": 72,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -127,7 +149,7 @@
  },
  "end": "20261219T202406.000Z",
  "opponent": {
-  "destruction": 30.0,
+  "destruction": 50.0,
   "members": [
    {
     "name": "levv",
@@ -191,7 +213,7 @@
    }
   ],
   "name": "FOURHUNSMEN",
-  "stars": 9,
+  "stars": 15,
   "tag": "#2GJCL0Y02"
  },
  "start": "20261218T202406.000Z",
