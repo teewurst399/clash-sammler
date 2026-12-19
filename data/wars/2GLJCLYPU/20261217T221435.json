@@ -560,6 +560,17 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#8J89Y2QRQ",
+   "ath": 19,
+   "d": "#Y822LLPG",
+   "dth": 19,
+   "dur": 150,
+   "o": 52,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -813,7 +824,7 @@
  },
  "end": "20261219T211435.000Z",
  "opponent": {
-  "destruction": 62.5,
+  "destruction": 65.0,
   "members": [
    {
     "name": "luc",
@@ -1057,7 +1068,7 @@
    }
   ],
   "name": "Team Winter",
-  "stars": 75,
+  "stars": 78,
   "tag": "#2LU2U00QJ"
  },
  "start": "20261218T211435.000Z",

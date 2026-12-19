@@ -648,11 +648,33 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#PV22Q9R8",
+   "ath": 19,
+   "d": "#QP00CLLUP",
+   "dth": 19,
+   "dur": 138,
+   "o": 60,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PV22Q9R8",
+   "ath": 19,
+   "d": "#2CCPUVQL",
+   "dth": 19,
+   "dur": 137,
+   "o": 61,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 54.285713,
+  "destruction": 60.0,
   "members": [
    {
     "name": "Louis Vuitton",
@@ -866,7 +888,7 @@
    }
   ],
   "name": "Confusion",
-  "stars": 57,
+  "stars": 63,
   "tag": "#2QU9JJYP"
  },
  "end": "20261219T221133.000Z",

@@ -945,6 +945,94 @@
    "p": 42,
    "s": 1,
    "side": "gegner"
+  },
+  {
+   "a": "#8PLVLP8RJ",
+   "ath": 19,
+   "d": "#28RCU2QYR",
+   "dth": 19,
+   "dur": 123,
+   "o": 87,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8PLVLP8RJ",
+   "ath": 19,
+   "d": "#LQLCRUYQP",
+   "dth": 19,
+   "dur": 175,
+   "o": 88,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9YGP0PC0Y",
+   "ath": 19,
+   "d": "#LQRG2JV2C",
+   "dth": 19,
+   "dur": 156,
+   "o": 89,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LG9P0YR9",
+   "ath": 19,
+   "d": "#LJ8J99YVY",
+   "dth": 19,
+   "dur": 153,
+   "o": 90,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PCCCLCQG",
+   "ath": 19,
+   "d": "#PJGVLRJQ",
+   "dth": 19,
+   "dur": 94,
+   "o": 91,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LG9P0YR9",
+   "ath": 19,
+   "d": "#Q2PVLVVY",
+   "dth": 19,
+   "dur": 134,
+   "o": 92,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QP080PQ2",
+   "ath": 19,
+   "d": "#2YGPGCUR8",
+   "dth": 19,
+   "dur": 152,
+   "o": 93,
+   "p": 85,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#PCCCLCQG",
+   "ath": 19,
+   "d": "#2YGPGCUR8",
+   "dth": 19,
+   "dur": 115,
+   "o": 94,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1168,7 +1256,7 @@
  },
  "end": "20261219T103951.000Z",
  "opponent": {
-  "destruction": 98.48572,
+  "destruction": 100.0,
   "members": [
    {
     "name": "구름",
@@ -1382,7 +1470,7 @@
    }
   ],
   "name": "꽃하마",
-  "stars": 98,
+  "stars": 105,
   "tag": "#9UJ8JRUP"
  },
  "start": "20261218T103951.000Z",

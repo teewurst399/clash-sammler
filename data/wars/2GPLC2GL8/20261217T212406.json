@@ -21,6 +21,39 @@
    "p": 42,
    "s": 0,
    "side": "clan"
+  },
+  {
+   "a": "#GLJ8VJ9R0",
+   "ath": 15,
+   "d": "#GLQ9YVJR9",
+   "dth": 9,
+   "dur": 44,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GLJ8VJ9R0",
+   "ath": 15,
+   "d": "#QUJLC9CY9",
+   "dth": 12,
+   "dur": 57,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GC9UPQCC2",
+   "ath": 15,
+   "d": "#QRCUJG09J",
+   "dth": 16,
+   "dur": 73,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -94,7 +127,7 @@
  },
  "end": "20261219T202406.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 30.0,
   "members": [
    {
     "name": "levv",
@@ -158,7 +191,7 @@
    }
   ],
   "name": "FOURHUNSMEN",
-  "stars": 0,
+  "stars": 9,
   "tag": "#2GJCL0Y02"
  },
  "start": "20261218T202406.000Z",
