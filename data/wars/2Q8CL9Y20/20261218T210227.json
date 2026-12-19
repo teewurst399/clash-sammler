@@ -329,11 +329,77 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#L9U0VGLQ9",
+   "ath": 19,
+   "d": "#2GYQLVJL",
+   "dth": 19,
+   "dur": 160,
+   "o": 31,
+   "p": 73,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2VQ020J0U",
+   "ath": 19,
+   "d": "#28QLYUJG9",
+   "dth": 19,
+   "dur": 179,
+   "o": 32,
+   "p": 91,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2J9PQVV8G",
+   "ath": 19,
+   "d": "#8RU92JGU0",
+   "dth": 19,
+   "dur": 180,
+   "o": 33,
+   "p": 97,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#9L0CQ9JY0",
+   "ath": 19,
+   "d": "#PP08ULV8",
+   "dth": 19,
+   "dur": 128,
+   "o": 34,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9L0CQ9JY0",
+   "ath": 19,
+   "d": "#YCV8CYJ0",
+   "dth": 19,
+   "dur": 125,
+   "o": 35,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#P2JR88QQG",
+   "ath": 19,
+   "d": "#Q0L0RU0CL",
+   "dth": 19,
+   "dur": 141,
+   "o": 36,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 35.971428,
+  "destruction": 47.314285,
   "members": [
    {
     "name": "tojamane",
@@ -547,12 +613,12 @@
    }
   ],
   "name": "Obstsalat",
-  "stars": 35,
+  "stars": 45,
   "tag": "#2Q8CL9Y20"
  },
  "end": "20261220T200227.000Z",
  "opponent": {
-  "destruction": 41.2,
+  "destruction": 43.25714,
   "members": [
    {
     "name": "geopy",
@@ -766,7 +832,7 @@
    }
   ],
   "name": "I-stem",
-  "stars": 39,
+  "stars": 42,
   "tag": "#9CLY9V2R"
  },
  "start": "20261219T200227.000Z",

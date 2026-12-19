@@ -120,11 +120,165 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#2Y8CCJQ0",
+   "ath": 19,
+   "d": "#2J0Q8LUR",
+   "dth": 19,
+   "dur": 150,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9JPLVQ8RJ",
+   "ath": 19,
+   "d": "#2CQL8YY8P",
+   "dth": 19,
+   "dur": 175,
+   "o": 13,
+   "p": 83,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#9JPLVQ8RJ",
+   "ath": 19,
+   "d": "#PY8PY02RR",
+   "dth": 19,
+   "dur": 142,
+   "o": 14,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GY09JUL98",
+   "ath": 19,
+   "d": "#2CQL8YY8P",
+   "dth": 19,
+   "dur": 158,
+   "o": 15,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2Y8CCJQ0",
+   "ath": 19,
+   "d": "#R9R20UU8",
+   "dth": 19,
+   "dur": 116,
+   "o": 16,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GY09JUL98",
+   "ath": 19,
+   "d": "#8LC2LP0G0",
+   "dth": 19,
+   "dur": 155,
+   "o": 17,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Q8RPYQ9VC",
+   "ath": 19,
+   "d": "#L29QP2GVG",
+   "dth": 19,
+   "dur": 175,
+   "o": 18,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2GGRV8002",
+   "ath": 19,
+   "d": "#Y2G208JC9",
+   "dth": 14,
+   "dur": 87,
+   "o": 19,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q8RPYQ9VC",
+   "ath": 19,
+   "d": "#V9CRGLPP",
+   "dth": 19,
+   "dur": 180,
+   "o": 20,
+   "p": 96,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#2GGRV8002",
+   "ath": 19,
+   "d": "#QRLYR02CY",
+   "dth": 17,
+   "dur": 100,
+   "o": 21,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#889CYYGVV",
+   "ath": 19,
+   "d": "#Q9LYQGL2J",
+   "dth": 19,
+   "dur": 180,
+   "o": 22,
+   "p": 98,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#U0RC2QGV",
+   "ath": 19,
+   "d": "#V9CRGLPP",
+   "dth": 19,
+   "dur": 158,
+   "o": 23,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#889CYYGVV",
+   "ath": 19,
+   "d": "#2Y8CCJQ0",
+   "dth": 19,
+   "dur": 115,
+   "o": 24,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#U0RC2QGV",
+   "ath": 19,
+   "d": "#2VRYR89U",
+   "dth": 19,
+   "dur": 148,
+   "o": 25,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 8.777778,
+  "destruction": 24.444445,
   "members": [
    {
     "name": "xXStelioXx",
@@ -398,12 +552,12 @@
    }
   ],
   "name": "Endzone",
-  "stars": 11,
+  "stars": 33,
   "tag": "#2YPY9PLUU"
  },
  "end": "20261220T212550.000Z",
  "opponent": {
-  "destruction": 15.555555,
+  "destruction": 24.4,
   "members": [
    {
     "name": "jack adit",
@@ -677,7 +831,7 @@
    }
   ],
   "name": "Les Sympatiks",
-  "stars": 21,
+  "stars": 31,
   "tag": "#Y9R8Q09"
  },
  "start": "20261219T212550.000Z",
