@@ -802,11 +802,110 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#J8CPGP8",
+   "ath": 19,
+   "d": "#CPQG899G",
+   "dth": 19,
+   "dur": 147,
+   "o": 74,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#J8CPGP8",
+   "ath": 19,
+   "d": "#28V08982L",
+   "dth": 19,
+   "dur": 180,
+   "o": 75,
+   "p": 98,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#2C2RRRGPY",
+   "ath": 19,
+   "d": "#9RU9LCJ9V",
+   "dth": 19,
+   "dur": 137,
+   "o": 76,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2C2RRRGPY",
+   "ath": 19,
+   "d": "#22PJ0PLYR",
+   "dth": 19,
+   "dur": 158,
+   "o": 77,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#28V08982L",
+   "ath": 19,
+   "d": "#Q2RC8YY9U",
+   "dth": 19,
+   "dur": 117,
+   "o": 78,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2Q0JVV0VG",
+   "ath": 19,
+   "d": "#9V82VJ8UL",
+   "dth": 18,
+   "dur": 123,
+   "o": 79,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2Q0JVV0VG",
+   "ath": 19,
+   "d": "#GGV0VVL0C",
+   "dth": 19,
+   "dur": 174,
+   "o": 80,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QCCR2V0JC",
+   "ath": 19,
+   "d": "#Q9VJGU0UR",
+   "dth": 19,
+   "dur": 125,
+   "o": 81,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QCCR2V0JC",
+   "ath": 19,
+   "d": "#GGV0VVL0C",
+   "dth": 19,
+   "dur": 113,
+   "o": 82,
+   "p": 59,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 74.1,
+  "destruction": 79.05,
   "members": [
    {
     "name": "FL • Kaiser",
@@ -1050,12 +1149,12 @@
    }
   ],
   "name": "Der Obstorden",
-  "stars": 84,
+  "stars": 89,
   "tag": "#2Q8QPCUCU"
  },
  "end": "20261219T185525.000Z",
  "opponent": {
-  "destruction": 90.0,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Mjo",
@@ -1299,7 +1398,7 @@
    }
   ],
   "name": "The Legends 1",
-  "stars": 108,
+  "stars": 120,
   "tag": "#2PGPL8CGR"
  },
  "start": "20261218T185525.000Z",
