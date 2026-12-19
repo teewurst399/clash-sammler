@@ -681,6 +681,39 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#P8PRCULY",
+   "ath": 19,
+   "d": "#RY9Q8L8V",
+   "dth": 19,
+   "dur": 104,
+   "o": 63,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#RJVV0LP8",
+   "ath": 19,
+   "d": "#QC0RCJU8",
+   "dth": 19,
+   "dur": 146,
+   "o": 64,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#RJVV0LP8",
+   "ath": 19,
+   "d": "#PQQ90JLP",
+   "dth": 19,
+   "dur": 20,
+   "o": 65,
+   "p": 7,
+   "s": 1,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -904,7 +937,7 @@
  },
  "end": "20261219T193742.000Z",
  "opponent": {
-  "destruction": 97.057144,
+  "destruction": 100.0,
   "members": [
    {
     "name": "michi1900fcb",
@@ -1118,7 +1151,7 @@
    }
   ],
   "name": "Black#Sichon",
-  "stars": 101,
+  "stars": 105,
   "tag": "#P2VJ2LC0"
  },
  "start": "20261218T193742.000Z",
