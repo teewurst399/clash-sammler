@@ -65,11 +65,132 @@
    "p": 83,
    "s": 1,
    "side": "gegner"
+  },
+  {
+   "a": "#20CQCQC0J",
+   "ath": 19,
+   "d": "#YJGVVRGYP",
+   "dth": 19,
+   "dur": 117,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#JGYCCCVY",
+   "ath": 19,
+   "d": "#98CCG9RLU",
+   "dth": 19,
+   "dur": 163,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#L8LG22J80",
+   "ath": 19,
+   "d": "#289C8GQGJ",
+   "dth": 19,
+   "dur": 125,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#JGYCCCVY",
+   "ath": 19,
+   "d": "#G09PU2Q8V",
+   "dth": 19,
+   "dur": 121,
+   "o": 10,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#20CQCQC0J",
+   "ath": 19,
+   "d": "#8YPP0JY8V",
+   "dth": 19,
+   "dur": 128,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#L8LG22J80",
+   "ath": 19,
+   "d": "#YYLLYVU20",
+   "dth": 19,
+   "dur": 99,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YJGVVRGYP",
+   "ath": 19,
+   "d": "#2RUYQU2LQ",
+   "dth": 19,
+   "dur": 162,
+   "o": 13,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#200CYPPY",
+   "ath": 19,
+   "d": "#LP02908GV",
+   "dth": 19,
+   "dur": 172,
+   "o": 14,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YJGVVRGYP",
+   "ath": 19,
+   "d": "#VUL292GY",
+   "dth": 19,
+   "dur": 151,
+   "o": 15,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#VUL292GY",
+   "ath": 19,
+   "d": "#LGYUYVG0",
+   "dth": 19,
+   "dur": 145,
+   "o": 16,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#VUL292GY",
+   "ath": 19,
+   "d": "#JGYCCCVY",
+   "dth": 19,
+   "dur": 128,
+   "o": 17,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 13.333333,
   "members": [
    {
     "name": "Chiko",
@@ -343,12 +464,12 @@
    }
   ],
   "name": "GermanGladiator",
-  "stars": 0,
+  "stars": 18,
   "tag": "#2Y2L0J20V"
  },
  "end": "20261220T184510.000Z",
  "opponent": {
-  "destruction": 10.111111,
+  "destruction": 21.222221,
   "members": [
    {
     "name": "tommy96",
@@ -622,7 +743,7 @@
    }
   ],
   "name": "Antique Army",
-  "stars": 12,
+  "stars": 27,
   "tag": "#808P8Y0R"
  },
  "start": "20261219T184510.000Z",

@@ -1,8 +1,97 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#L8G9VQJ8Y",
+   "ath": 19,
+   "d": "#9LL82P00R",
+   "dth": 19,
+   "dur": 133,
+   "o": 1,
+   "p": 75,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#20JQRYUP2",
+   "ath": 19,
+   "d": "#LJ0992UQ",
+   "dth": 19,
+   "dur": 130,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YQ2GJJCU",
+   "ath": 19,
+   "d": "#9JVPVCJ0J",
+   "dth": 19,
+   "dur": 123,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YQ2GJJCU",
+   "ath": 19,
+   "d": "#8VY0CJC0V",
+   "dth": 19,
+   "dur": 148,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#20JQRYUP2",
+   "ath": 19,
+   "d": "#2L92RGPYY",
+   "dth": 19,
+   "dur": 149,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#98899CP2P",
+   "ath": 19,
+   "d": "#8V200J2LL",
+   "dth": 19,
+   "dur": 147,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#98899CP2P",
+   "ath": 19,
+   "d": "#99JJULYC",
+   "dth": 19,
+   "dur": 136,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#L8G9VQJ8Y",
+   "ath": 19,
+   "d": "#8U0Q2UUR",
+   "dth": 19,
+   "dur": 141,
+   "o": 8,
+   "p": 90,
+   "s": 2,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 13.333333,
   "members": [
    {
     "name": "MOZ.ART",
@@ -276,12 +365,12 @@
    }
   ],
   "name": "Firstzone",
-  "stars": 0,
+  "stars": 18,
   "tag": "#2YQQ80QGL"
  },
  "end": "20261220T190300.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 3.6666667,
   "members": [
    {
     "name": "John",
@@ -555,7 +644,7 @@
    }
   ],
   "name": "THE IMMORTALS",
-  "stars": 0,
+  "stars": 4,
   "tag": "#JR0UCU0C"
  },
  "start": "20261219T190300.000Z",

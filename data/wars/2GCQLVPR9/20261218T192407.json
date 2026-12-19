@@ -32,6 +32,50 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#8UCQU082V",
+   "ath": 19,
+   "d": "#LC0GJL882",
+   "dth": 19,
+   "dur": 141,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QLL22VYQC",
+   "ath": 19,
+   "d": "#JUPRQ02C",
+   "dth": 19,
+   "dur": 130,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8UCQU082V",
+   "ath": 19,
+   "d": "#G2V89JU00",
+   "dth": 19,
+   "dur": 152,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8J2RC88GP",
+   "ath": 19,
+   "d": "#98CP8L2U2",
+   "dth": 19,
+   "dur": 113,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -255,7 +299,7 @@
  },
  "end": "20261220T182407.000Z",
  "opponent": {
-  "destruction": 8.342857,
+  "destruction": 19.77143,
   "members": [
    {
     "name": "SurabayaMan",
@@ -469,7 +513,7 @@
    }
   ],
   "name": "SUPERHEROS",
-  "stars": 7,
+  "stars": 19,
   "tag": "#VLQ8P8RR"
  },
  "start": "20261219T182407.000Z",
