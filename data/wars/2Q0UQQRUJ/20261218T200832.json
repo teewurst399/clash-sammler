@@ -109,11 +109,55 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#G9PP89L8R",
+   "ath": 18,
+   "d": "#QLGRVCC8Q",
+   "dth": 16,
+   "dur": 135,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#G9PP89L8R",
+   "ath": 18,
+   "d": "#Q200LJUVC",
+   "dth": 17,
+   "dur": 147,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#R0Y28GU8Q",
+   "ath": 18,
+   "d": "#Q0LCYJC90",
+   "dth": 17,
+   "dur": 135,
+   "o": 13,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#R0Y28GU8Q",
+   "ath": 18,
+   "d": "#220UPYU8J",
+   "dth": 18,
+   "dur": 146,
+   "o": 14,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 8.0,
+  "destruction": 24.0,
   "members": [
    {
     "name": "Brooly",
@@ -267,7 +311,7 @@
    }
   ],
   "name": "Sigmazone",
-  "stars": 6,
+  "stars": 18,
   "tag": "#2Q0UQQRUJ"
  },
  "end": "20261220T190832.000Z",
