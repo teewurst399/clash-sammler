@@ -1066,6 +1066,105 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#QRR0YY0U9",
+   "ath": 19,
+   "d": "#YQVCG0U2G",
+   "dth": 19,
+   "dur": 115,
+   "o": 98,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GPCV2QLQQ",
+   "ath": 19,
+   "d": "#8PRYRRVUQ",
+   "dth": 19,
+   "dur": 148,
+   "o": 99,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9YR0C2CGY",
+   "ath": 19,
+   "d": "#P29YRVGJ",
+   "dth": 19,
+   "dur": 118,
+   "o": 100,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9YR0C2CGY",
+   "ath": 19,
+   "d": "#2092U80PR",
+   "dth": 19,
+   "dur": 109,
+   "o": 101,
+   "p": 83,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#9CYJG2VRP",
+   "ath": 19,
+   "d": "#8YU9Y9L9",
+   "dth": 19,
+   "dur": 154,
+   "o": 102,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8PRYRRVUQ",
+   "ath": 19,
+   "d": "#C892GPCY",
+   "dth": 19,
+   "dur": 168,
+   "o": 103,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9CYJG2VRP",
+   "ath": 19,
+   "d": "#P2V0QQCJ2",
+   "dth": 19,
+   "dur": 180,
+   "o": 104,
+   "p": 94,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#8YU9Y9L9",
+   "ath": 19,
+   "d": "#99PYL98PU",
+   "dth": 19,
+   "dur": 47,
+   "o": 105,
+   "p": 50,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#8YU9Y9L9",
+   "ath": 19,
+   "d": "#2YRCVQP0G",
+   "dth": 19,
+   "dur": 111,
+   "o": 106,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
@@ -1319,7 +1418,7 @@
  },
  "end": "20261219T201035.000Z",
  "opponent": {
-  "destruction": 95.0,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Yan",
@@ -1563,7 +1662,7 @@
    }
   ],
   "name": "Legacy",
-  "stars": 114,
+  "stars": 120,
   "tag": "#2RQR02LJR"
  },
  "start": "20261218T201035.000Z",
