@@ -923,6 +923,28 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#2LRUJCR82",
+   "ath": 17,
+   "d": "#8U2JVY8PR",
+   "dth": 17,
+   "dur": 133,
+   "o": 85,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2LRUJCR82",
+   "ath": 17,
+   "d": "#LJ8J99YVY",
+   "dth": 19,
+   "dur": 131,
+   "o": 86,
+   "p": 42,
+   "s": 1,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1146,7 +1168,7 @@
  },
  "end": "20261219T103951.000Z",
  "opponent": {
-  "destruction": 95.62857,
+  "destruction": 98.48572,
   "members": [
    {
     "name": "구름",
@@ -1360,7 +1382,7 @@
    }
   ],
   "name": "꽃하마",
-  "stars": 95,
+  "stars": 98,
   "tag": "#9UJ8JRUP"
  },
  "start": "20261218T103951.000Z",
