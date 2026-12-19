@@ -1484,6 +1484,28 @@
    "p": 12,
    "s": 1,
    "side": "gegner"
+  },
+  {
+   "a": "#88LG2QQLY",
+   "ath": 19,
+   "d": "#8R9CUV2G",
+   "dth": 19,
+   "dur": 10,
+   "o": 136,
+   "p": 5,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#88LG2QQLY",
+   "ath": 19,
+   "d": "#G0YUJYP02",
+   "dth": 19,
+   "dur": 21,
+   "o": 137,
+   "p": 5,
+   "s": 1,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1985,7 +2007,7 @@
   "tag": "#2CGU9YVLC"
  },
  "start": "20261218T185235.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 40,
  "type": "krieg"
 }

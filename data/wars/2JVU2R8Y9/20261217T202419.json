@@ -1055,11 +1055,143 @@
    "p": 54,
    "s": 2,
    "side": "clan"
+  },
+  {
+   "a": "#CGRUP2R0",
+   "ath": 19,
+   "d": "#8PP2CUYYY",
+   "dth": 19,
+   "dur": 95,
+   "o": 97,
+   "p": 52,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#LVLUU0P0",
+   "ath": 19,
+   "d": "#YLCRV998",
+   "dth": 19,
+   "dur": 34,
+   "o": 98,
+   "p": 25,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#LVLUU0P0",
+   "ath": 19,
+   "d": "#202RU8GJG",
+   "dth": 19,
+   "dur": 36,
+   "o": 99,
+   "p": 20,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#L8QQ9J9GL",
+   "ath": 19,
+   "d": "#LL08V2YV",
+   "dth": 19,
+   "dur": 180,
+   "o": 100,
+   "p": 16,
+   "s": 0,
+   "side": "clan"
+  },
+  {
+   "a": "#9RYCR0CV8",
+   "ath": 19,
+   "d": "#8PP2CUYYY",
+   "dth": 19,
+   "dur": 55,
+   "o": 101,
+   "p": 55,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#LQPC9V98Y",
+   "ath": 19,
+   "d": "#LU08GLRJJ",
+   "dth": 19,
+   "dur": 141,
+   "o": 102,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LQPC9V98Y",
+   "ath": 19,
+   "d": "#LVLUU0P0",
+   "dth": 19,
+   "dur": 151,
+   "o": 103,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YPLYGV98V",
+   "ath": 19,
+   "d": "#8PP2CUYYY",
+   "dth": 19,
+   "dur": 177,
+   "o": 104,
+   "p": 80,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#YPLYGV98V",
+   "ath": 19,
+   "d": "#LL08V2YV",
+   "dth": 19,
+   "dur": 180,
+   "o": 105,
+   "p": 77,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#GC28GRL2J",
+   "ath": 19,
+   "d": "#LL08V2YV",
+   "dth": 19,
+   "dur": 140,
+   "o": 106,
+   "p": 70,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#GC28GRL2J",
+   "ath": 19,
+   "d": "#9QCCPUU8U",
+   "dth": 19,
+   "dur": 180,
+   "o": 107,
+   "p": 98,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#LU08GLRJJ",
+   "ath": 19,
+   "d": "#YLCRV998",
+   "dth": 19,
+   "dur": 157,
+   "o": 108,
+   "p": 69,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 91.833336,
+  "destruction": 93.6,
   "members": [
    {
     "name": "Luc",
@@ -1243,7 +1375,7 @@
    }
   ],
   "name": "HolzFrucht",
-  "stars": 78,
+  "stars": 80,
   "tag": "#2JVU2R8Y9"
  },
  "end": "20261219T192419.000Z",
@@ -1436,7 +1568,7 @@
   "tag": "#QU2P02P"
  },
  "start": "20261218T192419.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 30,
  "type": "krieg"
 }

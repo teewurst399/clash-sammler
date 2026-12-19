@@ -1121,6 +1121,72 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#J28YLVGC",
+   "ath": 19,
+   "d": "#PRR2YUJ20",
+   "dth": 19,
+   "dur": 156,
+   "o": 103,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Y0UVPJU8",
+   "ath": 19,
+   "d": "#QV29Q0Q0V",
+   "dth": 19,
+   "dur": 149,
+   "o": 104,
+   "p": 90,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#LR09U0P29",
+   "ath": 19,
+   "d": "#RPU00P88",
+   "dth": 19,
+   "dur": 180,
+   "o": 105,
+   "p": 87,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#29CV0JRRU",
+   "ath": 19,
+   "d": "#QV29Q0Q0V",
+   "dth": 19,
+   "dur": 176,
+   "o": 106,
+   "p": 93,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#RPU00P88",
+   "ath": 19,
+   "d": "#QV29Q0Q0V",
+   "dth": 19,
+   "dur": 120,
+   "o": 107,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#RPU00P88",
+   "ath": 19,
+   "d": "#2G0J8VU2",
+   "dth": 19,
+   "dur": 124,
+   "o": 108,
+   "p": 79,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1314,7 +1380,7 @@
  },
  "end": "20261219T193709.000Z",
  "opponent": {
-  "destruction": 99.6,
+  "destruction": 100.0,
   "members": [
    {
     "name": "luffy221",
@@ -1498,7 +1564,7 @@
    }
   ],
   "name": "Die Alten",
-  "stars": 88,
+  "stars": 90,
   "tag": "#PQRPUPJ"
  },
  "start": "20261218T193709.000Z",
