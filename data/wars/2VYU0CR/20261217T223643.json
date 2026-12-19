@@ -1319,6 +1319,50 @@
    "p": 7,
    "s": 0,
    "side": "gegner"
+  },
+  {
+   "a": "#9L2PUV2U0",
+   "ath": 19,
+   "d": "#888R2CJ9R",
+   "dth": 19,
+   "dur": 166,
+   "o": 121,
+   "p": 76,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#G8P8LRCYP",
+   "ath": 19,
+   "d": "#P8UPC22Q",
+   "dth": 19,
+   "dur": 149,
+   "o": 122,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PV8JYGUQ",
+   "ath": 19,
+   "d": "#9RLG9RU9",
+   "dth": 19,
+   "dur": 138,
+   "o": 123,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PV8JYGUQ",
+   "ath": 19,
+   "d": "#PGVG8JPG",
+   "dth": 19,
+   "dur": 180,
+   "o": 124,
+   "p": 79,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1542,7 +1586,7 @@
  },
  "end": "20261219T213643.000Z",
  "opponent": {
-  "destruction": 99.85714,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Vlad",
@@ -1756,7 +1800,7 @@
    }
   ],
   "name": "Team israel™",
-  "stars": 104,
+  "stars": 105,
   "tag": "#8QP90Y2P"
  },
  "start": "20261218T213643.000Z",

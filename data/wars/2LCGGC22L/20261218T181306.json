@@ -450,11 +450,66 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#29GCUL9JY",
+   "ath": 19,
+   "d": "#QL2LQCGR",
+   "dth": 19,
+   "dur": 132,
+   "o": 42,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#G0G00Q9VL",
+   "ath": 19,
+   "d": "#LVQUCRJU8",
+   "dth": 19,
+   "dur": 180,
+   "o": 43,
+   "p": 99,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#PG0JJ9U",
+   "ath": 19,
+   "d": "#QQC9PGLUU",
+   "dth": 19,
+   "dur": 153,
+   "o": 44,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#G0G00Q9VL",
+   "ath": 19,
+   "d": "#8LJC9QUCC",
+   "dth": 19,
+   "dur": 156,
+   "o": 45,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#80R0GJYR2",
+   "ath": 19,
+   "d": "#R2Q8UU9U",
+   "dth": 19,
+   "dur": 107,
+   "o": 46,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 62.25714,
+  "destruction": 70.8,
   "members": [
    {
     "name": "WB Teewurst",
@@ -668,12 +723,12 @@
    }
   ],
   "name": "Wurstbude",
-  "stars": 64,
+  "stars": 72,
   "tag": "#2LCGGC22L"
  },
  "end": "20261220T171306.000Z",
  "opponent": {
-  "destruction": 54.285713,
+  "destruction": 60.0,
   "members": [
    {
     "name": "VLR W4lts",
@@ -887,7 +942,7 @@
    }
   ],
   "name": "Valor",
-  "stars": 57,
+  "stars": 63,
   "tag": "#28V0C9YP0"
  },
  "start": "20261219T171306.000Z",
