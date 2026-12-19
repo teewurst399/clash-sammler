@@ -857,6 +857,72 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#GUG20CJJC",
+   "ath": 8,
+   "d": "#GV2YPJQPC",
+   "dth": 13,
+   "dur": 30,
+   "o": 79,
+   "p": 9,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#RYQJ2G2CJ",
+   "ath": 8,
+   "d": "#GV2YPJQPC",
+   "dth": 13,
+   "dur": 9,
+   "o": 80,
+   "p": 2,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#RYQJ2G2CJ",
+   "ath": 8,
+   "d": "#YC0P89CGJ",
+   "dth": 17,
+   "dur": 22,
+   "o": 81,
+   "p": 7,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#9UYYR0LPC",
+   "ath": 15,
+   "d": "#G8UC8V2Q2",
+   "dth": 14,
+   "dur": 112,
+   "o": 82,
+   "p": 64,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#9UYYR0LPC",
+   "ath": 15,
+   "d": "#29GUUYJ8",
+   "dth": 13,
+   "dur": 124,
+   "o": 83,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#L8PJV089P",
+   "ath": 16,
+   "d": "#GUQJP2282",
+   "dth": 13,
+   "dur": 92,
+   "o": 84,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1050,7 +1116,7 @@
  },
  "end": "20261219T204029.000Z",
  "opponent": {
-  "destruction": 99.833336,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Prinses Rosalie",
@@ -1234,7 +1300,7 @@
    }
   ],
   "name": "All4one #4",
-  "stars": 89,
+  "stars": 90,
   "tag": "#2CRJLC920"
  },
  "start": "20261218T204029.000Z",
