@@ -1143,6 +1143,50 @@
    "p": 99,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#PUVY9RYC",
+   "ath": 19,
+   "d": "#L8CVRL8C",
+   "dth": 19,
+   "dur": 107,
+   "o": 105,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PUVY9RYC",
+   "ath": 19,
+   "d": "#LRGURGV2C",
+   "dth": 19,
+   "dur": 144,
+   "o": 106,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2Q9YY0VLQ",
+   "ath": 19,
+   "d": "#R9LRP8J2",
+   "dth": 19,
+   "dur": 120,
+   "o": 107,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#UJL2L9UR",
+   "ath": 19,
+   "d": "#LRGURGV2C",
+   "dth": 19,
+   "dur": 165,
+   "o": 108,
+   "p": 51,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1336,7 +1380,7 @@
  },
  "end": "20261219T180728.000Z",
  "opponent": {
-  "destruction": 99.8,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Huddy124",
@@ -1520,11 +1564,11 @@
    }
   ],
   "name": "uk adult clan",
-  "stars": 88,
+  "stars": 90,
   "tag": "#PRC29RC"
  },
  "start": "20261218T180728.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 30,
  "type": "krieg"
 }
