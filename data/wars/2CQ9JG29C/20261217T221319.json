@@ -703,11 +703,77 @@
    "p": 91,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#P9PRCC90C",
+   "ath": 19,
+   "d": "#QLGQPVPYJ",
+   "dth": 19,
+   "dur": 106,
+   "o": 65,
+   "p": 86,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#P9PRCC90C",
+   "ath": 19,
+   "d": "#VYRP0YQY",
+   "dth": 18,
+   "dur": 89,
+   "o": 66,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PRPJ8VJUJ",
+   "ath": 19,
+   "d": "#G229JCVLU",
+   "dth": 19,
+   "dur": 180,
+   "o": 67,
+   "p": 88,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#8QYCV8RP",
+   "ath": 19,
+   "d": "#QLGQPVPYJ",
+   "dth": 19,
+   "dur": 160,
+   "o": 68,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PRPJ8VJUJ",
+   "ath": 19,
+   "d": "#8QG2UPP2G",
+   "dth": 19,
+   "dur": 130,
+   "o": 69,
+   "p": 71,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#8QYCV8RP",
+   "ath": 19,
+   "d": "#Q890JG8L",
+   "dth": 19,
+   "dur": 143,
+   "o": 70,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 85.46667,
+  "destruction": 95.46667,
   "members": [
    {
     "name": "OblatensalatF2P",
@@ -891,12 +957,12 @@
    }
   ],
   "name": "KiwiKartell",
-  "stars": 76,
+  "stars": 85,
   "tag": "#2CQ9JG29C"
  },
  "end": "20261219T211319.000Z",
  "opponent": {
-  "destruction": 72.13333,
+  "destruction": 72.1,
   "members": [
    {
     "name": "Саян",
@@ -1080,7 +1146,7 @@
    }
   ],
   "name": "Избушка",
-  "stars": 56,
+  "stars": 58,
   "tag": "#288C2UYQ0"
  },
  "start": "20261218T211319.000Z",

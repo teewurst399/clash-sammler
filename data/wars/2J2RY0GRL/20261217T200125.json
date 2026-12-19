@@ -1044,11 +1044,33 @@
    "p": 91,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#9QRCJP29",
+   "ath": 19,
+   "d": "#Q9YCGVLQ8",
+   "dth": 19,
+   "dur": 155,
+   "o": 96,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9QRCJP29",
+   "ath": 19,
+   "d": "#L892YVRR",
+   "dth": 19,
+   "dur": 141,
+   "o": 97,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 95.825,
+  "destruction": 97.0,
   "members": [
    {
     "name": "PaPaPatrick",
@@ -1292,7 +1314,7 @@
    }
   ],
   "name": "Confusion II",
-  "stars": 112,
+  "stars": 114,
   "tag": "#2J2RY0GRL"
  },
  "end": "20261219T190125.000Z",
