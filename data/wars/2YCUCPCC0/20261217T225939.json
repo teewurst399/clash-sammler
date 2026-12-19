@@ -307,11 +307,77 @@
    "p": 79,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#L8JVCQC89",
+   "ath": 19,
+   "d": "#QLRVJYG9",
+   "dth": 19,
+   "dur": 125,
+   "o": 29,
+   "p": 62,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#Y0809C9QJ",
+   "ath": 18,
+   "d": "#GU02URG0C",
+   "dth": 18,
+   "dur": 96,
+   "o": 30,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#20PP2GGCU",
+   "ath": 19,
+   "d": "#LGYPCYP08",
+   "dth": 19,
+   "dur": 149,
+   "o": 31,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#P08LVGR0U",
+   "ath": 19,
+   "d": "#P98J9LQGY",
+   "dth": 19,
+   "dur": 114,
+   "o": 32,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#P08LVGR0U",
+   "ath": 19,
+   "d": "#8VQ9GCCRC",
+   "dth": 19,
+   "dur": 105,
+   "o": 33,
+   "p": 65,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#QJVPJP00R",
+   "ath": 17,
+   "d": "#YJGR229YY",
+   "dth": 17,
+   "dur": 97,
+   "o": 34,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 16.666666,
+  "destruction": 32.166668,
   "members": [
    {
     "name": "Engelmacher",
@@ -495,7 +561,7 @@
    }
   ],
   "name": "Alphazone",
-  "stars": 15,
+  "stars": 29,
   "tag": "#2YCUCPCC0"
  },
  "end": "20261219T215939.000Z",
