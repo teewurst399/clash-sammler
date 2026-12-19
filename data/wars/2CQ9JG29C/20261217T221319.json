@@ -835,6 +835,39 @@
    "p": 86,
    "s": 2,
    "side": "clan"
+  },
+  {
+   "a": "#LGCG0LUVJ",
+   "ath": 18,
+   "d": "#29UJPR2YC",
+   "dth": 19,
+   "dur": 170,
+   "o": 77,
+   "p": 83,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#LGCG0LUVJ",
+   "ath": 18,
+   "d": "#2PCV8Q8PP",
+   "dth": 19,
+   "dur": 154,
+   "o": 78,
+   "p": 90,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#P0QLQC2V",
+   "ath": 18,
+   "d": "#QV8LUJLQL",
+   "dth": 18,
+   "dur": 130,
+   "o": 79,
+   "p": 94,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
@@ -1028,7 +1061,7 @@
  },
  "end": "20261219T211319.000Z",
  "opponent": {
-  "destruction": 75.73333,
+  "destruction": 81.5,
   "members": [
    {
     "name": "Саян",
@@ -1212,7 +1245,7 @@
    }
   ],
   "name": "Избушка",
-  "stars": 62,
+  "stars": 66,
   "tag": "#288C2UYQ0"
  },
  "start": "20261218T211319.000Z",
