@@ -516,6 +516,28 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#G99RLV2J0",
+   "ath": 19,
+   "d": "#9CC2YGGY",
+   "dth": 19,
+   "dur": 134,
+   "o": 48,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QRVVLQUQY",
+   "ath": 19,
+   "d": "#20QCQGRJ",
+   "dth": 19,
+   "dur": 180,
+   "o": 49,
+   "p": 99,
+   "s": 1,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -739,7 +761,7 @@
  },
  "end": "20261219T212933.000Z",
  "opponent": {
-  "destruction": 80.0,
+  "destruction": 85.685715,
   "members": [
    {
     "name": "LLInLLIkiN",
@@ -953,7 +975,7 @@
    }
   ],
   "name": "沐雪樱花落",
-  "stars": 84,
+  "stars": 88,
   "tag": "#2YU0LR22U"
  },
  "start": "20261218T212933.000Z",
