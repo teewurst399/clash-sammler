@@ -1143,6 +1143,160 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#28C8QYUL2",
+   "ath": 19,
+   "d": "#LY9LU2QP",
+   "dth": 19,
+   "dur": 132,
+   "o": 105,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#28C8QYUL2",
+   "ath": 19,
+   "d": "#L80UU2VG0",
+   "dth": 19,
+   "dur": 128,
+   "o": 106,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q9J9PYP8",
+   "ath": 19,
+   "d": "#LLPJG2P9P",
+   "dth": 19,
+   "dur": 146,
+   "o": 107,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LG98JP9Y",
+   "ath": 19,
+   "d": "#LRVJGG902",
+   "dth": 19,
+   "dur": 15,
+   "o": 108,
+   "p": 6,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#LG98JP9Y",
+   "ath": 19,
+   "d": "#LG2JYG8RC",
+   "dth": 19,
+   "dur": 15,
+   "o": 109,
+   "p": 11,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#CRYYJGPJ",
+   "ath": 19,
+   "d": "#28C8QYUL2",
+   "dth": 19,
+   "dur": 21,
+   "o": 110,
+   "p": 7,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#CRYYJGPJ",
+   "ath": 19,
+   "d": "#YRRUCJ8JR",
+   "dth": 19,
+   "dur": 18,
+   "o": 111,
+   "p": 7,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#Q9J9PYP8",
+   "ath": 19,
+   "d": "#LRVJGG902",
+   "dth": 19,
+   "dur": 161,
+   "o": 112,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LL8CC9QV8",
+   "ath": 19,
+   "d": "#28C8QYUL2",
+   "dth": 19,
+   "dur": 21,
+   "o": 113,
+   "p": 5,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#98QR902CQ",
+   "ath": 19,
+   "d": "#LG2JYG8RC",
+   "dth": 19,
+   "dur": 52,
+   "o": 114,
+   "p": 52,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#LL8CC9QV8",
+   "ath": 19,
+   "d": "#YRRUCJ8JR",
+   "dth": 19,
+   "dur": 23,
+   "o": 115,
+   "p": 9,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#98QR902CQ",
+   "ath": 19,
+   "d": "#LRVJGG902",
+   "dth": 19,
+   "dur": 57,
+   "o": 116,
+   "p": 52,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#QG80PLP8Q",
+   "ath": 19,
+   "d": "#LRVJGG902",
+   "dth": 19,
+   "dur": 80,
+   "o": 117,
+   "p": 59,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#QG80PLP8Q",
+   "ath": 19,
+   "d": "#LG2JYG8RC",
+   "dth": 19,
+   "dur": 93,
+   "o": 118,
+   "p": 50,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1396,7 +1550,7 @@
  },
  "end": "20261219T190125.000Z",
  "opponent": {
-  "destruction": 96.875,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Slumdoq",
@@ -1640,7 +1794,7 @@
    }
   ],
   "name": "GÜN IŞIĞI ✨✨",
-  "stars": 115,
+  "stars": 120,
   "tag": "#2Y2RUVRV9"
  },
  "start": "20261218T190125.000Z",

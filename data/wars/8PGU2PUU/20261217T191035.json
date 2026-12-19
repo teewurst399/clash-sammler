@@ -1132,6 +1132,72 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#P29Y0LP0L",
+   "ath": 19,
+   "d": "#90Q0VCPGU",
+   "dth": 18,
+   "dur": 158,
+   "o": 104,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#P29Y0LP0L",
+   "ath": 19,
+   "d": "#CVLY2QVY",
+   "dth": 19,
+   "dur": 108,
+   "o": 105,
+   "p": 87,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#YGQUQ9U2L",
+   "ath": 19,
+   "d": "#CVLY2QVY",
+   "dth": 19,
+   "dur": 17,
+   "o": 106,
+   "p": 4,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#YGQUQ9U2L",
+   "ath": 19,
+   "d": "#8GU9GV22C",
+   "dth": 19,
+   "dur": 28,
+   "o": 107,
+   "p": 32,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#PYP08CGRL",
+   "ath": 19,
+   "d": "#CVLY2QVY",
+   "dth": 19,
+   "dur": 19,
+   "o": 108,
+   "p": 9,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#PYP08CGRL",
+   "ath": 19,
+   "d": "#URVRQ20Q",
+   "dth": 19,
+   "dur": 29,
+   "o": 109,
+   "p": 8,
+   "s": 1,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1385,7 +1451,7 @@
  },
  "end": "20261219T181035.000Z",
  "opponent": {
-  "destruction": 99.775,
+  "destruction": 100.0,
   "members": [
    {
     "name": "☆PŘįÑÇē*●•.☆",
@@ -1629,7 +1695,7 @@
    }
   ],
   "name": "سوريين",
-  "stars": 119,
+  "stars": 120,
   "tag": "#YU90JCC8"
  },
  "start": "20261218T181035.000Z",

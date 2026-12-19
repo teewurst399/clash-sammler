@@ -945,6 +945,28 @@
    "p": 5,
    "s": 1,
    "side": "clan"
+  },
+  {
+   "a": "#LCJQGQL2R",
+   "ath": 19,
+   "d": "#Y90UU0QQ",
+   "dth": 19,
+   "dur": 87,
+   "o": 87,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LCJQGQL2R",
+   "ath": 19,
+   "d": "#2JJJQVUL",
+   "dth": 19,
+   "dur": 115,
+   "o": 88,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1198,7 +1220,7 @@
  },
  "end": "20261219T201035.000Z",
  "opponent": {
-  "destruction": 77.5,
+  "destruction": 82.5,
   "members": [
    {
     "name": "Yan",
@@ -1442,7 +1464,7 @@
    }
   ],
   "name": "Legacy",
-  "stars": 93,
+  "stars": 99,
   "tag": "#2RQR02LJR"
  },
  "start": "20261218T201035.000Z",

@@ -1033,11 +1033,33 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#LVGVCP2U",
+   "ath": 19,
+   "d": "#ULCQVJG9",
+   "dth": 19,
+   "dur": 148,
+   "o": 95,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LVGVCP2U",
+   "ath": 19,
+   "d": "#QG9GYV9CV",
+   "dth": 19,
+   "dur": 120,
+   "o": 96,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 96.925,
+  "destruction": 99.475,
   "members": [
    {
     "name": "Nils^_^",
@@ -1281,7 +1303,7 @@
    }
   ],
   "name": "Northfront",
-  "stars": 112,
+  "stars": 116,
   "tag": "#2GLJCLYPU"
  },
  "end": "20261219T211435.000Z",
