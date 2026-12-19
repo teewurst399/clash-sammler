@@ -142,11 +142,33 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#GP909PPL",
+   "ath": 19,
+   "d": "#VLPPJ8CC",
+   "dth": 17,
+   "dur": 114,
+   "o": 14,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#VLPPJ8CC",
+   "ath": 17,
+   "d": "#QV2U8QPCY",
+   "dth": 18,
+   "dur": 180,
+   "o": 15,
+   "p": 57,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 27.8,
+  "destruction": 33.5,
   "members": [
    {
     "name": "Mega |V",
@@ -210,12 +232,12 @@
    }
   ],
   "name": "#Black Stone# 6",
-  "stars": 8,
+  "stars": 10,
   "tag": "#2G8ULRP8R"
  },
  "end": "20261219T192315.000Z",
  "opponent": {
-  "destruction": 50.0,
+  "destruction": 60.0,
   "members": [
    {
     "name": "iman united",
@@ -279,7 +301,7 @@
    }
   ],
   "name": "Norbert",
-  "stars": 15,
+  "stars": 18,
   "tag": "#2Q0YL22GG"
  },
  "start": "20261218T192315.000Z",
