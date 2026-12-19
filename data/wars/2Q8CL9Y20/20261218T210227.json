@@ -164,11 +164,176 @@
    "p": 92,
    "s": 1,
    "side": "gegner"
+  },
+  {
+   "a": "#GL8LYY0RG",
+   "ath": 19,
+   "d": "#LPVJY0R8P",
+   "dth": 19,
+   "dur": 127,
+   "o": 16,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#G8Y8V92YP",
+   "ath": 19,
+   "d": "#LGQ8P090L",
+   "dth": 19,
+   "dur": 167,
+   "o": 17,
+   "p": 92,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#998R9VQQ9",
+   "ath": 19,
+   "d": "#PJCPRVYP",
+   "dth": 19,
+   "dur": 138,
+   "o": 18,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8RCJY8YRV",
+   "ath": 19,
+   "d": "#RLQY9QYU",
+   "dth": 19,
+   "dur": 111,
+   "o": 19,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Q2VG8VUUU",
+   "ath": 19,
+   "d": "#22CU08RL",
+   "dth": 19,
+   "dur": 139,
+   "o": 20,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#998R9VQQ9",
+   "ath": 19,
+   "d": "#QJRGG022",
+   "dth": 19,
+   "dur": 126,
+   "o": 21,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8RCJY8YRV",
+   "ath": 19,
+   "d": "#JV0CCU2U",
+   "dth": 19,
+   "dur": 93,
+   "o": 22,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Q2VG8VUUU",
+   "ath": 19,
+   "d": "#J98VJQPL",
+   "dth": 19,
+   "dur": 163,
+   "o": 23,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YYU2UU28",
+   "ath": 19,
+   "d": "#L928QC8UV",
+   "dth": 19,
+   "dur": 167,
+   "o": 24,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q2L08RUR",
+   "ath": 19,
+   "d": "#9U0J2QRG2",
+   "dth": 19,
+   "dur": 158,
+   "o": 25,
+   "p": 77,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#L9U0VGLQ9",
+   "ath": 19,
+   "d": "#L88P92U08",
+   "dth": 19,
+   "dur": 124,
+   "o": 26,
+   "p": 85,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q2L08RUR",
+   "ath": 19,
+   "d": "#L8YCL2VP0",
+   "dth": 19,
+   "dur": 141,
+   "o": 27,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8R2CJJ9VC",
+   "ath": 19,
+   "d": "#Q0YCR88CC",
+   "dth": 19,
+   "dur": 146,
+   "o": 28,
+   "p": 89,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2J9PQVV8G",
+   "ath": 19,
+   "d": "#29QGPUY82",
+   "dth": 19,
+   "dur": 137,
+   "o": 29,
+   "p": 90,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#QYVPRP9LC",
+   "ath": 19,
+   "d": "#P080Q2RQ",
+   "dth": 19,
+   "dur": 162,
+   "o": 30,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 19.685715,
+  "destruction": 35.971428,
   "members": [
    {
     "name": "tojamane",
@@ -382,12 +547,12 @@
    }
   ],
   "name": "Obstsalat",
-  "stars": 19,
+  "stars": 35,
   "tag": "#2Q8CL9Y20"
  },
  "end": "20261220T200227.000Z",
  "opponent": {
-  "destruction": 21.942858,
+  "destruction": 41.2,
   "members": [
    {
     "name": "geopy",
@@ -601,7 +766,7 @@
    }
   ],
   "name": "I-stem",
-  "stars": 20,
+  "stars": 39,
   "tag": "#9CLY9V2R"
  },
  "start": "20261219T200227.000Z",

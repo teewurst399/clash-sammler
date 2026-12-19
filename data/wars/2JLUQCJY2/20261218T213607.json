@@ -87,11 +87,55 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#GQQYJUU0J",
+   "ath": 19,
+   "d": "#2PLQCJ0UG",
+   "dth": 19,
+   "dur": 109,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#RRVQGJY2",
+   "ath": 19,
+   "d": "#JVQCG09L",
+   "dth": 19,
+   "dur": 155,
+   "o": 10,
+   "p": 71,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#ULYVYGCV",
+   "ath": 19,
+   "d": "#CQ2GQVRV",
+   "dth": 19,
+   "dur": 117,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#ULYVYGCV",
+   "ath": 19,
+   "d": "#G8YVGJ09",
+   "dth": 19,
+   "dur": 93,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 5.714286,
   "members": [
    {
     "name": "アナーキー.Vex♠️",
@@ -305,12 +349,12 @@
    }
   ],
   "name": "WardenWalkers",
-  "stars": 0,
+  "stars": 6,
   "tag": "#2JLUQCJY2"
  },
  "end": "20261220T203607.000Z",
  "opponent": {
-  "destruction": 22.742857,
+  "destruction": 27.62857,
   "members": [
    {
     "name": "titos",
@@ -524,7 +568,7 @@
    }
   ],
   "name": "⚡⚡ BLITZ ⚡⚡",
-  "stars": 23,
+  "stars": 27,
   "tag": "#2C2Q9GJJV"
  },
  "start": "20261219T203607.000Z",
