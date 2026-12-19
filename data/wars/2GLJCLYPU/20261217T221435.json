@@ -901,6 +901,50 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#2Y0L0R0J",
+   "ath": 19,
+   "d": "#GLRG0YGLC",
+   "dth": 19,
+   "dur": 140,
+   "o": 83,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2Y0L0R0J",
+   "ath": 19,
+   "d": "#PRLPQPYJ",
+   "dth": 19,
+   "dur": 138,
+   "o": 84,
+   "p": 89,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#9PQJ0209",
+   "ath": 19,
+   "d": "#YJGR8V98",
+   "dth": 19,
+   "dur": 162,
+   "o": 85,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9PQJ0209",
+   "ath": 19,
+   "d": "#YLRRQLQ09",
+   "dth": 19,
+   "dur": 101,
+   "o": 86,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1154,7 +1198,7 @@
  },
  "end": "20261219T211435.000Z",
  "opponent": {
-  "destruction": 90.0,
+  "destruction": 99.725,
   "members": [
    {
     "name": "luc",
@@ -1398,7 +1442,7 @@
    }
   ],
   "name": "Team Winter",
-  "stars": 108,
+  "stars": 119,
   "tag": "#2LU2U00QJ"
  },
  "start": "20261218T211435.000Z",

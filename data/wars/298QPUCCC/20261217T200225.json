@@ -1121,11 +1121,44 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#80Q2220UP",
+   "ath": 18,
+   "d": "#8LY90UVJ",
+   "dth": 19,
+   "dur": 127,
+   "o": 103,
+   "p": 60,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#QVQ2CR8G2",
+   "ath": 19,
+   "d": "#80Q2220UP",
+   "dth": 18,
+   "dur": 109,
+   "o": 104,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YC0P2J9UY",
+   "ath": 19,
+   "d": "#Y2RG2RJPU",
+   "dth": 19,
+   "dur": 86,
+   "o": 105,
+   "p": 56,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 93.375,
+  "destruction": 95.875,
   "members": [
    {
     "name": "Farodyn",
@@ -1369,7 +1402,7 @@
    }
   ],
   "name": "........",
-  "stars": 110,
+  "stars": 113,
   "tag": "#298QPUCCC"
  },
  "end": "20261219T190225.000Z",
