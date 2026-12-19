@@ -901,11 +901,33 @@
    "p": 59,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#PQYVPRJJ2",
+   "ath": 19,
+   "d": "#PLQRVRP8Q",
+   "dth": 19,
+   "dur": 119,
+   "o": 83,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PQYVPRJJ2",
+   "ath": 19,
+   "d": "#YPYQGP0R",
+   "dth": 19,
+   "dur": 95,
+   "o": 84,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 79.05,
+  "destruction": 81.95,
   "members": [
    {
     "name": "FL • Kaiser",
@@ -1149,7 +1171,7 @@
    }
   ],
   "name": "Der Obstorden",
-  "stars": 89,
+  "stars": 94,
   "tag": "#2Q8QPCUCU"
  },
  "end": "20261219T185525.000Z",
