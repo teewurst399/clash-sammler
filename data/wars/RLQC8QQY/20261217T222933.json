@@ -538,11 +538,66 @@
    "p": 99,
    "s": 1,
    "side": "gegner"
+  },
+  {
+   "a": "#9CC2YGGY",
+   "ath": 19,
+   "d": "#GRYYG2J",
+   "dth": 19,
+   "dur": 140,
+   "o": 50,
+   "p": 78,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#GRYYG2J",
+   "ath": 19,
+   "d": "#G89GLQR90",
+   "dth": 13,
+   "dur": 56,
+   "o": 51,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QRVVLQUQY",
+   "ath": 19,
+   "d": "#Y9VRUCJLQ",
+   "dth": 19,
+   "dur": 113,
+   "o": 52,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#L8RCRC2G",
+   "ath": 19,
+   "d": "#QGYQJ9QP",
+   "dth": 19,
+   "dur": 153,
+   "o": 53,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#L8RCRC2G",
+   "ath": 19,
+   "d": "#QUP9VGGV0",
+   "dth": 19,
+   "dur": 138,
+   "o": 54,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 25.457144,
+  "destruction": 33.4,
   "members": [
    {
     "name": "Gsälzbrot",
@@ -756,12 +811,12 @@
    }
   ],
   "name": "headstart",
-  "stars": 26,
+  "stars": 33,
   "tag": "#RLQC8QQY"
  },
  "end": "20261219T212933.000Z",
  "opponent": {
-  "destruction": 85.685715,
+  "destruction": 91.4,
   "members": [
    {
     "name": "LLInLLIkiN",
@@ -975,7 +1030,7 @@
    }
   ],
   "name": "沐雪樱花落",
-  "stars": 88,
+  "stars": 94,
   "tag": "#2YU0LR22U"
  },
  "start": "20261218T212933.000Z",
