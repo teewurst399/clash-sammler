@@ -131,11 +131,143 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#29V9QV8LC",
+   "ath": 19,
+   "d": "#2YRGLVJ2Q",
+   "dth": 19,
+   "dur": 136,
+   "o": 13,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2C2JYYQGV",
+   "ath": 19,
+   "d": "#YRPL0RJ2",
+   "dth": 19,
+   "dur": 150,
+   "o": 14,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#29V9QV8LC",
+   "ath": 19,
+   "d": "#Q2VY2C08V",
+   "dth": 19,
+   "dur": 162,
+   "o": 15,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Q2CUUGCR2",
+   "ath": 19,
+   "d": "#LQQP298J",
+   "dth": 19,
+   "dur": 128,
+   "o": 16,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2C2JYYQGV",
+   "ath": 19,
+   "d": "#PCUR0P99",
+   "dth": 19,
+   "dur": 152,
+   "o": 17,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#898Y0Q8PU",
+   "ath": 19,
+   "d": "#2R80CYY2G",
+   "dth": 19,
+   "dur": 146,
+   "o": 18,
+   "p": 73,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2QUJVCJG8",
+   "ath": 19,
+   "d": "#90R9QUPYU",
+   "dth": 19,
+   "dur": 119,
+   "o": 19,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9R92UYRUC",
+   "ath": 19,
+   "d": "#CR998PY8",
+   "dth": 19,
+   "dur": 134,
+   "o": 20,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2QUJVCJG8",
+   "ath": 19,
+   "d": "#GQ9CGCUVV",
+   "dth": 19,
+   "dur": 180,
+   "o": 21,
+   "p": 99,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#QG8GY8QG8",
+   "ath": 19,
+   "d": "#RCRUV2YR",
+   "dth": 19,
+   "dur": 104,
+   "o": 22,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#898Y0Q8PU",
+   "ath": 19,
+   "d": "#29V9QV8LC",
+   "dth": 19,
+   "dur": 138,
+   "o": 23,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PCUR0P99",
+   "ath": 19,
+   "d": "#PY2RY2GYJ",
+   "dth": 19,
+   "dur": 180,
+   "o": 24,
+   "p": 96,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 12.0,
+  "destruction": 21.92,
   "members": [
    {
     "name": "G!B『ᴬⁿᵐᵘᵈᵉᴿᵉ』",
@@ -439,12 +571,12 @@
    }
   ],
   "name": "Get Dazed!",
-  "stars": 18,
+  "stars": 32,
   "tag": "#2JQ09R8PG"
  },
  "end": "20261220T193243.000Z",
  "opponent": {
-  "destruction": 9.78,
+  "destruction": 21.44,
   "members": [
    {
     "name": "✨ Shokoufeh ✨",
@@ -748,7 +880,7 @@
    }
   ],
   "name": "persian warrior",
-  "stars": 14,
+  "stars": 31,
   "tag": "#QGCPYV8V"
  },
  "start": "20261219T193243.000Z",

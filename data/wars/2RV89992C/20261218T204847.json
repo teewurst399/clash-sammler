@@ -1,8 +1,141 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#GGYC8CRQP",
+   "ath": 17,
+   "d": "#QPJ2RP988",
+   "dth": 17,
+   "dur": 180,
+   "o": 1,
+   "p": 92,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q02VG8QYY",
+   "ath": 19,
+   "d": "#YV8P0R09U",
+   "dth": 18,
+   "dur": 117,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#CY082UQ0",
+   "ath": 19,
+   "d": "#PGR292JRU",
+   "dth": 19,
+   "dur": 90,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9R2JP82PU",
+   "ath": 16,
+   "d": "#UV2L88J0",
+   "dth": 17,
+   "dur": 147,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9R2JP82PU",
+   "ath": 16,
+   "d": "#QPJ2RP988",
+   "dth": 17,
+   "dur": 150,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PLLQJGY9G",
+   "ath": 17,
+   "d": "#YRYQ2V8R8",
+   "dth": 17,
+   "dur": 126,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YRYQ2V8R8",
+   "ath": 17,
+   "d": "#9P9R0CUQL",
+   "dth": 19,
+   "dur": 175,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LQJC8PQ89",
+   "ath": 19,
+   "d": "#GRVQG8RLQ",
+   "dth": 19,
+   "dur": 159,
+   "o": 8,
+   "p": 94,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#208LURYQ9",
+   "ath": 19,
+   "d": "#9PQ9GPQ9P",
+   "dth": 19,
+   "dur": 100,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8GPLGPYC",
+   "ath": 18,
+   "d": "#GGRQPJRCY",
+   "dth": 18,
+   "dur": 143,
+   "o": 10,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#P0Y0RR8L0",
+   "ath": 19,
+   "d": "#GRVQG8RLQ",
+   "dth": 19,
+   "dur": 124,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#208LURYQ9",
+   "ath": 19,
+   "d": "#9JPVLPYJR",
+   "dth": 19,
+   "dur": 77,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 14.285714,
   "members": [
    {
     "name": "Dschini -L-",
@@ -216,12 +349,12 @@
    }
   ],
   "name": "FruchtLabor V",
-  "stars": 0,
+  "stars": 15,
   "tag": "#2RV89992C"
  },
  "end": "20261220T194847.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 14.285714,
   "members": [
    {
     "name": "°•●★[ ツ ]★●•°",
@@ -435,7 +568,7 @@
    }
   ],
   "name": "Дитя Атома",
-  "stars": 0,
+  "stars": 15,
   "tag": "#2J2PL9JP0"
  },
  "start": "20261219T194847.000Z",

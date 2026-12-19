@@ -186,11 +186,66 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#8GYLU9LY",
+   "ath": 19,
+   "d": "#JY2V99CR",
+   "dth": 19,
+   "dur": 165,
+   "o": 18,
+   "p": 62,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#LQRGQVUL0",
+   "ath": 19,
+   "d": "#YL8QPLLV",
+   "dth": 19,
+   "dur": 139,
+   "o": 19,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LQRGQVUL0",
+   "ath": 19,
+   "d": "#CUUYVRU",
+   "dth": 19,
+   "dur": 135,
+   "o": 20,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YC9JQUR9L",
+   "ath": 19,
+   "d": "#UPLLCGLJ",
+   "dth": 19,
+   "dur": 120,
+   "o": 21,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YC9JQUR9L",
+   "ath": 19,
+   "d": "#28GG0QLLU",
+   "dth": 19,
+   "dur": 128,
+   "o": 22,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 13.333333,
+  "destruction": 22.222221,
   "members": [
    {
     "name": "Chiko",
@@ -464,12 +519,12 @@
    }
   ],
   "name": "GermanGladiator",
-  "stars": 18,
+  "stars": 30,
   "tag": "#2Y2L0J20V"
  },
  "end": "20261220T184510.000Z",
  "opponent": {
-  "destruction": 21.222221,
+  "destruction": 22.6,
   "members": [
    {
     "name": "tommy96",
@@ -743,7 +798,7 @@
    }
   ],
   "name": "Antique Army",
-  "stars": 27,
+  "stars": 29,
   "tag": "#808P8Y0R"
  },
  "start": "20261219T184510.000Z",
