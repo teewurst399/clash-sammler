@@ -516,11 +516,44 @@
    "p": 65,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#GYQURGGG",
+   "ath": 17,
+   "d": "#LCQUQQYYR",
+   "dth": 17,
+   "dur": 100,
+   "o": 48,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8RQUG2GU",
+   "ath": 19,
+   "d": "#PCPG9CVV2",
+   "dth": 19,
+   "dur": 180,
+   "o": 49,
+   "p": 83,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#8RQUG2GU",
+   "ath": 19,
+   "d": "#R0YR28QY",
+   "dth": 16,
+   "dur": 122,
+   "o": 50,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 58.8,
+  "destruction": 64.9,
   "members": [
    {
     "name": "Eliwood",
@@ -704,12 +737,12 @@
    }
   ],
   "name": "#Black Stone# 3",
-  "stars": 51,
+  "stars": 56,
   "tag": "#2LQYPR2GQ"
  },
  "end": "20261219T185138.000Z",
  "opponent": {
-  "destruction": 86.36667,
+  "destruction": 87.53333,
   "members": [
    {
     "name": "\"ReLaXx\"",
@@ -893,7 +926,7 @@
    }
   ],
   "name": "România",
-  "stars": 72,
+  "stars": 73,
   "tag": "#28LLRVVV9"
  },
  "start": "20261218T185138.000Z",

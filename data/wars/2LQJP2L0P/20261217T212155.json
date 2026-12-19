@@ -483,11 +483,66 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#LLQ2989",
+   "ath": 16,
+   "d": "#R2YQJPGVP",
+   "dth": 16,
+   "dur": 132,
+   "o": 45,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#G8YRL8VPG",
+   "ath": 19,
+   "d": "#PJYJ80280",
+   "dth": 19,
+   "dur": 132,
+   "o": 46,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#G8YRL8VPG",
+   "ath": 19,
+   "d": "#CYQC0GJC",
+   "dth": 19,
+   "dur": 35,
+   "o": 47,
+   "p": 26,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#G8V0R0VJP",
+   "ath": 19,
+   "d": "#2Y9U8PQ22",
+   "dth": 17,
+   "dur": 115,
+   "o": 48,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#G8V0R0VJP",
+   "ath": 19,
+   "d": "#CYQC0GJC",
+   "dth": 19,
+   "dur": 46,
+   "o": 49,
+   "p": 29,
+   "s": 1,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 90.7,
+  "destruction": 95.7,
   "members": [
    {
     "name": "Rediza2",
@@ -611,12 +666,12 @@
    }
   ],
   "name": "Beta-Beeren",
-  "stars": 50,
+  "stars": 53,
   "tag": "#2LQJP2L0P"
  },
  "end": "20261219T202155.000Z",
  "opponent": {
-  "destruction": 90.0,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Monkey●D●Luffy",
@@ -740,7 +795,7 @@
    }
   ],
   "name": "OLIMP",
-  "stars": 54,
+  "stars": 60,
   "tag": "#2JGLQYQJY"
  },
  "start": "20261218T202155.000Z",
