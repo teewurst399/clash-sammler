@@ -538,11 +538,55 @@
    "p": 91,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#GRP2C0LGP",
+   "ath": 19,
+   "d": "#YP2L9V2GC",
+   "dth": 19,
+   "dur": 180,
+   "o": 50,
+   "p": 91,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#29QRLCGVP",
+   "ath": 19,
+   "d": "#QYQ88PCP",
+   "dth": 19,
+   "dur": 160,
+   "o": 51,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#V8J9JJP0",
+   "ath": 19,
+   "d": "#L2CQPCGY",
+   "dth": 19,
+   "dur": 145,
+   "o": 52,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#V8J9JJP0",
+   "ath": 19,
+   "d": "#2YV9C8PCY",
+   "dth": 19,
+   "dur": 180,
+   "o": 53,
+   "p": 81,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 46.511112,
+  "destruction": 48.733334,
   "members": [
    {
     "name": "MOZ.ART",
@@ -816,12 +860,12 @@
    }
   ],
   "name": "Firstzone",
-  "stars": 61,
+  "stars": 64,
   "tag": "#2YQQ80QGL"
  },
  "end": "20261220T190300.000Z",
  "opponent": {
-  "destruction": 47.866665,
+  "destruction": 53.91111,
   "members": [
    {
     "name": "John",
@@ -1095,7 +1139,7 @@
    }
   ],
   "name": "THE IMMORTALS",
-  "stars": 62,
+  "stars": 69,
   "tag": "#JR0UCU0C"
  },
  "start": "20261219T190300.000Z",

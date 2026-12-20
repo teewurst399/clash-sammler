@@ -637,6 +637,61 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#JV0CCU2U",
+   "ath": 19,
+   "d": "#G8Y8V92YP",
+   "dth": 19,
+   "dur": 161,
+   "o": 59,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2YCRCGQ8R",
+   "ath": 19,
+   "d": "#Q2L08RUR",
+   "dth": 19,
+   "dur": 144,
+   "o": 60,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2YCRCGQ8R",
+   "ath": 19,
+   "d": "#GYRCCJL9J",
+   "dth": 19,
+   "dur": 153,
+   "o": 61,
+   "p": 99,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#8VUYY9PU",
+   "ath": 19,
+   "d": "#QR0YPC8UR",
+   "dth": 19,
+   "dur": 179,
+   "o": 62,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8VUYY9PU",
+   "ath": 19,
+   "d": "#GYRCCJL9J",
+   "dth": 19,
+   "dur": 118,
+   "o": 63,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -860,7 +915,7 @@
  },
  "end": "20261220T200227.000Z",
  "opponent": {
-  "destruction": 58.0,
+  "destruction": 67.0,
   "members": [
    {
     "name": "geopy",
@@ -1074,7 +1129,7 @@
    }
   ],
   "name": "I-stem",
-  "stars": 56,
+  "stars": 66,
   "tag": "#9CLY9V2R"
  },
  "start": "20261219T200227.000Z",
