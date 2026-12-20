@@ -1055,11 +1055,88 @@
    "p": 86,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#CQVC9Y0Q",
+   "ath": 19,
+   "d": "#Y2RQL9GR",
+   "dth": 19,
+   "dur": 152,
+   "o": 97,
+   "p": 87,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#PYV0L8RJ",
+   "ath": 19,
+   "d": "#Q0V9QV8L",
+   "dth": 19,
+   "dur": 120,
+   "o": 98,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PYV0L8RJ",
+   "ath": 19,
+   "d": "#Y2RQL9GR",
+   "dth": 19,
+   "dur": 140,
+   "o": 99,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#VG9PPGUR",
+   "ath": 19,
+   "d": "#8Y8L2PR0Q",
+   "dth": 19,
+   "dur": 135,
+   "o": 100,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#CQVC9Y0Q",
+   "ath": 19,
+   "d": "#Q0V9QV8L",
+   "dth": 19,
+   "dur": 172,
+   "o": 101,
+   "p": 97,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#VG9PPGUR",
+   "ath": 19,
+   "d": "#PYV0L8RJ",
+   "dth": 19,
+   "dur": 143,
+   "o": 102,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9U9GUUR8P",
+   "ath": 19,
+   "d": "#Q0V9QV8L",
+   "dth": 19,
+   "dur": 131,
+   "o": 103,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 93.74286,
+  "destruction": 97.02857,
   "members": [
    {
     "name": "28",
@@ -1273,7 +1350,7 @@
    }
   ],
   "name": "Thirdzone",
-  "stars": 96,
+  "stars": 101,
   "tag": "#2GCQLVPR9"
  },
  "end": "20261220T182407.000Z",

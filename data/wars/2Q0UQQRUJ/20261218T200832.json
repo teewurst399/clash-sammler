@@ -604,6 +604,116 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#Y9PU0RCGR",
+   "ath": 19,
+   "d": "#Y8CC29GQR",
+   "dth": 19,
+   "dur": 8,
+   "o": 56,
+   "p": 11,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#Y9PU0RCGR",
+   "ath": 19,
+   "d": "#828LV98PJ",
+   "dth": 19,
+   "dur": 29,
+   "o": 57,
+   "p": 26,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#R08LJPV22",
+   "ath": 16,
+   "d": "#Y8CC29GQR",
+   "dth": 19,
+   "dur": 126,
+   "o": 58,
+   "p": 77,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#GG9QUVJRL",
+   "ath": 18,
+   "d": "#Y8CC29GQR",
+   "dth": 19,
+   "dur": 121,
+   "o": 59,
+   "p": 87,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#8VQQ0UPR",
+   "ath": 19,
+   "d": "#GLCVJJP8G",
+   "dth": 19,
+   "dur": 170,
+   "o": 60,
+   "p": 88,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#8VQQ0UPR",
+   "ath": 19,
+   "d": "#2RY9JRC9",
+   "dth": 19,
+   "dur": 176,
+   "o": 61,
+   "p": 98,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#GG9QUVJRL",
+   "ath": 18,
+   "d": "#828LV98PJ",
+   "dth": 19,
+   "dur": 121,
+   "o": 62,
+   "p": 59,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#828LV98PJ",
+   "ath": 19,
+   "d": "#208QGQY8R",
+   "dth": 19,
+   "dur": 118,
+   "o": 63,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#828LV98PJ",
+   "ath": 19,
+   "d": "#G2L9R98LL",
+   "dth": 19,
+   "dur": 147,
+   "o": 64,
+   "p": 84,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#9Q2CLJU98",
+   "ath": 19,
+   "d": "#G2L9R98LL",
+   "dth": 19,
+   "dur": 180,
+   "o": 65,
+   "p": 72,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -767,7 +877,7 @@
  },
  "end": "20261220T190832.000Z",
  "opponent": {
-  "destruction": 83.48,
+  "destruction": 97.8,
   "members": [
    {
     "name": "воид_2",
@@ -921,7 +1031,7 @@
    }
   ],
   "name": "\"СМЕНА\"",
-  "stars": 61,
+  "stars": 70,
   "tag": "#CLVYVJYU"
  },
  "start": "20261219T190832.000Z",
