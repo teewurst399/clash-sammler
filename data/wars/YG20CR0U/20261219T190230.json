@@ -98,11 +98,77 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#R9LRP8J2",
+   "ath": 19,
+   "d": "#JGC9RGU2",
+   "dth": 19,
+   "dur": 141,
+   "o": 10,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Q9U2GRGRC",
+   "ath": 19,
+   "d": "#UGCJ2VPR",
+   "dth": 19,
+   "dur": 126,
+   "o": 11,
+   "p": 77,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#Q9U2GRGRC",
+   "ath": 19,
+   "d": "#8QRRVR2",
+   "dth": 18,
+   "dur": 129,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2GY2JQ2RJ",
+   "ath": 18,
+   "d": "#UGCJ2VPR",
+   "dth": 19,
+   "dur": 153,
+   "o": 13,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#20LYY20Y0",
+   "ath": 19,
+   "d": "#L8CVRL8C",
+   "dth": 19,
+   "dur": 148,
+   "o": 14,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#20LYY20Y0",
+   "ath": 19,
+   "d": "#LRGURGV2C",
+   "dth": 19,
+   "dur": 168,
+   "o": 15,
+   "p": 89,
+   "s": 1,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 23.133333,
+  "destruction": 33.133335,
   "members": [
    {
     "name": "Clash Joni",
@@ -286,12 +352,12 @@
    }
   ],
   "name": "Gammazone",
-  "stars": 20,
+  "stars": 29,
   "tag": "#YG20CR0U"
  },
  "end": "20261221T180230.000Z",
  "opponent": {
-  "destruction": 3.3333333,
+  "destruction": 9.633333,
   "members": [
    {
     "name": "➰Fléau De Dieu➰",
@@ -475,7 +541,7 @@
    }
   ],
   "name": "pôle emploi",
-  "stars": 3,
+  "stars": 7,
   "tag": "#29LGJVG8G"
  },
  "start": "20261220T180230.000Z",
