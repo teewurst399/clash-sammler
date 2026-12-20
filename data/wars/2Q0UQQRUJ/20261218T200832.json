@@ -307,6 +307,17 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#GYUP2PRQ9",
+   "ath": 15,
+   "d": "#GCJ89QJRQ",
+   "dth": 14,
+   "dur": 180,
+   "o": 29,
+   "p": 80,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -470,7 +481,7 @@
  },
  "end": "20261220T190832.000Z",
  "opponent": {
-  "destruction": 55.96,
+  "destruction": 59.16,
   "members": [
    {
     "name": "воид_2",
@@ -624,7 +635,7 @@
    }
   ],
   "name": "\"СМЕНА\"",
-  "stars": 41,
+  "stars": 43,
   "tag": "#CLVYVJYU"
  },
  "start": "20261219T190832.000Z",
