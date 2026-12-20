@@ -692,6 +692,39 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#P0JJPG2Y2",
+   "ath": 19,
+   "d": "#Q29288RV9",
+   "dth": 19,
+   "dur": 138,
+   "o": 64,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#P0JJPG2Y2",
+   "ath": 19,
+   "d": "#Y2RQL9GR",
+   "dth": 19,
+   "dur": 130,
+   "o": 65,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#P8PL9L9PG",
+   "ath": 19,
+   "d": "#J2YQRQQ",
+   "dth": 19,
+   "dur": 146,
+   "o": 66,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -915,7 +948,7 @@
  },
  "end": "20261220T182407.000Z",
  "opponent": {
-  "destruction": 99.91428,
+  "destruction": 100.0,
   "members": [
    {
     "name": "SurabayaMan",
@@ -1129,7 +1162,7 @@
    }
   ],
   "name": "SUPERHEROS",
-  "stars": 104,
+  "stars": 105,
   "tag": "#VLQ8P8RR"
  },
  "start": "20261219T182407.000Z",
