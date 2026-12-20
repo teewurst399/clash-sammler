@@ -1088,11 +1088,33 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#8J02VRQV0",
+   "ath": 19,
+   "d": "#R8CV8YQ9",
+   "dth": 19,
+   "dur": 159,
+   "o": 100,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2QQVPPLUV",
+   "ath": 19,
+   "d": "#GQCRQYCUV",
+   "dth": 19,
+   "dur": 107,
+   "o": 101,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 67.04,
+  "destruction": 67.52,
   "members": [
    {
     "name": "COJACk3",
@@ -1396,12 +1418,12 @@
    }
   ],
   "name": "CarbonFin",
-  "stars": 85,
+  "stars": 87,
   "tag": "#22Q9VCG0"
  },
  "end": "20261220T180826.000Z",
  "opponent": {
-  "destruction": 86.16,
+  "destruction": 86.5,
   "members": [
    {
     "name": "ENO Ethan",
@@ -1705,7 +1727,7 @@
    }
   ],
   "name": "Happy Birthday",
-  "stars": 112,
+  "stars": 113,
   "tag": "#QGV2929Q"
  },
  "start": "20261219T180826.000Z",
