@@ -692,11 +692,77 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#GRJVP9Q99",
+   "ath": 17,
+   "d": "#LV9QCP0YL",
+   "dth": 18,
+   "dur": 119,
+   "o": 64,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YYR0QULVU",
+   "ath": 18,
+   "d": "#8QVUJQ900",
+   "dth": 16,
+   "dur": 110,
+   "o": 65,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GRJVP9Q99",
+   "ath": 17,
+   "d": "#GGYC8CRQP",
+   "dth": 17,
+   "dur": 116,
+   "o": 66,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GPURJ90J2",
+   "ath": 15,
+   "d": "#JR0R0LC9",
+   "dth": 16,
+   "dur": 157,
+   "o": 67,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GPURJ90J2",
+   "ath": 15,
+   "d": "#R0QCP9RC9",
+   "dth": 16,
+   "dur": 159,
+   "o": 68,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PVJLY82QJ",
+   "ath": 17,
+   "d": "#208LURYQ9",
+   "dth": 19,
+   "dur": 180,
+   "o": 69,
+   "p": 61,
+   "s": 1,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 59.25714,
+  "destruction": 64.97143,
   "members": [
    {
     "name": "Dschini -L-",
@@ -910,12 +976,12 @@
    }
   ],
   "name": "FruchtLabor V",
-  "stars": 61,
+  "stars": 67,
   "tag": "#2RV89992C"
  },
  "end": "20261220T194847.000Z",
  "opponent": {
-  "destruction": 91.42857,
+  "destruction": 100.0,
   "members": [
    {
     "name": "°•●★[ ツ ]★●•°",
@@ -1129,7 +1195,7 @@
    }
   ],
   "name": "Дитя Атома",
-  "stars": 96,
+  "stars": 105,
   "tag": "#2J2PL9JP0"
  },
  "start": "20261219T194847.000Z",

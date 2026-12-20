@@ -516,11 +516,44 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#9VLUYYJ02",
+   "ath": 19,
+   "d": "#R02CCCUJ",
+   "dth": 19,
+   "dur": 113,
+   "o": 48,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9VLUYYJ02",
+   "ath": 19,
+   "d": "#2R2RL0C2",
+   "dth": 19,
+   "dur": 112,
+   "o": 49,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Q9CCVG92",
+   "ath": 19,
+   "d": "#C99LQY80",
+   "dth": 19,
+   "dur": 115,
+   "o": 50,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 86.6,
+  "destruction": 90.0,
   "members": [
    {
     "name": "THRON",
@@ -704,12 +737,12 @@
    }
   ],
   "name": "SteinFrucht",
-  "stars": 77,
+  "stars": 81,
   "tag": "#2JU9URU2L"
  },
  "end": "20261220T192424.000Z",
  "opponent": {
-  "destruction": 53.333332,
+  "destruction": 56.666668,
   "members": [
    {
     "name": "matz001",
@@ -893,7 +926,7 @@
    }
   ],
   "name": "Ü40 - Der Clan",
-  "stars": 48,
+  "stars": 51,
   "tag": "#RGUUY"
  },
  "start": "20261219T192424.000Z",
