@@ -1,8 +1,141 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#YC0UGPYJ",
+   "ath": 19,
+   "d": "#L8P0LPCQG",
+   "dth": 19,
+   "dur": 75,
+   "o": 1,
+   "p": 77,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#Y9RV9CP0Y",
+   "ath": 17,
+   "d": "#GYCLYGYVP",
+   "dth": 17,
+   "dur": 133,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PQUYPJLQP",
+   "ath": 19,
+   "d": "#PVC202C0R",
+   "dth": 19,
+   "dur": 130,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YC0UGPYJ",
+   "ath": 19,
+   "d": "#LQ9YVU2PL",
+   "dth": 19,
+   "dur": 102,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#U0YUCQUQ",
+   "ath": 19,
+   "d": "#VLCLVCV",
+   "dth": 19,
+   "dur": 180,
+   "o": 5,
+   "p": 99,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#Y9RV9CP0Y",
+   "ath": 17,
+   "d": "#L2CCY9QQ8",
+   "dth": 17,
+   "dur": 146,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#U0YUCQUQ",
+   "ath": 19,
+   "d": "#2QVQ9Q8JG",
+   "dth": 19,
+   "dur": 178,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#C80VR8Q8",
+   "ath": 19,
+   "d": "#QJVCJY9UV",
+   "dth": 19,
+   "dur": 150,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2LPGR202",
+   "ath": 19,
+   "d": "#PULUJ98V0",
+   "dth": 19,
+   "dur": 143,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2LPGR202",
+   "ath": 19,
+   "d": "#LR0QPC0C",
+   "dth": 19,
+   "dur": 174,
+   "o": 10,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#C80VR8Q8",
+   "ath": 19,
+   "d": "#U0YUCQUQ",
+   "dth": 19,
+   "dur": 180,
+   "o": 11,
+   "p": 92,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2YV9VC022",
+   "ath": 19,
+   "d": "#CGLL8UQJ",
+   "dth": 19,
+   "dur": 175,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 17.114286,
   "members": [
    {
     "name": "Monkey D. Luffy",
@@ -216,12 +349,12 @@
    }
   ],
   "name": "Fourthzone",
-  "stars": 0,
+  "stars": 17,
   "tag": "#2GU0V2VCR"
  },
  "end": "20261221T192722.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 16.257143,
   "members": [
    {
     "name": "Flashmaker ll",
@@ -435,7 +568,7 @@
    }
   ],
   "name": "AustriaX",
-  "stars": 0,
+  "stars": 16,
   "tag": "#GG28L2G"
  },
  "start": "20261220T192722.000Z",
