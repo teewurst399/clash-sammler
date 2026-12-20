@@ -1055,11 +1055,110 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#QR022GGG",
+   "ath": 19,
+   "d": "#L9R88CU9",
+   "dth": 19,
+   "dur": 116,
+   "o": 97,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QR022GGG",
+   "ath": 19,
+   "d": "#QUJQU9RVJ",
+   "dth": 19,
+   "dur": 111,
+   "o": 98,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QV2QC9GQ2",
+   "ath": 19,
+   "d": "#G92YJQCP",
+   "dth": 19,
+   "dur": 154,
+   "o": 99,
+   "p": 97,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#PRLQJLRU",
+   "ath": 19,
+   "d": "#QCJRVLCP",
+   "dth": 19,
+   "dur": 104,
+   "o": 100,
+   "p": 75,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#PRLQJLRU",
+   "ath": 19,
+   "d": "#C80UJRGP",
+   "dth": 19,
+   "dur": 134,
+   "o": 101,
+   "p": 83,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#YU9CP9JU0",
+   "ath": 19,
+   "d": "#QCJRVLCP",
+   "dth": 19,
+   "dur": 162,
+   "o": 102,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YU9CP9JU0",
+   "ath": 19,
+   "d": "#8LGUVC02G",
+   "dth": 19,
+   "dur": 140,
+   "o": 103,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#29VPLQ0JC",
+   "ath": 19,
+   "d": "#C80V2QYQ",
+   "dth": 19,
+   "dur": 120,
+   "o": 104,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#29VPLQ0JC",
+   "ath": 19,
+   "d": "#QCR88YR0",
+   "dth": 19,
+   "dur": 96,
+   "o": 105,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 93.44444,
+  "destruction": 98.422226,
   "members": [
    {
     "name": "DΔツLion",
@@ -1333,12 +1432,12 @@
    }
   ],
   "name": "Dark Angel",
-  "stars": 122,
+  "stars": 131,
   "tag": "#2JJG9RLY8"
  },
  "end": "20261220T211900.000Z",
  "opponent": {
-  "destruction": 86.48889,
+  "destruction": 93.08889,
   "members": [
    {
     "name": "Heisenberg",
@@ -1612,7 +1711,7 @@
    }
   ],
   "name": "I BOMBER",
-  "stars": 115,
+  "stars": 123,
   "tag": "#2QVR22QG9"
  },
  "start": "20261219T211900.000Z",

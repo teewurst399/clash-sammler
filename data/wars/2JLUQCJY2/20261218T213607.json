@@ -945,6 +945,17 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#20J02CPVV",
+   "ath": 19,
+   "d": "#GJ2V9L09V",
+   "dth": 8,
+   "dur": 40,
+   "o": 87,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1168,7 +1179,7 @@
  },
  "end": "20261220T203607.000Z",
  "opponent": {
-  "destruction": 97.14286,
+  "destruction": 100.0,
   "members": [
    {
     "name": "titos",
@@ -1382,7 +1393,7 @@
    }
   ],
   "name": "⚡⚡ BLITZ ⚡⚡",
-  "stars": 102,
+  "stars": 105,
   "tag": "#2C2Q9GJJV"
  },
  "start": "20261219T203607.000Z",
