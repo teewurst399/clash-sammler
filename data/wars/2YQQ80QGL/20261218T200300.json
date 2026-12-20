@@ -956,11 +956,143 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#9LL82P00R",
+   "ath": 19,
+   "d": "#L8G9VQJ8Y",
+   "dth": 19,
+   "dur": 89,
+   "o": 88,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9LL82P00R",
+   "ath": 19,
+   "d": "#P9JR0LJ8",
+   "dth": 19,
+   "dur": 88,
+   "o": 89,
+   "p": 86,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#Y0C8YC22",
+   "ath": 19,
+   "d": "#G9GPGRQ00",
+   "dth": 19,
+   "dur": 153,
+   "o": 90,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2R989JJ98",
+   "ath": 19,
+   "d": "#CP98Q9GV",
+   "dth": 19,
+   "dur": 99,
+   "o": 91,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YQC992PL9",
+   "ath": 19,
+   "d": "#L9VCJJGUC",
+   "dth": 19,
+   "dur": 174,
+   "o": 92,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PU98R20QQ",
+   "ath": 19,
+   "d": "#LPYYY2VUL",
+   "dth": 19,
+   "dur": 101,
+   "o": 93,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PU98R20QQ",
+   "ath": 19,
+   "d": "#9R2GCULGP",
+   "dth": 19,
+   "dur": 101,
+   "o": 94,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#JR8VQU0Q",
+   "ath": 19,
+   "d": "#PCQ0RLVPJ",
+   "dth": 19,
+   "dur": 142,
+   "o": 95,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#JR8VQU0Q",
+   "ath": 19,
+   "d": "#QURJ9QCQU",
+   "dth": 19,
+   "dur": 112,
+   "o": 96,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2JGVVY8C",
+   "ath": 19,
+   "d": "#Y8C88P802",
+   "dth": 19,
+   "dur": 130,
+   "o": 97,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2JGVVY8C",
+   "ath": 19,
+   "d": "#829RR222V",
+   "dth": 19,
+   "dur": 115,
+   "o": 98,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2R989JJ98",
+   "ath": 19,
+   "d": "#9CLJQL0CL",
+   "dth": 19,
+   "dur": 180,
+   "o": 99,
+   "p": 73,
+   "s": 1,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 75.333336,
+  "destruction": 94.422226,
   "members": [
    {
     "name": "MOZ.ART",
@@ -1234,12 +1366,12 @@
    }
   ],
   "name": "Firstzone",
-  "stars": 101,
+  "stars": 124,
   "tag": "#2YQQ80QGL"
  },
  "end": "20261220T190300.000Z",
  "opponent": {
-  "destruction": 85.888885,
+  "destruction": 92.55556,
   "members": [
    {
     "name": "John",
@@ -1513,7 +1645,7 @@
    }
   ],
   "name": "THE IMMORTALS",
-  "stars": 115,
+  "stars": 124,
   "tag": "#JR0UCU0C"
  },
  "start": "20261219T190300.000Z",
