@@ -1099,11 +1099,110 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#J8G8LP0",
+   "ath": 19,
+   "d": "#PR82VLP",
+   "dth": 19,
+   "dur": 96,
+   "o": 101,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8RUU0QLJU",
+   "ath": 19,
+   "d": "#898PJPP8V",
+   "dth": 19,
+   "dur": 159,
+   "o": 102,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8RUU0QLJU",
+   "ath": 19,
+   "d": "#P9JR0LJ8",
+   "dth": 19,
+   "dur": 166,
+   "o": 103,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#898PJPP8V",
+   "ath": 19,
+   "d": "#9LL82P00R",
+   "dth": 19,
+   "dur": 132,
+   "o": 104,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#898PJPP8V",
+   "ath": 19,
+   "d": "#8U0Q2UUR",
+   "dth": 19,
+   "dur": 77,
+   "o": 105,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8R0228VYY",
+   "ath": 19,
+   "d": "#Q8Q0Y8829",
+   "dth": 19,
+   "dur": 92,
+   "o": 106,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8R0228VYY",
+   "ath": 19,
+   "d": "#2PRYG0UUJ",
+   "dth": 18,
+   "dur": 109,
+   "o": 107,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#829RR222V",
+   "ath": 19,
+   "d": "#Q82JVYLPR",
+   "dth": 17,
+   "dur": 155,
+   "o": 108,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#G9UQGL889",
+   "ath": 19,
+   "d": "#9CLJQL0CL",
+   "dth": 19,
+   "dur": 156,
+   "o": 109,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 96.64445,
+  "destruction": 100.0,
   "members": [
    {
     "name": "MOZ.ART",
@@ -1377,12 +1476,12 @@
    }
   ],
   "name": "Firstzone",
-  "stars": 127,
+  "stars": 135,
   "tag": "#2YQQ80QGL"
  },
  "end": "20261220T190300.000Z",
  "opponent": {
-  "destruction": 92.55556,
+  "destruction": 100.0,
   "members": [
    {
     "name": "John",
@@ -1656,7 +1755,7 @@
    }
   ],
   "name": "THE IMMORTALS",
-  "stars": 124,
+  "stars": 135,
   "tag": "#JR0UCU0C"
  },
  "start": "20261219T190300.000Z",
