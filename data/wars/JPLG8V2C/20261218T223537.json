@@ -802,11 +802,44 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#2PV8RRP0C",
+   "ath": 19,
+   "d": "#8JV2LVVRV",
+   "dth": 19,
+   "dur": 104,
+   "o": 74,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9URRRL2P",
+   "ath": 19,
+   "d": "#829GPLU9U",
+   "dth": 19,
+   "dur": 122,
+   "o": 75,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2PV8RRP0C",
+   "ath": 19,
+   "d": "#2CRVJQJY",
+   "dth": 19,
+   "dur": 99,
+   "o": 76,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 91.42857,
+  "destruction": 94.28571,
   "members": [
    {
     "name": "Der Checker",
@@ -1020,12 +1053,12 @@
    }
   ],
   "name": "GhostZone",
-  "stars": 96,
+  "stars": 99,
   "tag": "#JPLG8V2C"
  },
  "end": "20261220T213537.000Z",
  "opponent": {
-  "destruction": 73.0,
+  "destruction": 73.48572,
   "members": [
    {
     "name": "Сашок",
@@ -1239,7 +1272,7 @@
    }
   ],
   "name": "KIEV UA",
-  "stars": 73,
+  "stars": 75,
   "tag": "#2Y09P8RRV"
  },
  "start": "20261219T213537.000Z",

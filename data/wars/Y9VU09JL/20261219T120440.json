@@ -208,11 +208,99 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#2GY88LC8U",
+   "ath": 19,
+   "d": "#YLQJJ9UU8",
+   "dth": 19,
+   "dur": 180,
+   "o": 20,
+   "p": 95,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#R8YPCPQGJ",
+   "ath": 19,
+   "d": "#R9CQ9J0R8",
+   "dth": 17,
+   "dur": 127,
+   "o": 21,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9UGGUQ0C",
+   "ath": 19,
+   "d": "#G2LG09282",
+   "dth": 19,
+   "dur": 157,
+   "o": 22,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#R8YPCPQGJ",
+   "ath": 19,
+   "d": "#LGYRV2URL",
+   "dth": 17,
+   "dur": 118,
+   "o": 23,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9VRQ9L9J",
+   "ath": 19,
+   "d": "#2GY88LC8U",
+   "dth": 19,
+   "dur": 180,
+   "o": 24,
+   "p": 99,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#2GY88LC8U",
+   "ath": 19,
+   "d": "#YU92LVVC",
+   "dth": 19,
+   "dur": 180,
+   "o": 25,
+   "p": 98,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#GV0JGVCUP",
+   "ath": 18,
+   "d": "#QG9QV92VP",
+   "dth": 19,
+   "dur": 98,
+   "o": 26,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YLQJJ9UU8",
+   "ath": 19,
+   "d": "#GVRJUVJ02",
+   "dth": 19,
+   "dur": 100,
+   "o": 27,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 20.0,
+  "destruction": 31.4,
   "members": [
    {
     "name": "vllo",
@@ -426,12 +514,12 @@
    }
   ],
   "name": "Rising Phoenix",
-  "stars": 21,
+  "stars": 32,
   "tag": "#Y9VU09JL"
  },
  "end": "20261221T110440.000Z",
  "opponent": {
-  "destruction": 33.485714,
+  "destruction": 42.37143,
   "members": [
    {
     "name": "BIOTHERM",
@@ -645,7 +733,7 @@
    }
   ],
   "name": "白焰",
-  "stars": 33,
+  "stars": 42,
   "tag": "#2L8GP8YLP"
  },
  "start": "20261220T110440.000Z",
