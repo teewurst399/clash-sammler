@@ -153,11 +153,110 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#2RVJU9L8",
+   "ath": 19,
+   "d": "#LQLU98P2Y",
+   "dth": 19,
+   "dur": 116,
+   "o": 15,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#889CRLPL",
+   "ath": 19,
+   "d": "#YVYJRVPCG",
+   "dth": 19,
+   "dur": 139,
+   "o": 16,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#UJGJQQRV",
+   "ath": 19,
+   "d": "#LJULJ2UJ",
+   "dth": 19,
+   "dur": 172,
+   "o": 17,
+   "p": 73,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2RVJU9L8",
+   "ath": 19,
+   "d": "#CLJGV0R2",
+   "dth": 19,
+   "dur": 123,
+   "o": 18,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#U0U2J0QR",
+   "ath": 19,
+   "d": "#9GUPL9JL2",
+   "dth": 19,
+   "dur": 139,
+   "o": 19,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#UU9UCY0V",
+   "ath": 19,
+   "d": "#YU0L08UL2",
+   "dth": 19,
+   "dur": 137,
+   "o": 20,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#UCRCCCGU",
+   "ath": 19,
+   "d": "#PQ0LP0LVQ",
+   "dth": 19,
+   "dur": 144,
+   "o": 21,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#UJGJQQRV",
+   "ath": 19,
+   "d": "#CVUGRQJL",
+   "dth": 19,
+   "dur": 124,
+   "o": 22,
+   "p": 87,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#UCRCCCGU",
+   "ath": 19,
+   "d": "#YY80GYCRL",
+   "dth": 19,
+   "dur": 150,
+   "o": 23,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 30.0,
+  "destruction": 36.666668,
   "members": [
    {
     "name": "Gsälzbrot",
@@ -341,12 +440,12 @@
    }
   ],
   "name": "headstart",
-  "stars": 27,
+  "stars": 33,
   "tag": "#RLQC8QQY"
  },
  "end": "20261221T204231.000Z",
  "opponent": {
-  "destruction": 12.6,
+  "destruction": 31.6,
   "members": [
    {
     "name": "---dave 0---",
@@ -530,7 +629,7 @@
    }
   ],
   "name": "Crazy Scots",
-  "stars": 10,
+  "stars": 27,
   "tag": "#2JQVJJGG"
  },
  "start": "20261220T204231.000Z",
