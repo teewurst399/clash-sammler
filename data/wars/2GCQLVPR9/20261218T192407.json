@@ -384,11 +384,66 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#90ULR0QR",
+   "ath": 19,
+   "d": "#Q29288RV9",
+   "dth": 19,
+   "dur": 145,
+   "o": 36,
+   "p": 87,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#PVJR2UYVL",
+   "ath": 19,
+   "d": "#PY0JUUPJL",
+   "dth": 19,
+   "dur": 102,
+   "o": 37,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2RJULV2LQ",
+   "ath": 17,
+   "d": "#G2Q0PRRGV",
+   "dth": 19,
+   "dur": 180,
+   "o": 38,
+   "p": 87,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#PVJR2UYVL",
+   "ath": 19,
+   "d": "#L2JR88PC0",
+   "dth": 19,
+   "dur": 108,
+   "o": 39,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QL99UJ9",
+   "ath": 19,
+   "d": "#20Y9C2CYL",
+   "dth": 19,
+   "dur": 135,
+   "o": 40,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 18.942858,
+  "destruction": 27.142857,
   "members": [
    {
     "name": "28",
@@ -602,12 +657,12 @@
    }
   ],
   "name": "Thirdzone",
-  "stars": 17,
+  "stars": 25,
   "tag": "#2GCQLVPR9"
  },
  "end": "20261220T182407.000Z",
  "opponent": {
-  "destruction": 79.34286,
+  "destruction": 84.685715,
   "members": [
    {
     "name": "SurabayaMan",
@@ -821,7 +876,7 @@
    }
   ],
   "name": "SUPERHEROS",
-  "stars": 80,
+  "stars": 85,
   "tag": "#VLQ8P8RR"
  },
  "start": "20261219T182407.000Z",
