@@ -1110,6 +1110,94 @@
    "p": 12,
    "s": 1,
    "side": "clan"
+  },
+  {
+   "a": "#2029LQ9VP",
+   "ath": 19,
+   "d": "#22YVUY8P2",
+   "dth": 19,
+   "dur": 162,
+   "o": 102,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2029LQ9VP",
+   "ath": 19,
+   "d": "#8R0G9RY2",
+   "dth": 19,
+   "dur": 118,
+   "o": 103,
+   "p": 65,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#LUQ9YGLPP",
+   "ath": 19,
+   "d": "#8R0G9RY2",
+   "dth": 19,
+   "dur": 137,
+   "o": 104,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LUQ9YGLPP",
+   "ath": 19,
+   "d": "#9URRRL2P",
+   "dth": 19,
+   "dur": 125,
+   "o": 105,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#VY8L20J2",
+   "ath": 19,
+   "d": "#P9PJV8CQ2",
+   "dth": 19,
+   "dur": 131,
+   "o": 106,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#VY8L20J2",
+   "ath": 19,
+   "d": "#PLU0RJ0G2",
+   "dth": 19,
+   "dur": 153,
+   "o": 107,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#20VGJQ8UL",
+   "ath": 19,
+   "d": "#Q8G8V82R",
+   "dth": 19,
+   "dur": 95,
+   "o": 108,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#20VGJQ8UL",
+   "ath": 19,
+   "d": "#2YRYUVR99",
+   "dth": 19,
+   "dur": 19,
+   "o": 109,
+   "p": 4,
+   "s": 1,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1333,7 +1421,7 @@
  },
  "end": "20261220T213537.000Z",
  "opponent": {
-  "destruction": 88.171425,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Сашок",
@@ -1547,7 +1635,7 @@
    }
   ],
   "name": "KIEV UA",
-  "stars": 91,
+  "stars": 105,
   "tag": "#2Y09P8RRV"
  },
  "start": "20261219T213537.000Z",

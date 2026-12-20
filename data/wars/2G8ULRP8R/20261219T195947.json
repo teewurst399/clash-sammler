@@ -65,11 +65,44 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#GLQ0YCP20",
+   "ath": 15,
+   "d": "#G2JUQUVCP",
+   "dth": 15,
+   "dur": 180,
+   "o": 7,
+   "p": 97,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#GU9GUJPJG",
+   "ath": 14,
+   "d": "#8YQ90RGJ9",
+   "dth": 16,
+   "dur": 109,
+   "o": 8,
+   "p": 93,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#GU9GUJPJG",
+   "ath": 14,
+   "d": "#Y9U9VGQYQ",
+   "dth": 15,
+   "dur": 81,
+   "o": 9,
+   "p": 95,
+   "s": 1,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 5.0,
+  "destruction": 19.25,
   "members": [
    {
     "name": "Mega |V",
@@ -193,7 +226,7 @@
    }
   ],
   "name": "#Black Stone# 6",
-  "stars": 3,
+  "stars": 8,
   "tag": "#2G8ULRP8R"
  },
  "end": "20261221T185947.000Z",
