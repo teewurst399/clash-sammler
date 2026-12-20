@@ -241,6 +241,28 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#LV0VC99P8",
+   "ath": 18,
+   "d": "#PLLLG2YRY",
+   "dth": 19,
+   "dur": 155,
+   "o": 23,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LV0VC99P8",
+   "ath": 18,
+   "d": "#R0Y28GU8Q",
+   "dth": 18,
+   "dur": 116,
+   "o": 24,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -404,7 +426,7 @@
  },
  "end": "20261220T190832.000Z",
  "opponent": {
-  "destruction": 31.96,
+  "destruction": 39.96,
   "members": [
    {
     "name": "воид_2",
@@ -558,7 +580,7 @@
    }
   ],
   "name": "\"СМЕНА\"",
-  "stars": 23,
+  "stars": 29,
   "tag": "#CLVYVJYU"
  },
  "start": "20261219T190832.000Z",
