@@ -10,11 +10,66 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#L8CRJCY8U",
+   "ath": 19,
+   "d": "#L88CCY9G0",
+   "dth": 19,
+   "dur": 136,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8R8PP8G0J",
+   "ath": 19,
+   "d": "#20VLPQRGG",
+   "dth": 19,
+   "dur": 134,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LRY88QJY",
+   "ath": 19,
+   "d": "#2900GQRPV",
+   "dth": 19,
+   "dur": 157,
+   "o": 4,
+   "p": 88,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#LRY88QJY",
+   "ath": 19,
+   "d": "#QVRV8J9R9",
+   "dth": 19,
+   "dur": 143,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8R8PP8G0J",
+   "ath": 19,
+   "d": "#LRY88QJY",
+   "dth": 19,
+   "dur": 114,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 4.0,
+  "destruction": 16.0,
   "members": [
    {
     "name": "Herold",
@@ -168,12 +223,12 @@
    }
   ],
   "name": "German⚡️Elite™️",
-  "stars": 3,
+  "stars": 12,
   "tag": "#29RCYPYVU"
  },
  "end": "20261221T202508.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 7.52,
   "members": [
    {
     "name": "Rodrig0",
@@ -327,7 +382,7 @@
    }
   ],
   "name": "TERROR BR",
-  "stars": 0,
+  "stars": 5,
   "tag": "#PPRV2GRP"
  },
  "start": "20261220T202508.000Z",

@@ -538,11 +538,132 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#QRRL20GR",
+   "ath": 19,
+   "d": "#2U98PY20",
+   "dth": 19,
+   "dur": 96,
+   "o": 50,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LPLG0JPQP",
+   "ath": 19,
+   "d": "#22GQ8PUYP",
+   "dth": 19,
+   "dur": 164,
+   "o": 51,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LPLG0JPQP",
+   "ath": 19,
+   "d": "#29JP2ULPP",
+   "dth": 19,
+   "dur": 153,
+   "o": 52,
+   "p": 80,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#RJLVQY88",
+   "ath": 19,
+   "d": "#LRVJGG902",
+   "dth": 19,
+   "dur": 146,
+   "o": 53,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LCJU9QC",
+   "ath": 19,
+   "d": "#L9C0J0CP",
+   "dth": 19,
+   "dur": 180,
+   "o": 54,
+   "p": 97,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#229GG8LLG",
+   "ath": 19,
+   "d": "#YYPG8LPR",
+   "dth": 19,
+   "dur": 126,
+   "o": 55,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#229GG8LLG",
+   "ath": 19,
+   "d": "#J9QGYP02",
+   "dth": 19,
+   "dur": 143,
+   "o": 56,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#92JJCLVU2",
+   "ath": 19,
+   "d": "#9UYL2G28",
+   "dth": 19,
+   "dur": 180,
+   "o": 57,
+   "p": 94,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#98GG00RG",
+   "ath": 19,
+   "d": "#LL8CC9QV8",
+   "dth": 19,
+   "dur": 94,
+   "o": 58,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#98GG00RG",
+   "ath": 19,
+   "d": "#LG2JYG8RC",
+   "dth": 19,
+   "dur": 104,
+   "o": 59,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#92JJCLVU2",
+   "ath": 19,
+   "d": "#YPJC28P",
+   "dth": 19,
+   "dur": 180,
+   "o": 60,
+   "p": 96,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 17.2,
+  "destruction": 33.95,
   "members": [
    {
     "name": "PaPaPatrick",
@@ -786,7 +907,7 @@
    }
   ],
   "name": "Confusion II",
-  "stars": 20,
+  "stars": 37,
   "tag": "#2J2RY0GRL"
  },
  "end": "20261221T191626.000Z",

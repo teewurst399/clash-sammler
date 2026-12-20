@@ -461,11 +461,198 @@
    "p": 94,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#2YQR2CGJ",
+   "ath": 19,
+   "d": "#2CCYJQLYR",
+   "dth": 19,
+   "dur": 109,
+   "o": 43,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#92VCYPRU",
+   "ath": 19,
+   "d": "#L82CYVRVG",
+   "dth": 19,
+   "dur": 126,
+   "o": 44,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9YCLC98P8",
+   "ath": 19,
+   "d": "#LYLL0J9G8",
+   "dth": 19,
+   "dur": 131,
+   "o": 45,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#RJQLCY2R",
+   "ath": 19,
+   "d": "#92U2JGQ9",
+   "dth": 19,
+   "dur": 170,
+   "o": 46,
+   "p": 87,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#9YCLC98P8",
+   "ath": 19,
+   "d": "#P9PC0R99",
+   "dth": 19,
+   "dur": 109,
+   "o": 47,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#RJQLCY2R",
+   "ath": 19,
+   "d": "#QJL9L0CLR",
+   "dth": 19,
+   "dur": 180,
+   "o": 48,
+   "p": 98,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#92VCYPRU",
+   "ath": 19,
+   "d": "#2LYYCVC8R",
+   "dth": 19,
+   "dur": 134,
+   "o": 49,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PGC2Y0V8",
+   "ath": 19,
+   "d": "#YLQJVYJV0",
+   "dth": 19,
+   "dur": 112,
+   "o": 50,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LGQ2G8QL8",
+   "ath": 19,
+   "d": "#UULCYVRR",
+   "dth": 19,
+   "dur": 157,
+   "o": 51,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PGC2Y0V8",
+   "ath": 19,
+   "d": "#8PRV0Q0RU",
+   "dth": 19,
+   "dur": 119,
+   "o": 52,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q90QJVPQC",
+   "ath": 19,
+   "d": "#GRQRGYC0",
+   "dth": 19,
+   "dur": 158,
+   "o": 53,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LGQ2G8QL8",
+   "ath": 19,
+   "d": "#92U2JGQ9",
+   "dth": 19,
+   "dur": 133,
+   "o": 54,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#P9PC0R99",
+   "ath": 19,
+   "d": "#CGPV28",
+   "dth": 19,
+   "dur": 132,
+   "o": 55,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#G0YLR9JU",
+   "ath": 19,
+   "d": "#Q90QJVPQC",
+   "dth": 19,
+   "dur": 111,
+   "o": 56,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#P9PC0R99",
+   "ath": 19,
+   "d": "#2PGYPCYU2",
+   "dth": 19,
+   "dur": 177,
+   "o": 57,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Q90QJVPQC",
+   "ath": 19,
+   "d": "#9GP8R0GC",
+   "dth": 19,
+   "dur": 138,
+   "o": 58,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#G0YLR9JU",
+   "ath": 19,
+   "d": "#LGP0L2G2",
+   "dth": 19,
+   "dur": 180,
+   "o": 59,
+   "p": 98,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 26.288889,
+  "destruction": 35.177776,
   "members": [
    {
     "name": "Louis",
@@ -739,12 +926,12 @@
    }
   ],
   "name": "Pokerzone",
-  "stars": 34,
+  "stars": 46,
   "tag": "#2JPJ8J8CQ"
  },
  "end": "20261221T200313.000Z",
  "opponent": {
-  "destruction": 61.466667,
+  "destruction": 84.35555,
   "members": [
    {
     "name": "BA Gilles",
@@ -1018,7 +1205,7 @@
    }
   ],
   "name": "Belgian Army",
-  "stars": 82,
+  "stars": 112,
   "tag": "#U09LV9UR"
  },
  "start": "20261220T200313.000Z",
