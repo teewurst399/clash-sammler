@@ -791,6 +791,17 @@
    "p": 95,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#YGGL8UQUL",
+   "ath": 19,
+   "d": "#2UCPPR8Q",
+   "dth": 19,
+   "dur": 133,
+   "o": 73,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1014,7 +1025,7 @@
  },
  "end": "20261220T213537.000Z",
  "opponent": {
-  "destruction": 70.14286,
+  "destruction": 73.0,
   "members": [
    {
     "name": "Сашок",
@@ -1228,7 +1239,7 @@
    }
   ],
   "name": "KIEV UA",
-  "stars": 70,
+  "stars": 73,
   "tag": "#2Y09P8RRV"
  },
  "start": "20261219T213537.000Z",
