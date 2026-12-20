@@ -384,6 +384,61 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#9GUCLVL8Q",
+   "ath": 19,
+   "d": "#L8YQ8CQQU",
+   "dth": 19,
+   "dur": 180,
+   "o": 36,
+   "p": 60,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#YVJ292RLV",
+   "ath": 19,
+   "d": "#8R2GU0892",
+   "dth": 19,
+   "dur": 132,
+   "o": 37,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#P9JPC0CR9",
+   "ath": 19,
+   "d": "#R929PCUQ",
+   "dth": 19,
+   "dur": 113,
+   "o": 38,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YVJ292RLV",
+   "ath": 19,
+   "d": "#2U9PU0U0Q",
+   "dth": 19,
+   "dur": 111,
+   "o": 39,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#P9JPC0CR9",
+   "ath": 19,
+   "d": "#L8YQ8CQQU",
+   "dth": 19,
+   "dur": 137,
+   "o": 40,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -577,7 +632,7 @@
  },
  "end": "20261220T192424.000Z",
  "opponent": {
-  "destruction": 25.833334,
+  "destruction": 36.4,
   "members": [
    {
     "name": "matz001",
@@ -761,7 +816,7 @@
    }
   ],
   "name": "Ü40 - Der Clan",
-  "stars": 22,
+  "stars": 32,
   "tag": "#RGUUY"
  },
  "start": "20261219T192424.000Z",
