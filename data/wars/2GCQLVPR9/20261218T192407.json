@@ -1132,11 +1132,165 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#Q29288RV9",
+   "ath": 19,
+   "d": "#LVGCJQQ92",
+   "dth": 19,
+   "dur": 150,
+   "o": 104,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2UJ2JG9Y0",
+   "ath": 19,
+   "d": "#QLL22VYQC",
+   "dth": 19,
+   "dur": 39,
+   "o": 105,
+   "p": 39,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#Q29288RV9",
+   "ath": 19,
+   "d": "#QQY902YQ0",
+   "dth": 19,
+   "dur": 115,
+   "o": 106,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#80PUPCGGJ",
+   "ath": 19,
+   "d": "#Y9C088LV",
+   "dth": 19,
+   "dur": 104,
+   "o": 107,
+   "p": 62,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#2UJ2JG9Y0",
+   "ath": 19,
+   "d": "#G2Q0PRRGV",
+   "dth": 19,
+   "dur": 37,
+   "o": 108,
+   "p": 25,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#QQV88C0U2",
+   "ath": 19,
+   "d": "#QLL22VYQC",
+   "dth": 19,
+   "dur": 134,
+   "o": 109,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#80PUPCGGJ",
+   "ath": 19,
+   "d": "#9U9GUUR8P",
+   "dth": 19,
+   "dur": 114,
+   "o": 110,
+   "p": 87,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#20Y9C2CYL",
+   "ath": 19,
+   "d": "#YV8QGRCV",
+   "dth": 19,
+   "dur": 155,
+   "o": 111,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#20Y9C2CYL",
+   "ath": 19,
+   "d": "#99YC8QVCP",
+   "dth": 19,
+   "dur": 57,
+   "o": 112,
+   "p": 56,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#LC0GJL882",
+   "ath": 19,
+   "d": "#PY0JUUPJL",
+   "dth": 19,
+   "dur": 24,
+   "o": 113,
+   "p": 23,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#LC0GJL882",
+   "ath": 19,
+   "d": "#R09QGLPGY",
+   "dth": 19,
+   "dur": 26,
+   "o": 114,
+   "p": 23,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#Y8992GYPG",
+   "ath": 19,
+   "d": "#YV8QGRCV",
+   "dth": 19,
+   "dur": 131,
+   "o": 115,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Y8992GYPG",
+   "ath": 19,
+   "d": "#99YC8QVCP",
+   "dth": 19,
+   "dur": 174,
+   "o": 116,
+   "p": 86,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#VCCJVLU",
+   "ath": 19,
+   "d": "#8VJQ2LY8",
+   "dth": 19,
+   "dur": 104,
+   "o": 117,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 97.02857,
+  "destruction": 100.0,
   "members": [
    {
     "name": "28",
@@ -1350,7 +1504,7 @@
    }
   ],
   "name": "Thirdzone",
-  "stars": 101,
+  "stars": 105,
   "tag": "#2GCQLVPR9"
  },
  "end": "20261220T182407.000Z",
