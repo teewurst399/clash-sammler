@@ -1,8 +1,141 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#CL98GL8G",
+   "ath": 19,
+   "d": "#880V9JGLU",
+   "dth": 19,
+   "dur": 178,
+   "o": 1,
+   "p": 61,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#CL98GL8G",
+   "ath": 19,
+   "d": "#JGQQ2R2L",
+   "dth": 19,
+   "dur": 160,
+   "o": 2,
+   "p": 77,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#G9G2C0Y8",
+   "ath": 19,
+   "d": "#8UR2LJ8G",
+   "dth": 19,
+   "dur": 104,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#G9G2C0Y8",
+   "ath": 19,
+   "d": "#GJGPLQJJ",
+   "dth": 19,
+   "dur": 156,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GJGPLQJJ",
+   "ath": 19,
+   "d": "#VYQ88GGY",
+   "dth": 19,
+   "dur": 113,
+   "o": 5,
+   "p": 89,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#UQV2V2VC",
+   "ath": 19,
+   "d": "#2GCCYLR9P",
+   "dth": 19,
+   "dur": 101,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GJGPLQJJ",
+   "ath": 19,
+   "d": "#G9G2C0Y8",
+   "dth": 19,
+   "dur": 106,
+   "o": 7,
+   "p": 74,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#UQV2V2VC",
+   "ath": 19,
+   "d": "#G998CCYJR",
+   "dth": 19,
+   "dur": 128,
+   "o": 8,
+   "p": 91,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#8UR2LJ8G",
+   "ath": 19,
+   "d": "#G0L88VPGJ",
+   "dth": 19,
+   "dur": 131,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#29UJPR2YC",
+   "ath": 19,
+   "d": "#VYQ88GGY",
+   "dth": 19,
+   "dur": 176,
+   "o": 10,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8UR2LJ8G",
+   "ath": 19,
+   "d": "#YC99V82Q",
+   "dth": 19,
+   "dur": 131,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#29UJPR2YC",
+   "ath": 19,
+   "d": "#G9G2C0Y8",
+   "dth": 19,
+   "dur": 180,
+   "o": 12,
+   "p": 99,
+   "s": 2,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 21.48,
   "members": [
    {
     "name": "OblatensalatF2P",
@@ -156,12 +289,12 @@
    }
   ],
   "name": "KiwiKartell",
-  "stars": 0,
+  "stars": 15,
   "tag": "#2CQ9JG29C"
  },
  "end": "20261221T222838.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 15.64,
   "members": [
    {
     "name": "Ace_18",
@@ -315,7 +448,7 @@
    }
   ],
   "name": "The Terry Clan",
-  "stars": 0,
+  "stars": 10,
   "tag": "#2YPPQP9CR"
  },
  "start": "20261220T222838.000Z",
