@@ -1033,6 +1033,94 @@
    "p": 70,
    "s": 2,
    "side": "clan"
+  },
+  {
+   "a": "#QG9QV92VP",
+   "ath": 19,
+   "d": "#9VRQ9L9J",
+   "dth": 19,
+   "dur": 92,
+   "o": 95,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QC80JRLC2",
+   "ath": 19,
+   "d": "#2GLQ2GLY9",
+   "dth": 19,
+   "dur": 126,
+   "o": 96,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QC80JRLC2",
+   "ath": 19,
+   "d": "#2P2V02GC9",
+   "dth": 19,
+   "dur": 108,
+   "o": 97,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#99CGYJ9PG",
+   "ath": 18,
+   "d": "#P8URCGU9",
+   "dth": 19,
+   "dur": 174,
+   "o": 98,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#99CGYJ9PG",
+   "ath": 18,
+   "d": "#2CRP0P2Q8",
+   "dth": 19,
+   "dur": 135,
+   "o": 99,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GVRJUVJ02",
+   "ath": 19,
+   "d": "#2UCVU9YY9",
+   "dth": 19,
+   "dur": 148,
+   "o": 100,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QG9QV92VP",
+   "ath": 19,
+   "d": "#2C2PLQUGL",
+   "dth": 19,
+   "dur": 113,
+   "o": 101,
+   "p": 89,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#GVRJUVJ02",
+   "ath": 19,
+   "d": "#8PLVR82QC",
+   "dth": 19,
+   "dur": 114,
+   "o": 102,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1256,7 +1344,7 @@
  },
  "end": "20261221T110440.000Z",
  "opponent": {
-  "destruction": 95.65714,
+  "destruction": 100.0,
   "members": [
    {
     "name": "BIOTHERM",
@@ -1470,7 +1558,7 @@
    }
   ],
   "name": "白焰",
-  "stars": 97,
+  "stars": 105,
   "tag": "#2L8GP8YLP"
  },
  "start": "20261220T110440.000Z",
