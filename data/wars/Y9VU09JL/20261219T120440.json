@@ -989,6 +989,17 @@
    "p": 52,
    "s": 1,
    "side": "clan"
+  },
+  {
+   "a": "#GYRJYPYRC",
+   "ath": 19,
+   "d": "#YLQJJ9UU8",
+   "dth": 19,
+   "dur": 124,
+   "o": 91,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1212,7 +1223,7 @@
  },
  "end": "20261221T110440.000Z",
  "opponent": {
-  "destruction": 95.4,
+  "destruction": 95.542854,
   "members": [
    {
     "name": "BIOTHERM",
@@ -1426,7 +1437,7 @@
    }
   ],
   "name": "白焰",
-  "stars": 95,
+  "stars": 96,
   "tag": "#2L8GP8YLP"
  },
  "start": "20261220T110440.000Z",
