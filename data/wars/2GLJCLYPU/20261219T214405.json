@@ -1429,6 +1429,50 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#QJCRG922Q",
+   "ath": 19,
+   "d": "#2RYYPPUP",
+   "dth": 19,
+   "dur": 177,
+   "o": 131,
+   "p": 95,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#GY9R9VCC",
+   "ath": 19,
+   "d": "#GVRYC8U",
+   "dth": 19,
+   "dur": 140,
+   "o": 132,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#99880VJYV",
+   "ath": 19,
+   "d": "#8Q2L2RJ0Q",
+   "dth": 19,
+   "dur": 27,
+   "o": 133,
+   "p": 31,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#99880VJYV",
+   "ath": 19,
+   "d": "#QJCRG922Q",
+   "dth": 19,
+   "dur": 37,
+   "o": 134,
+   "p": 39,
+   "s": 1,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
@@ -1682,7 +1726,7 @@
  },
  "end": "20261221T204405.000Z",
  "opponent": {
-  "destruction": 99.9,
+  "destruction": 99.95,
   "members": [
    {
     "name": "BRICE97",
@@ -1926,7 +1970,7 @@
    }
   ],
   "name": "GRATITUD",
-  "stars": 118,
+  "stars": 119,
   "tag": "#P00U2L8Y"
  },
  "start": "20261220T204405.000Z",
