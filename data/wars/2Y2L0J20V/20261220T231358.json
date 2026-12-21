@@ -175,11 +175,66 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#20VYG2LU0",
+   "ath": 19,
+   "d": "#RJG9Q8LL",
+   "dth": 19,
+   "dur": 111,
+   "o": 17,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#P8YR28LP",
+   "ath": 19,
+   "d": "#YC9JQUR9L",
+   "dth": 19,
+   "dur": 105,
+   "o": 18,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#P8YR28LP",
+   "ath": 19,
+   "d": "#2P9C9222P",
+   "dth": 19,
+   "dur": 120,
+   "o": 19,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PU2RGQGJ",
+   "ath": 19,
+   "d": "#GJ88QJG8V",
+   "dth": 19,
+   "dur": 146,
+   "o": 20,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PU2RGQGJ",
+   "ath": 19,
+   "d": "#LLRUPPGYP",
+   "dth": 19,
+   "dur": 170,
+   "o": 21,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 20.0,
+  "destruction": 22.222221,
   "members": [
    {
     "name": "Chiko",
@@ -453,12 +508,12 @@
    }
   ],
   "name": "GermanGladiator",
-  "stars": 27,
+  "stars": 30,
   "tag": "#2Y2L0J20V"
  },
  "end": "20261222T221358.000Z",
  "opponent": {
-  "destruction": 15.555555,
+  "destruction": 24.444445,
   "members": [
    {
     "name": "JZ600",
@@ -732,7 +787,7 @@
    }
   ],
   "name": "50 Thieves",
-  "stars": 21,
+  "stars": 33,
   "tag": "#2L2JY80L2"
  },
  "start": "20261221T221358.000Z",
