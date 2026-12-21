@@ -527,11 +527,44 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#YRCGQ9GLG",
+   "ath": 19,
+   "d": "#GVR9YG2U",
+   "dth": 19,
+   "dur": 144,
+   "o": 49,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YRCGQ9GLG",
+   "ath": 19,
+   "d": "#2PUJ89R2R",
+   "dth": 19,
+   "dur": 141,
+   "o": 50,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2PUJ89R2R",
+   "ath": 19,
+   "d": "#9QLYQPP2",
+   "dth": 19,
+   "dur": 143,
+   "o": 51,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 37.77778,
+  "destruction": 42.22222,
   "members": [
    {
     "name": "xXStelioXx",
@@ -805,12 +838,12 @@
    }
   ],
   "name": "Endzone",
-  "stars": 51,
+  "stars": 57,
   "tag": "#2YPY9PLUU"
  },
  "end": "20261222T204528.000Z",
  "opponent": {
-  "destruction": 66.37778,
+  "destruction": 68.6,
   "members": [
    {
     "name": "Don Pedro",
@@ -1084,7 +1117,7 @@
    }
   ],
   "name": "The shield",
-  "stars": 85,
+  "stars": 88,
   "tag": "#20CRU9C80"
  },
  "start": "20261221T204528.000Z",
