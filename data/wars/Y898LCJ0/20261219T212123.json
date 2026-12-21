@@ -670,11 +670,33 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#88QV8PRPV",
+   "ath": 19,
+   "d": "#PLJV8CLRQ",
+   "dth": 19,
+   "dur": 127,
+   "o": 62,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LYPLRGLQ",
+   "ath": 19,
+   "d": "#QPLQ8Q2C",
+   "dth": 19,
+   "dur": 155,
+   "o": 63,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 43.288887,
+  "destruction": 45.511112,
   "members": [
    {
     "name": "Sinan |",
@@ -948,12 +970,12 @@
    }
   ],
   "name": "#Black Stone#",
-  "stars": 56,
+  "stars": 59,
   "tag": "#Y898LCJ0"
  },
  "end": "20261221T202123.000Z",
  "opponent": {
-  "destruction": 71.0,
+  "destruction": 73.22222,
   "members": [
    {
     "name": "Kopfnicker",
@@ -1227,7 +1249,7 @@
    }
   ],
   "name": "Throne_of_Gods",
-  "stars": 93,
+  "stars": 96,
   "tag": "#2JQQ8QJGP"
  },
  "start": "20261220T202123.000Z",

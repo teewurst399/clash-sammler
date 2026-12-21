@@ -615,11 +615,55 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#PJJP8U0Q0",
+   "ath": 19,
+   "d": "#PGCG2YVVY",
+   "dth": 19,
+   "dur": 110,
+   "o": 57,
+   "p": 80,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#CCPCPUG",
+   "ath": 19,
+   "d": "#820PLRYL",
+   "dth": 19,
+   "dur": 176,
+   "o": 58,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#RQPPQ08U",
+   "ath": 19,
+   "d": "#8CQLRCP2",
+   "dth": 19,
+   "dur": 174,
+   "o": 59,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#CCPCPUG",
+   "ath": 19,
+   "d": "#8C0U899GC",
+   "dth": 19,
+   "dur": 101,
+   "o": 60,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 69.977776,
+  "destruction": 76.2,
   "members": [
    {
     "name": "FL • Kaiser",
@@ -893,12 +937,12 @@
    }
   ],
   "name": "Der Obstorden",
-  "stars": 90,
+  "stars": 98,
   "tag": "#2Q8QPCUCU"
  },
  "end": "20261221T184943.000Z",
  "opponent": {
-  "destruction": 38.733334,
+  "destruction": 40.955555,
   "members": [
    {
     "name": "niebieski",
@@ -1172,7 +1216,7 @@
    }
   ],
   "name": "Polish Power Ak",
-  "stars": 47,
+  "stars": 50,
   "tag": "#P80RC2RR"
  },
  "start": "20261220T184943.000Z",

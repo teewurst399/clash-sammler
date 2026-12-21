@@ -296,11 +296,66 @@
    "p": 78,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#2LU0QY8R2",
+   "ath": 19,
+   "d": "#90YVGCPR",
+   "dth": 19,
+   "dur": 129,
+   "o": 28,
+   "p": 78,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2LV2VJVP",
+   "ath": 19,
+   "d": "#2CJGVRYR",
+   "dth": 19,
+   "dur": 89,
+   "o": 29,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2LV2VJVP",
+   "ath": 19,
+   "d": "#2LU0QY8R2",
+   "dth": 19,
+   "dur": 133,
+   "o": 30,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#RVC0980P",
+   "ath": 19,
+   "d": "#9GCRU0J",
+   "dth": 19,
+   "dur": 177,
+   "o": 31,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#RVC0980P",
+   "ath": 19,
+   "d": "#8LPLULQV",
+   "dth": 19,
+   "dur": 142,
+   "o": 32,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 51.42857,
+  "destruction": 62.857143,
   "members": [
    {
     "name": "Nocciolo",
@@ -514,12 +569,12 @@
    }
   ],
   "name": "italia.1",
-  "stars": 54,
+  "stars": 66,
   "tag": "#2VYU0CR"
  },
  "end": "20261221T215843.000Z",
  "opponent": {
-  "destruction": 16.542856,
+  "destruction": 18.77143,
   "members": [
    {
     "name": "Digital",
@@ -733,7 +788,7 @@
    }
   ],
   "name": "PORTUGAL",
-  "stars": 16,
+  "stars": 18,
   "tag": "#YCR9G2"
  },
  "start": "20261220T215843.000Z",
