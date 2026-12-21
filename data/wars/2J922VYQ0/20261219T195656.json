@@ -1264,6 +1264,149 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#CU9LQL9J",
+   "ath": 19,
+   "d": "#G8LYGQPCL",
+   "dth": 19,
+   "dur": 113,
+   "o": 116,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8LJ98PYP9",
+   "ath": 19,
+   "d": "#LPRLGQ00L",
+   "dth": 19,
+   "dur": 130,
+   "o": 117,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#G0C9L9G0V",
+   "ath": 19,
+   "d": "#2C0RRU0VQ",
+   "dth": 19,
+   "dur": 172,
+   "o": 118,
+   "p": 90,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#CU9LQL9J",
+   "ath": 19,
+   "d": "#292C2YLQ9",
+   "dth": 19,
+   "dur": 106,
+   "o": 119,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#G0C9L9G0V",
+   "ath": 19,
+   "d": "#LYR2QYVJQ",
+   "dth": 19,
+   "dur": 140,
+   "o": 120,
+   "p": 68,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#P2J9JGYRC",
+   "ath": 19,
+   "d": "#20L80R2RR",
+   "dth": 19,
+   "dur": 135,
+   "o": 121,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9PJ000UC9",
+   "ath": 19,
+   "d": "#8URVJ0QVG",
+   "dth": 19,
+   "dur": 104,
+   "o": 122,
+   "p": 75,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#P2J9JGYRC",
+   "ath": 19,
+   "d": "#2C0RRU0VQ",
+   "dth": 19,
+   "dur": 163,
+   "o": 123,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9PJ000UC9",
+   "ath": 19,
+   "d": "#LP29Y0CL",
+   "dth": 19,
+   "dur": 131,
+   "o": 124,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QJUYR9VV",
+   "ath": 19,
+   "d": "#PG09QUJ08",
+   "dth": 19,
+   "dur": 3,
+   "o": 125,
+   "p": 7,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#QJUYR9VV",
+   "ath": 19,
+   "d": "#LULCL92U9",
+   "dth": 19,
+   "dur": 4,
+   "o": 126,
+   "p": 12,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#9L8JJQRGG",
+   "ath": 19,
+   "d": "#8URVJ0QVG",
+   "dth": 19,
+   "dur": 180,
+   "o": 127,
+   "p": 96,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#9L8JJQRGG",
+   "ath": 19,
+   "d": "#LYR2QYVJQ",
+   "dth": 19,
+   "dur": 156,
+   "o": 128,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1517,7 +1660,7 @@
  },
  "end": "20261221T185656.000Z",
  "opponent": {
-  "destruction": 98.025,
+  "destruction": 99.9,
   "members": [
    {
     "name": "GMoney",
@@ -1761,7 +1904,7 @@
    }
   ],
   "name": "Army Of Mahdi",
-  "stars": 114,
+  "stars": 119,
   "tag": "#RRJUUPP9"
  },
  "start": "20261220T185656.000Z",

@@ -1572,6 +1572,94 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#Q9YYULY9G",
+   "ath": 19,
+   "d": "#RJYQR0VP",
+   "dth": 19,
+   "dur": 168,
+   "o": 144,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LCVP2VULU",
+   "ath": 19,
+   "d": "#RJYQR0VP",
+   "dth": 19,
+   "dur": 123,
+   "o": 145,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#G0GV20PUP",
+   "ath": 19,
+   "d": "#9LR8RLVPP",
+   "dth": 19,
+   "dur": 180,
+   "o": 146,
+   "p": 98,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#G0GV20PUP",
+   "ath": 19,
+   "d": "#U2VLRPJP",
+   "dth": 19,
+   "dur": 124,
+   "o": 147,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#22JPGQRLP",
+   "ath": 19,
+   "d": "#L9RG29LCL",
+   "dth": 19,
+   "dur": 128,
+   "o": 148,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#22JPGQRLP",
+   "ath": 19,
+   "d": "#CCPCPUG",
+   "dth": 19,
+   "dur": 111,
+   "o": 149,
+   "p": 83,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#2PCCY8CJ0",
+   "ath": 19,
+   "d": "#CCPCPUG",
+   "dth": 19,
+   "dur": 159,
+   "o": 150,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2UJC8J8P0",
+   "ath": 19,
+   "d": "#29PVQ9L08",
+   "dth": 19,
+   "dur": 101,
+   "o": 151,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1855,7 +1943,7 @@
  },
  "end": "20261221T184943.000Z",
  "opponent": {
-  "destruction": 99.35555,
+  "destruction": 100.0,
   "members": [
    {
     "name": "niebieski",
@@ -2129,7 +2217,7 @@
    }
   ],
   "name": "Polish Power Ak",
-  "stars": 132,
+  "stars": 135,
   "tag": "#P80RC2RR"
  },
  "start": "20261220T184943.000Z",

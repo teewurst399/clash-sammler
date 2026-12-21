@@ -1121,6 +1121,39 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#8P9VUUPGV",
+   "ath": 19,
+   "d": "#GP8JJ2QYU",
+   "dth": 18,
+   "dur": 80,
+   "o": 103,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YVGQGQP08",
+   "ath": 19,
+   "d": "#L8P0LPCQG",
+   "dth": 19,
+   "dur": 29,
+   "o": 104,
+   "p": 9,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#C280L2QJ",
+   "ath": 19,
+   "d": "#L8P0LPCQG",
+   "dth": 19,
+   "dur": 31,
+   "o": 105,
+   "p": 12,
+   "s": 1,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1344,7 +1377,7 @@
  },
  "end": "20261221T192722.000Z",
  "opponent": {
-  "destruction": 99.91428,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Flashmaker ll",
@@ -1558,7 +1591,7 @@
    }
   ],
   "name": "AustriaX",
-  "stars": 104,
+  "stars": 105,
   "tag": "#GG28L2G"
  },
  "start": "20261220T192722.000Z",
