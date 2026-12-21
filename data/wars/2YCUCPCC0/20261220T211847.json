@@ -120,11 +120,77 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#YR98Q8",
+   "ath": 19,
+   "d": "#QLRVJYG9",
+   "dth": 19,
+   "dur": 154,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8C8V0CCCG",
+   "ath": 19,
+   "d": "#YGL0GG2VP",
+   "dth": 19,
+   "dur": 180,
+   "o": 13,
+   "p": 82,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#8C8V0CCCG",
+   "ath": 19,
+   "d": "#YR98Q8",
+   "dth": 19,
+   "dur": 176,
+   "o": 14,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YR98Q8",
+   "ath": 19,
+   "d": "#GGQ8UL9GY",
+   "dth": 19,
+   "dur": 158,
+   "o": 15,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PGYYJ89Y9",
+   "ath": 19,
+   "d": "#9P9VU2URQ",
+   "dth": 19,
+   "dur": 150,
+   "o": 16,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PGYYJ89Y9",
+   "ath": 19,
+   "d": "#229PV8VQ",
+   "dth": 19,
+   "dur": 138,
+   "o": 17,
+   "p": 75,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 11.9,
   "members": [
    {
     "name": "Engelmacher",
@@ -308,12 +374,12 @@
    }
   ],
   "name": "Alphazone",
-  "stars": 0,
+  "stars": 10,
   "tag": "#2YCUCPCC0"
  },
  "end": "20261222T201847.000Z",
  "opponent": {
-  "destruction": 32.7,
+  "destruction": 39.366665,
   "members": [
    {
     "name": "HAMO",
@@ -497,7 +563,7 @@
    }
   ],
   "name": "ملوك الحرب",
-  "stars": 25,
+  "stars": 31,
   "tag": "#JPQUCYR9"
  },
  "start": "20261221T201847.000Z",
