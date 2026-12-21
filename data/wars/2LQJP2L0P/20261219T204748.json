@@ -329,11 +329,77 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#2Y9U8PQ22",
+   "ath": 17,
+   "d": "#QVJLYUGUU",
+   "dth": 18,
+   "dur": 180,
+   "o": 31,
+   "p": 82,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#2Y9U8PQ22",
+   "ath": 17,
+   "d": "#PY0GUGQUQ",
+   "dth": 19,
+   "dur": 130,
+   "o": 32,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8RQURY2GC",
+   "ath": 19,
+   "d": "#8RC02Y8UQ",
+   "dth": 19,
+   "dur": 136,
+   "o": 33,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8RQURY2GC",
+   "ath": 19,
+   "d": "#GPJGVRLVL",
+   "dth": 19,
+   "dur": 109,
+   "o": 34,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9LGLP0RVG",
+   "ath": 19,
+   "d": "#PYQGGYV",
+   "dth": 19,
+   "dur": 128,
+   "o": 35,
+   "p": 92,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#9LGLP0RVG",
+   "ath": 19,
+   "d": "#20VGGCGG9",
+   "dth": 19,
+   "dur": 85,
+   "o": 36,
+   "p": 75,
+   "s": 1,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 62.44,
+  "destruction": 66.72,
   "members": [
    {
     "name": "sa",
@@ -487,12 +553,12 @@
    }
   ],
   "name": "Beta-Beeren",
-  "stars": 47,
+  "stars": 49,
   "tag": "#2LQJP2L0P"
  },
  "end": "20261221T194748.000Z",
  "opponent": {
-  "destruction": 35.08,
+  "destruction": 49.76,
   "members": [
    {
     "name": "KNINE",
@@ -646,7 +712,7 @@
    }
   ],
   "name": "P E C A N D U",
-  "stars": 25,
+  "stars": 34,
   "tag": "#2Q2G2RJ8V"
  },
  "start": "20261220T194748.000Z",
