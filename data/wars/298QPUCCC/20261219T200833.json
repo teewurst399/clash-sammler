@@ -1506,11 +1506,154 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#LPR8JG2P2",
+   "ath": 19,
+   "d": "#GG9QC8LCJ",
+   "dth": 19,
+   "dur": 125,
+   "o": 138,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LPR8JG2P2",
+   "ath": 19,
+   "d": "#2Q899LL9",
+   "dth": 19,
+   "dur": 76,
+   "o": 139,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#22PYJPV08",
+   "ath": 19,
+   "d": "#2RPRRVJ2U",
+   "dth": 19,
+   "dur": 173,
+   "o": 140,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#22PYJPV08",
+   "ath": 19,
+   "d": "#CR0RYYYQ",
+   "dth": 19,
+   "dur": 151,
+   "o": 141,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#88UY020P",
+   "ath": 19,
+   "d": "#2YYRPJ2Q",
+   "dth": 19,
+   "dur": 174,
+   "o": 142,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YJJC808P2",
+   "ath": 19,
+   "d": "#QRQR00Y2Q",
+   "dth": 15,
+   "dur": 57,
+   "o": 143,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#88UY020P",
+   "ath": 19,
+   "d": "#8GL88V9YG",
+   "dth": 19,
+   "dur": 148,
+   "o": 144,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#J9C0CY80",
+   "ath": 19,
+   "d": "#Y898YJY",
+   "dth": 19,
+   "dur": 9,
+   "o": 145,
+   "p": 3,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#J9C0CY80",
+   "ath": 19,
+   "d": "#2VJ29PPY",
+   "dth": 19,
+   "dur": 10,
+   "o": 146,
+   "p": 2,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#2Y9CP2RRQ",
+   "ath": 19,
+   "d": "#LJ8CJ8QJ",
+   "dth": 19,
+   "dur": 180,
+   "o": 147,
+   "p": 95,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#L02YCGYY9",
+   "ath": 19,
+   "d": "#LJ8CJ8QJ",
+   "dth": 19,
+   "dur": 15,
+   "o": 148,
+   "p": 52,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#L02YCGYY9",
+   "ath": 19,
+   "d": "#L9CCUV2C8",
+   "dth": 19,
+   "dur": 12,
+   "o": 149,
+   "p": 59,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#2Y9CP2RRQ",
+   "ath": 19,
+   "d": "#L9CCUV2C8",
+   "dth": 19,
+   "dur": 153,
+   "o": 150,
+   "p": 71,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 98.04444,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Farodyn",
@@ -1784,7 +1927,7 @@
    }
   ],
   "name": "........",
-  "stars": 129,
+  "stars": 135,
   "tag": "#298QPUCCC"
  },
  "end": "20261221T190833.000Z",
@@ -2067,7 +2210,7 @@
   "tag": "#2PP2GYRGL"
  },
  "start": "20261220T190833.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 45,
  "type": "krieg"
 }

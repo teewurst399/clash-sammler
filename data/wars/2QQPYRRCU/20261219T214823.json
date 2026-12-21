@@ -1528,11 +1528,143 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#PU9VG808Q",
+   "ath": 19,
+   "d": "#PGU0PLGC0",
+   "dth": 19,
+   "dur": 180,
+   "o": 140,
+   "p": 85,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#PU9VG808Q",
+   "ath": 19,
+   "d": "#CL8JC89R",
+   "dth": 19,
+   "dur": 180,
+   "o": 141,
+   "p": 94,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#820JPL0PR",
+   "ath": 19,
+   "d": "#8QU98PCRG",
+   "dth": 19,
+   "dur": 121,
+   "o": 142,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q89CCPVR",
+   "ath": 19,
+   "d": "#PGU0PLGC0",
+   "dth": 19,
+   "dur": 180,
+   "o": 143,
+   "p": 97,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#PR8R0L29U",
+   "ath": 19,
+   "d": "#CL8JC89R",
+   "dth": 19,
+   "dur": 128,
+   "o": 144,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#90J8C9G8",
+   "ath": 19,
+   "d": "#QL8YLPJYL",
+   "dth": 19,
+   "dur": 118,
+   "o": 145,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#820JPL0PR",
+   "ath": 19,
+   "d": "#8YVPGPYUC",
+   "dth": 19,
+   "dur": 102,
+   "o": 146,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PR8R0L29U",
+   "ath": 19,
+   "d": "#PGU0PLGC0",
+   "dth": 19,
+   "dur": 126,
+   "o": 147,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GLGJCJGR0",
+   "ath": 19,
+   "d": "#PJ0QRGQ9C",
+   "dth": 19,
+   "dur": 180,
+   "o": 148,
+   "p": 54,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#Q89CCPVR",
+   "ath": 19,
+   "d": "#Q89LCU20Y",
+   "dth": 19,
+   "dur": 180,
+   "o": 149,
+   "p": 99,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#LLUCLGLV0",
+   "ath": 19,
+   "d": "#PJ0QRGQ9C",
+   "dth": 19,
+   "dur": 147,
+   "o": 150,
+   "p": 84,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#LLUCLGLV0",
+   "ath": 19,
+   "d": "#CUJVC8C9",
+   "dth": 19,
+   "dur": 13,
+   "o": 151,
+   "p": 4,
+   "s": 1,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 99.0,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Saheb",
@@ -1806,7 +1938,7 @@
    }
   ],
   "name": "Secondzone",
-  "stars": 133,
+  "stars": 135,
   "tag": "#2QQPYRRCU"
  },
  "end": "20261221T204823.000Z",

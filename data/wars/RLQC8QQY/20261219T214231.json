@@ -879,11 +879,99 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#2L08YPG8V",
+   "ath": 19,
+   "d": "#20QCQGRJ",
+   "dth": 19,
+   "dur": 153,
+   "o": 81,
+   "p": 84,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#2L08YPG8V",
+   "ath": 19,
+   "d": "#PLC9GRCQL",
+   "dth": 19,
+   "dur": 139,
+   "o": 82,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#L2L9UP9UQ",
+   "ath": 19,
+   "d": "#20QCQGRJ",
+   "dth": 19,
+   "dur": 180,
+   "o": 83,
+   "p": 64,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#L2L9UP9UQ",
+   "ath": 19,
+   "d": "#2QLJC00JG",
+   "dth": 19,
+   "dur": 180,
+   "o": 84,
+   "p": 52,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#Y9V0GLRV2",
+   "ath": 19,
+   "d": "#9G99022L",
+   "dth": 19,
+   "dur": 130,
+   "o": 85,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Y9V0GLRV2",
+   "ath": 19,
+   "d": "#JP0CYLPP",
+   "dth": 19,
+   "dur": 107,
+   "o": 86,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2PGVQV22U",
+   "ath": 19,
+   "d": "#UU9UCY0V",
+   "dth": 19,
+   "dur": 100,
+   "o": 87,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2PGVQV22U",
+   "ath": 19,
+   "d": "#UJLP9R2Y",
+   "dth": 19,
+   "dur": 125,
+   "o": 88,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 85.26667,
+  "destruction": 96.4,
   "members": [
    {
     "name": "Gsälzbrot",
@@ -1067,12 +1155,12 @@
    }
   ],
   "name": "headstart",
-  "stars": 75,
+  "stars": 86,
   "tag": "#RLQC8QQY"
  },
  "end": "20261221T204231.000Z",
  "opponent": {
-  "destruction": 97.166664,
+  "destruction": 98.5,
   "members": [
    {
     "name": "---dave 0---",
@@ -1256,7 +1344,7 @@
    }
   ],
   "name": "Crazy Scots",
-  "stars": 85,
+  "stars": 86,
   "tag": "#2JQVJJGG"
  },
  "start": "20261220T204231.000Z",

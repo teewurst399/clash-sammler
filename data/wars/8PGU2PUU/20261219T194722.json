@@ -1198,6 +1198,72 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#QJY2202PY",
+   "ath": 19,
+   "d": "#Y8PPLGC2C",
+   "dth": 19,
+   "dur": 98,
+   "o": 110,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LG0LCPG8P",
+   "ath": 19,
+   "d": "#P2PQL0JG2",
+   "dth": 19,
+   "dur": 167,
+   "o": 111,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#JQYCUURC",
+   "ath": 19,
+   "d": "#LVRR9VPV",
+   "dth": 19,
+   "dur": 141,
+   "o": 112,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LPRPGUVLC",
+   "ath": 19,
+   "d": "#LPPCUP8L9",
+   "dth": 19,
+   "dur": 158,
+   "o": 113,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LPPCUP8L9",
+   "ath": 19,
+   "d": "#GYLRCY082",
+   "dth": 19,
+   "dur": 82,
+   "o": 114,
+   "p": 78,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#LPRPGUVLC",
+   "ath": 19,
+   "d": "#RULP00R",
+   "dth": 19,
+   "dur": 118,
+   "o": 115,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1421,7 +1487,7 @@
  },
  "end": "20261221T184722.000Z",
  "opponent": {
-  "destruction": 97.62857,
+  "destruction": 98.51428,
   "members": [
    {
     "name": "lizardpete",
@@ -1635,11 +1701,11 @@
    }
   ],
   "name": "Bad Company",
-  "stars": 99,
+  "stars": 103,
   "tag": "#220YLC2QC"
  },
  "start": "20261220T184722.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 35,
  "type": "krieg"
 }

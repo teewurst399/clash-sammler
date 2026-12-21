@@ -1429,6 +1429,61 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#9GUUYQYLY",
+   "ath": 19,
+   "d": "#PG09QUJ08",
+   "dth": 19,
+   "dur": 159,
+   "o": 131,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9GUUYQYLY",
+   "ath": 19,
+   "d": "#LCLL8JRJ",
+   "dth": 19,
+   "dur": 141,
+   "o": 132,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#RP0UQYR",
+   "ath": 19,
+   "d": "#YCGR9VQR",
+   "dth": 19,
+   "dur": 116,
+   "o": 133,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#RP0UQYR",
+   "ath": 19,
+   "d": "#PG09QUJ08",
+   "dth": 19,
+   "dur": 115,
+   "o": 134,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#G9Y82J929",
+   "ath": 19,
+   "d": "#8URVJ0QVG",
+   "dth": 19,
+   "dur": 171,
+   "o": 135,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1682,7 +1737,7 @@
  },
  "end": "20261221T185656.000Z",
  "opponent": {
-  "destruction": 99.9,
+  "destruction": 100.0,
   "members": [
    {
     "name": "GMoney",
@@ -1926,11 +1981,11 @@
    }
   ],
   "name": "Army Of Mahdi",
-  "stars": 119,
+  "stars": 120,
   "tag": "#RRJUUPP9"
  },
  "start": "20261220T185656.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 40,
  "type": "krieg"
 }
