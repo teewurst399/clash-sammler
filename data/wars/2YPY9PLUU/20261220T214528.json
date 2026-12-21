@@ -296,11 +296,187 @@
    "p": 96,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#LURR922JY",
+   "ath": 19,
+   "d": "#P98QPYJG",
+   "dth": 19,
+   "dur": 105,
+   "o": 28,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GPVGLCQLP",
+   "ath": 19,
+   "d": "#P2LP9G28",
+   "dth": 19,
+   "dur": 151,
+   "o": 29,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2Y8CCJQ0",
+   "ath": 19,
+   "d": "#9082UU8Y",
+   "dth": 19,
+   "dur": 148,
+   "o": 30,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#20JGLU9PP",
+   "ath": 19,
+   "d": "#LUYV9UCPR",
+   "dth": 19,
+   "dur": 93,
+   "o": 31,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2G0J8UYL",
+   "ath": 19,
+   "d": "#8L2GJJCL",
+   "dth": 19,
+   "dur": 133,
+   "o": 32,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LLL2GPQ9",
+   "ath": 19,
+   "d": "#LURR922JY",
+   "dth": 19,
+   "dur": 175,
+   "o": 33,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GPVGLCQLP",
+   "ath": 19,
+   "d": "#LCJ8QQGVU",
+   "dth": 19,
+   "dur": 148,
+   "o": 34,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#20JGLU9PP",
+   "ath": 19,
+   "d": "#2JVGPPQJQ",
+   "dth": 19,
+   "dur": 103,
+   "o": 35,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2G0J8UYL",
+   "ath": 19,
+   "d": "#22RJYCUPU",
+   "dth": 19,
+   "dur": 169,
+   "o": 36,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#20R9YPY8Q",
+   "ath": 19,
+   "d": "#9QRV2GR",
+   "dth": 19,
+   "dur": 152,
+   "o": 37,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#UGUP0YG2",
+   "ath": 19,
+   "d": "#2G0J8UYL",
+   "dth": 19,
+   "dur": 121,
+   "o": 38,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#UGUP0YG2",
+   "ath": 19,
+   "d": "#80JYLRJUP",
+   "dth": 19,
+   "dur": 146,
+   "o": 39,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#20R9YPY8Q",
+   "ath": 19,
+   "d": "#8J08VJVLQ",
+   "dth": 19,
+   "dur": 180,
+   "o": 40,
+   "p": 99,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2G2RGJG8G",
+   "ath": 19,
+   "d": "#2Y8CCJQ0",
+   "dth": 19,
+   "dur": 180,
+   "o": 41,
+   "p": 98,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#U0RC2QGV",
+   "ath": 19,
+   "d": "#8UCU80LL8",
+   "dth": 19,
+   "dur": 139,
+   "o": 42,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#U0RC2QGV",
+   "ath": 19,
+   "d": "#U2YQUC0C",
+   "dth": 19,
+   "dur": 142,
+   "o": 43,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 11.111111,
+  "destruction": 33.333332,
   "members": [
    {
     "name": "xXStelioXx",
@@ -574,12 +750,12 @@
    }
   ],
   "name": "Endzone",
-  "stars": 15,
+  "stars": 45,
   "tag": "#2YPY9PLUU"
  },
  "end": "20261222T204528.000Z",
  "opponent": {
-  "destruction": 46.577778,
+  "destruction": 59.844444,
   "members": [
    {
     "name": "Don Pedro",
@@ -853,7 +1029,7 @@
    }
   ],
   "name": "The shield",
-  "stars": 62,
+  "stars": 78,
   "tag": "#20CRU9C80"
  },
  "start": "20261221T204528.000Z",

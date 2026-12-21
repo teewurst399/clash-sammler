@@ -516,11 +516,88 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#RY02GQ92",
+   "ath": 19,
+   "d": "#9PVQ0J9Q",
+   "dth": 19,
+   "dur": 122,
+   "o": 48,
+   "p": 95,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#RY02GQ92",
+   "ath": 19,
+   "d": "#QJLUQP0VY",
+   "dth": 19,
+   "dur": 117,
+   "o": 49,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8LPYC8R",
+   "ath": 19,
+   "d": "#9209J8R9L",
+   "dth": 19,
+   "dur": 152,
+   "o": 50,
+   "p": 95,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2QCGLCUQC",
+   "ath": 19,
+   "d": "#2V9L0G8J",
+   "dth": 19,
+   "dur": 165,
+   "o": 51,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8LPYC8R",
+   "ath": 19,
+   "d": "#JVPR08LR",
+   "dth": 19,
+   "dur": 154,
+   "o": 52,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2VU8RU00",
+   "ath": 19,
+   "d": "#GQY0U9RUU",
+   "dth": 19,
+   "dur": 161,
+   "o": 53,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Y982G9Q",
+   "ath": 19,
+   "d": "#828Y9LP29",
+   "dth": 19,
+   "dur": 150,
+   "o": 54,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 41.711113,
+  "destruction": 48.266666,
   "members": [
    {
     "name": "MOZ.ART",
@@ -794,12 +871,12 @@
    }
   ],
   "name": "Firstzone",
-  "stars": 56,
+  "stars": 64,
   "tag": "#2YQQ80QGL"
  },
  "end": "20261222T185908.000Z",
  "opponent": {
-  "destruction": 40.733334,
+  "destruction": 49.511112,
   "members": [
    {
     "name": "Andrés",
@@ -1073,7 +1150,7 @@
    }
   ],
   "name": "->Taberna 4.0<-",
-  "stars": 53,
+  "stars": 64,
   "tag": "#PV9ULPPP"
  },
  "start": "20261221T185908.000Z",
