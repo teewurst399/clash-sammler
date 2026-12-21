@@ -1044,6 +1044,94 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#2QLJ9CPP2",
+   "ath": 19,
+   "d": "#2RYYPPUP",
+   "dth": 19,
+   "dur": 180,
+   "o": 96,
+   "p": 98,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#9CY2RJ9Q",
+   "ath": 19,
+   "d": "#9GCQGPJQJ",
+   "dth": 19,
+   "dur": 147,
+   "o": 97,
+   "p": 86,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#9CY2RJ9Q",
+   "ath": 19,
+   "d": "#YLQ9VR992",
+   "dth": 19,
+   "dur": 131,
+   "o": 98,
+   "p": 83,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#22U82ULCV",
+   "ath": 19,
+   "d": "#99880VJYV",
+   "dth": 19,
+   "dur": 103,
+   "o": 99,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LRCG2YG0L",
+   "ath": 19,
+   "d": "#8QJQCYUG9",
+   "dth": 19,
+   "dur": 121,
+   "o": 100,
+   "p": 70,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2L0P0L0GL",
+   "ath": 19,
+   "d": "#2RYYPPUP",
+   "dth": 19,
+   "dur": 116,
+   "o": 101,
+   "p": 83,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2VL8P9R9U",
+   "ath": 19,
+   "d": "#YLQ9VR992",
+   "dth": 19,
+   "dur": 101,
+   "o": 102,
+   "p": 79,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2Y8GU98VY",
+   "ath": 19,
+   "d": "#YLQ9VR992",
+   "dth": 19,
+   "dur": 164,
+   "o": 103,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1297,7 +1385,7 @@
  },
  "end": "20261221T204405.000Z",
  "opponent": {
-  "destruction": 90.0,
+  "destruction": 96.05,
   "members": [
    {
     "name": "BRICE97",
@@ -1541,7 +1629,7 @@
    }
   ],
   "name": "GRATITUD",
-  "stars": 102,
+  "stars": 108,
   "tag": "#P00U2L8Y"
  },
  "start": "20261220T204405.000Z",
