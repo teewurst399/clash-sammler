@@ -978,11 +978,77 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#QJYCYYVJV",
+   "ath": 19,
+   "d": "#LVYUPYLQQ",
+   "dth": 19,
+   "dur": 143,
+   "o": 90,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QJYCYYVJV",
+   "ath": 19,
+   "d": "#82QJ2JV8R",
+   "dth": 19,
+   "dur": 143,
+   "o": 91,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2L8YCJJ2",
+   "ath": 19,
+   "d": "#LYJ00U0R9",
+   "dth": 19,
+   "dur": 180,
+   "o": 92,
+   "p": 99,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2UJ0QPV8",
+   "ath": 19,
+   "d": "#LYJ00U0R9",
+   "dth": 19,
+   "dur": 136,
+   "o": 93,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2L8YCJJ2",
+   "ath": 19,
+   "d": "#GPU2PJGVY",
+   "dth": 19,
+   "dur": 98,
+   "o": 94,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#22QJ0LPCR",
+   "ath": 19,
+   "d": "#LR8PPC2VR",
+   "dth": 19,
+   "dur": 167,
+   "o": 95,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 92.5,
+  "destruction": 97.5,
   "members": [
    {
     "name": "Winzling",
@@ -1226,12 +1292,12 @@
    }
   ],
   "name": "BrawlerBaller",
-  "stars": 111,
+  "stars": 117,
   "tag": "#2GCRL8L8L"
  },
  "end": "20261221T181325.000Z",
  "opponent": {
-  "destruction": 99.1,
+  "destruction": 100.0,
   "members": [
    {
     "name": "seni-enemi",
@@ -1475,7 +1541,7 @@
    }
   ],
   "name": "Night Warriors",
-  "stars": 119,
+  "stars": 120,
   "tag": "#2PCCRLYP"
  },
  "start": "20261220T181325.000Z",

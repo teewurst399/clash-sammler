@@ -802,11 +802,44 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#JQYCUURC",
+   "ath": 19,
+   "d": "#8PJ090VGC",
+   "dth": 19,
+   "dur": 136,
+   "o": 74,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#20J2LYL2G",
+   "ath": 19,
+   "d": "#22YQ0GLG",
+   "dth": 19,
+   "dur": 141,
+   "o": 75,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#20J2LYL2G",
+   "ath": 19,
+   "d": "#RUVVUQR0",
+   "dth": 19,
+   "dur": 180,
+   "o": 76,
+   "p": 79,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 83.22857,
+  "destruction": 85.828575,
   "members": [
    {
     "name": "Platanium",
@@ -1020,12 +1053,12 @@
    }
   ],
   "name": "Warriors!",
-  "stars": 83,
+  "stars": 86,
   "tag": "#8PGU2PUU"
  },
  "end": "20261221T184722.000Z",
  "opponent": {
-  "destruction": 85.11429,
+  "destruction": 85.2,
   "members": [
    {
     "name": "lizardpete",
@@ -1239,7 +1272,7 @@
    }
   ],
   "name": "Bad Company",
-  "stars": 84,
+  "stars": 85,
   "tag": "#220YLC2QC"
  },
  "start": "20261220T184722.000Z",

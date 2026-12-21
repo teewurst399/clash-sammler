@@ -626,11 +626,33 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#PLYCP82U",
+   "ath": 19,
+   "d": "#L2PRY8JG",
+   "dth": 19,
+   "dur": 172,
+   "o": 58,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PLYCP82U",
+   "ath": 19,
+   "d": "#YPUQV8PUY",
+   "dth": 19,
+   "dur": 24,
+   "o": 59,
+   "p": 16,
+   "s": 1,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 99.8,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Bozz⚡️Bandit",
@@ -754,7 +776,7 @@
    }
   ],
   "name": "Infructus",
-  "stars": 59,
+  "stars": 60,
   "tag": "#2QQJQ2CJP"
  },
  "end": "20261221T125146.000Z",

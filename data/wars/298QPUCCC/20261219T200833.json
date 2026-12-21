@@ -681,11 +681,77 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#2LQLLPCGC",
+   "ath": 19,
+   "d": "#29Q9Q00UR",
+   "dth": 19,
+   "dur": 151,
+   "o": 63,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8JUGYRU",
+   "ath": 19,
+   "d": "#908YLYQC",
+   "dth": 19,
+   "dur": 149,
+   "o": 64,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8JUGYRU",
+   "ath": 19,
+   "d": "#8C00UYRYP",
+   "dth": 19,
+   "dur": 147,
+   "o": 65,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2LQLLPCGC",
+   "ath": 19,
+   "d": "#PCLQJUQRP",
+   "dth": 19,
+   "dur": 156,
+   "o": 66,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2VJ29PPY",
+   "ath": 19,
+   "d": "#Q8GQQCUCG",
+   "dth": 19,
+   "dur": 109,
+   "o": 67,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QYR20JU8",
+   "ath": 19,
+   "d": "#2RPRRVJ2U",
+   "dth": 19,
+   "dur": 144,
+   "o": 68,
+   "p": 88,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 38.288887,
+  "destruction": 49.133335,
   "members": [
    {
     "name": "Farodyn",
@@ -959,12 +1025,12 @@
    }
   ],
   "name": "........",
-  "stars": 49,
+  "stars": 63,
   "tag": "#298QPUCCC"
  },
  "end": "20261221T190833.000Z",
  "opponent": {
-  "destruction": 79.977776,
+  "destruction": 80.0,
   "members": [
    {
     "name": "Salih",
@@ -1238,7 +1304,7 @@
    }
   ],
   "name": "Hoher Geheimrat",
-  "stars": 107,
+  "stars": 108,
   "tag": "#2PP2GYRGL"
  },
  "start": "20261220T190833.000Z",
