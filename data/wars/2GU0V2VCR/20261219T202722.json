@@ -1044,6 +1044,83 @@
    "p": 6,
    "s": 1,
    "side": "clan"
+  },
+  {
+   "a": "#22CLCVYCJ",
+   "ath": 19,
+   "d": "#LRVYY0CG",
+   "dth": 19,
+   "dur": 115,
+   "o": 96,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#VQYR0V9G",
+   "ath": 18,
+   "d": "#9P8LJC9RC",
+   "dth": 18,
+   "dur": 135,
+   "o": 97,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#VQYR0V9G",
+   "ath": 18,
+   "d": "#2RJ8G98YQ",
+   "dth": 17,
+   "dur": 112,
+   "o": 98,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#C280L2QJ",
+   "ath": 19,
+   "d": "#YL0RC0UJL",
+   "dth": 19,
+   "dur": 108,
+   "o": 99,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9GV0QPGC9",
+   "ath": 19,
+   "d": "#JYUC2QJC",
+   "dth": 18,
+   "dur": 110,
+   "o": 100,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9GV0QPGC9",
+   "ath": 19,
+   "d": "#2QV2YCLVG",
+   "dth": 18,
+   "dur": 125,
+   "o": 101,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#980UQ8GCG",
+   "ath": 19,
+   "d": "#Q0G0GQL2P",
+   "dth": 14,
+   "dur": 105,
+   "o": 102,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1267,7 +1344,7 @@
  },
  "end": "20261221T192722.000Z",
  "opponent": {
-  "destruction": 85.62857,
+  "destruction": 99.91428,
   "members": [
    {
     "name": "Flashmaker ll",
@@ -1481,7 +1558,7 @@
    }
   ],
   "name": "AustriaX",
-  "stars": 89,
+  "stars": 104,
   "tag": "#GG28L2G"
  },
  "start": "20261220T192722.000Z",

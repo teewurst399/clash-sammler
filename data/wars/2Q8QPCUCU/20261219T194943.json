@@ -1385,6 +1385,193 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#2RYYJV2GJ",
+   "ath": 19,
+   "d": "#28CQLUCC",
+   "dth": 19,
+   "dur": 118,
+   "o": 127,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#CGLVL09G",
+   "ath": 19,
+   "d": "#G0GV20PUP",
+   "dth": 19,
+   "dur": 124,
+   "o": 128,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2RYYJV2GJ",
+   "ath": 19,
+   "d": "#RJYQR0VP",
+   "dth": 19,
+   "dur": 157,
+   "o": 129,
+   "p": 96,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#200CQ8Q8R",
+   "ath": 19,
+   "d": "#R89R2VLG",
+   "dth": 19,
+   "dur": 121,
+   "o": 130,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QLQ8JCPY",
+   "ath": 19,
+   "d": "#J8CPGP8",
+   "dth": 19,
+   "dur": 123,
+   "o": 131,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QLQ8JCPY",
+   "ath": 19,
+   "d": "#QPPLCLYY",
+   "dth": 19,
+   "dur": 122,
+   "o": 132,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2UQ8VJYQ",
+   "ath": 19,
+   "d": "#RJYQR0VP",
+   "dth": 19,
+   "dur": 118,
+   "o": 133,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#82JCPPJ8",
+   "ath": 19,
+   "d": "#G8VVCUV",
+   "dth": 19,
+   "dur": 122,
+   "o": 134,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9GJ9YRYYJ",
+   "ath": 19,
+   "d": "#2PCCY8CJ0",
+   "dth": 19,
+   "dur": 143,
+   "o": 135,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#82JCPPJ8",
+   "ath": 19,
+   "d": "#JPU0YRV",
+   "dth": 19,
+   "dur": 138,
+   "o": 136,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9GJ9YRYYJ",
+   "ath": 19,
+   "d": "#9U9PLGQJ8",
+   "dth": 19,
+   "dur": 109,
+   "o": 137,
+   "p": 75,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#LYQLQ8J2J",
+   "ath": 19,
+   "d": "#2Q8P8P9J0",
+   "dth": 19,
+   "dur": 98,
+   "o": 138,
+   "p": 87,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#LYQLQ8J2J",
+   "ath": 19,
+   "d": "#29PVQ9L08",
+   "dth": 19,
+   "dur": 86,
+   "o": 139,
+   "p": 79,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#LQ9900GP",
+   "ath": 19,
+   "d": "#2Q8P8P9J0",
+   "dth": 19,
+   "dur": 112,
+   "o": 140,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LQ9900GP",
+   "ath": 19,
+   "d": "#9GJ9YRYYJ",
+   "dth": 19,
+   "dur": 140,
+   "o": 141,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9V82VJ8UL",
+   "ath": 18,
+   "d": "#YLG8VCJ9G",
+   "dth": 19,
+   "dur": 180,
+   "o": 142,
+   "p": 85,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#9V82VJ8UL",
+   "ath": 18,
+   "d": "#98J8P2U9",
+   "dth": 19,
+   "dur": 129,
+   "o": 143,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
@@ -1668,7 +1855,7 @@
  },
  "end": "20261221T184943.000Z",
  "opponent": {
-  "destruction": 97.8,
+  "destruction": 99.35555,
   "members": [
    {
     "name": "niebieski",
@@ -1942,7 +2129,7 @@
    }
   ],
   "name": "Polish Power Ak",
-  "stars": 124,
+  "stars": 132,
   "tag": "#P80RC2RR"
  },
  "start": "20261220T184943.000Z",
