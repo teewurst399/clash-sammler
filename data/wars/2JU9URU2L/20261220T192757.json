@@ -87,11 +87,121 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#UVY9PC2Y",
+   "ath": 19,
+   "d": "#9LPV8Q0L",
+   "dth": 19,
+   "dur": 117,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#RQ2YCCLJ",
+   "ath": 19,
+   "d": "#L8YQ8CQQU",
+   "dth": 19,
+   "dur": 135,
+   "o": 10,
+   "p": 81,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2YV2RGPPQ",
+   "ath": 19,
+   "d": "#2U9PU0U0Q",
+   "dth": 19,
+   "dur": 166,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#UVY9PC2Y",
+   "ath": 19,
+   "d": "#LGL899998",
+   "dth": 19,
+   "dur": 134,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2C9R2UJVL",
+   "ath": 19,
+   "d": "#8R2GU0892",
+   "dth": 19,
+   "dur": 133,
+   "o": 13,
+   "p": 63,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2YV2RGPPQ",
+   "ath": 19,
+   "d": "#222VGRV2Y",
+   "dth": 19,
+   "dur": 144,
+   "o": 14,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2C9R2UJVL",
+   "ath": 19,
+   "d": "#L8YQ8CQQU",
+   "dth": 19,
+   "dur": 174,
+   "o": 15,
+   "p": 80,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#RQ2YCCLJ",
+   "ath": 19,
+   "d": "#C99LQY80",
+   "dth": 19,
+   "dur": 148,
+   "o": 16,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#G8PG8RRVG",
+   "ath": 19,
+   "d": "#9G0U98CR0",
+   "dth": 19,
+   "dur": 147,
+   "o": 17,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#G8PG8RRVG",
+   "ath": 19,
+   "d": "#PC9URPPVV",
+   "dth": 19,
+   "dur": 139,
+   "o": 18,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 10.0,
+  "destruction": 16.666666,
   "members": [
    {
     "name": "THRON",
@@ -275,12 +385,12 @@
    }
   ],
   "name": "SteinFrucht",
-  "stars": 9,
+  "stars": 15,
   "tag": "#2JU9URU2L"
  },
  "end": "20261222T182757.000Z",
  "opponent": {
-  "destruction": 12.266666,
+  "destruction": 33.733334,
   "members": [
    {
     "name": "victor_belarus",
@@ -464,7 +574,7 @@
    }
   ],
   "name": "ZUBR of BELARUS",
-  "stars": 10,
+  "stars": 29,
   "tag": "#8UYJVQL8"
  },
  "start": "20261221T182757.000Z",

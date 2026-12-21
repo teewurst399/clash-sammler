@@ -120,11 +120,165 @@
    "p": 70,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#98899CP2P",
+   "ath": 19,
+   "d": "#2VU8RU00",
+   "dth": 19,
+   "dur": 128,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#L8JGVURP0",
+   "ath": 19,
+   "d": "#2UUGQULY",
+   "dth": 19,
+   "dur": 143,
+   "o": 13,
+   "p": 96,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#LQL02RGC8",
+   "ath": 19,
+   "d": "#2QCGLCUQC",
+   "dth": 19,
+   "dur": 170,
+   "o": 14,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YQJ208G8",
+   "ath": 19,
+   "d": "#YP2L9V2GC",
+   "dth": 19,
+   "dur": 180,
+   "o": 15,
+   "p": 94,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#RG0JUJCP",
+   "ath": 19,
+   "d": "#2UUGQULY",
+   "dth": 19,
+   "dur": 116,
+   "o": 16,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9209J8R9L",
+   "ath": 19,
+   "d": "#QQQC8PC",
+   "dth": 19,
+   "dur": 131,
+   "o": 17,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#L8JGVURP0",
+   "ath": 19,
+   "d": "#YJV9VC9PY",
+   "dth": 19,
+   "dur": 140,
+   "o": 18,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QJLUQP0VY",
+   "ath": 19,
+   "d": "#J8G8LP0",
+   "dth": 19,
+   "dur": 123,
+   "o": 19,
+   "p": 77,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#RG0JUJCP",
+   "ath": 19,
+   "d": "#98899CP2P",
+   "dth": 19,
+   "dur": 106,
+   "o": 20,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QJLUQP0VY",
+   "ath": 19,
+   "d": "#8U0Q2UUR",
+   "dth": 19,
+   "dur": 113,
+   "o": 21,
+   "p": 68,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#880VPUGUQ",
+   "ath": 19,
+   "d": "#20JQRYUP2",
+   "dth": 19,
+   "dur": 144,
+   "o": 22,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9209J8R9L",
+   "ath": 19,
+   "d": "#8LPYC8R",
+   "dth": 19,
+   "dur": 165,
+   "o": 23,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GPYJUPGU",
+   "ath": 19,
+   "d": "#RG0JUJCP",
+   "dth": 19,
+   "dur": 121,
+   "o": 24,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GPYJUPGU",
+   "ath": 19,
+   "d": "#880VPUGUQ",
+   "dth": 19,
+   "dur": 150,
+   "o": 25,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 19.222221,
+  "destruction": 32.555557,
   "members": [
    {
     "name": "MOZ.ART",
@@ -398,12 +552,12 @@
    }
   ],
   "name": "Firstzone",
-  "stars": 26,
+  "stars": 44,
   "tag": "#2YQQ80QGL"
  },
  "end": "20261222T185908.000Z",
  "opponent": {
-  "destruction": 1.5555556,
+  "destruction": 15.755555,
   "members": [
    {
     "name": "Andrés",
@@ -677,7 +831,7 @@
    }
   ],
   "name": "->Taberna 4.0<-",
-  "stars": 2,
+  "stars": 20,
   "tag": "#PV9ULPPP"
  },
  "start": "20261221T185908.000Z",
