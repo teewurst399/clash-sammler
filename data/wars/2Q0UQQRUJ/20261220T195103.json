@@ -175,11 +175,88 @@
    "p": 54,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#QJ9LP9UUR",
+   "ath": 18,
+   "d": "#Y9PU0RCGR",
+   "dth": 19,
+   "dur": 140,
+   "o": 17,
+   "p": 78,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#QJ9LP9UUR",
+   "ath": 18,
+   "d": "#GRCLGPPG",
+   "dth": 19,
+   "dur": 158,
+   "o": 18,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2RY9JRC9",
+   "ath": 19,
+   "d": "#28L92RGRC",
+   "dth": 19,
+   "dur": 134,
+   "o": 19,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2RY9JRC9",
+   "ath": 19,
+   "d": "#99UJCPG2C",
+   "dth": 19,
+   "dur": 113,
+   "o": 20,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PGQJCJY0L",
+   "ath": 15,
+   "d": "#LUGRJ9PRG",
+   "dth": 14,
+   "dur": 97,
+   "o": 21,
+   "p": 85,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#PGQJCJY0L",
+   "ath": 15,
+   "d": "#VPGQY",
+   "dth": 14,
+   "dur": 97,
+   "o": 22,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#R08LJPV22",
+   "ath": 16,
+   "d": "#LJRV9RCQ8",
+   "dth": 17,
+   "dur": 83,
+   "o": 23,
+   "p": 68,
+   "s": 1,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 16.0,
+  "destruction": 34.12,
   "members": [
    {
     "name": "Brooly",
@@ -333,12 +410,12 @@
    }
   ],
   "name": "Sigmazone",
-  "stars": 12,
+  "stars": 24,
   "tag": "#2Q0UQQRUJ"
  },
  "end": "20261222T185103.000Z",
  "opponent": {
-  "destruction": 43.12,
+  "destruction": 50.24,
   "members": [
    {
     "name": "JMac",
@@ -492,7 +569,7 @@
    }
   ],
   "name": "lalalalaal",
-  "stars": 32,
+  "stars": 37,
   "tag": "#2GR98GGP2"
  },
  "start": "20261221T185103.000Z",

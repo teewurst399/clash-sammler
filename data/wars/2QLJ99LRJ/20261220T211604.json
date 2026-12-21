@@ -10,6 +10,61 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#Y90LUQJ20",
+   "ath": 17,
+   "d": "#LRJJQU0Q9",
+   "dth": 19,
+   "dur": 88,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#L2YGGP8GG",
+   "ath": 14,
+   "d": "#QUQGLVJ2J",
+   "dth": 17,
+   "dur": 115,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#L2YGGP8GG",
+   "ath": 14,
+   "d": "#22Y0V0GJP",
+   "dth": 14,
+   "dur": 154,
+   "o": 4,
+   "p": 82,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#R09C2Q9YJ",
+   "ath": 6,
+   "d": "#QCJ090QRJ",
+   "dth": 7,
+   "dur": 165,
+   "o": 5,
+   "p": 85,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#R09C2Q9YJ",
+   "ath": 6,
+   "d": "#QJV8QQ0UC",
+   "dth": 8,
+   "dur": 123,
+   "o": 6,
+   "p": 64,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -173,7 +228,7 @@
  },
  "end": "20261222T201604.000Z",
  "opponent": {
-  "destruction": 4.0,
+  "destruction": 21.24,
   "members": [
    {
     "name": "Elly",
@@ -327,7 +382,7 @@
    }
   ],
   "name": "Chilled",
-  "stars": 3,
+  "stars": 15,
   "tag": "#2L2C8VR89"
  },
  "start": "20261221T201604.000Z",
