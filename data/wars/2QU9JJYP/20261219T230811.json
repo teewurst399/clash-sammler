@@ -439,11 +439,55 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#2989R0R82",
+   "ath": 19,
+   "d": "#PG822RCR",
+   "dth": 19,
+   "dur": 144,
+   "o": 41,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2JJL89U0R",
+   "ath": 19,
+   "d": "#2082CUU8R",
+   "dth": 19,
+   "dur": 137,
+   "o": 42,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q28UPJ0YU",
+   "ath": 19,
+   "d": "#LV2QC0C2",
+   "dth": 19,
+   "dur": 147,
+   "o": 43,
+   "p": 85,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q28UPJ0YU",
+   "ath": 19,
+   "d": "#PVVYJLL9",
+   "dth": 19,
+   "dur": 156,
+   "o": 44,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 66.666664,
+  "destruction": 70.0,
   "members": [
    {
     "name": "Louis Vuitton",
@@ -627,12 +671,12 @@
    }
   ],
   "name": "Confusion",
-  "stars": 60,
+  "stars": 63,
   "tag": "#2QU9JJYP"
  },
  "end": "20261221T220811.000Z",
  "opponent": {
-  "destruction": 57.966667,
+  "destruction": 64.73333,
   "members": [
    {
     "name": "Sgt.Jok3r",
@@ -816,7 +860,7 @@
    }
   ],
   "name": "SRG GAMING I",
-  "stars": 49,
+  "stars": 54,
   "tag": "#28Y2U099L"
  },
  "start": "20261220T220811.000Z",

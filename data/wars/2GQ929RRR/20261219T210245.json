@@ -1165,11 +1165,55 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#22GG00QYJ",
+   "ath": 19,
+   "d": "#YJ8RLRJV",
+   "dth": 19,
+   "dur": 119,
+   "o": 107,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#22GG00QYJ",
+   "ath": 19,
+   "d": "#2QVP0G08",
+   "dth": 19,
+   "dur": 122,
+   "o": 108,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#JY28C8QL",
+   "ath": 19,
+   "d": "#RYPPGQGC",
+   "dth": 19,
+   "dur": 128,
+   "o": 109,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#JY28C8QL",
+   "ath": 19,
+   "d": "#YVLLGVYQQ",
+   "dth": 19,
+   "dur": 100,
+   "o": 110,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 99.1,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Agent Hulk",
@@ -1413,7 +1457,7 @@
    }
   ],
   "name": "FruchtLabor II",
-  "stars": 117,
+  "stars": 120,
   "tag": "#2GQ929RRR"
  },
  "end": "20261221T200245.000Z",

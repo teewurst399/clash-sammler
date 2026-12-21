@@ -681,11 +681,44 @@
    "p": 85,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#GUJ0LP",
+   "ath": 19,
+   "d": "#QGQ2JCYL2",
+   "dth": 19,
+   "dur": 153,
+   "o": 63,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GUJ0LP",
+   "ath": 19,
+   "d": "#Y982GJ822",
+   "dth": 19,
+   "dur": 156,
+   "o": 64,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LCCGP09GQ",
+   "ath": 19,
+   "d": "#LPRLGQ00L",
+   "dth": 19,
+   "dur": 168,
+   "o": 65,
+   "p": 80,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 50.0,
+  "destruction": 55.0,
   "members": [
    {
     "name": "EG⚡️KING",
@@ -929,12 +962,12 @@
    }
   ],
   "name": "Get Cooked!",
-  "stars": 60,
+  "stars": 66,
   "tag": "#2J922VYQ0"
  },
  "end": "20261221T185656.000Z",
  "opponent": {
-  "destruction": 77.95,
+  "destruction": 79.95,
   "members": [
    {
     "name": "GMoney",
@@ -1178,7 +1211,7 @@
    }
   ],
   "name": "Army Of Mahdi",
-  "stars": 87,
+  "stars": 89,
   "tag": "#RRJUUPP9"
  },
  "start": "20261220T185656.000Z",
