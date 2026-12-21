@@ -21,6 +21,28 @@
    "p": 61,
    "s": 1,
    "side": "clan"
+  },
+  {
+   "a": "#R0VPR2LJR",
+   "ath": 14,
+   "d": "#QLJPQJC2G",
+   "dth": 14,
+   "dur": 120,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#22PP8R9LJ",
+   "ath": 16,
+   "d": "#Q8RC2J8Q8",
+   "dth": 16,
+   "dur": 88,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -94,7 +116,7 @@
  },
  "end": "20261221T203845.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 20.0,
   "members": [
    {
     "name": "call me god",
@@ -158,7 +180,7 @@
    }
   ],
   "name": "INDIAN LEADERS",
-  "stars": 0,
+  "stars": 6,
   "tag": "#R29J0VYY"
  },
  "start": "20261220T203845.000Z",

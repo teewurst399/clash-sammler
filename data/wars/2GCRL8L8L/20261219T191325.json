@@ -868,6 +868,28 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#LG22L289",
+   "ath": 19,
+   "d": "#UJVRRV99",
+   "dth": 19,
+   "dur": 172,
+   "o": 80,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LG22L289",
+   "ath": 19,
+   "d": "#PL8LCYQVY",
+   "dth": 19,
+   "dur": 127,
+   "o": 81,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1121,7 +1143,7 @@
  },
  "end": "20261221T181325.000Z",
  "opponent": {
-  "destruction": 83.775,
+  "destruction": 86.5,
   "members": [
    {
     "name": "seni-enemi",
@@ -1365,7 +1387,7 @@
    }
   ],
   "name": "Night Warriors",
-  "stars": 97,
+  "stars": 101,
   "tag": "#2PCCRLYP"
  },
  "start": "20261220T181325.000Z",

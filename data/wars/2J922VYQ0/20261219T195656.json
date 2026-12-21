@@ -384,6 +384,83 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#2PC902R9U",
+   "ath": 19,
+   "d": "#J2CL99R2",
+   "dth": 19,
+   "dur": 160,
+   "o": 36,
+   "p": 65,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#PYYG89G9C",
+   "ath": 19,
+   "d": "#8U008CQCJ",
+   "dth": 19,
+   "dur": 180,
+   "o": 37,
+   "p": 78,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#8GJG9V8U9",
+   "ath": 19,
+   "d": "#8VRPGQCL",
+   "dth": 19,
+   "dur": 144,
+   "o": 38,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PYYG89G9C",
+   "ath": 19,
+   "d": "#YGYLRVRL",
+   "dth": 19,
+   "dur": 155,
+   "o": 39,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8GJG9V8U9",
+   "ath": 19,
+   "d": "#CPUP0L9P",
+   "dth": 19,
+   "dur": 180,
+   "o": 40,
+   "p": 99,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#9CQVLV0U8",
+   "ath": 19,
+   "d": "#J2CL99R2",
+   "dth": 19,
+   "dur": 153,
+   "o": 41,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#28LGJLCYV",
+   "ath": 19,
+   "d": "#QG8CP09L",
+   "dth": 19,
+   "dur": 155,
+   "o": 42,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -637,7 +714,7 @@
  },
  "end": "20261221T185656.000Z",
  "opponent": {
-  "destruction": 29.125,
+  "destruction": 39.45,
   "members": [
    {
     "name": "GMoney",
@@ -881,7 +958,7 @@
    }
   ],
   "name": "Army Of Mahdi",
-  "stars": 32,
+  "stars": 44,
   "tag": "#RRJUUPP9"
  },
  "start": "20261220T185656.000Z",
