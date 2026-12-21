@@ -1143,11 +1143,121 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#9CLJVLUP8",
+   "ath": 19,
+   "d": "#Q9Q29C9UQ",
+   "dth": 19,
+   "dur": 148,
+   "o": 105,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9GYVGLVUC",
+   "ath": 19,
+   "d": "#Q8JVQQ9G",
+   "dth": 19,
+   "dur": 118,
+   "o": 106,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9GYVGLVUC",
+   "ath": 19,
+   "d": "#C9UJVYJR",
+   "dth": 19,
+   "dur": 111,
+   "o": 107,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9YP28RYPC",
+   "ath": 19,
+   "d": "#GPPRCLRGJ",
+   "dth": 19,
+   "dur": 150,
+   "o": 108,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#L9C2RG2R",
+   "ath": 19,
+   "d": "#PJRVVP9QG",
+   "dth": 18,
+   "dur": 180,
+   "o": 109,
+   "p": 84,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#80CC9RCJ",
+   "ath": 19,
+   "d": "#GY29L92G8",
+   "dth": 19,
+   "dur": 162,
+   "o": 110,
+   "p": 90,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#9L0UL8GVU",
+   "ath": 19,
+   "d": "#UVUU00RY",
+   "dth": 19,
+   "dur": 12,
+   "o": 111,
+   "p": 7,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#P8CRCQ28",
+   "ath": 19,
+   "d": "#G22VYVVLY",
+   "dth": 19,
+   "dur": 88,
+   "o": 112,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#UQVVJQJ0",
+   "ath": 19,
+   "d": "#UVUU00RY",
+   "dth": 19,
+   "dur": 24,
+   "o": 113,
+   "p": 18,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#UQVVJQJ0",
+   "ath": 19,
+   "d": "#9PUQVPJJJ",
+   "dth": 19,
+   "dur": 8,
+   "o": 114,
+   "p": 5,
+   "s": 1,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 96.8,
+  "destruction": 100.0,
   "members": [
    {
     "name": "DTA Insomniac",
@@ -1391,12 +1501,12 @@
    }
   ],
   "name": "Beerenbrüder",
-  "stars": 115,
+  "stars": 120,
   "tag": "#2YGLUYJPR"
  },
  "end": "20261221T184055.000Z",
  "opponent": {
-  "destruction": 98.075,
+  "destruction": 98.7,
   "members": [
    {
     "name": "Spawn",
@@ -1640,7 +1750,7 @@
    }
   ],
   "name": "™ √ LORD √ ™",
-  "stars": 116,
+  "stars": 117,
   "tag": "#L2828VUQ"
  },
  "start": "20261220T184055.000Z",

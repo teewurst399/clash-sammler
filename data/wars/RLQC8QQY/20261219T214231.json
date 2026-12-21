@@ -516,11 +516,77 @@
    "p": 70,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#980Q99RVC",
+   "ath": 19,
+   "d": "#LG8JJV20G",
+   "dth": 19,
+   "dur": 135,
+   "o": 48,
+   "p": 95,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#YGQJ8JVJ",
+   "ath": 19,
+   "d": "#PLY2V22VY",
+   "dth": 19,
+   "dur": 151,
+   "o": 49,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#VR82PVCY",
+   "ath": 19,
+   "d": "#2RCCY0V2P",
+   "dth": 19,
+   "dur": 180,
+   "o": 50,
+   "p": 94,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#980Q99RVC",
+   "ath": 19,
+   "d": "#9J8LYLP",
+   "dth": 19,
+   "dur": 157,
+   "o": 51,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YGQJ8JVJ",
+   "ath": 19,
+   "d": "#28RPRJ0U8",
+   "dth": 19,
+   "dur": 148,
+   "o": 52,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#VR82PVCY",
+   "ath": 19,
+   "d": "#9CC2YGGY",
+   "dth": 19,
+   "dur": 180,
+   "o": 53,
+   "p": 96,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 53.333332,
+  "destruction": 60.0,
   "members": [
    {
     "name": "Gsälzbrot",
@@ -704,12 +770,12 @@
    }
   ],
   "name": "headstart",
-  "stars": 48,
+  "stars": 54,
   "tag": "#RLQC8QQY"
  },
  "end": "20261221T204231.000Z",
  "opponent": {
-  "destruction": 68.9,
+  "destruction": 81.73333,
   "members": [
    {
     "name": "---dave 0---",
@@ -893,7 +959,7 @@
    }
   ],
   "name": "Crazy Scots",
-  "stars": 55,
+  "stars": 64,
   "tag": "#2JQVJJGG"
  },
  "start": "20261220T204231.000Z",

@@ -615,6 +615,127 @@
    "p": 60,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#QRYC0V2VJ",
+   "ath": 19,
+   "d": "#QLP89YQYQ",
+   "dth": 19,
+   "dur": 92,
+   "o": 57,
+   "p": 55,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2PPVY90R0",
+   "ath": 18,
+   "d": "#LR2PYJQL",
+   "dth": 19,
+   "dur": 175,
+   "o": 58,
+   "p": 96,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#2QGQLLGJV",
+   "ath": 19,
+   "d": "#9URVPUULP",
+   "dth": 19,
+   "dur": 180,
+   "o": 59,
+   "p": 86,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#LC802Y22",
+   "ath": 19,
+   "d": "#CRPYPC0",
+   "dth": 19,
+   "dur": 82,
+   "o": 60,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#90YVGCPR",
+   "ath": 19,
+   "d": "#GQU0L2CP2",
+   "dth": 19,
+   "dur": 115,
+   "o": 61,
+   "p": 77,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#90YVGCPR",
+   "ath": 19,
+   "d": "#2Y8CQCV8R",
+   "dth": 19,
+   "dur": 165,
+   "o": 62,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PLVCVRQJ",
+   "ath": 18,
+   "d": "#GQU0L2CP2",
+   "dth": 19,
+   "dur": 77,
+   "o": 63,
+   "p": 42,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#QRQPPCC9",
+   "ath": 19,
+   "d": "#2Y8CQCV8R",
+   "dth": 19,
+   "dur": 180,
+   "o": 64,
+   "p": 99,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#PLVCVRQJ",
+   "ath": 18,
+   "d": "#LR2PYJQL",
+   "dth": 19,
+   "dur": 96,
+   "o": 65,
+   "p": 51,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#9L2PUV2U0",
+   "ath": 19,
+   "d": "#PVLRP0L8",
+   "dth": 19,
+   "dur": 158,
+   "o": 66,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9L2PUV2U0",
+   "ath": 19,
+   "d": "#LC802Y22",
+   "dth": 19,
+   "dur": 165,
+   "o": 67,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
@@ -838,7 +959,7 @@
  },
  "end": "20261221T215843.000Z",
  "opponent": {
-  "destruction": 34.314285,
+  "destruction": 41.2,
   "members": [
    {
     "name": "Digital",
@@ -1052,7 +1173,7 @@
    }
   ],
   "name": "PORTUGAL",
-  "stars": 34,
+  "stars": 41,
   "tag": "#YCR9G2"
  },
  "start": "20261220T215843.000Z",

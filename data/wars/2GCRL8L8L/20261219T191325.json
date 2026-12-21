@@ -1044,11 +1044,55 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#LLP9QJ9J0",
+   "ath": 19,
+   "d": "#99LPCRPQC",
+   "dth": 19,
+   "dur": 100,
+   "o": 96,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LLP9QJ9J0",
+   "ath": 19,
+   "d": "#GV2UGPL9",
+   "dth": 19,
+   "dur": 28,
+   "o": 97,
+   "p": 30,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#2VY8PV8G8",
+   "ath": 19,
+   "d": "#GJYUPQLJ0",
+   "dth": 19,
+   "dur": 88,
+   "o": 98,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2VY8PV8G8",
+   "ath": 19,
+   "d": "#PYPJ8J9P9",
+   "dth": 19,
+   "dur": 105,
+   "o": 99,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 97.5,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Winzling",
@@ -1292,7 +1336,7 @@
    }
   ],
   "name": "BrawlerBaller",
-  "stars": 117,
+  "stars": 120,
   "tag": "#2GCRL8L8L"
  },
  "end": "20261221T181325.000Z",
