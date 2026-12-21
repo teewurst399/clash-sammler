@@ -615,6 +615,28 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#Q229CGYCR",
+   "ath": 17,
+   "d": "#QQLQ8VRJ8",
+   "dth": 15,
+   "dur": 169,
+   "o": 57,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q229CGYCR",
+   "ath": 17,
+   "d": "#UL99JUL0",
+   "dth": 14,
+   "dur": 142,
+   "o": 58,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -778,7 +800,7 @@
  },
  "end": "20261221T222838.000Z",
  "opponent": {
-  "destruction": 92.0,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Ace_18",
@@ -932,7 +954,7 @@
    }
   ],
   "name": "The Terry Clan",
-  "stars": 69,
+  "stars": 75,
   "tag": "#2YPPQP9CR"
  },
  "start": "20261220T222838.000Z",
