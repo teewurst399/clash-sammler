@@ -263,11 +263,99 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#LJ2PVY9VU",
+   "ath": 19,
+   "d": "#22PP8R9LJ",
+   "dth": 16,
+   "dur": 72,
+   "o": 25,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LJ2PVY9VU",
+   "ath": 19,
+   "d": "#PUJJQQRGV",
+   "dth": 17,
+   "dur": 74,
+   "o": 26,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QPYL0UQRG",
+   "ath": 18,
+   "d": "#22PP8R9LJ",
+   "dth": 16,
+   "dur": 9,
+   "o": 27,
+   "p": 63,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#QPYL0UQRG",
+   "ath": 18,
+   "d": "#PUJJQQRGV",
+   "dth": 17,
+   "dur": 11,
+   "o": 28,
+   "p": 65,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#QRCUJG09J",
+   "ath": 16,
+   "d": "#22PP8R9LJ",
+   "dth": 16,
+   "dur": 13,
+   "o": 29,
+   "p": 61,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#QRCUJG09J",
+   "ath": 16,
+   "d": "#PUJJQQRGV",
+   "dth": 17,
+   "dur": 9,
+   "o": 30,
+   "p": 54,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#QYQJRQ2CV",
+   "ath": 16,
+   "d": "#22PP8R9LJ",
+   "dth": 16,
+   "dur": 17,
+   "o": 31,
+   "p": 57,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#QYQJRQ2CV",
+   "ath": 16,
+   "d": "#PUJJQQRGV",
+   "dth": 17,
+   "dur": 9,
+   "o": 32,
+   "p": 53,
+   "s": 1,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 92.0,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Arktos",
@@ -331,7 +419,7 @@
    }
   ],
   "name": "Anthrazit",
-  "stars": 26,
+  "stars": 30,
   "tag": "#2GPLC2GL8"
  },
  "end": "20261221T203845.000Z",
@@ -404,7 +492,7 @@
   "tag": "#R29J0VYY"
  },
  "start": "20261220T203845.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 10,
  "type": "krieg"
 }

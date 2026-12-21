@@ -274,11 +274,77 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#PVVPPPPG",
+   "ath": 19,
+   "d": "#Q0PJVPGGL",
+   "dth": 19,
+   "dur": 168,
+   "o": 26,
+   "p": 97,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#PVVPPPPG",
+   "ath": 19,
+   "d": "#8P2V9P88",
+   "dth": 19,
+   "dur": 104,
+   "o": 27,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YQ2GJJCU",
+   "ath": 19,
+   "d": "#P8C2PYPRR",
+   "dth": 19,
+   "dur": 130,
+   "o": 28,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YQ2GJJCU",
+   "ath": 19,
+   "d": "#Q0PJVPGGL",
+   "dth": 19,
+   "dur": 112,
+   "o": 29,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#J0JQJURC",
+   "ath": 19,
+   "d": "#YQ2GJJCU",
+   "dth": 19,
+   "dur": 118,
+   "o": 30,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2QCGLCUQC",
+   "ath": 19,
+   "d": "#GPYJUPGU",
+   "dth": 19,
+   "dur": 180,
+   "o": 31,
+   "p": 96,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 32.555557,
+  "destruction": 37.77778,
   "members": [
    {
     "name": "MOZ.ART",
@@ -552,12 +618,12 @@
    }
   ],
   "name": "Firstzone",
-  "stars": 44,
+  "stars": 51,
   "tag": "#2YQQ80QGL"
  },
  "end": "20261222T185908.000Z",
  "opponent": {
-  "destruction": 15.755555,
+  "destruction": 20.11111,
   "members": [
    {
     "name": "Andrés",
@@ -831,7 +897,7 @@
    }
   ],
   "name": "->Taberna 4.0<-",
-  "stars": 20,
+  "stars": 25,
   "tag": "#PV9ULPPP"
  },
  "start": "20261221T185908.000Z",

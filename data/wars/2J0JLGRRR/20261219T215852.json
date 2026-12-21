@@ -989,6 +989,83 @@
    "p": 52,
    "s": 1,
    "side": "clan"
+  },
+  {
+   "a": "#QVY08PRC0",
+   "ath": 18,
+   "d": "#GLYVR02YV",
+   "dth": 18,
+   "dur": 8,
+   "o": 91,
+   "p": 13,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#QVY08PRC0",
+   "ath": 18,
+   "d": "#2LQR2L90",
+   "dth": 18,
+   "dur": 4,
+   "o": 92,
+   "p": 12,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#R9CP02GCY",
+   "ath": 17,
+   "d": "#GLYVR02YV",
+   "dth": 18,
+   "dur": 16,
+   "o": 93,
+   "p": 24,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#R9CP02GCY",
+   "ath": 17,
+   "d": "#2LQR2L90",
+   "dth": 18,
+   "dur": 13,
+   "o": 94,
+   "p": 14,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#Q90U8UUYJ",
+   "ath": 16,
+   "d": "#YC0P89CGJ",
+   "dth": 17,
+   "dur": 145,
+   "o": 95,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QJYCY0CJC",
+   "ath": 17,
+   "d": "#GYVGUY8JY",
+   "dth": 17,
+   "dur": 17,
+   "o": 96,
+   "p": 55,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#QJYCY0CJC",
+   "ath": 17,
+   "d": "#GJLYLQRV",
+   "dth": 16,
+   "dur": 16,
+   "o": 97,
+   "p": 54,
+   "s": 1,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
@@ -1212,7 +1289,7 @@
  },
  "end": "20261221T205852.000Z",
  "opponent": {
-  "destruction": 92.34286,
+  "destruction": 92.542854,
   "members": [
    {
     "name": "KiperPlays",
@@ -1426,11 +1503,11 @@
    }
   ],
   "name": "ÇELİKLER",
-  "stars": 86,
+  "stars": 87,
   "tag": "#2GVV0JG2P"
  },
  "start": "20261220T205852.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 35,
  "type": "krieg"
 }

@@ -120,11 +120,66 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#CJCPGRJU",
+   "ath": 19,
+   "d": "#Q9QGUVGVR",
+   "dth": 19,
+   "dur": 180,
+   "o": 12,
+   "p": 97,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#YPUL9G00Q",
+   "ath": 19,
+   "d": "#9RYCR0CV8",
+   "dth": 19,
+   "dur": 77,
+   "o": 13,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YPUL9G00Q",
+   "ath": 19,
+   "d": "#J8J99VL",
+   "dth": 19,
+   "dur": 108,
+   "o": 14,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#292RYL9JR",
+   "ath": 19,
+   "d": "#2UGGPVYG",
+   "dth": 19,
+   "dur": 145,
+   "o": 15,
+   "p": 83,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#292RYL9JR",
+   "ath": 19,
+   "d": "#L2VPGUQG",
+   "dth": 18,
+   "dur": 115,
+   "o": 16,
+   "p": 75,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 13.057143,
+  "destruction": 17.571428,
   "members": [
    {
     "name": "Luc",
@@ -338,12 +393,12 @@
    }
   ],
   "name": "HolzFrucht",
-  "stars": 12,
+  "stars": 16,
   "tag": "#2JVU2R8Y9"
  },
  "end": "20261222T192838.000Z",
  "opponent": {
-  "destruction": 16.8,
+  "destruction": 25.285715,
   "members": [
    {
     "name": "alijas",
@@ -557,7 +612,7 @@
    }
   ],
   "name": "firesniperz",
-  "stars": 16,
+  "stars": 24,
   "tag": "#PY0L098P"
  },
  "start": "20261221T192838.000Z",

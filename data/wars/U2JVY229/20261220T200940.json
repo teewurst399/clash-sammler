@@ -109,11 +109,66 @@
    "p": 85,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#R0RRYUQ8",
+   "ath": 19,
+   "d": "#2PPY99RG2",
+   "dth": 19,
+   "dur": 161,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2Y2C02R2L",
+   "ath": 19,
+   "d": "#2GJYPU2J2",
+   "dth": 19,
+   "dur": 180,
+   "o": 12,
+   "p": 96,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#GC82RCUCJ",
+   "ath": 19,
+   "d": "#2GJYPU2J2",
+   "dth": 19,
+   "dur": 119,
+   "o": 13,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#URP0GVV",
+   "ath": 19,
+   "d": "#QYVRC2VG",
+   "dth": 19,
+   "dur": 170,
+   "o": 14,
+   "p": 97,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#URP0GVV",
+   "ath": 19,
+   "d": "#GC82RCUCJ",
+   "dth": 19,
+   "dur": 145,
+   "o": 15,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 17.5,
+  "destruction": 22.5,
   "members": [
    {
     "name": "GL™ notice",
@@ -357,12 +412,12 @@
    }
   ],
   "name": "GNADENLOS™",
-  "stars": 21,
+  "stars": 27,
   "tag": "#U2JVY229"
  },
  "end": "20261222T190940.000Z",
  "opponent": {
-  "destruction": 7.125,
+  "destruction": 12.05,
   "members": [
    {
     "name": "SWE⚡️ ! V B !",
@@ -606,7 +661,7 @@
    }
   ],
   "name": "SWE Mini",
-  "stars": 8,
+  "stars": 13,
   "tag": "#2YRCQJVLP"
  },
  "start": "20261221T190940.000Z",

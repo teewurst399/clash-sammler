@@ -1429,11 +1429,77 @@
    "p": 14,
    "s": 1,
    "side": "gegner"
+  },
+  {
+   "a": "#8R9PP0020",
+   "ath": 19,
+   "d": "#RV0PJJPY",
+   "dth": 19,
+   "dur": 6,
+   "o": 131,
+   "p": 2,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#8R9PP0020",
+   "ath": 19,
+   "d": "#LGQCGYJ82",
+   "dth": 19,
+   "dur": 12,
+   "o": 132,
+   "p": 21,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#Q9289GQG2",
+   "ath": 19,
+   "d": "#8VPP22U2",
+   "dth": 19,
+   "dur": 6,
+   "o": 133,
+   "p": 2,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q9289GQG2",
+   "ath": 19,
+   "d": "#292PCPYQU",
+   "dth": 19,
+   "dur": 17,
+   "o": 134,
+   "p": 7,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#YQ8QGLPC",
+   "ath": 19,
+   "d": "#8RU09LV8P",
+   "dth": 19,
+   "dur": 122,
+   "o": 135,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QC0C0P2J",
+   "ath": 19,
+   "d": "#8GVGLJPP",
+   "dth": 19,
+   "dur": 28,
+   "o": 136,
+   "p": 36,
+   "s": 1,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 99.82222,
+  "destruction": 100.0,
   "members": [
    {
     "name": "huk",
@@ -1707,7 +1773,7 @@
    }
   ],
   "name": "Obstgarten",
-  "stars": 134,
+  "stars": 135,
   "tag": "#2U08QGR9U"
  },
  "end": "20261221T213403.000Z",
