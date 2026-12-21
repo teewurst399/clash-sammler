@@ -450,11 +450,55 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#P0QPC8Y82",
+   "ath": 18,
+   "d": "#20CVYPGCY",
+   "dth": 18,
+   "dur": 141,
+   "o": 42,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#802UC08Y8",
+   "ath": 19,
+   "d": "#G998CCYJR",
+   "dth": 19,
+   "dur": 124,
+   "o": 43,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8QG2UPP2G",
+   "ath": 19,
+   "d": "#UQV2V2VC",
+   "dth": 19,
+   "dur": 138,
+   "o": 44,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8QG2UPP2G",
+   "ath": 19,
+   "d": "#GPPG9GGYL",
+   "dth": 19,
+   "dur": 180,
+   "o": 45,
+   "p": 94,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 64.2,
+  "destruction": 75.96,
   "members": [
    {
     "name": "OblatensalatF2P",
@@ -608,12 +652,12 @@
    }
   ],
   "name": "KiwiKartell",
-  "stars": 44,
+  "stars": 52,
   "tag": "#2CQ9JG29C"
  },
  "end": "20261221T222838.000Z",
  "opponent": {
-  "destruction": 75.64,
+  "destruction": 76.0,
   "members": [
    {
     "name": "Ace_18",
@@ -767,7 +811,7 @@
    }
   ],
   "name": "The Terry Clan",
-  "stars": 55,
+  "stars": 57,
   "tag": "#2YPPQP9CR"
  },
  "start": "20261220T222838.000Z",

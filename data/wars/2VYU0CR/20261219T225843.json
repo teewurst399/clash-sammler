@@ -736,6 +736,50 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#2V88GGR8",
+   "ath": 19,
+   "d": "#LUQYRRYL9",
+   "dth": 19,
+   "dur": 114,
+   "o": 68,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2RPCC0PJ",
+   "ath": 19,
+   "d": "#8YPJCUV8",
+   "dth": 19,
+   "dur": 180,
+   "o": 69,
+   "p": 90,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2RPCC0PJ",
+   "ath": 19,
+   "d": "#9URVPUULP",
+   "dth": 19,
+   "dur": 144,
+   "o": 70,
+   "p": 64,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#PVLRP0L8",
+   "ath": 19,
+   "d": "#L0GJQGQ",
+   "dth": 19,
+   "dur": 122,
+   "o": 71,
+   "p": 75,
+   "s": 1,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -959,7 +1003,7 @@
  },
  "end": "20261221T215843.000Z",
  "opponent": {
-  "destruction": 41.2,
+  "destruction": 47.057144,
   "members": [
    {
     "name": "Digital",
@@ -1173,7 +1217,7 @@
    }
   ],
   "name": "PORTUGAL",
-  "stars": 41,
+  "stars": 45,
   "tag": "#YCR9G2"
  },
  "start": "20261220T215843.000Z",
