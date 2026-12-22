@@ -1264,11 +1264,88 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#L2CQPCGY",
+   "ath": 19,
+   "d": "#8RQCJP0VU",
+   "dth": 18,
+   "dur": 80,
+   "o": 116,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#L2CQPCGY",
+   "ath": 19,
+   "d": "#JL0LVQR0",
+   "dth": 19,
+   "dur": 24,
+   "o": 117,
+   "p": 17,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#Q0PJVPGGL",
+   "ath": 19,
+   "d": "#2UUGQULY",
+   "dth": 19,
+   "dur": 156,
+   "o": 118,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q0PJVPGGL",
+   "ath": 19,
+   "d": "#98899CP2P",
+   "dth": 19,
+   "dur": 135,
+   "o": 119,
+   "p": 83,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#G9GPGRQ00",
+   "ath": 19,
+   "d": "#JL0LVQR0",
+   "dth": 19,
+   "dur": 16,
+   "o": 120,
+   "p": 7,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#G9GPGRQ00",
+   "ath": 19,
+   "d": "#GJJUCR9V",
+   "dth": 19,
+   "dur": 29,
+   "o": 121,
+   "p": 17,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#JR8VQU0Q",
+   "ath": 19,
+   "d": "#JL0LVQR0",
+   "dth": 19,
+   "dur": 139,
+   "o": 122,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 97.77778,
+  "destruction": 100.0,
   "members": [
    {
     "name": "MOZ.ART",
@@ -1542,7 +1619,7 @@
    }
   ],
   "name": "Firstzone",
-  "stars": 132,
+  "stars": 135,
   "tag": "#2YQQ80QGL"
  },
  "end": "20261222T185908.000Z",
