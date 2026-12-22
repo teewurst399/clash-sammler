@@ -692,11 +692,33 @@
    "p": 72,
    "s": 1,
    "side": "gegner"
+  },
+  {
+   "a": "#280UVJL2C",
+   "ath": 19,
+   "d": "#Q09JG922C",
+   "dth": 19,
+   "dur": 82,
+   "o": 64,
+   "p": 81,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#8YVL020",
+   "ath": 19,
+   "d": "#929UPQP0Q",
+   "dth": 19,
+   "dur": 137,
+   "o": 65,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 92.5,
+  "destruction": 92.8,
   "members": [
    {
     "name": "THRON",
@@ -880,12 +902,12 @@
    }
   ],
   "name": "SteinFrucht",
-  "stars": 81,
+  "stars": 83,
   "tag": "#2JU9URU2L"
  },
  "end": "20261222T182757.000Z",
  "opponent": {
-  "destruction": 79.433334,
+  "destruction": 82.13333,
   "members": [
    {
     "name": "victor_belarus",
@@ -1069,7 +1091,7 @@
    }
   ],
   "name": "ZUBR of BELARUS",
-  "stars": 67,
+  "stars": 69,
   "tag": "#8UYJVQL8"
  },
  "start": "20261221T182757.000Z",

@@ -1044,6 +1044,39 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#Q2CUUGCR2",
+   "ath": 19,
+   "d": "#8VY0CJC0V",
+   "dth": 19,
+   "dur": 90,
+   "o": 96,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Q2CUUGCR2",
+   "ath": 19,
+   "d": "#2L92RGPYY",
+   "dth": 19,
+   "dur": 108,
+   "o": 97,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QCVQ09VL",
+   "ath": 19,
+   "d": "#8V08GR2L2",
+   "dth": 19,
+   "dur": 173,
+   "o": 98,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1327,7 +1360,7 @@
  },
  "end": "20261222T190418.000Z",
  "opponent": {
-  "destruction": 66.2,
+  "destruction": 68.422226,
   "members": [
    {
     "name": "John",
@@ -1601,7 +1634,7 @@
    }
   ],
   "name": "THE IMMORTALS",
-  "stars": 87,
+  "stars": 90,
   "tag": "#JR0UCU0C"
  },
  "start": "20261221T190418.000Z",
