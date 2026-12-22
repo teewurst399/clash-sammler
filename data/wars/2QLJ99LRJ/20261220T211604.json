@@ -351,11 +351,55 @@
    "p": 99,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#QCP9UVY9P",
+   "ath": 15,
+   "d": "#8QYV8VULV",
+   "dth": 18,
+   "dur": 100,
+   "o": 33,
+   "p": 62,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q808CUJYG",
+   "ath": 15,
+   "d": "#QCP9UVY9P",
+   "dth": 15,
+   "dur": 162,
+   "o": 34,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QCP9UVY9P",
+   "ath": 15,
+   "d": "#L8GCGYJ",
+   "dth": 18,
+   "dur": 98,
+   "o": 35,
+   "p": 40,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q808CUJYG",
+   "ath": 15,
+   "d": "#QC2GVPGR0",
+   "dth": 15,
+   "dur": 168,
+   "o": 36,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 24.0,
+  "destruction": 32.0,
   "members": [
    {
     "name": "❗️B༏g BaསG❗️",
@@ -509,12 +553,12 @@
    }
   ],
   "name": "Betazone",
-  "stars": 18,
+  "stars": 24,
   "tag": "#2QLJ99LRJ"
  },
  "end": "20261222T201604.000Z",
  "opponent": {
-  "destruction": 79.96,
+  "destruction": 81.56,
   "members": [
    {
     "name": "Elly",
@@ -668,7 +712,7 @@
    }
   ],
   "name": "Chilled",
-  "stars": 59,
+  "stars": 60,
   "tag": "#2L2C8VR89"
  },
  "start": "20261221T201604.000Z",
