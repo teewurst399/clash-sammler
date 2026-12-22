@@ -406,11 +406,55 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#J8LYP0",
+   "ath": 18,
+   "d": "#GPQCJQLQ2",
+   "dth": 18,
+   "dur": 79,
+   "o": 38,
+   "p": 51,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#YV8P0R09U",
+   "ath": 18,
+   "d": "#2VLP00RUR",
+   "dth": 18,
+   "dur": 109,
+   "o": 39,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2VLP00RUR",
+   "ath": 18,
+   "d": "#2GY0QC80R",
+   "dth": 18,
+   "dur": 174,
+   "o": 40,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2VLP00RUR",
+   "ath": 18,
+   "d": "#GPQCJQLQ2",
+   "dth": 18,
+   "dur": 139,
+   "o": 41,
+   "p": 87,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 77.057144,
+  "destruction": 77.14286,
   "members": [
    {
     "name": "Dschini -L-",
@@ -624,12 +668,12 @@
    }
   ],
   "name": "FruchtLabor V",
-  "stars": 80,
+  "stars": 81,
   "tag": "#2RV89992C"
  },
  "end": "20261222T193658.000Z",
  "opponent": {
-  "destruction": 22.685715,
+  "destruction": 28.028572,
   "members": [
    {
     "name": "MDQ",
@@ -843,7 +887,7 @@
    }
   ],
   "name": "CebuNiñosTaken",
-  "stars": 21,
+  "stars": 26,
   "tag": "#PC0JJRUC"
  },
  "start": "20261221T193658.000Z",
