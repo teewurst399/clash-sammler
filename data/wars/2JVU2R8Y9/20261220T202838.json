@@ -527,11 +527,44 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#QQV2JVUL9",
+   "ath": 19,
+   "d": "#LP8J9RVGU",
+   "dth": 19,
+   "dur": 137,
+   "o": 49,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Q9QGUVGVR",
+   "ath": 19,
+   "d": "#VPYLGJLU",
+   "dth": 19,
+   "dur": 137,
+   "o": 50,
+   "p": 87,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#QQV2JVUL9",
+   "ath": 19,
+   "d": "#JR929JY0",
+   "dth": 19,
+   "dur": 155,
+   "o": 51,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 46.914288,
+  "destruction": 55.114285,
   "members": [
    {
     "name": "Luc",
@@ -745,7 +778,7 @@
    }
   ],
   "name": "HolzFrucht",
-  "stars": 45,
+  "stars": 53,
   "tag": "#2JVU2R8Y9"
  },
  "end": "20261222T192838.000Z",

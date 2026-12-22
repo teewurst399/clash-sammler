@@ -472,6 +472,28 @@
    "p": 99,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#RJPYPJUL",
+   "ath": 18,
+   "d": "#GC9VGU0LL",
+   "dth": 18,
+   "dur": 121,
+   "o": 44,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9UJVPJQU",
+   "ath": 19,
+   "d": "#CY082UQ0",
+   "dth": 19,
+   "dur": 180,
+   "o": 45,
+   "p": 72,
+   "s": 1,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -695,7 +717,7 @@
  },
  "end": "20261222T193658.000Z",
  "opponent": {
-  "destruction": 33.4,
+  "destruction": 38.314285,
   "members": [
    {
     "name": "MDQ",
@@ -909,7 +931,7 @@
    }
   ],
   "name": "CebuNiñosTaken",
-  "stars": 30,
+  "stars": 34,
   "tag": "#PC0JJRUC"
  },
  "start": "20261221T193658.000Z",

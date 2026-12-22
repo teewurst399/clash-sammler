@@ -670,11 +670,110 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#999UUPGC8",
+   "ath": 19,
+   "d": "#2QRG8U9PQ",
+   "dth": 19,
+   "dur": 130,
+   "o": 62,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#999UUPGC8",
+   "ath": 19,
+   "d": "#P2CGLLYGL",
+   "dth": 19,
+   "dur": 108,
+   "o": 63,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#R2QJ998R",
+   "ath": 19,
+   "d": "#2UCPPR8Q",
+   "dth": 19,
+   "dur": 136,
+   "o": 64,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#R2QJ998R",
+   "ath": 19,
+   "d": "#Q8YUQGV8",
+   "dth": 19,
+   "dur": 159,
+   "o": 65,
+   "p": 86,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#G2JP892V",
+   "ath": 19,
+   "d": "#YPVGJ8QQ0",
+   "dth": 19,
+   "dur": 152,
+   "o": 66,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#G2JP892V",
+   "ath": 19,
+   "d": "#Q8YUQGV8",
+   "dth": 19,
+   "dur": 176,
+   "o": 67,
+   "p": 74,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#PVQUQ29L",
+   "ath": 19,
+   "d": "#R9Y2L08V",
+   "dth": 19,
+   "dur": 100,
+   "o": 68,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PVQUQ29L",
+   "ath": 19,
+   "d": "#QJPQU9CJ2",
+   "dth": 19,
+   "dur": 133,
+   "o": 69,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2CP8P2R8U",
+   "ath": 19,
+   "d": "#R2QJ998R",
+   "dth": 19,
+   "dur": 125,
+   "o": 70,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 50.57143,
+  "destruction": 62.857143,
   "members": [
    {
     "name": "Der Checker",
@@ -888,12 +987,12 @@
    }
   ],
   "name": "GhostZone",
-  "stars": 53,
+  "stars": 66,
   "tag": "#JPLG8V2C"
  },
  "end": "20261222T203738.000Z",
  "opponent": {
-  "destruction": 92.62857,
+  "destruction": 98.057144,
   "members": [
    {
     "name": "tonysh",
@@ -1107,7 +1206,7 @@
    }
   ],
   "name": "Chez mémé ! <3",
-  "stars": 95,
+  "stars": 101,
   "tag": "#999YP8J9"
  },
  "start": "20261221T203738.000Z",
