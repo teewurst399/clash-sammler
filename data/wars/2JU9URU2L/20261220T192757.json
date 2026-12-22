@@ -1220,6 +1220,17 @@
    "p": 26,
    "s": 1,
    "side": "gegner"
+  },
+  {
+   "a": "#QJ2UPJ02",
+   "ath": 19,
+   "d": "#UC9C809",
+   "dth": 19,
+   "dur": 49,
+   "o": 112,
+   "p": 53,
+   "s": 1,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1601,7 +1612,7 @@
   "tag": "#8UYJVQL8"
  },
  "start": "20261221T182757.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 30,
  "type": "krieg"
 }

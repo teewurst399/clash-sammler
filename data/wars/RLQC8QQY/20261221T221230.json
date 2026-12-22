@@ -1,0 +1,425 @@
+{
+ "attacks": [
+  {
+   "a": "#G9UL8JY9C",
+   "ath": 19,
+   "d": "#PJUYQCP",
+   "dth": 19,
+   "dur": 125,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LG8JJV20G",
+   "ath": 19,
+   "d": "#99U2RCGPP",
+   "dth": 19,
+   "dur": 80,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LG8JJV20G",
+   "ath": 19,
+   "d": "#98PC2VL8",
+   "dth": 19,
+   "dur": 87,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#G9UL8JY9C",
+   "ath": 19,
+   "d": "#LG8JJV20G",
+   "dth": 19,
+   "dur": 101,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PJUYQCP",
+   "ath": 19,
+   "d": "#2288PUJ0R",
+   "dth": 19,
+   "dur": 95,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PJUYQCP",
+   "ath": 19,
+   "d": "#8JJPG208Y",
+   "dth": 19,
+   "dur": 99,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#82URP9UL",
+   "ath": 19,
+   "d": "#YVYJRVPCG",
+   "dth": 19,
+   "dur": 109,
+   "o": 7,
+   "p": 90,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#UCRCCCGU",
+   "ath": 19,
+   "d": "#8YUC2LYR",
+   "dth": 19,
+   "dur": 174,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#UCRCCCGU",
+   "ath": 19,
+   "d": "#GYVLCL2PC",
+   "dth": 19,
+   "dur": 155,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
+ "attacksPerMember": 2,
+ "clan": {
+  "destruction": 24.0,
+  "members": [
+   {
+    "name": "Gsälzbrot",
+    "pos": 16,
+    "tag": "#20QCQGRJ",
+    "th": 19
+   },
+   {
+    "name": "Son-Korni",
+    "pos": 17,
+    "tag": "#R9088VPG",
+    "th": 19
+   },
+   {
+    "name": "INQ⚡Wuddi",
+    "pos": 1,
+    "tag": "#LG8JJV20G",
+    "th": 19
+   },
+   {
+    "name": "Non-Korni",
+    "pos": 3,
+    "tag": "#9GUPL9JL2",
+    "th": 19
+   },
+   {
+    "name": "Tobias",
+    "pos": 19,
+    "tag": "#LJULJ2UJ",
+    "th": 19
+   },
+   {
+    "name": "Röhrle",
+    "pos": 10,
+    "tag": "#L8RCRC2G",
+    "th": 19
+   },
+   {
+    "name": "VTC Gege",
+    "pos": 7,
+    "tag": "#PYP02PGR2",
+    "th": 19
+   },
+   {
+    "name": "INQ⚡Wuddi2.0",
+    "pos": 2,
+    "tag": "#PJUYQCP",
+    "th": 19
+   },
+   {
+    "name": "Bastelkorb",
+    "pos": 20,
+    "tag": "#CLJGV0R2",
+    "th": 19
+   },
+   {
+    "name": "pasinator13.13",
+    "pos": 13,
+    "tag": "#YGQJ8JVJ",
+    "th": 19
+   },
+   {
+    "name": "hst_kalle",
+    "pos": 6,
+    "tag": "#P0QRCQGCQ",
+    "th": 19
+   },
+   {
+    "name": "Paul47",
+    "pos": 9,
+    "tag": "#LY909YPL",
+    "th": 19
+   },
+   {
+    "name": "hst_Tobias",
+    "pos": 11,
+    "tag": "#YVYJRVPCG",
+    "th": 19
+   },
+   {
+    "name": "hst_Oli",
+    "pos": 4,
+    "tag": "#9J8LYLP",
+    "th": 19
+   },
+   {
+    "name": "Mavadoni",
+    "pos": 21,
+    "tag": "#CGV0902L",
+    "th": 19
+   },
+   {
+    "name": "hst_lenardt",
+    "pos": 12,
+    "tag": "#9CC2YGGY",
+    "th": 19
+   },
+   {
+    "name": "SiNC",
+    "pos": 22,
+    "tag": "#UCRCCCGU",
+    "th": 19
+   },
+   {
+    "name": "Marchionni",
+    "pos": 24,
+    "tag": "#CVUGRQJL",
+    "th": 19
+   },
+   {
+    "name": "Valory",
+    "pos": 23,
+    "tag": "#JR0RPUYG",
+    "th": 18
+   },
+   {
+    "name": "Chaos⚡Necrorax",
+    "pos": 15,
+    "tag": "#YU0L08UL2",
+    "th": 19
+   },
+   {
+    "name": "Unbeaten",
+    "pos": 5,
+    "tag": "#U2VGY99G",
+    "th": 19
+   },
+   {
+    "name": "Hulk",
+    "pos": 8,
+    "tag": "#2RCCY0V2P",
+    "th": 19
+   },
+   {
+    "name": "Dani",
+    "pos": 25,
+    "tag": "#G89GLQR90",
+    "th": 13
+   },
+   {
+    "name": "hst_Unbeaten",
+    "pos": 14,
+    "tag": "#LQLU98P2Y",
+    "th": 19
+   },
+   {
+    "name": "lenardttt",
+    "pos": 18,
+    "tag": "#Y9VRUCJLQ",
+    "th": 19
+   }
+  ],
+  "name": "headstart",
+  "stars": 18,
+  "tag": "#RLQC8QQY"
+ },
+ "end": "20261223T211230.000Z",
+ "opponent": {
+  "destruction": 11.6,
+  "members": [
+   {
+    "name": "sultan",
+    "pos": 20,
+    "tag": "#2UQ9G0G9",
+    "th": 19
+   },
+   {
+    "name": "Lefter & Alex",
+    "pos": 24,
+    "tag": "#P2LUGR8Y",
+    "th": 18
+   },
+   {
+    "name": "VELVET",
+    "pos": 21,
+    "tag": "#GYVLCL2PC",
+    "th": 19
+   },
+   {
+    "name": "guestt",
+    "pos": 18,
+    "tag": "#QUYL2PRUU",
+    "th": 19
+   },
+   {
+    "name": "﴾⭐HANEDAN⭐﴿",
+    "pos": 25,
+    "tag": "#VJYV0LPR",
+    "th": 18
+   },
+   {
+    "name": "yunus61",
+    "pos": 22,
+    "tag": "#U9QYGCUL",
+    "th": 19
+   },
+   {
+    "name": "mus116",
+    "pos": 5,
+    "tag": "#2Q998809",
+    "th": 19
+   },
+   {
+    "name": "HOUSE OF AŞKIN",
+    "pos": 11,
+    "tag": "#LLPY8PPY",
+    "th": 19
+   },
+   {
+    "name": "matgokhan",
+    "pos": 23,
+    "tag": "#8YUC2LYR",
+    "th": 19
+   },
+   {
+    "name": "Yusuf Mete 1903",
+    "pos": 6,
+    "tag": "#Y8Y9YQJG",
+    "th": 19
+   },
+   {
+    "name": "Ft ErzaScarlet.",
+    "pos": 12,
+    "tag": "#99CR9C2Q",
+    "th": 19
+   },
+   {
+    "name": "FALCON",
+    "pos": 3,
+    "tag": "#G9UL8JY9C",
+    "th": 19
+   },
+   {
+    "name": "SadButTrue",
+    "pos": 15,
+    "tag": "#2YLU0CVVR",
+    "th": 19
+   },
+   {
+    "name": "musti42",
+    "pos": 14,
+    "tag": "#2LJLP9Y89",
+    "th": 19
+   },
+   {
+    "name": "ahmet",
+    "pos": 7,
+    "tag": "#GU8YQR8P",
+    "th": 19
+   },
+   {
+    "name": "ymetekoc",
+    "pos": 8,
+    "tag": "#V9VJY8VJ",
+    "th": 19
+   },
+   {
+    "name": "baron",
+    "pos": 1,
+    "tag": "#82URP9UL",
+    "th": 19
+   },
+   {
+    "name": "aRapSecoo:))",
+    "pos": 13,
+    "tag": "#2U9LUJYQP",
+    "th": 19
+   },
+   {
+    "name": "ALİSTT",
+    "pos": 4,
+    "tag": "#98PC2VL8",
+    "th": 19
+   },
+   {
+    "name": "erer06",
+    "pos": 2,
+    "tag": "#99U2RCGPP",
+    "th": 19
+   },
+   {
+    "name": "THEKOBE",
+    "pos": 17,
+    "tag": "#U00GCCQY",
+    "th": 19
+   },
+   {
+    "name": "RÜZGAR BEY",
+    "pos": 16,
+    "tag": "#8CRC0Y8Y",
+    "th": 19
+   },
+   {
+    "name": "mavisss",
+    "pos": 9,
+    "tag": "#2288PUJ0R",
+    "th": 19
+   },
+   {
+    "name": "TrSeZgiN",
+    "pos": 19,
+    "tag": "#208GG2C9P",
+    "th": 19
+   },
+   {
+    "name": "PAŞAM.42",
+    "pos": 10,
+    "tag": "#8JJPG208Y",
+    "th": 19
+   }
+  ],
+  "name": "Vatan",
+  "stars": 8,
+  "tag": "#PLLU09QY"
+ },
+ "start": "20261222T211230.000Z",
+ "state": "inWar",
+ "teamSize": 25,
+ "type": "krieg"
+}
