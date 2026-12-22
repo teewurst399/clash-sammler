@@ -912,6 +912,50 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#GVLCRRVGV",
+   "ath": 16,
+   "d": "#P0VLPLU0Y",
+   "dth": 19,
+   "dur": 66,
+   "o": 84,
+   "p": 66,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#8VP9YVGP0",
+   "ath": 19,
+   "d": "#LJU928QVU",
+   "dth": 18,
+   "dur": 130,
+   "o": 85,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#R2RP9V90J",
+   "ath": 12,
+   "d": "#G0LQ2P2UC",
+   "dth": 17,
+   "dur": 44,
+   "o": 86,
+   "p": 28,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#8UCJRRQ8J",
+   "ath": 17,
+   "d": "#LGCPRQYJ",
+   "dth": 19,
+   "dur": 148,
+   "o": 87,
+   "p": 62,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1105,7 +1149,7 @@
  },
  "end": "20261222T201847.000Z",
  "opponent": {
-  "destruction": 99.96667,
+  "destruction": 100.0,
   "members": [
    {
     "name": "HAMO",
@@ -1289,7 +1333,7 @@
    }
   ],
   "name": "ملوك الحرب",
-  "stars": 89,
+  "stars": 90,
   "tag": "#JPQUCYR9"
  },
  "start": "20261221T201847.000Z",
