@@ -1000,6 +1000,39 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#8JG9LC2R8",
+   "ath": 19,
+   "d": "#RRUQCULP",
+   "dth": 19,
+   "dur": 100,
+   "o": 92,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8JV89UU2P",
+   "ath": 19,
+   "d": "#228VJ80C2",
+   "dth": 19,
+   "dur": 6,
+   "o": 93,
+   "p": 7,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#8JV89UU2P",
+   "ath": 19,
+   "d": "#9RQYG2G8C",
+   "dth": 19,
+   "dur": 13,
+   "o": 94,
+   "p": 16,
+   "s": 1,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
@@ -1223,7 +1256,7 @@
  },
  "end": "20261222T194648.000Z",
  "opponent": {
-  "destruction": 80.0,
+  "destruction": 82.85714,
   "members": [
    {
     "name": "Apollo2244",
@@ -1437,7 +1470,7 @@
    }
   ],
   "name": "Loxley's Erben",
-  "stars": 84,
+  "stars": 87,
   "tag": "#8PQJ2J9G"
  },
  "start": "20261221T194648.000Z",
