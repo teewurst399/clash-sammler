@@ -1088,6 +1088,138 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#9VLG2P2GG",
+   "ath": 19,
+   "d": "#Q09JG922C",
+   "dth": 19,
+   "dur": 115,
+   "o": 100,
+   "p": 74,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#9Q2QU8L9",
+   "ath": 19,
+   "d": "#QLCL0P0G",
+   "dth": 19,
+   "dur": 132,
+   "o": 101,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9Q2QU8L9",
+   "ath": 19,
+   "d": "#Q09JG922C",
+   "dth": 19,
+   "dur": 178,
+   "o": 102,
+   "p": 90,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#9LPV8Q0L",
+   "ath": 19,
+   "d": "#YJQ0RG2YU",
+   "dth": 19,
+   "dur": 89,
+   "o": 103,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9LPV8Q0L",
+   "ath": 19,
+   "d": "#QJ2UPJ02",
+   "dth": 19,
+   "dur": 113,
+   "o": 104,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Q9PUQPGCC",
+   "ath": 19,
+   "d": "#9Q2QU8L9",
+   "dth": 19,
+   "dur": 75,
+   "o": 105,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Q9PUQPGCC",
+   "ath": 19,
+   "d": "#QUJP0CL0",
+   "dth": 19,
+   "dur": 91,
+   "o": 106,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#R929PCUQ",
+   "ath": 19,
+   "d": "#QJ2UPJ02",
+   "dth": 19,
+   "dur": 11,
+   "o": 107,
+   "p": 10,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#R929PCUQ",
+   "ath": 19,
+   "d": "#29Y99UUCL",
+   "dth": 19,
+   "dur": 14,
+   "o": 108,
+   "p": 3,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#Q09JG922C",
+   "ath": 19,
+   "d": "#QJ2UPJ02",
+   "dth": 19,
+   "dur": 14,
+   "o": 109,
+   "p": 2,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#Q09JG922C",
+   "ath": 19,
+   "d": "#29Y99UUCL",
+   "dth": 19,
+   "dur": 8,
+   "o": 110,
+   "p": 4,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#QJ2UPJ02",
+   "ath": 19,
+   "d": "#Q09JG922C",
+   "dth": 19,
+   "dur": 25,
+   "o": 111,
+   "p": 26,
+   "s": 1,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1281,7 +1413,7 @@
  },
  "end": "20261222T182757.000Z",
  "opponent": {
-  "destruction": 99.13333,
+  "destruction": 99.666664,
   "members": [
    {
     "name": "victor_belarus",
@@ -1465,7 +1597,7 @@
    }
   ],
   "name": "ZUBR of BELARUS",
-  "stars": 87,
+  "stars": 88,
   "tag": "#8UYJVQL8"
  },
  "start": "20261221T182757.000Z",
