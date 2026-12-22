@@ -560,11 +560,33 @@
    "p": 58,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#GCJ89QJRQ",
+   "ath": 14,
+   "d": "#LYRQVQRCP",
+   "dth": 16,
+   "dur": 150,
+   "o": 52,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GCJ89QJRQ",
+   "ath": 14,
+   "d": "#GCRQQ9J9Q",
+   "dth": 14,
+   "dur": 146,
+   "o": 53,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 70.56,
+  "destruction": 75.8,
   "members": [
    {
     "name": "Brooly",
@@ -718,7 +740,7 @@
    }
   ],
   "name": "Sigmazone",
-  "stars": 52,
+  "stars": 56,
   "tag": "#2Q0UQQRUJ"
  },
  "end": "20261222T185103.000Z",
