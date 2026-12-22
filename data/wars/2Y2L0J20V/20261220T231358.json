@@ -791,11 +791,132 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#22Y9VU98",
+   "ath": 19,
+   "d": "#RJ800GLP",
+   "dth": 19,
+   "dur": 146,
+   "o": 73,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#22Y9VU98",
+   "ath": 19,
+   "d": "#2P990URC",
+   "dth": 19,
+   "dur": 143,
+   "o": 74,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GLUL2CCV",
+   "ath": 19,
+   "d": "#CQJPJ9R8",
+   "dth": 19,
+   "dur": 125,
+   "o": 75,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LP02908GV",
+   "ath": 19,
+   "d": "#8GY2UP902",
+   "dth": 19,
+   "dur": 178,
+   "o": 76,
+   "p": 98,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#GLUL2CCV",
+   "ath": 19,
+   "d": "#900PRGVR",
+   "dth": 19,
+   "dur": 180,
+   "o": 77,
+   "p": 97,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#P2QJPQUJ8",
+   "ath": 19,
+   "d": "#LVJ2J9J",
+   "dth": 19,
+   "dur": 74,
+   "o": 78,
+   "p": 65,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#2P990URC",
+   "ath": 19,
+   "d": "#YUJRP0GQ0",
+   "dth": 19,
+   "dur": 150,
+   "o": 79,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9GY2RRRPC",
+   "ath": 19,
+   "d": "#LJLGG0P20",
+   "dth": 19,
+   "dur": 180,
+   "o": 80,
+   "p": 94,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#P2QJPQUJ8",
+   "ath": 19,
+   "d": "#PU2RGQGJ",
+   "dth": 19,
+   "dur": 144,
+   "o": 81,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2P990URC",
+   "ath": 19,
+   "d": "#8QG0QQR9Q",
+   "dth": 19,
+   "dur": 153,
+   "o": 82,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9GY2RRRPC",
+   "ath": 19,
+   "d": "#UU28C2LJ",
+   "dth": 19,
+   "dur": 180,
+   "o": 83,
+   "p": 98,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 40.0,
+  "destruction": 58.933334,
   "members": [
    {
     "name": "Chiko",
@@ -1069,12 +1190,12 @@
    }
   ],
   "name": "GermanGladiator",
-  "stars": 54,
+  "stars": 76,
   "tag": "#2Y2L0J20V"
  },
  "end": "20261222T221358.000Z",
  "opponent": {
-  "destruction": 99.577774,
+  "destruction": 100.0,
   "members": [
    {
     "name": "JZ600",
@@ -1348,7 +1469,7 @@
    }
   ],
   "name": "50 Thieves",
-  "stars": 133,
+  "stars": 135,
   "tag": "#2L2JY80L2"
  },
  "start": "20261221T221358.000Z",
