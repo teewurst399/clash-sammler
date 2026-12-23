@@ -659,11 +659,209 @@
    "p": 99,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#8LRJLVQ9Q",
+   "ath": 19,
+   "d": "#LJ2YUJL2R",
+   "dth": 19,
+   "dur": 165,
+   "o": 61,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8LRJLVQ9Q",
+   "ath": 19,
+   "d": "#2G0J8VU2",
+   "dth": 19,
+   "dur": 150,
+   "o": 62,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2RRR0LV8C",
+   "ath": 19,
+   "d": "#8298908QY",
+   "dth": 19,
+   "dur": 161,
+   "o": 63,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#290QVQ88U",
+   "ath": 19,
+   "d": "#PQUJQLYGG",
+   "dth": 19,
+   "dur": 115,
+   "o": 64,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#290QVQ88U",
+   "ath": 19,
+   "d": "#2Q99JPLPG",
+   "dth": 19,
+   "dur": 131,
+   "o": 65,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9CY0P0VYJ",
+   "ath": 19,
+   "d": "#L28LJ0YCP",
+   "dth": 19,
+   "dur": 140,
+   "o": 66,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Q9V0UY8G8",
+   "ath": 19,
+   "d": "#2G0J8VU2",
+   "dth": 19,
+   "dur": 58,
+   "o": 67,
+   "p": 24,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q9V0UY8G8",
+   "ath": 19,
+   "d": "#8UYRVJ88",
+   "dth": 19,
+   "dur": 112,
+   "o": 68,
+   "p": 70,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#P2VJ0Y0PQ",
+   "ath": 19,
+   "d": "#2G0J8VU2",
+   "dth": 19,
+   "dur": 23,
+   "o": 69,
+   "p": 29,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#P2VJ0Y0PQ",
+   "ath": 19,
+   "d": "#8UYRVJ88",
+   "dth": 19,
+   "dur": 23,
+   "o": 70,
+   "p": 14,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#LJ2YUJL2R",
+   "ath": 19,
+   "d": "#QR0C2Y88",
+   "dth": 19,
+   "dur": 7,
+   "o": 71,
+   "p": 15,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#LJ2YUJL2R",
+   "ath": 19,
+   "d": "#L28LJ0YCP",
+   "dth": 19,
+   "dur": 16,
+   "o": 72,
+   "p": 16,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#82VGUC280",
+   "ath": 19,
+   "d": "#L28LJ0YCP",
+   "dth": 19,
+   "dur": 18,
+   "o": 73,
+   "p": 60,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#82VGUC280",
+   "ath": 19,
+   "d": "#QR0C2Y88",
+   "dth": 19,
+   "dur": 11,
+   "o": 74,
+   "p": 38,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#2L82RQV8V",
+   "ath": 19,
+   "d": "#L28LJ0YCP",
+   "dth": 19,
+   "dur": 78,
+   "o": 75,
+   "p": 18,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#2L82RQV8V",
+   "ath": 19,
+   "d": "#2Q99JPLPG",
+   "dth": 19,
+   "dur": 65,
+   "o": 76,
+   "p": 30,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#2PCR02QLJ",
+   "ath": 19,
+   "d": "#8YL89PLVR",
+   "dth": 19,
+   "dur": 102,
+   "o": 77,
+   "p": 89,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2PCR02QLJ",
+   "ath": 19,
+   "d": "#G80CV9CPU",
+   "dth": 19,
+   "dur": 91,
+   "o": 78,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 98.24,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Sensei Wu",
@@ -817,12 +1015,12 @@
    }
   ],
   "name": "Get Oiled!",
-  "stars": 72,
+  "stars": 75,
   "tag": "#2J2YC22G2"
  },
  "end": "20261223T185030.000Z",
  "opponent": {
-  "destruction": 99.96,
+  "destruction": 100.0,
   "members": [
    {
     "name": "WE ❗️ BRONCO",
@@ -976,7 +1174,7 @@
    }
   ],
   "name": "WE ARE HERE 2",
-  "stars": 74,
+  "stars": 75,
   "tag": "#2YR22QQ20"
  },
  "start": "20261222T185030.000Z",

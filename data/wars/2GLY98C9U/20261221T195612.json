@@ -307,11 +307,143 @@
    "p": 63,
    "s": 1,
    "side": "gegner"
+  },
+  {
+   "a": "#GPQJC209Y",
+   "ath": 16,
+   "d": "#20CL22C0C",
+   "dth": 15,
+   "dur": 106,
+   "o": 29,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GPQJC209Y",
+   "ath": 16,
+   "d": "#RP0CLCJUJ",
+   "dth": 15,
+   "dur": 101,
+   "o": 30,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Q2R8CL0CY",
+   "ath": 16,
+   "d": "#9RQG298YU",
+   "dth": 15,
+   "dur": 165,
+   "o": 31,
+   "p": 93,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q2R8CL0CY",
+   "ath": 16,
+   "d": "#20YYCG08",
+   "dth": 16,
+   "dur": 180,
+   "o": 32,
+   "p": 99,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#RP0CLCJUJ",
+   "ath": 15,
+   "d": "#GCCRUV8RY",
+   "dth": 15,
+   "dur": 111,
+   "o": 33,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#RP0CLCJUJ",
+   "ath": 15,
+   "d": "#G9LQ9U0P0",
+   "dth": 15,
+   "dur": 62,
+   "o": 34,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GUVLYY8LG",
+   "ath": 16,
+   "d": "#9RQG298YU",
+   "dth": 15,
+   "dur": 92,
+   "o": 35,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GUVLYY8LG",
+   "ath": 16,
+   "d": "#GPQJC209Y",
+   "dth": 16,
+   "dur": 99,
+   "o": 36,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QCUVVJVP2",
+   "ath": 15,
+   "d": "#QVPGQ8GJ0",
+   "dth": 14,
+   "dur": 101,
+   "o": 37,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QCUVVJVP2",
+   "ath": 15,
+   "d": "#GQVQRCVV2",
+   "dth": 13,
+   "dur": 119,
+   "o": 38,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QP8CU9RP2",
+   "ath": 12,
+   "d": "#LRVYCRQGC",
+   "dth": 17,
+   "dur": 31,
+   "o": 39,
+   "p": 53,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#QP8CU9RP2",
+   "ath": 12,
+   "d": "#YRPGYUV0",
+   "dth": 17,
+   "dur": 29,
+   "o": 40,
+   "p": 56,
+   "s": 1,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 72.6,
+  "destruction": 99.26667,
   "members": [
    {
     "name": "till",
@@ -405,12 +537,12 @@
    }
   ],
   "name": "#Black Stone# 5",
-  "stars": 32,
+  "stars": 44,
   "tag": "#2GLY98C9U"
  },
  "end": "20261223T185612.000Z",
  "opponent": {
-  "destruction": 71.13333,
+  "destruction": 91.13333,
   "members": [
    {
     "name": "LutschusGrandus",
@@ -504,7 +636,7 @@
    }
   ],
   "name": "Drachenclan",
-  "stars": 26,
+  "stars": 37,
   "tag": "#2GQ0YGUYC"
  },
  "start": "20261222T185612.000Z",

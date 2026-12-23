@@ -857,6 +857,72 @@
    "p": 95,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#YVGRVC2PP",
+   "ath": 19,
+   "d": "#QJP2QL2CP",
+   "dth": 19,
+   "dur": 155,
+   "o": 79,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2GUQUC2V0",
+   "ath": 19,
+   "d": "#P8P8GPQCJ",
+   "dth": 19,
+   "dur": 167,
+   "o": 80,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#JGP28JGG",
+   "ath": 19,
+   "d": "#QUQJUVP9",
+   "dth": 19,
+   "dur": 121,
+   "o": 81,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q8LQVR908",
+   "ath": 18,
+   "d": "#PCJYJPPYL",
+   "dth": 19,
+   "dur": 90,
+   "o": 82,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2GUQUC2V0",
+   "ath": 19,
+   "d": "#GU9CJ9Y9",
+   "dth": 19,
+   "dur": 128,
+   "o": 83,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PVLRVQPRR",
+   "ath": 19,
+   "d": "#PCJYJPPYL",
+   "dth": 19,
+   "dur": 164,
+   "o": 84,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
@@ -1020,7 +1086,7 @@
  },
  "end": "20261223T123038.000Z",
  "opponent": {
-  "destruction": 82.44,
+  "destruction": 84.92,
   "members": [
    {
     "name": "Юрий",
@@ -1174,11 +1240,11 @@
    }
   ],
   "name": "Україна",
-  "stars": 55,
+  "stars": 60,
   "tag": "#29UGYJ2YP"
  },
  "start": "20261222T123038.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 25,
  "type": "krieg"
 }
