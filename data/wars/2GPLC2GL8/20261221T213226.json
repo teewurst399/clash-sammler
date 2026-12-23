@@ -241,6 +241,50 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#GLCQRPPCJ",
+   "ath": 19,
+   "d": "#LJ2PVY9VU",
+   "dth": 19,
+   "dur": 82,
+   "o": 23,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GLCQRPPCJ",
+   "ath": 19,
+   "d": "#Q8RC2J8Q8",
+   "dth": 16,
+   "dur": 109,
+   "o": 24,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GJU2QG29J",
+   "ath": 16,
+   "d": "#QPYL0UQRG",
+   "dth": 18,
+   "dur": 82,
+   "o": 25,
+   "p": 60,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#R0GJ9RL90",
+   "ath": 16,
+   "d": "#QPYL0UQRG",
+   "dth": 18,
+   "dur": 83,
+   "o": 26,
+   "p": 52,
+   "s": 1,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -314,7 +358,7 @@
  },
  "end": "20261223T203226.000Z",
  "opponent": {
-  "destruction": 67.5,
+  "destruction": 87.5,
   "members": [
    {
     "name": "root",
@@ -378,11 +422,11 @@
    }
   ],
   "name": "arise",
-  "stars": 20,
+  "stars": 26,
   "tag": "#2C2JUP28V"
  },
  "start": "20261222T203226.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 10,
  "type": "krieg"
 }
