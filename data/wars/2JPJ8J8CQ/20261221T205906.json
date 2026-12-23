@@ -637,11 +637,209 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#LUP90GP9",
+   "ath": 19,
+   "d": "#RJQGLG80",
+   "dth": 19,
+   "dur": 118,
+   "o": 59,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LUP90GP9",
+   "ath": 19,
+   "d": "#Q22GCC20C",
+   "dth": 19,
+   "dur": 140,
+   "o": 60,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2R9R0CLVP",
+   "ath": 19,
+   "d": "#9R92UYRUC",
+   "dth": 19,
+   "dur": 116,
+   "o": 61,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2R9R0CLVP",
+   "ath": 19,
+   "d": "#22V9GUQ9Y",
+   "dth": 19,
+   "dur": 141,
+   "o": 62,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#98P0GUCL",
+   "ath": 19,
+   "d": "#GQJ0YJ20R",
+   "dth": 19,
+   "dur": 116,
+   "o": 63,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#98P0GUCL",
+   "ath": 19,
+   "d": "#G2R0V8JG8",
+   "dth": 19,
+   "dur": 138,
+   "o": 64,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#89RR0RCCV",
+   "ath": 19,
+   "d": "#28GP9RU",
+   "dth": 19,
+   "dur": 89,
+   "o": 65,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#89RR0RCCV",
+   "ath": 19,
+   "d": "#PQVCVVPR9",
+   "dth": 19,
+   "dur": 95,
+   "o": 66,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#P098J8CL",
+   "ath": 19,
+   "d": "#8PRV0Q0RU",
+   "dth": 19,
+   "dur": 147,
+   "o": 67,
+   "p": 68,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#JUR2P2G0",
+   "ath": 19,
+   "d": "#88U2QPQV8",
+   "dth": 19,
+   "dur": 138,
+   "o": 68,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#82R0VPQ",
+   "ath": 19,
+   "d": "#UULCYVRR",
+   "dth": 19,
+   "dur": 124,
+   "o": 69,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#82R0VPQ",
+   "ath": 19,
+   "d": "#8JRJP8JV",
+   "dth": 19,
+   "dur": 157,
+   "o": 70,
+   "p": 97,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#8PRV0Q0RU",
+   "ath": 19,
+   "d": "#LVGUUVCC9",
+   "dth": 19,
+   "dur": 159,
+   "o": 71,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#JUR2P2G0",
+   "ath": 19,
+   "d": "#LJCGJVL2",
+   "dth": 19,
+   "dur": 142,
+   "o": 72,
+   "p": 90,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#8PRV0Q0RU",
+   "ath": 19,
+   "d": "#2Q2V2RGY",
+   "dth": 19,
+   "dur": 132,
+   "o": 73,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2RUQLYCPY",
+   "ath": 19,
+   "d": "#8JCUCLLPG",
+   "dth": 19,
+   "dur": 124,
+   "o": 74,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q9YP09PJY",
+   "ath": 19,
+   "d": "#82R0VPQ",
+   "dth": 19,
+   "dur": 111,
+   "o": 75,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Q9YP09PJY",
+   "ath": 19,
+   "d": "#2R9R0CLVP",
+   "dth": 19,
+   "dur": 110,
+   "o": 76,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 59.875,
+  "destruction": 77.5,
   "members": [
    {
     "name": "Louis",
@@ -885,12 +1083,12 @@
    }
   ],
   "name": "Pokerzone",
-  "stars": 71,
+  "stars": 93,
   "tag": "#2JPJ8J8CQ"
  },
  "end": "20261223T195906.000Z",
  "opponent": {
-  "destruction": 58.45,
+  "destruction": 78.4,
   "members": [
    {
     "name": "enry_95",
@@ -1134,7 +1332,7 @@
    }
   ],
   "name": "⭐️Warrior Clan⭐",
-  "stars": 68,
+  "stars": 91,
   "tag": "#2RGV8VLPR"
  },
  "start": "20261222T195906.000Z",

@@ -87,11 +87,132 @@
    "p": 83,
    "s": 2,
    "side": "clan"
+  },
+  {
+   "a": "#GC2P29GJJ",
+   "ath": 16,
+   "d": "#QRCUJG09J",
+   "dth": 16,
+   "dur": 67,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GC2P29GJJ",
+   "ath": 16,
+   "d": "#QYQJRQ2CV",
+   "dth": 16,
+   "dur": 63,
+   "o": 10,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GJ2RCVP88",
+   "ath": 14,
+   "d": "#QUJLC9CY9",
+   "dth": 12,
+   "dur": 118,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GJ2RCVP88",
+   "ath": 14,
+   "d": "#GLQ9YVJR9",
+   "dth": 9,
+   "dur": 34,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GLQ9YVJR9",
+   "ath": 9,
+   "d": "#R0PU00UQL",
+   "dth": 14,
+   "dur": 108,
+   "o": 13,
+   "p": 79,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#QUJLC9CY9",
+   "ath": 12,
+   "d": "#R0PU00UQL",
+   "dth": 14,
+   "dur": 59,
+   "o": 14,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QUJLC9CY9",
+   "ath": 12,
+   "d": "#G8YJ9JLPG",
+   "dth": 14,
+   "dur": 86,
+   "o": 15,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QLJPQJC2G",
+   "ath": 14,
+   "d": "#GJ2RCVP88",
+   "dth": 14,
+   "dur": 83,
+   "o": 16,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QLJPQJC2G",
+   "ath": 14,
+   "d": "#R0GJ9RL90",
+   "dth": 16,
+   "dur": 96,
+   "o": 17,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GL0VRCRC0",
+   "ath": 15,
+   "d": "#QPYL0UQRG",
+   "dth": 18,
+   "dur": 123,
+   "o": 18,
+   "p": 75,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#GL0VRCRC0",
+   "ath": 15,
+   "d": "#LGPQVL2L2",
+   "dth": 16,
+   "dur": 155,
+   "o": 19,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 60.0,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Arktos",
@@ -155,12 +276,12 @@
    }
   ],
   "name": "Anthrazit",
-  "stars": 18,
+  "stars": 30,
   "tag": "#2GPLC2GL8"
  },
  "end": "20261223T203226.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 57.5,
   "members": [
    {
     "name": "root",
@@ -224,7 +345,7 @@
    }
   ],
   "name": "arise",
-  "stars": 0,
+  "stars": 17,
   "tag": "#2C2JUP28V"
  },
  "start": "20261222T203226.000Z",
