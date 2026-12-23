@@ -736,11 +736,88 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#G98LV9LR0",
+   "ath": 18,
+   "d": "#GCJVUCRYV",
+   "dth": 19,
+   "dur": 163,
+   "o": 68,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YGL8P929",
+   "ath": 19,
+   "d": "#JQGGRPGQ",
+   "dth": 18,
+   "dur": 100,
+   "o": 69,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YGL8P929",
+   "ath": 19,
+   "d": "#GV0RJ0082",
+   "dth": 18,
+   "dur": 88,
+   "o": 70,
+   "p": 91,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#GLUC8UQLY",
+   "ath": 16,
+   "d": "#GV0RJ0082",
+   "dth": 18,
+   "dur": 61,
+   "o": 71,
+   "p": 54,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#GLUC8UQLY",
+   "ath": 16,
+   "d": "#QL8YLPJYL",
+   "dth": 19,
+   "dur": 17,
+   "o": 72,
+   "p": 6,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#JQGGRPGQ",
+   "ath": 18,
+   "d": "#LCLGVRCLG",
+   "dth": 19,
+   "dur": 180,
+   "o": 73,
+   "p": 93,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#JQGGRPGQ",
+   "ath": 18,
+   "d": "#89JVJLUCC",
+   "dth": 19,
+   "dur": 169,
+   "o": 74,
+   "p": 89,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 37.133335,
+  "destruction": 43.4,
   "members": [
    {
     "name": "Saheb",
@@ -1014,12 +1091,12 @@
    }
   ],
   "name": "Secondzone",
-  "stars": 49,
+  "stars": 56,
   "tag": "#2QQPYRRCU"
  },
  "end": "20261223T200312.000Z",
  "opponent": {
-  "destruction": 97.55556,
+  "destruction": 99.8,
   "members": [
    {
     "name": "ᑭIᗴTᖇO シ",
@@ -1293,7 +1370,7 @@
    }
   ],
   "name": "W&D LEGACY",
-  "stars": 130,
+  "stars": 134,
   "tag": "#8J909CLU"
  },
  "start": "20261222T200312.000Z",

@@ -824,6 +824,61 @@
    "p": 65,
    "s": 1,
    "side": "clan"
+  },
+  {
+   "a": "#L0CV9P28L",
+   "ath": 19,
+   "d": "#YQCLCGVYV",
+   "dth": 19,
+   "dur": 165,
+   "o": 76,
+   "p": 93,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2LCP2LJVV",
+   "ath": 19,
+   "d": "#P2920VCLQ",
+   "dth": 17,
+   "dur": 103,
+   "o": 77,
+   "p": 77,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2LCP2LJVV",
+   "ath": 19,
+   "d": "#YVYR82URC",
+   "dth": 17,
+   "dur": 105,
+   "o": 78,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#20VYPRL8R",
+   "ath": 19,
+   "d": "#2C2PLQUGL",
+   "dth": 19,
+   "dur": 180,
+   "o": 79,
+   "p": 93,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2J8LLGPQJ",
+   "ath": 19,
+   "d": "#20RUR0QGR",
+   "dth": 19,
+   "dur": 8,
+   "o": 80,
+   "p": 52,
+   "s": 1,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
@@ -1047,7 +1102,7 @@
  },
  "end": "20261223T114752.000Z",
  "opponent": {
-  "destruction": 65.37143,
+  "destruction": 75.74286,
   "members": [
    {
     "name": "튜토시러",
@@ -1261,7 +1316,7 @@
    }
   ],
   "name": "brothers.kor",
-  "stars": 67,
+  "stars": 76,
   "tag": "#280QYJQ2"
  },
  "start": "20261222T114752.000Z",

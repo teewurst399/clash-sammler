@@ -98,11 +98,66 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#YGQJ8JVJ",
+   "ath": 19,
+   "d": "#82URP9UL",
+   "dth": 19,
+   "dur": 180,
+   "o": 10,
+   "p": 94,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#YGQJ8JVJ",
+   "ath": 19,
+   "d": "#2Q998809",
+   "dth": 19,
+   "dur": 162,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#U9QYGCUL",
+   "ath": 19,
+   "d": "#UCRCCCGU",
+   "dth": 19,
+   "dur": 123,
+   "o": 12,
+   "p": 90,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#VJYV0LPR",
+   "ath": 18,
+   "d": "#G89GLQR90",
+   "dth": 13,
+   "dur": 119,
+   "o": 13,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#VJYV0LPR",
+   "ath": 18,
+   "d": "#CVUGRQJL",
+   "dth": 19,
+   "dur": 132,
+   "o": 14,
+   "p": 66,
+   "s": 1,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 24.0,
+  "destruction": 31.76,
   "members": [
    {
     "name": "Gsälzbrot",
@@ -256,12 +311,12 @@
    }
   ],
   "name": "headstart",
-  "stars": 18,
+  "stars": 23,
   "tag": "#RLQC8QQY"
  },
  "end": "20261223T211230.000Z",
  "opponent": {
-  "destruction": 11.6,
+  "destruction": 21.84,
   "members": [
    {
     "name": "sultan",
@@ -415,7 +470,7 @@
    }
   ],
   "name": "Vatan",
-  "stars": 8,
+  "stars": 14,
   "tag": "#PLLU09QY"
  },
  "start": "20261222T211230.000Z",

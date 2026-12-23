@@ -87,11 +87,77 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#QC0C0P2J",
+   "ath": 19,
+   "d": "#99VGQ9L9Q",
+   "dth": 19,
+   "dur": 116,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QC0C0P2J",
+   "ath": 19,
+   "d": "#QQY8CPG2Y",
+   "dth": 19,
+   "dur": 140,
+   "o": 10,
+   "p": 97,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#99VGQ9L9Q",
+   "ath": 19,
+   "d": "#2RJP0PGRG",
+   "dth": 19,
+   "dur": 134,
+   "o": 11,
+   "p": 83,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#99VGQ9L9Q",
+   "ath": 19,
+   "d": "#2CRYLYJR2",
+   "dth": 19,
+   "dur": 162,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#G82Q80PCQ",
+   "ath": 19,
+   "d": "#YQ8QGLPC",
+   "dth": 19,
+   "dur": 129,
+   "o": 13,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#G82Q80PCQ",
+   "ath": 19,
+   "d": "#9JG0L89R",
+   "dth": 19,
+   "dur": 128,
+   "o": 14,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 20.0,
+  "destruction": 24.925,
   "members": [
    {
     "name": "huk",
@@ -335,12 +401,12 @@
    }
   ],
   "name": "Obstgarten",
-  "stars": 24,
+  "stars": 29,
   "tag": "#2U08QGR9U"
  },
  "end": "20261223T214157.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 9.575,
   "members": [
    {
     "name": "$pastoor$",
@@ -584,7 +650,7 @@
    }
   ],
   "name": "Pagoli",
-  "stars": 0,
+  "stars": 10,
   "tag": "#9L8GP29C"
  },
  "start": "20261222T214157.000Z",

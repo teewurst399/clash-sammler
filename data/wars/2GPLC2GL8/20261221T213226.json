@@ -1,8 +1,97 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#LJ2PVY9VU",
+   "ath": 19,
+   "d": "#GLCQRPPCJ",
+   "dth": 19,
+   "dur": 138,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LJ2PVY9VU",
+   "ath": 19,
+   "d": "#GL0VRCRC0",
+   "dth": 15,
+   "dur": 72,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QPYL0UQRG",
+   "ath": 18,
+   "d": "#GC2P29GJJ",
+   "dth": 16,
+   "dur": 54,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QPYL0UQRG",
+   "ath": 18,
+   "d": "#LU800YV99",
+   "dth": 14,
+   "dur": 54,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QRCUJG09J",
+   "ath": 16,
+   "d": "#QCCLLJLCQ",
+   "dth": 14,
+   "dur": 72,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QRCUJG09J",
+   "ath": 16,
+   "d": "#GJU2QG29J",
+   "dth": 16,
+   "dur": 53,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LGPQVL2L2",
+   "ath": 16,
+   "d": "#GLCQRPPCJ",
+   "dth": 19,
+   "dur": 18,
+   "o": 7,
+   "p": 13,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#LGPQVL2L2",
+   "ath": 16,
+   "d": "#GL0VRCRC0",
+   "dth": 15,
+   "dur": 40,
+   "o": 8,
+   "p": 83,
+   "s": 2,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 60.0,
   "members": [
    {
     "name": "Arktos",
@@ -66,7 +155,7 @@
    }
   ],
   "name": "Anthrazit",
-  "stars": 0,
+  "stars": 18,
   "tag": "#2GPLC2GL8"
  },
  "end": "20261223T203226.000Z",
