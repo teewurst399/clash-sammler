@@ -164,11 +164,99 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#GJ2CR2VV",
+   "ath": 17,
+   "d": "#2UUC2Y20L",
+   "dth": 17,
+   "dur": 133,
+   "o": 16,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GJ2CR2VV",
+   "ath": 17,
+   "d": "#Y8RUCUYPP",
+   "dth": 18,
+   "dur": 103,
+   "o": 17,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QULPU0PPG",
+   "ath": 14,
+   "d": "#PGQJCJY0L",
+   "dth": 15,
+   "dur": 126,
+   "o": 18,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QULPU0PPG",
+   "ath": 14,
+   "d": "#RPRPCJVUL",
+   "dth": 11,
+   "dur": 90,
+   "o": 19,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QRYUJY9JG",
+   "ath": 16,
+   "d": "#PLLLG2YRY",
+   "dth": 19,
+   "dur": 150,
+   "o": 20,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9Q0L992Q",
+   "ath": 18,
+   "d": "#PLJPQL0Y8",
+   "dth": 19,
+   "dur": 161,
+   "o": 21,
+   "p": 79,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#UQJY20",
+   "ath": 19,
+   "d": "#GRCLGPPG",
+   "dth": 19,
+   "dur": 149,
+   "o": 22,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#UQJY20",
+   "ath": 19,
+   "d": "#GG9QUVJRL",
+   "dth": 18,
+   "dur": 162,
+   "o": 23,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 19.25,
+  "destruction": 29.25,
   "members": [
    {
     "name": "Brooly",
@@ -292,12 +380,12 @@
    }
   ],
   "name": "Sigmazone",
-  "stars": 11,
+  "stars": 17,
   "tag": "#2Q0UQQRUJ"
  },
  "end": "20261224T185637.000Z",
  "opponent": {
-  "destruction": 54.05,
+  "destruction": 78.6,
   "members": [
    {
     "name": "Potzblitz",
@@ -421,7 +509,7 @@
    }
   ],
   "name": "Lüneburg 2.0",
-  "stars": 31,
+  "stars": 46,
   "tag": "#2RR2CPU"
  },
  "start": "20261223T185637.000Z",

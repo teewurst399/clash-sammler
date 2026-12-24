@@ -32,11 +32,132 @@
    "p": 95,
    "s": 2,
    "side": "clan"
+  },
+  {
+   "a": "#2UYUY8YP",
+   "ath": 19,
+   "d": "#LJJJUGUJ",
+   "dth": 18,
+   "dur": 160,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#282P8LCR0",
+   "ath": 19,
+   "d": "#LPCL9G8RC",
+   "dth": 19,
+   "dur": 137,
+   "o": 5,
+   "p": 73,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#L2LLUUQ8P",
+   "ath": 19,
+   "d": "#UYVY92PG",
+   "dth": 19,
+   "dur": 153,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2C9YG09U",
+   "ath": 19,
+   "d": "#YLCRV998",
+   "dth": 19,
+   "dur": 119,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2GU2V90LC",
+   "ath": 19,
+   "d": "#202RU8GJG",
+   "dth": 19,
+   "dur": 118,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LL2RV98QJ",
+   "ath": 19,
+   "d": "#2GU2V90LC",
+   "dth": 19,
+   "dur": 141,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LL2RV98QJ",
+   "ath": 19,
+   "d": "#V2VQ9U2U",
+   "dth": 19,
+   "dur": 146,
+   "o": 10,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2GU2V90LC",
+   "ath": 19,
+   "d": "#2U20C2VQU",
+   "dth": 19,
+   "dur": 107,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2C9YG09U",
+   "ath": 19,
+   "d": "#9JCUVQ08",
+   "dth": 19,
+   "dur": 152,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#22J0YRRRP",
+   "ath": 19,
+   "d": "#Q2Q80JQRC",
+   "dth": 19,
+   "dur": 172,
+   "o": 13,
+   "p": 89,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#22J0YRRRP",
+   "ath": 19,
+   "d": "#L2LLUUQ8P",
+   "dth": 19,
+   "dur": 180,
+   "o": 14,
+   "p": 78,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 2.7142856,
+  "destruction": 18.142857,
   "members": [
    {
     "name": "Luc",
@@ -250,12 +371,12 @@
    }
   ],
   "name": "HolzFrucht",
-  "stars": 2,
+  "stars": 16,
   "tag": "#2JVU2R8Y9"
  },
  "end": "20261224T220631.000Z",
  "opponent": {
-  "destruction": 5.4857144,
+  "destruction": 17.142857,
   "members": [
    {
     "name": "Dario",
@@ -469,7 +590,7 @@
    }
   ],
   "name": "TRAINING NIGHT",
-  "stars": 5,
+  "stars": 18,
   "tag": "#2CYL2V9R8"
  },
  "start": "20261223T220631.000Z",
