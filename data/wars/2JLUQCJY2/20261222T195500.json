@@ -648,11 +648,209 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#P8G0PQLG",
+   "ath": 19,
+   "d": "#9VYRQ0RQ8",
+   "dth": 19,
+   "dur": 113,
+   "o": 60,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8Q89Q02RQ",
+   "ath": 19,
+   "d": "#Y2Q0GC08",
+   "dth": 19,
+   "dur": 161,
+   "o": 61,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#G00RQUCVY",
+   "ath": 19,
+   "d": "#YR9JLLPQV",
+   "dth": 19,
+   "dur": 118,
+   "o": 62,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#G09LLJ2U",
+   "ath": 19,
+   "d": "#29VRQ0CJ2",
+   "dth": 19,
+   "dur": 108,
+   "o": 63,
+   "p": 80,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#88VYYU89L",
+   "ath": 19,
+   "d": "#Q9UL92QP9",
+   "dth": 19,
+   "dur": 180,
+   "o": 64,
+   "p": 95,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#88VYYU89L",
+   "ath": 19,
+   "d": "#29VRQ0CJ2",
+   "dth": 19,
+   "dur": 180,
+   "o": 65,
+   "p": 93,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#QQC929CVU",
+   "ath": 18,
+   "d": "#2YC0QCVGR",
+   "dth": 18,
+   "dur": 143,
+   "o": 66,
+   "p": 75,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#G09LLJ2U",
+   "ath": 19,
+   "d": "#PUGU829Q",
+   "dth": 19,
+   "dur": 131,
+   "o": 67,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Y2Q0GC08",
+   "ath": 19,
+   "d": "#PCPCL2R8P",
+   "dth": 19,
+   "dur": 142,
+   "o": 68,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Y2Q0GC08",
+   "ath": 19,
+   "d": "#QJCUVRQY",
+   "dth": 19,
+   "dur": 139,
+   "o": 69,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#ULYVYGCV",
+   "ath": 19,
+   "d": "#9JCUC9R9",
+   "dth": 19,
+   "dur": 180,
+   "o": 70,
+   "p": 98,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#RP8RRYP2",
+   "ath": 19,
+   "d": "#Q98UUQQRC",
+   "dth": 19,
+   "dur": 141,
+   "o": 71,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#RP8RRYP2",
+   "ath": 19,
+   "d": "#9JCUC9R9",
+   "dth": 19,
+   "dur": 143,
+   "o": 72,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#ULYVYGCV",
+   "ath": 19,
+   "d": "#2YC0QCVGR",
+   "dth": 18,
+   "dur": 159,
+   "o": 73,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9VLLVJR0U",
+   "ath": 19,
+   "d": "#YULURQJ0R",
+   "dth": 19,
+   "dur": 167,
+   "o": 74,
+   "p": 92,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#8Q89Q02RQ",
+   "ath": 19,
+   "d": "#QVJJVQGL",
+   "dth": 19,
+   "dur": 137,
+   "o": 75,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9VLLVJR0U",
+   "ath": 19,
+   "d": "#2PLQCJ0UG",
+   "dth": 19,
+   "dur": 164,
+   "o": 76,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GLCYCQYC",
+   "ath": 19,
+   "d": "#YULURQJ0R",
+   "dth": 19,
+   "dur": 167,
+   "o": 77,
+   "p": 99,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 91.34286,
+  "destruction": 100.0,
   "members": [
    {
     "name": "アナーキー.Vex♠️",
@@ -866,12 +1064,12 @@
    }
   ],
   "name": "WardenWalkers",
-  "stars": 94,
+  "stars": 105,
   "tag": "#2JLUQCJY2"
  },
  "end": "20261224T185500.000Z",
  "opponent": {
-  "destruction": 54.285713,
+  "destruction": 79.25714,
   "members": [
    {
     "name": "riper98",
@@ -1085,7 +1283,7 @@
    }
   ],
   "name": "Syndicate",
-  "stars": 57,
+  "stars": 81,
   "tag": "#2Q0Q0Q82L"
  },
  "start": "20261223T185500.000Z",

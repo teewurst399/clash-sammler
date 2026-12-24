@@ -604,11 +604,143 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#8LJC9QUCC",
+   "ath": 19,
+   "d": "#Q9CPYRC2C",
+   "dth": 19,
+   "dur": 176,
+   "o": 56,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8LJC9QUCC",
+   "ath": 19,
+   "d": "#8UP0U0JC2",
+   "dth": 19,
+   "dur": 126,
+   "o": 57,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#22UGPYL2V",
+   "ath": 19,
+   "d": "#JRVPR0VP",
+   "dth": 19,
+   "dur": 147,
+   "o": 58,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LP9QC8JUY",
+   "ath": 19,
+   "d": "#PYJQLQCYR",
+   "dth": 19,
+   "dur": 162,
+   "o": 59,
+   "p": 78,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#LP9QC8JUY",
+   "ath": 19,
+   "d": "#UQV9UQVR",
+   "dth": 19,
+   "dur": 153,
+   "o": 60,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Q2RYVRQL8",
+   "ath": 19,
+   "d": "#Q9CPYRC2C",
+   "dth": 19,
+   "dur": 51,
+   "o": 61,
+   "p": 44,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q2RYVRQL8",
+   "ath": 19,
+   "d": "#8UP0U0JC2",
+   "dth": 19,
+   "dur": 16,
+   "o": 62,
+   "p": 14,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#QGCL98VGR",
+   "ath": 19,
+   "d": "#PRPCVRLY",
+   "dth": 19,
+   "dur": 137,
+   "o": 63,
+   "p": 97,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#QGCL98VGR",
+   "ath": 19,
+   "d": "#8GJ9JC0Q8",
+   "dth": 19,
+   "dur": 123,
+   "o": 64,
+   "p": 88,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#90CLQVC2V",
+   "ath": 19,
+   "d": "#Q9CPYRC2C",
+   "dth": 19,
+   "dur": 180,
+   "o": 65,
+   "p": 69,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#90CLQVC2V",
+   "ath": 19,
+   "d": "#8UP0U0JC2",
+   "dth": 19,
+   "dur": 180,
+   "o": 66,
+   "p": 64,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q8G8V82R",
+   "ath": 19,
+   "d": "#Y0U2U29CP",
+   "dth": 19,
+   "dur": 139,
+   "o": 67,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 44.914288,
+  "destruction": 58.142857,
   "members": [
    {
     "name": "gi",
@@ -822,7 +954,7 @@
    }
   ],
   "name": "GhostZone",
-  "stars": 46,
+  "stars": 57,
   "tag": "#JPLG8V2C"
  },
  "end": "20261224T194230.000Z",
