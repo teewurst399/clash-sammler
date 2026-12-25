@@ -571,11 +571,121 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#9R92UYRUC",
+   "ath": 19,
+   "d": "#229P9C2JR",
+   "dth": 19,
+   "dur": 136,
+   "o": 53,
+   "p": 89,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#9R92UYRUC",
+   "ath": 19,
+   "d": "#89UVULQV0",
+   "dth": 19,
+   "dur": 153,
+   "o": 54,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LUP90GP9",
+   "ath": 19,
+   "d": "#PL9J229RQ",
+   "dth": 19,
+   "dur": 165,
+   "o": 55,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LUP90GP9",
+   "ath": 19,
+   "d": "#G9RVL8U29",
+   "dth": 19,
+   "dur": 125,
+   "o": 56,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#RC8GGCLV",
+   "ath": 19,
+   "d": "#Q90QJVPQC",
+   "dth": 19,
+   "dur": 123,
+   "o": 57,
+   "p": 80,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#RC8GGCLV",
+   "ath": 19,
+   "d": "#LYLL0J9G8",
+   "dth": 19,
+   "dur": 145,
+   "o": 58,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#RL9JYPP2",
+   "ath": 19,
+   "d": "#800JQQV8U",
+   "dth": 19,
+   "dur": 104,
+   "o": 59,
+   "p": 89,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#RL9JYPP2",
+   "ath": 19,
+   "d": "#CYQCGPV0",
+   "dth": 19,
+   "dur": 86,
+   "o": 60,
+   "p": 73,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#9G8UR8V2C",
+   "ath": 19,
+   "d": "#Q90QJVPQC",
+   "dth": 19,
+   "dur": 135,
+   "o": 61,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#C9J89CGU",
+   "ath": 19,
+   "d": "#898Q82VP9",
+   "dth": 19,
+   "dur": 167,
+   "o": 62,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 60.0,
+  "destruction": 64.44444,
   "members": [
    {
     "name": "Yan",
@@ -849,12 +959,12 @@
    }
   ],
   "name": "Legacy",
-  "stars": 81,
+  "stars": 87,
   "tag": "#2RQR02LJR"
  },
  "end": "20261225T190943.000Z",
  "opponent": {
-  "destruction": 48.422222,
+  "destruction": 60.733334,
   "members": [
    {
     "name": "Louis",
@@ -1128,7 +1238,7 @@
    }
   ],
   "name": "Pokerzone",
-  "stars": 64,
+  "stars": 79,
   "tag": "#2JPJ8J8CQ"
  },
  "start": "20261224T190943.000Z",

@@ -373,11 +373,99 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#PJYU0YVV",
+   "ath": 19,
+   "d": "#RPJVPPP9Q",
+   "dth": 11,
+   "dur": 55,
+   "o": 35,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PJYU0YVV",
+   "ath": 19,
+   "d": "#29CU0LYGQ",
+   "dth": 19,
+   "dur": 115,
+   "o": 36,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#G898GCJC0",
+   "ath": 19,
+   "d": "#8RCPV8Y9V",
+   "dth": 19,
+   "dur": 138,
+   "o": 37,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#G898GCJC0",
+   "ath": 19,
+   "d": "#8JPJUQUQU",
+   "dth": 19,
+   "dur": 180,
+   "o": 38,
+   "p": 98,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#20CLJ829Q",
+   "ath": 19,
+   "d": "#Y2V9RP980",
+   "dth": 19,
+   "dur": 98,
+   "o": 39,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#20CLJ829Q",
+   "ath": 19,
+   "d": "#29RR9Y8QG",
+   "dth": 19,
+   "dur": 86,
+   "o": 40,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#G9P8P088U",
+   "ath": 19,
+   "d": "#89URQJ8JV",
+   "dth": 19,
+   "dur": 80,
+   "o": 41,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#G9P8P088U",
+   "ath": 19,
+   "d": "#20V82R0JQ",
+   "dth": 19,
+   "dur": 132,
+   "o": 42,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 42.857143,
+  "destruction": 65.65714,
   "members": [
    {
     "name": "Yung Gud",
@@ -591,7 +679,7 @@
    }
   ],
   "name": "#Black Stone# 2",
-  "stars": 45,
+  "stars": 68,
   "tag": "#282PGVRRJ"
  },
  "end": "20261225T180707.000Z",

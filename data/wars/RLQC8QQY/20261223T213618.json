@@ -318,11 +318,66 @@
    "p": 82,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#CLJGV0R2",
+   "ath": 19,
+   "d": "#L9J0VYLP",
+   "dth": 19,
+   "dur": 167,
+   "o": 30,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YGQJ8JVJ",
+   "ath": 19,
+   "d": "#2Q2P98VL9",
+   "dth": 19,
+   "dur": 148,
+   "o": 31,
+   "p": 86,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#CLJGV0R2",
+   "ath": 19,
+   "d": "#QPC8R0JQY",
+   "dth": 19,
+   "dur": 131,
+   "o": 32,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YGQJ8JVJ",
+   "ath": 19,
+   "d": "#GC8U99YG",
+   "dth": 19,
+   "dur": 170,
+   "o": 33,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#20CUYVJU",
+   "ath": 19,
+   "d": "#Y9VRUCJLQ",
+   "dth": 19,
+   "dur": 148,
+   "o": 34,
+   "p": 88,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 44.9,
+  "destruction": 54.9,
   "members": [
    {
     "name": "Gsälzbrot",
@@ -506,12 +561,12 @@
    }
   ],
   "name": "headstart",
-  "stars": 37,
+  "stars": 46,
   "tag": "#RLQC8QQY"
  },
  "end": "20261225T203618.000Z",
  "opponent": {
-  "destruction": 38.466667,
+  "destruction": 41.4,
   "members": [
    {
     "name": "Duck",
@@ -695,7 +750,7 @@
    }
   ],
   "name": "Danish Highline",
-  "stars": 32,
+  "stars": 34,
   "tag": "#8YJR0ULG"
  },
  "start": "20261224T203618.000Z",

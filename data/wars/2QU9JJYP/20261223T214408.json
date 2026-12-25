@@ -483,11 +483,198 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#UL8L0GJR",
+   "ath": 19,
+   "d": "#PR8LG8G9",
+   "dth": 19,
+   "dur": 102,
+   "o": 45,
+   "p": 95,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#9RYLY2L8",
+   "ath": 19,
+   "d": "#2Q2GY8GG8",
+   "dth": 19,
+   "dur": 132,
+   "o": 46,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#UL8L0GJR",
+   "ath": 19,
+   "d": "#YJ902QL2",
+   "dth": 19,
+   "dur": 122,
+   "o": 47,
+   "p": 85,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#L280Q9L",
+   "ath": 19,
+   "d": "#22JJG2V8Q",
+   "dth": 19,
+   "dur": 116,
+   "o": 48,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q2UJQL09Q",
+   "ath": 19,
+   "d": "#LQYRPRJP",
+   "dth": 19,
+   "dur": 170,
+   "o": 49,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q2UJQL09Q",
+   "ath": 19,
+   "d": "#98LG28G8C",
+   "dth": 19,
+   "dur": 114,
+   "o": 50,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GCU922PL",
+   "ath": 19,
+   "d": "#LV2QC0C2",
+   "dth": 19,
+   "dur": 91,
+   "o": 51,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GCU922PL",
+   "ath": 19,
+   "d": "#VPCL2PVQ",
+   "dth": 19,
+   "dur": 89,
+   "o": 52,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2989R0R82",
+   "ath": 19,
+   "d": "#QJU08GG29",
+   "dth": 19,
+   "dur": 159,
+   "o": 53,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2989R0R82",
+   "ath": 19,
+   "d": "#9LRC0QU8Q",
+   "dth": 19,
+   "dur": 127,
+   "o": 54,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PLJJQV98",
+   "ath": 19,
+   "d": "#Y0C0820RC",
+   "dth": 19,
+   "dur": 180,
+   "o": 55,
+   "p": 95,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#PLJJQV98",
+   "ath": 19,
+   "d": "#8R89GQR2P",
+   "dth": 19,
+   "dur": 180,
+   "o": 56,
+   "p": 99,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#29UQVR2LC",
+   "ath": 19,
+   "d": "#PVVYJLL9",
+   "dth": 19,
+   "dur": 178,
+   "o": 57,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8UGGG990U",
+   "ath": 19,
+   "d": "#QQUVV0PQP",
+   "dth": 19,
+   "dur": 164,
+   "o": 58,
+   "p": 96,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#29UQVR2LC",
+   "ath": 19,
+   "d": "#2989R0R82",
+   "dth": 19,
+   "dur": 180,
+   "o": 59,
+   "p": 97,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#Y0C0820RC",
+   "ath": 19,
+   "d": "#PLJJQV98",
+   "dth": 19,
+   "dur": 147,
+   "o": 60,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Y0C0820RC",
+   "ath": 19,
+   "d": "#GY9C0C8P",
+   "dth": 19,
+   "dur": 180,
+   "o": 61,
+   "p": 98,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 65.71429,
+  "destruction": 77.08572,
   "members": [
    {
     "name": "Nikoツ",
@@ -701,12 +888,12 @@
    }
   ],
   "name": "Confusion",
-  "stars": 69,
+  "stars": 80,
   "tag": "#2QU9JJYP"
  },
  "end": "20261225T204408.000Z",
  "opponent": {
-  "destruction": 53.142857,
+  "destruction": 87.11429,
   "members": [
    {
     "name": "rote",
@@ -920,7 +1107,7 @@
    }
   ],
   "name": "RedThorn",
-  "stars": 55,
+  "stars": 85,
   "tag": "#2989GYQU"
  },
  "start": "20261224T204408.000Z",

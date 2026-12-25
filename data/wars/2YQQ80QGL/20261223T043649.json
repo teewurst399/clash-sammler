@@ -1649,6 +1649,72 @@
    "p": 8,
    "s": 1,
    "side": "gegner"
+  },
+  {
+   "a": "#GYR2GU2Y",
+   "ath": 19,
+   "d": "#2UUGQULY",
+   "dth": 19,
+   "dur": 8,
+   "o": 151,
+   "p": 8,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#GYR2GU2Y",
+   "ath": 19,
+   "d": "#98899CP2P",
+   "dth": 19,
+   "dur": 6,
+   "o": 152,
+   "p": 12,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#P20L2VLC8",
+   "ath": 19,
+   "d": "#2UUGQULY",
+   "dth": 19,
+   "dur": 26,
+   "o": 153,
+   "p": 13,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#P20L2VLC8",
+   "ath": 19,
+   "d": "#98899CP2P",
+   "dth": 19,
+   "dur": 30,
+   "o": 154,
+   "p": 19,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#29R882LQL",
+   "ath": 19,
+   "d": "#2UUGQULY",
+   "dth": 19,
+   "dur": 35,
+   "o": 155,
+   "p": 23,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#29R882LQL",
+   "ath": 19,
+   "d": "#98899CP2P",
+   "dth": 19,
+   "dur": 22,
+   "o": 156,
+   "p": 3,
+   "s": 1,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -2210,7 +2276,7 @@
   "tag": "#PJGPYQQ2"
  },
  "start": "20261224T033649.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 45,
  "type": "krieg"
 }

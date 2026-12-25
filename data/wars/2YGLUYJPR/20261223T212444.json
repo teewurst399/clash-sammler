@@ -593,11 +593,132 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#909C2PCQG",
+   "ath": 19,
+   "d": "#92CCRV9PP",
+   "dth": 19,
+   "dur": 113,
+   "o": 55,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#909C2PCQG",
+   "ath": 19,
+   "d": "#290G8RLGP",
+   "dth": 19,
+   "dur": 113,
+   "o": 56,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YRLLRLV",
+   "ath": 19,
+   "d": "#9GP8R0GC",
+   "dth": 19,
+   "dur": 156,
+   "o": 57,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YRLLRLV",
+   "ath": 19,
+   "d": "#YGY0UU0GU",
+   "dth": 19,
+   "dur": 180,
+   "o": 58,
+   "p": 99,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#QCCRGQGGG",
+   "ath": 19,
+   "d": "#GJL29928",
+   "dth": 19,
+   "dur": 130,
+   "o": 59,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QCCRGQGGG",
+   "ath": 19,
+   "d": "#GYYJRUYU2",
+   "dth": 19,
+   "dur": 142,
+   "o": 60,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8RUJ9809C",
+   "ath": 19,
+   "d": "#89GQJUG2",
+   "dth": 19,
+   "dur": 96,
+   "o": 61,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#82LQP2QV",
+   "ath": 19,
+   "d": "#LL0UGVPP",
+   "dth": 19,
+   "dur": 163,
+   "o": 62,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#82LQP2QV",
+   "ath": 19,
+   "d": "#GY999URVG",
+   "dth": 19,
+   "dur": 141,
+   "o": 63,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LGQ2G8QL8",
+   "ath": 19,
+   "d": "#92UC2YV9",
+   "dth": 19,
+   "dur": 90,
+   "o": 64,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LGQ2G8QL8",
+   "ath": 19,
+   "d": "#GY29L92G8",
+   "dth": 19,
+   "dur": 145,
+   "o": 65,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 37.377777,
+  "destruction": 46.355556,
   "members": [
    {
     "name": "DTA Insomniac",
@@ -871,12 +992,12 @@
    }
   ],
   "name": "Beerenbrüder",
-  "stars": 47,
+  "stars": 59,
   "tag": "#2YGLUYJPR"
  },
  "end": "20261225T202444.000Z",
  "opponent": {
-  "destruction": 66.666664,
+  "destruction": 80.0,
   "members": [
    {
     "name": "BA Gilles",
@@ -1150,7 +1271,7 @@
    }
   ],
   "name": "Belgian Army",
-  "stars": 90,
+  "stars": 108,
   "tag": "#U09LV9UR"
  },
  "start": "20261224T202444.000Z",
