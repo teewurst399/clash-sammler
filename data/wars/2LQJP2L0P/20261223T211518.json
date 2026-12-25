@@ -857,11 +857,143 @@
    "p": 50,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#8CUUVR8P8",
+   "ath": 18,
+   "d": "#LJLQR08LC",
+   "dth": 18,
+   "dur": 141,
+   "o": 79,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PJYJ80280",
+   "ath": 19,
+   "d": "#8VVYQG0C",
+   "dth": 18,
+   "dur": 180,
+   "o": 80,
+   "p": 98,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#PJYJ80280",
+   "ath": 19,
+   "d": "#L8QC8YQUP",
+   "dth": 19,
+   "dur": 157,
+   "o": 81,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8YYYV28C",
+   "ath": 19,
+   "d": "#LCGUP9J02",
+   "dth": 19,
+   "dur": 149,
+   "o": 82,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8YYYV28C",
+   "ath": 19,
+   "d": "#2Y9G98099",
+   "dth": 19,
+   "dur": 173,
+   "o": 83,
+   "p": 86,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#L8QC8YQUP",
+   "ath": 19,
+   "d": "#8PCG2PY9",
+   "dth": 19,
+   "dur": 115,
+   "o": 84,
+   "p": 59,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#L8QC8YQUP",
+   "ath": 19,
+   "d": "#8YYYV28C",
+   "dth": 19,
+   "dur": 101,
+   "o": 85,
+   "p": 70,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#JP2V89VL",
+   "ath": 16,
+   "d": "#LGUC8PCPJ",
+   "dth": 18,
+   "dur": 180,
+   "o": 86,
+   "p": 48,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#R0C0L9QGP",
+   "ath": 19,
+   "d": "#8VVYQG0C",
+   "dth": 18,
+   "dur": 126,
+   "o": 87,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#R0C0L9QGP",
+   "ath": 19,
+   "d": "#9QVRJV88V",
+   "dth": 19,
+   "dur": 137,
+   "o": 88,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#P88V929P",
+   "ath": 19,
+   "d": "#8YYYV28C",
+   "dth": 19,
+   "dur": 66,
+   "o": 89,
+   "p": 40,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#P88V929P",
+   "ath": 19,
+   "d": "#CYQC0GJC",
+   "dth": 19,
+   "dur": 54,
+   "o": 90,
+   "p": 28,
+   "s": 1,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 85.36667,
+  "destruction": 97.13333,
   "members": [
    {
     "name": "Rediza2",
@@ -1045,7 +1177,7 @@
    }
   ],
   "name": "Beta-Beeren",
-  "stars": 68,
+  "stars": 82,
   "tag": "#2LQJP2L0P"
  },
  "end": "20261225T201518.000Z",
@@ -1238,7 +1370,7 @@
   "tag": "#P9C89C28"
  },
  "start": "20261224T201518.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 30,
  "type": "krieg"
 }

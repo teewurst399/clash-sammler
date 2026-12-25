@@ -736,6 +736,160 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#QUJG92QJC",
+   "ath": 18,
+   "d": "#R29VJQ28P",
+   "dth": 18,
+   "dur": 95,
+   "o": 68,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QUJG92QJC",
+   "ath": 18,
+   "d": "#YC08Q0CV",
+   "dth": 16,
+   "dur": 96,
+   "o": 69,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LVQJG0VJ9",
+   "ath": 16,
+   "d": "#GQLU99U2C",
+   "dth": 18,
+   "dur": 117,
+   "o": 70,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QJYCY0CJC",
+   "ath": 17,
+   "d": "#G8G0RPQL2",
+   "dth": 16,
+   "dur": 14,
+   "o": 71,
+   "p": 56,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#QJYCY0CJC",
+   "ath": 17,
+   "d": "#QULCYCQC0",
+   "dth": 17,
+   "dur": 15,
+   "o": 72,
+   "p": 52,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#QCUVC29CJ",
+   "ath": 13,
+   "d": "#V8LJ89UV",
+   "dth": 18,
+   "dur": 36,
+   "o": 73,
+   "p": 14,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#QCUVC29CJ",
+   "ath": 13,
+   "d": "#2CPUVL8LP",
+   "dth": 18,
+   "dur": 35,
+   "o": 74,
+   "p": 21,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#LRRRJ0QJG",
+   "ath": 16,
+   "d": "#V8LJ89UV",
+   "dth": 18,
+   "dur": 19,
+   "o": 75,
+   "p": 22,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#LRRRJ0QJG",
+   "ath": 16,
+   "d": "#2CPUVL8LP",
+   "dth": 18,
+   "dur": 28,
+   "o": 76,
+   "p": 23,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#GUQJP2282",
+   "ath": 13,
+   "d": "#QUJG92QJC",
+   "dth": 18,
+   "dur": 25,
+   "o": 77,
+   "p": 4,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#GUQJP2282",
+   "ath": 13,
+   "d": "#LPVGLG82U",
+   "dth": 17,
+   "dur": 9,
+   "o": 78,
+   "p": 2,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#LGUPGVJ8R",
+   "ath": 18,
+   "d": "#QR8G09JGJ",
+   "dth": 16,
+   "dur": 109,
+   "o": 79,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LGUPGVJ8R",
+   "ath": 18,
+   "d": "#QLVY28P09",
+   "dth": 16,
+   "dur": 80,
+   "o": 80,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QPGU2V0LV",
+   "ath": 18,
+   "d": "#2CPUVL8LP",
+   "dth": 18,
+   "dur": 159,
+   "o": 81,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
@@ -929,7 +1083,7 @@
  },
  "end": "20261225T204328.000Z",
  "opponent": {
-  "destruction": 62.733334,
+  "destruction": 72.73333,
   "members": [
    {
     "name": "ali",
@@ -1113,11 +1267,11 @@
    }
   ],
   "name": "God of weeds",
-  "stars": 56,
+  "stars": 65,
   "tag": "#2C00J9QCL"
  },
  "start": "20261224T204328.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 30,
  "type": "krieg"
 }
