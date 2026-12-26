@@ -802,11 +802,187 @@
    "p": 15,
    "s": 1,
    "side": "gegner"
+  },
+  {
+   "a": "#GGV90Q8UJ",
+   "ath": 17,
+   "d": "#PGPRC8RU",
+   "dth": 16,
+   "dur": 167,
+   "o": 74,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9PRPRP2Y",
+   "ath": 19,
+   "d": "#828UY29Y8",
+   "dth": 19,
+   "dur": 129,
+   "o": 75,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9PRPRP2Y",
+   "ath": 19,
+   "d": "#L89QJRUR",
+   "dth": 19,
+   "dur": 102,
+   "o": 76,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YUQCCRPJ2",
+   "ath": 19,
+   "d": "#L2CQCJPV",
+   "dth": 19,
+   "dur": 106,
+   "o": 77,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YUQCCRPJ2",
+   "ath": 19,
+   "d": "#CJCRRR0",
+   "dth": 19,
+   "dur": 132,
+   "o": 78,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QLRVJYG9",
+   "ath": 19,
+   "d": "#PLCC0JU9",
+   "dth": 19,
+   "dur": 119,
+   "o": 79,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QLRVJYG9",
+   "ath": 19,
+   "d": "#Q09PLC8",
+   "dth": 19,
+   "dur": 126,
+   "o": 80,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Q88JJ00G0",
+   "ath": 19,
+   "d": "#89YYJ99Y",
+   "dth": 16,
+   "dur": 107,
+   "o": 81,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Q88JJ00G0",
+   "ath": 19,
+   "d": "#8RRU99Q",
+   "dth": 13,
+   "dur": 126,
+   "o": 82,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GGQ8UL9GY",
+   "ath": 19,
+   "d": "#UGQG28QQ",
+   "dth": 19,
+   "dur": 98,
+   "o": 83,
+   "p": 61,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#PQGCP9QP",
+   "ath": 18,
+   "d": "#U80Y88YL",
+   "dth": 18,
+   "dur": 156,
+   "o": 84,
+   "p": 71,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#GGQ8UL9GY",
+   "ath": 19,
+   "d": "#YQ8P98PY",
+   "dth": 19,
+   "dur": 106,
+   "o": 85,
+   "p": 58,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#PQGCP9QP",
+   "ath": 18,
+   "d": "#UGQG28QQ",
+   "dth": 19,
+   "dur": 147,
+   "o": 86,
+   "p": 62,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#8C8V0CCCG",
+   "ath": 19,
+   "d": "#YQ8P98PY",
+   "dth": 19,
+   "dur": 150,
+   "o": 87,
+   "p": 68,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#8C8V0CCCG",
+   "ath": 19,
+   "d": "#828UY29Y8",
+   "dth": 19,
+   "dur": 180,
+   "o": 88,
+   "p": 98,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#GGV90Q8UJ",
+   "ath": 17,
+   "d": "#UGQG28QQ",
+   "dth": 19,
+   "dur": 11,
+   "o": 89,
+   "p": 9,
+   "s": 1,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 95.0,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Engelmacher",
@@ -960,7 +1136,7 @@
    }
   ],
   "name": "Alphazone",
-  "stars": 64,
+  "stars": 75,
   "tag": "#2YCUCPCC0"
  },
  "end": "20261226T193922.000Z",

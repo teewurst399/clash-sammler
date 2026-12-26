@@ -54,11 +54,121 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#LQV2UV0YJ",
+   "ath": 19,
+   "d": "#QG0YQC2JL",
+   "dth": 19,
+   "dur": 175,
+   "o": 6,
+   "p": 88,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#LQV2UV0YJ",
+   "ath": 19,
+   "d": "#20PCUPQGQ",
+   "dth": 19,
+   "dur": 135,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LGR0QLV9C",
+   "ath": 19,
+   "d": "#9Y9V9YQQG",
+   "dth": 19,
+   "dur": 138,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LGR0QLV9C",
+   "ath": 19,
+   "d": "#YG0P2P8",
+   "dth": 19,
+   "dur": 147,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LU000J9CQ",
+   "ath": 19,
+   "d": "#8Q0YQ8Q0",
+   "dth": 19,
+   "dur": 130,
+   "o": 10,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LU000J9CQ",
+   "ath": 19,
+   "d": "#QG0YQC2JL",
+   "dth": 19,
+   "dur": 108,
+   "o": 11,
+   "p": 84,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#GY8LRCVJ",
+   "ath": 19,
+   "d": "#QG0YQC2JL",
+   "dth": 19,
+   "dur": 137,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GY8LRCVJ",
+   "ath": 19,
+   "d": "#20PCUPQGQ",
+   "dth": 19,
+   "dur": 18,
+   "o": 13,
+   "p": 27,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#9Y9V9YQQG",
+   "ath": 19,
+   "d": "#GY8LRCVJ",
+   "dth": 19,
+   "dur": 121,
+   "o": 14,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9Y9V9YQQG",
+   "ath": 19,
+   "d": "#LU000J9CQ",
+   "dth": 19,
+   "dur": 125,
+   "o": 15,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 75.2,
+  "destruction": 100.0,
   "members": [
    {
     "name": "[3⭐️]inthe☀️",
@@ -92,12 +202,12 @@
    }
   ],
   "name": "3☆ in the ⓢⓤⓝ",
-  "stars": 10,
+  "stars": 15,
   "tag": "#2Y99PQGL"
  },
  "end": "20261226T131614.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 100.0,
   "members": [
    {
     "name": "@weiweijun@",
@@ -131,11 +241,11 @@
    }
   ],
   "name": "跪下弟弟",
-  "stars": 0,
+  "stars": 15,
   "tag": "#2JQRQG0GR"
  },
  "start": "20261225T131614.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 5,
  "type": "krieg"
 }
