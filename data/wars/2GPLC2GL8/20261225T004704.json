@@ -87,11 +87,66 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#YQ22GJQG8",
+   "ath": 15,
+   "d": "#QPYL0UQRG",
+   "dth": 18,
+   "dur": 160,
+   "o": 9,
+   "p": 64,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#YQ22GJQG8",
+   "ath": 15,
+   "d": "#LGPQVL2L2",
+   "dth": 16,
+   "dur": 157,
+   "o": 10,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8QRCUG0GR",
+   "ath": 15,
+   "d": "#QUVCR80GL",
+   "dth": 14,
+   "dur": 168,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LGPQVL2L2",
+   "ath": 16,
+   "d": "#PU280Q00U",
+   "dth": 19,
+   "dur": 24,
+   "o": 12,
+   "p": 54,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#LGPQVL2L2",
+   "ath": 16,
+   "d": "#8QRCUG0GR",
+   "dth": 15,
+   "dur": 20,
+   "o": 13,
+   "p": 61,
+   "s": 1,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 60.0,
+  "destruction": 71.5,
   "members": [
    {
     "name": "Arktos",
@@ -155,12 +210,12 @@
    }
   ],
   "name": "Anthrazit",
-  "stars": 18,
+  "stars": 21,
   "tag": "#2GPLC2GL8"
  },
  "end": "20261226T234704.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 26.4,
   "members": [
    {
     "name": "S.T.A.L.K.E.R",
@@ -224,7 +279,7 @@
    }
   ],
   "name": "اكﻻن المحبة",
-  "stars": 0,
+  "stars": 7,
   "tag": "#8GUPJVQY"
  },
  "start": "20261225T234704.000Z",
