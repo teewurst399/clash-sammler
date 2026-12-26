@@ -21,11 +21,187 @@
    "p": 99,
    "s": 2,
    "side": "clan"
+  },
+  {
+   "a": "#8R9C8UQPR",
+   "ath": 19,
+   "d": "#LL2RV98QJ",
+   "dth": 19,
+   "dur": 132,
+   "o": 3,
+   "p": 66,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#YLCRV998",
+   "ath": 19,
+   "d": "#PU9JU8CV",
+   "dth": 19,
+   "dur": 113,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9CJVV8GYL",
+   "ath": 19,
+   "d": "#UJ2LLJL8",
+   "dth": 19,
+   "dur": 106,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9CJVV8GYL",
+   "ath": 19,
+   "d": "#22J0YRRRP",
+   "dth": 19,
+   "dur": 116,
+   "o": 6,
+   "p": 93,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#PPVQVRPQY",
+   "ath": 19,
+   "d": "#2V8VJRUY",
+   "dth": 19,
+   "dur": 114,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#292RYL9JR",
+   "ath": 19,
+   "d": "#C2CGRGUQ",
+   "dth": 17,
+   "dur": 133,
+   "o": 8,
+   "p": 87,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#292RYL9JR",
+   "ath": 19,
+   "d": "#9CVC8CJPJ",
+   "dth": 19,
+   "dur": 103,
+   "o": 9,
+   "p": 90,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#LL2RV98QJ",
+   "ath": 19,
+   "d": "#92LPR0RC",
+   "dth": 19,
+   "dur": 68,
+   "o": 10,
+   "p": 60,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#90P8LL2P",
+   "ath": 19,
+   "d": "#GYCQ28U0",
+   "dth": 19,
+   "dur": 180,
+   "o": 11,
+   "p": 66,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#90P8LL2P",
+   "ath": 19,
+   "d": "#GGJLJUVYG",
+   "dth": 19,
+   "dur": 123,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LL2RV98QJ",
+   "ath": 19,
+   "d": "#9RCGG9P0C",
+   "dth": 18,
+   "dur": 139,
+   "o": 13,
+   "p": 86,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#99JUGY0J8",
+   "ath": 18,
+   "d": "#8YCGPCCP",
+   "dth": 18,
+   "dur": 97,
+   "o": 14,
+   "p": 88,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#99JUGY0J8",
+   "ath": 18,
+   "d": "#9RQLG22CV",
+   "dth": 18,
+   "dur": 135,
+   "o": 15,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GJYPUC8LU",
+   "ath": 19,
+   "d": "#Q8LVJL0R8",
+   "dth": 19,
+   "dur": 104,
+   "o": 16,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GJYPUC8LU",
+   "ath": 19,
+   "d": "#LL2RV98QJ",
+   "dth": 19,
+   "dur": 140,
+   "o": 17,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LQPC9V98Y",
+   "ath": 19,
+   "d": "#UYLRGYGV",
+   "dth": 19,
+   "dur": 169,
+   "o": 18,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 3.96,
+  "destruction": 35.52,
   "members": [
    {
     "name": "Luc",
@@ -179,12 +355,12 @@
    }
   ],
   "name": "HolzFrucht",
-  "stars": 2,
+  "stars": 22,
   "tag": "#2JVU2R8Y9"
  },
  "end": "20261226T211432.000Z",
  "opponent": {
-  "destruction": 1.96,
+  "destruction": 25.2,
   "members": [
    {
     "name": "gott",
@@ -338,7 +514,7 @@
    }
   ],
   "name": "magyar vándor",
-  "stars": 1,
+  "stars": 16,
   "tag": "#RR0YQJC0"
  },
  "start": "20261225T211432.000Z",
