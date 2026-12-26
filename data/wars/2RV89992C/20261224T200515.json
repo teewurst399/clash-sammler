@@ -318,11 +318,44 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#GVJLJJYQ0",
+   "ath": 16,
+   "d": "#LQ2LYCUCG",
+   "dth": 16,
+   "dur": 94,
+   "o": 30,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2QVC88YPY",
+   "ath": 16,
+   "d": "#900P029R9",
+   "dth": 17,
+   "dur": 146,
+   "o": 31,
+   "p": 89,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2QVC88YPY",
+   "ath": 16,
+   "d": "#9JPJ0Q8UU",
+   "dth": 17,
+   "dur": 81,
+   "o": 32,
+   "p": 57,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 37.142857,
+  "destruction": 40.0,
   "members": [
    {
     "name": "Dschini -L-",
@@ -536,12 +569,12 @@
    }
   ],
   "name": "FruchtLabor V",
-  "stars": 39,
+  "stars": 42,
   "tag": "#2RV89992C"
  },
  "end": "20261226T190515.000Z",
  "opponent": {
-  "destruction": 40.8,
+  "destruction": 44.971428,
   "members": [
    {
     "name": "محمود الجنابي",
@@ -755,7 +788,7 @@
    }
   ],
   "name": "ابطال العراق",
-  "stars": 38,
+  "stars": 42,
   "tag": "#2LJRPGR28"
  },
  "start": "20261225T190515.000Z",

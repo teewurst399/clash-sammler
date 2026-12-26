@@ -197,11 +197,77 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#LQUVV9G28",
+   "ath": 19,
+   "d": "#292RYL9JR",
+   "dth": 19,
+   "dur": 87,
+   "o": 19,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LQUVV9G28",
+   "ath": 19,
+   "d": "#QQV2JVUL9",
+   "dth": 19,
+   "dur": 129,
+   "o": 20,
+   "p": 80,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#GYCQ28U0",
+   "ath": 19,
+   "d": "#LRR2LJYL2",
+   "dth": 19,
+   "dur": 180,
+   "o": 21,
+   "p": 93,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#GYCQ28U0",
+   "ath": 19,
+   "d": "#90P8LL2P",
+   "dth": 19,
+   "dur": 180,
+   "o": 22,
+   "p": 83,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q9QGUVGVR",
+   "ath": 19,
+   "d": "#8R9C8UQPR",
+   "dth": 19,
+   "dur": 84,
+   "o": 23,
+   "p": 62,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#Q9QGUVGVR",
+   "ath": 19,
+   "d": "#2PR9VJRPL",
+   "dth": 19,
+   "dur": 107,
+   "o": 24,
+   "p": 80,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 35.52,
+  "destruction": 41.2,
   "members": [
    {
     "name": "Luc",
@@ -355,12 +421,12 @@
    }
   ],
   "name": "HolzFrucht",
-  "stars": 22,
+  "stars": 26,
   "tag": "#2JVU2R8Y9"
  },
  "end": "20261226T211432.000Z",
  "opponent": {
-  "destruction": 25.2,
+  "destruction": 37.48,
   "members": [
    {
     "name": "gott",
@@ -514,7 +580,7 @@
    }
   ],
   "name": "magyar vándor",
-  "stars": 16,
+  "stars": 23,
   "tag": "#RR0YQJC0"
  },
  "start": "20261225T211432.000Z",
