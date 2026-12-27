@@ -1077,6 +1077,182 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#809L8CQG",
+   "ath": 19,
+   "d": "#2088C2JVG",
+   "dth": 19,
+   "dur": 144,
+   "o": 99,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#809L8CQG",
+   "ath": 19,
+   "d": "#2C2PLQUGL",
+   "dth": 19,
+   "dur": 137,
+   "o": 100,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PQRRP08C9",
+   "ath": 19,
+   "d": "#RGRULCL8",
+   "dth": 19,
+   "dur": 2,
+   "o": 101,
+   "p": 8,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#PQRRP08C9",
+   "ath": 19,
+   "d": "#2JGGR9PYU",
+   "dth": 19,
+   "dur": 3,
+   "o": 102,
+   "p": 16,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#PUYGU8GG0",
+   "ath": 19,
+   "d": "#RGRULCL8",
+   "dth": 19,
+   "dur": 2,
+   "o": 103,
+   "p": 9,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#PUYGU8GG0",
+   "ath": 19,
+   "d": "#2JGGR9PYU",
+   "dth": 19,
+   "dur": 4,
+   "o": 104,
+   "p": 14,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#L2RCCL9GR",
+   "ath": 19,
+   "d": "#2CRP0P2Q8",
+   "dth": 19,
+   "dur": 134,
+   "o": 105,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#L2RCCL9GR",
+   "ath": 19,
+   "d": "#YLQJJ9UU8",
+   "dth": 19,
+   "dur": 148,
+   "o": 106,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#CYQ982VR",
+   "ath": 19,
+   "d": "#9VRQ9L9J",
+   "dth": 19,
+   "dur": 78,
+   "o": 107,
+   "p": 63,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#L998YQPU2",
+   "ath": 19,
+   "d": "#9VRQ9L9J",
+   "dth": 19,
+   "dur": 180,
+   "o": 108,
+   "p": 80,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#LCLPU22JQ",
+   "ath": 19,
+   "d": "#9VRQ9L9J",
+   "dth": 19,
+   "dur": 137,
+   "o": 109,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8PC80PL2C",
+   "ath": 18,
+   "d": "#8PLVR82QC",
+   "dth": 19,
+   "dur": 7,
+   "o": 110,
+   "p": 2,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#8PC80PL2C",
+   "ath": 18,
+   "d": "#2J8LLGPQJ",
+   "dth": 19,
+   "dur": 11,
+   "o": 111,
+   "p": 2,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#8CGP0YVVV",
+   "ath": 19,
+   "d": "#2UCVU9YY9",
+   "dth": 19,
+   "dur": 180,
+   "o": 112,
+   "p": 97,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#LJ9YGPUQV",
+   "ath": 18,
+   "d": "#8PLVR82QC",
+   "dth": 19,
+   "dur": 9,
+   "o": 113,
+   "p": 2,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#LJ9YGPUQV",
+   "ath": 18,
+   "d": "#2J8LLGPQJ",
+   "dth": 19,
+   "dur": 9,
+   "o": 114,
+   "p": 2,
+   "s": 1,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1330,7 +1506,7 @@
  },
  "end": "20261227T112040.000Z",
  "opponent": {
-  "destruction": 89.825,
+  "destruction": 100.0,
   "members": [
    {
     "name": "QUYET*TRAN*84",
@@ -1574,7 +1750,7 @@
    }
   ],
   "name": "Thái Bình ACE",
-  "stars": 107,
+  "stars": 120,
   "tag": "#229J092LP"
  },
  "start": "20261226T112040.000Z",

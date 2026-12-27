@@ -252,6 +252,127 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#GUUG8P8UY",
+   "ath": 19,
+   "d": "#QUQGLVJ2J",
+   "dth": 17,
+   "dur": 101,
+   "o": 24,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GUUG8P8UY",
+   "ath": 19,
+   "d": "#22Y0V0GJP",
+   "dth": 14,
+   "dur": 90,
+   "o": 25,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GY9V2C0QC",
+   "ath": 19,
+   "d": "#QC82UYQCY",
+   "dth": 17,
+   "dur": 89,
+   "o": 26,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GY9V2C0QC",
+   "ath": 19,
+   "d": "#22V9U90U",
+   "dth": 13,
+   "dur": 80,
+   "o": 27,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QJVY2RY9P",
+   "ath": 19,
+   "d": "#GJ98VJQQR",
+   "dth": 13,
+   "dur": 70,
+   "o": 28,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#RPVUPUPJL",
+   "ath": 11,
+   "d": "#8LPRPYRCQ",
+   "dth": 9,
+   "dur": 88,
+   "o": 29,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#RPVUPUPJL",
+   "ath": 11,
+   "d": "#QP9Y8V98R",
+   "dth": 9,
+   "dur": 80,
+   "o": 30,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#R2QQJLUCL",
+   "ath": 12,
+   "d": "#GCJV0PY09",
+   "dth": 10,
+   "dur": 85,
+   "o": 31,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#R2QQJLUCL",
+   "ath": 12,
+   "d": "#802PR80C8",
+   "dth": 12,
+   "dur": 128,
+   "o": 32,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2P8PL8LCL",
+   "ath": 15,
+   "d": "#U9890RJQ",
+   "dth": 19,
+   "dur": 132,
+   "o": 33,
+   "p": 48,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#2P8PL8LCL",
+   "ath": 15,
+   "d": "#C9VP88Y8",
+   "dth": 19,
+   "dur": 105,
+   "o": 34,
+   "p": 47,
+   "s": 1,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -415,7 +536,7 @@
  },
  "end": "20261227T202300.000Z",
  "opponent": {
-  "destruction": 64.0,
+  "destruction": 100.0,
   "members": [
    {
     "name": "JIO_JACE",
@@ -569,7 +690,7 @@
    }
   ],
   "name": "Delicious Camp",
-  "stars": 48,
+  "stars": 75,
   "tag": "#2Q8Y0RRC9"
  },
  "start": "20261226T202300.000Z",

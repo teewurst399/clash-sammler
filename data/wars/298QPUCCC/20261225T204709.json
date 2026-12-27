@@ -1022,11 +1022,187 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#2VVPVJ9UU",
+   "ath": 19,
+   "d": "#QRQR00Y2Q",
+   "dth": 15,
+   "dur": 111,
+   "o": 94,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2VVPVJ9UU",
+   "ath": 19,
+   "d": "#8LY90UVJ",
+   "dth": 19,
+   "dur": 163,
+   "o": 95,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2PJU99GV2",
+   "ath": 19,
+   "d": "#2JUPU0JQ0",
+   "dth": 19,
+   "dur": 133,
+   "o": 96,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2Q899YY0R",
+   "ath": 19,
+   "d": "#8LY90UVJ",
+   "dth": 19,
+   "dur": 19,
+   "o": 97,
+   "p": 17,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#2Q899YY0R",
+   "ath": 19,
+   "d": "#PPQ90QLL",
+   "dth": 19,
+   "dur": 20,
+   "o": 98,
+   "p": 25,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#2LVQLCQ98",
+   "ath": 19,
+   "d": "#8LY90UVJ",
+   "dth": 19,
+   "dur": 158,
+   "o": 99,
+   "p": 97,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#2LVQLCQ98",
+   "ath": 19,
+   "d": "#PPQ90QLL",
+   "dth": 19,
+   "dur": 180,
+   "o": 100,
+   "p": 96,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#8YPJUVQC2",
+   "ath": 19,
+   "d": "#8LY90UVJ",
+   "dth": 19,
+   "dur": 24,
+   "o": 101,
+   "p": 7,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#8YPJUVQC2",
+   "ath": 19,
+   "d": "#22PYJPV08",
+   "dth": 19,
+   "dur": 24,
+   "o": 102,
+   "p": 8,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#Y9PCRGR0R",
+   "ath": 19,
+   "d": "#8LY90UVJ",
+   "dth": 19,
+   "dur": 22,
+   "o": 103,
+   "p": 11,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#Y9PCRGR0R",
+   "ath": 19,
+   "d": "#22PYJPV08",
+   "dth": 19,
+   "dur": 33,
+   "o": 104,
+   "p": 5,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#2LQLLPCGC",
+   "ath": 19,
+   "d": "#G8QPG2VP",
+   "dth": 19,
+   "dur": 124,
+   "o": 105,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2LQLLPCGC",
+   "ath": 19,
+   "d": "#CR0LQCJG",
+   "dth": 19,
+   "dur": 180,
+   "o": 106,
+   "p": 99,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#2CJUR22UV",
+   "ath": 19,
+   "d": "#8LY90UVJ",
+   "dth": 19,
+   "dur": 180,
+   "o": 107,
+   "p": 94,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#QYR20JU8",
+   "ath": 19,
+   "d": "#LCJQ9CR8Y",
+   "dth": 19,
+   "dur": 135,
+   "o": 108,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2CJUR22UV",
+   "ath": 19,
+   "d": "#PPQ90QLL",
+   "dth": 19,
+   "dur": 154,
+   "o": 109,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 67.333336,
+  "destruction": 74.333336,
   "members": [
    {
     "name": "Farodyn",
@@ -1300,12 +1476,12 @@
    }
   ],
   "name": "........",
-  "stars": 83,
+  "stars": 92,
   "tag": "#298QPUCCC"
  },
  "end": "20261227T194709.000Z",
  "opponent": {
-  "destruction": 97.77778,
+  "destruction": 100.0,
   "members": [
    {
     "name": "mustafa ubaid",
@@ -1579,7 +1755,7 @@
    }
   ],
   "name": "اسياد العراق",
-  "stars": 132,
+  "stars": 135,
   "tag": "#98JJ8909"
  },
  "start": "20261226T194709.000Z",

@@ -186,11 +186,209 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#L88LQU0RY",
+   "ath": 19,
+   "d": "#GJYPY80U0",
+   "dth": 19,
+   "dur": 139,
+   "o": 18,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#CL98GL8G",
+   "ath": 19,
+   "d": "#L88LQU0RY",
+   "dth": 19,
+   "dur": 156,
+   "o": 19,
+   "p": 68,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#CL98GL8G",
+   "ath": 19,
+   "d": "#2Y99VVQVY",
+   "dth": 17,
+   "dur": 133,
+   "o": 20,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8UR2LJ8G",
+   "ath": 19,
+   "d": "#R9UVPUC8",
+   "dth": 19,
+   "dur": 141,
+   "o": 21,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8UR2LJ8G",
+   "ath": 19,
+   "d": "#LQQVQJY8P",
+   "dth": 19,
+   "dur": 126,
+   "o": 22,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9VY0Q9298",
+   "ath": 19,
+   "d": "#2PCV8Q8PP",
+   "dth": 19,
+   "dur": 87,
+   "o": 23,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#J2QLCVJQ",
+   "ath": 19,
+   "d": "#8UR2LJ8G",
+   "dth": 19,
+   "dur": 152,
+   "o": 24,
+   "p": 83,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#J2QLCVJQ",
+   "ath": 19,
+   "d": "#20LL9QP0P",
+   "dth": 19,
+   "dur": 156,
+   "o": 25,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9QCL8CRUQ",
+   "ath": 19,
+   "d": "#2GCCYLR9P",
+   "dth": 19,
+   "dur": 116,
+   "o": 26,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2GLUC9RLV",
+   "ath": 16,
+   "d": "#GYC9QPCQ8",
+   "dth": 15,
+   "dur": 116,
+   "o": 27,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2GLUC9RLV",
+   "ath": 16,
+   "d": "#2YYGC09Y2",
+   "dth": 17,
+   "dur": 180,
+   "o": 28,
+   "p": 96,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#GQ8Q2PRLC",
+   "ath": 18,
+   "d": "#P0QPC8Y82",
+   "dth": 18,
+   "dur": 130,
+   "o": 29,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GQ8Q2PRLC",
+   "ath": 18,
+   "d": "#8V92JV0U",
+   "dth": 18,
+   "dur": 94,
+   "o": 30,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2PCV8Q8PP",
+   "ath": 19,
+   "d": "#8VV2JVQ9",
+   "dth": 19,
+   "dur": 163,
+   "o": 31,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#80U222C00",
+   "ath": 19,
+   "d": "#G229JCVLU",
+   "dth": 19,
+   "dur": 139,
+   "o": 32,
+   "p": 73,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#9VY0Q9298",
+   "ath": 19,
+   "d": "#8UR2LJ8G",
+   "dth": 19,
+   "dur": 95,
+   "o": 33,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GYC9QPCQ8",
+   "ath": 15,
+   "d": "#UL99JUL0",
+   "dth": 14,
+   "dur": 131,
+   "o": 34,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#80U222C00",
+   "ath": 19,
+   "d": "#29UJPR2YC",
+   "dth": 19,
+   "dur": 180,
+   "o": 35,
+   "p": 90,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 42.48,
+  "destruction": 66.08,
   "members": [
    {
     "name": "OblatensalatF2P",
@@ -344,12 +542,12 @@
    }
   ],
   "name": "KiwiKartell",
-  "stars": 30,
+  "stars": 47,
   "tag": "#2CQ9JG29C"
  },
  "end": "20261227T210751.000Z",
  "opponent": {
-  "destruction": 13.96,
+  "destruction": 45.12,
   "members": [
    {
     "name": "Protocole-115",
@@ -503,7 +701,7 @@
    }
   ],
   "name": "Winterfell",
-  "stars": 9,
+  "stars": 32,
   "tag": "#2QV90VJUJ"
  },
  "start": "20261226T210751.000Z",
