@@ -274,11 +274,33 @@
    "p": 90,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#U2JPGRL",
+   "ath": 19,
+   "d": "#29GJJCLUP",
+   "dth": 19,
+   "dur": 154,
+   "o": 26,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2UUUVYC0Q",
+   "ath": 19,
+   "d": "#LCQYGV8C",
+   "dth": 19,
+   "dur": 132,
+   "o": 27,
+   "p": 87,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 40.0,
+  "destruction": 45.0,
   "members": [
    {
     "name": "JUBA",
@@ -402,7 +424,7 @@
    }
   ],
   "name": "Get Oiled!",
-  "stars": 24,
+  "stars": 27,
   "tag": "#2J2YC22G2"
  },
  "end": "20261227T192107.000Z",

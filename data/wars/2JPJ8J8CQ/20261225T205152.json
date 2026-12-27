@@ -417,11 +417,143 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#LQ20LQQUR",
+   "ath": 19,
+   "d": "#2VJLRLLQY",
+   "dth": 19,
+   "dur": 161,
+   "o": 39,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8GVLGCQ2C",
+   "ath": 19,
+   "d": "#8GRGRQJVU",
+   "dth": 19,
+   "dur": 124,
+   "o": 40,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8GVLGCQ2C",
+   "ath": 19,
+   "d": "#PUCL9YVQ8",
+   "dth": 19,
+   "dur": 121,
+   "o": 41,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8GRGRQJVU",
+   "ath": 19,
+   "d": "#88U2QPQV8",
+   "dth": 19,
+   "dur": 168,
+   "o": 42,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#C9J89CGU",
+   "ath": 19,
+   "d": "#LQJR2Q2J",
+   "dth": 19,
+   "dur": 164,
+   "o": 43,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#C9J89CGU",
+   "ath": 19,
+   "d": "#LQ20LQQUR",
+   "dth": 19,
+   "dur": 168,
+   "o": 44,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GLG2VLJV",
+   "ath": 19,
+   "d": "#8J0VUYPR9",
+   "dth": 19,
+   "dur": 123,
+   "o": 45,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#L8RLYLP8",
+   "ath": 19,
+   "d": "#2GUJ990Y",
+   "dth": 19,
+   "dur": 118,
+   "o": 46,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#L8RLYLP8",
+   "ath": 19,
+   "d": "#YU882Y92Q",
+   "dth": 19,
+   "dur": 119,
+   "o": 47,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#U2R02GPC",
+   "ath": 19,
+   "d": "#2R02LU89G",
+   "dth": 19,
+   "dur": 120,
+   "o": 48,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#U2R02GPC",
+   "ath": 19,
+   "d": "#YP2989CQC",
+   "dth": 19,
+   "dur": 146,
+   "o": 49,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#20G2CR8JC",
+   "ath": 19,
+   "d": "#RL9JYPP2",
+   "dth": 19,
+   "dur": 131,
+   "o": 50,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 39.7,
+  "destruction": 57.5,
   "members": [
    {
     "name": "Louis",
@@ -665,12 +797,12 @@
    }
   ],
   "name": "Pokerzone",
-  "stars": 47,
+  "stars": 69,
   "tag": "#2JPJ8J8CQ"
  },
  "end": "20261227T195152.000Z",
  "opponent": {
-  "destruction": 35.0,
+  "destruction": 45.0,
   "members": [
    {
     "name": "LEX",
@@ -914,7 +1046,7 @@
    }
   ],
   "name": "PerfecTeam",
-  "stars": 42,
+  "stars": 54,
   "tag": "#LRUUJ98P"
  },
  "start": "20261226T195152.000Z",

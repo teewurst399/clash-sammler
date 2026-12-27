@@ -219,11 +219,121 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#28Q08PQ0C",
+   "ath": 19,
+   "d": "#LUGPYLUP",
+   "dth": 19,
+   "dur": 178,
+   "o": 21,
+   "p": 85,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#28Q08PQ0C",
+   "ath": 19,
+   "d": "#YJPUQVUJL",
+   "dth": 19,
+   "dur": 163,
+   "o": 22,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2PQ9GPQG",
+   "ath": 19,
+   "d": "#8CUYY0V2U",
+   "dth": 19,
+   "dur": 101,
+   "o": 23,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#P0L8LC828",
+   "ath": 19,
+   "d": "#2CU29LG8",
+   "dth": 19,
+   "dur": 144,
+   "o": 24,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#P0L8LC828",
+   "ath": 19,
+   "d": "#PU9LUGPC",
+   "dth": 19,
+   "dur": 145,
+   "o": 25,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YJPUQVUJL",
+   "ath": 19,
+   "d": "#28Q08PQ0C",
+   "dth": 19,
+   "dur": 110,
+   "o": 26,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YJPUQVUJL",
+   "ath": 19,
+   "d": "#LYJVGVQVL",
+   "dth": 18,
+   "dur": 92,
+   "o": 27,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LGGCGVVV2",
+   "ath": 19,
+   "d": "#YVQ0GPLG",
+   "dth": 19,
+   "dur": 5,
+   "o": 28,
+   "p": 4,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#LGGCGVVV2",
+   "ath": 19,
+   "d": "#CP9CYQPG",
+   "dth": 19,
+   "dur": 9,
+   "o": 29,
+   "p": 18,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#LUGPYLUP",
+   "ath": 19,
+   "d": "#YVQ0GPLG",
+   "dth": 19,
+   "dur": 147,
+   "o": 30,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 80.0,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Herold",
@@ -347,12 +457,12 @@
    }
   ],
   "name": "German⚡️Elite™️",
-  "stars": 48,
+  "stars": 60,
   "tag": "#29RCYPYVU"
  },
  "end": "20261227T190117.000Z",
  "opponent": {
-  "destruction": 14.6,
+  "destruction": 28.85,
   "members": [
    {
     "name": "billy76",
@@ -476,7 +586,7 @@
    }
   ],
   "name": "Greek Abyss",
-  "stars": 8,
+  "stars": 15,
   "tag": "#20P220PQ"
  },
  "start": "20261226T190117.000Z",
