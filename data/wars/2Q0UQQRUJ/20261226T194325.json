@@ -175,11 +175,88 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#8820JRL2R",
+   "ath": 17,
+   "d": "#YRUGVP8JP",
+   "dth": 16,
+   "dur": 107,
+   "o": 17,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8820JRL2R",
+   "ath": 17,
+   "d": "#R08LJPV22",
+   "dth": 16,
+   "dur": 90,
+   "o": 18,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8LYGPV0QC",
+   "ath": 19,
+   "d": "#LPG0YUV8C",
+   "dth": 15,
+   "dur": 95,
+   "o": 19,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8LYGPV0QC",
+   "ath": 19,
+   "d": "#R0Y28GU8Q",
+   "dth": 18,
+   "dur": 94,
+   "o": 20,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#P2URRUGRJ",
+   "ath": 19,
+   "d": "#G9PP89L8R",
+   "dth": 18,
+   "dur": 76,
+   "o": 21,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#P2URRUGRJ",
+   "ath": 19,
+   "d": "#GCJ89QJRQ",
+   "dth": 15,
+   "dur": 76,
+   "o": 22,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GG9QUVJRL",
+   "ath": 18,
+   "d": "#Y0LYGYYYQ",
+   "dth": 19,
+   "dur": 95,
+   "o": 23,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 15.0,
+  "destruction": 20.0,
   "members": [
    {
     "name": "Brooly",
@@ -303,12 +380,12 @@
    }
   ],
   "name": "Sigmazone",
-  "stars": 9,
+  "stars": 12,
   "tag": "#2Q0UQQRUJ"
  },
  "end": "20261228T184325.000Z",
  "opponent": {
-  "destruction": 63.55,
+  "destruction": 90.0,
   "members": [
    {
     "name": "عبدو",
@@ -432,7 +509,7 @@
    }
   ],
   "name": "حلب نبع الفرح",
-  "stars": 38,
+  "stars": 54,
   "tag": "#J82C2U8C"
  },
  "start": "20261227T184325.000Z",
