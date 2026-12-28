@@ -263,11 +263,77 @@
    "p": 50,
    "s": 2,
    "side": "clan"
+  },
+  {
+   "a": "#Q28QCQ8J",
+   "ath": 19,
+   "d": "#2UYUY8YP",
+   "dth": 19,
+   "dur": 106,
+   "o": 25,
+   "p": 70,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#GV9JGCRL",
+   "ath": 19,
+   "d": "#Q9QGUVGVR",
+   "dth": 19,
+   "dur": 153,
+   "o": 26,
+   "p": 78,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q9QGUVGVR",
+   "ath": 19,
+   "d": "#PVC2Q",
+   "dth": 19,
+   "dur": 92,
+   "o": 27,
+   "p": 81,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#Q9QGUVGVR",
+   "ath": 19,
+   "d": "#YPCJUJ29",
+   "dth": 19,
+   "dur": 102,
+   "o": 28,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8GVYL8VY",
+   "ath": 19,
+   "d": "#GQ92Y99YV",
+   "dth": 19,
+   "dur": 84,
+   "o": 29,
+   "p": 74,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#8GVYL8VY",
+   "ath": 19,
+   "d": "#UYVY92PG",
+   "dth": 19,
+   "dur": 83,
+   "o": 30,
+   "p": 75,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 72.16,
+  "destruction": 79.4,
   "members": [
    {
     "name": "Luc",
@@ -421,12 +487,12 @@
    }
   ],
   "name": "HolzFrucht",
-  "stars": 54,
+  "stars": 59,
   "tag": "#2JVU2R8Y9"
  },
  "end": "20261228T202949.000Z",
  "opponent": {
-  "destruction": 12.76,
+  "destruction": 24.64,
   "members": [
    {
     "name": "John Steed",
@@ -580,7 +646,7 @@
    }
   ],
   "name": "Neverland",
-  "stars": 8,
+  "stars": 16,
   "tag": "#2GL9JQYQ8"
  },
  "start": "20261227T202949.000Z",

@@ -516,6 +516,61 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#VQU8RJU",
+   "ath": 19,
+   "d": "#8R2P8CUUU",
+   "dth": 19,
+   "dur": 122,
+   "o": 48,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QVR0CC9C",
+   "ath": 19,
+   "d": "#PJ80U2QP",
+   "dth": 19,
+   "dur": 136,
+   "o": 49,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#RQJJGL2R",
+   "ath": 19,
+   "d": "#2J9PQVV8G",
+   "dth": 19,
+   "dur": 150,
+   "o": 50,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#82U2U2U8R",
+   "ath": 19,
+   "d": "#9LVP90GP9",
+   "dth": 19,
+   "dur": 144,
+   "o": 51,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8R2YQR8J8",
+   "ath": 19,
+   "d": "#Q8LJJCYQ9",
+   "dth": 19,
+   "dur": 140,
+   "o": 52,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -769,7 +824,7 @@
  },
  "end": "20261228T200800.000Z",
  "opponent": {
-  "destruction": 49.8,
+  "destruction": 60.0,
   "members": [
    {
     "name": "ThePunisher",
@@ -1013,7 +1068,7 @@
    }
   ],
   "name": "Walhalla",
-  "stars": 59,
+  "stars": 72,
   "tag": "#98YYC9LR"
  },
  "start": "20261227T200800.000Z",
