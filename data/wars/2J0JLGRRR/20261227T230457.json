@@ -153,11 +153,88 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#82PUUYGC9",
+   "ath": 18,
+   "d": "#QPGU2V0LV",
+   "dth": 18,
+   "dur": 71,
+   "o": 15,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#82PUUYGC9",
+   "ath": 18,
+   "d": "#8QLQU29Y",
+   "dth": 17,
+   "dur": 99,
+   "o": 16,
+   "p": 91,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#9UYYR0LPC",
+   "ath": 16,
+   "d": "#GJ8GQC8U8",
+   "dth": 17,
+   "dur": 83,
+   "o": 17,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9UYYR0LPC",
+   "ath": 16,
+   "d": "#QRGGQQ2GY",
+   "dth": 15,
+   "dur": 117,
+   "o": 18,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LRRRJ0QJG",
+   "ath": 16,
+   "d": "#G8YQ9UG0C",
+   "dth": 17,
+   "dur": 110,
+   "o": 19,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LRRRJ0QJG",
+   "ath": 16,
+   "d": "#G0RVY00YU",
+   "dth": 17,
+   "dur": 93,
+   "o": 20,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#R809UJRVC",
+   "ath": 16,
+   "d": "#GQQLC8RUV",
+   "dth": 17,
+   "dur": 61,
+   "o": 21,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 48.0,
+  "destruction": 64.0,
   "members": [
    {
     "name": "VortieOG",
@@ -311,12 +388,12 @@
    }
   ],
   "name": "Get Smurfed!",
-  "stars": 36,
+  "stars": 48,
   "tag": "#2J0JLGRRR"
  },
  "end": "20261229T220457.000Z",
  "opponent": {
-  "destruction": 8.0,
+  "destruction": 19.64,
   "members": [
    {
     "name": "Joseph",
@@ -470,7 +547,7 @@
    }
   ],
   "name": "MERCENARIOS",
-  "stars": 6,
+  "stars": 13,
   "tag": "#2RRRU9VU8"
  },
  "start": "20261228T220457.000Z",
