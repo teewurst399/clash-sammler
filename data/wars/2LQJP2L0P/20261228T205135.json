@@ -1,0 +1,513 @@
+{
+ "attacks": [
+  {
+   "a": "#2Y9U8PQ22",
+   "ath": 18,
+   "d": "#GLJGRQGC",
+   "dth": 19,
+   "dur": 145,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2Y9U8PQ22",
+   "ath": 18,
+   "d": "#90R9VUJLL",
+   "dth": 19,
+   "dur": 119,
+   "o": 2,
+   "p": 70,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#2GQRYC09Q",
+   "ath": 18,
+   "d": "#PRGPCG9RG",
+   "dth": 19,
+   "dur": 180,
+   "o": 3,
+   "p": 97,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#2GQRYC09Q",
+   "ath": 18,
+   "d": "#90R9VUJLL",
+   "dth": 19,
+   "dur": 121,
+   "o": 4,
+   "p": 86,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#GVUGQ9099",
+   "ath": 18,
+   "d": "#JV00PJPU",
+   "dth": 17,
+   "dur": 116,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GVUGQ9099",
+   "ath": 18,
+   "d": "#LLQ2989",
+   "dth": 17,
+   "dur": 86,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PRRV0P2G",
+   "ath": 16,
+   "d": "#G0PLP8P02",
+   "dth": 14,
+   "dur": 90,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LG9GGUYRR",
+   "ath": 19,
+   "d": "#9CR999G8V",
+   "dth": 19,
+   "dur": 168,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#JVVLQ9V0",
+   "ath": 19,
+   "d": "#8Q8Q0PPG",
+   "dth": 19,
+   "dur": 121,
+   "o": 9,
+   "p": 93,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#JVVLQ9V0",
+   "ath": 19,
+   "d": "#LCPLCGYP0",
+   "dth": 19,
+   "dur": 107,
+   "o": 10,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QVVPY0VVP",
+   "ath": 19,
+   "d": "#9GQCV0R8",
+   "dth": 18,
+   "dur": 75,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PJYJ80280",
+   "ath": 19,
+   "d": "#8Y0QRUUY9",
+   "dth": 19,
+   "dur": 160,
+   "o": 12,
+   "p": 75,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#QVVPY0VVP",
+   "ath": 19,
+   "d": "#Q0QP9C29R",
+   "dth": 18,
+   "dur": 128,
+   "o": 13,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PJYJ80280",
+   "ath": 19,
+   "d": "#GVUGQ9099",
+   "dth": 18,
+   "dur": 145,
+   "o": 14,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LJVGPVYQL",
+   "ath": 16,
+   "d": "#GYJJVJVC9",
+   "dth": 15,
+   "dur": 180,
+   "o": 15,
+   "p": 94,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#LJVGPVYQL",
+   "ath": 16,
+   "d": "#G0GJCVYQ9",
+   "dth": 14,
+   "dur": 154,
+   "o": 16,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QY0CLQ9P9",
+   "ath": 15,
+   "d": "#G0V8JVJR0",
+   "dth": 9,
+   "dur": 40,
+   "o": 17,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
+ "attacksPerMember": 2,
+ "clan": {
+  "destruction": 53.16,
+  "members": [
+   {
+    "name": "Rediza2",
+    "pos": 19,
+    "tag": "#PJYJ80280",
+    "th": 19
+   },
+   {
+    "name": "Bierdimpfl",
+    "pos": 7,
+    "tag": "#PYQGGYV",
+    "th": 19
+   },
+   {
+    "name": "Ravioli",
+    "pos": 23,
+    "tag": "#9RUG98QRR",
+    "th": 16
+   },
+   {
+    "name": "FL - Ja¥Be",
+    "pos": 16,
+    "tag": "#GYRYJQYQQ",
+    "th": 17
+   },
+   {
+    "name": "war winner",
+    "pos": 13,
+    "tag": "#2GQRYC09Q",
+    "th": 18
+   },
+   {
+    "name": "DiMaxi",
+    "pos": 8,
+    "tag": "#JVVLQ9V0",
+    "th": 19
+   },
+   {
+    "name": "⚡RATZ3FUMM3L⚡ジ™",
+    "pos": 14,
+    "tag": "#8CUUVR8P8",
+    "th": 18
+   },
+   {
+    "name": "Captain",
+    "pos": 17,
+    "tag": "#JV00PJPU",
+    "th": 17
+   },
+   {
+    "name": "Bassamo",
+    "pos": 25,
+    "tag": "#QY0CLQ9P9",
+    "th": 15
+   },
+   {
+    "name": "Maxi_05 |||",
+    "pos": 22,
+    "tag": "#LJVGPVYQL",
+    "th": 16
+   },
+   {
+    "name": "Husamo",
+    "pos": 24,
+    "tag": "#PRRV0P2G",
+    "th": 16
+   },
+   {
+    "name": "Haasher lowkey",
+    "pos": 20,
+    "tag": "#R0C0L9QGP",
+    "th": 19
+   },
+   {
+    "name": "matecompadre",
+    "pos": 3,
+    "tag": "#GPJGVRLVL",
+    "th": 19
+   },
+   {
+    "name": "Hulk",
+    "pos": 15,
+    "tag": "#2Y9U8PQ22",
+    "th": 18
+   },
+   {
+    "name": "⚡Centurion⚡",
+    "pos": 21,
+    "tag": "#2PCGYPVYY",
+    "th": 16
+   },
+   {
+    "name": "FL • Rediza",
+    "pos": 2,
+    "tag": "#8YYYV28C",
+    "th": 19
+   },
+   {
+    "name": "Gomz2",
+    "pos": 12,
+    "tag": "#QUVUY9JL2",
+    "th": 19
+   },
+   {
+    "name": "ZebraLibelle",
+    "pos": 9,
+    "tag": "#20VGGCGG9",
+    "th": 19
+   },
+   {
+    "name": "FL • Klüsiii",
+    "pos": 6,
+    "tag": "#LG9GGUYRR",
+    "th": 19
+   },
+   {
+    "name": "Maxi_05 ||",
+    "pos": 10,
+    "tag": "#QVVPY0VVP",
+    "th": 19
+   },
+   {
+    "name": "Xiberger",
+    "pos": 1,
+    "tag": "#CYQC0GJC",
+    "th": 19
+   },
+   {
+    "name": "FL - A R E S",
+    "pos": 4,
+    "tag": "#PJP9QY9L8",
+    "th": 19
+   },
+   {
+    "name": "Nico",
+    "pos": 18,
+    "tag": "#LLQ2989",
+    "th": 17
+   },
+   {
+    "name": "Nxklas_S",
+    "pos": 11,
+    "tag": "#9V0PR8JUG",
+    "th": 19
+   },
+   {
+    "name": "FL - Jupiter",
+    "pos": 5,
+    "tag": "#L8QPY9QPV",
+    "th": 19
+   }
+  ],
+  "name": "Beta-Beeren",
+  "stars": 36,
+  "tag": "#2LQJP2L0P"
+ },
+ "end": "20261230T195135.000Z",
+ "opponent": {
+  "destruction": 8.0,
+  "members": [
+   {
+    "name": "Goku-SS4☆",
+    "pos": 6,
+    "tag": "#9CR999G8V",
+    "th": 19
+   },
+   {
+    "name": "Goku-SS",
+    "pos": 24,
+    "tag": "#G0PLP8P02",
+    "th": 14
+   },
+   {
+    "name": "Son Goku II",
+    "pos": 23,
+    "tag": "#G0GJCVYQ9",
+    "th": 14
+   },
+   {
+    "name": "Legendary Hero",
+    "pos": 7,
+    "tag": "#L2Q9G0UU",
+    "th": 19
+   },
+   {
+    "name": "Gogeta-MUI",
+    "pos": 2,
+    "tag": "#2RJL2RVY8",
+    "th": 19
+   },
+   {
+    "name": "Samlu24",
+    "pos": 20,
+    "tag": "#G28PGJJ9P",
+    "th": 16
+   },
+   {
+    "name": "♢Ultimate Buu♢",
+    "pos": 9,
+    "tag": "#8CV90999U",
+    "th": 19
+   },
+   {
+    "name": "ElBravoBro!!",
+    "pos": 15,
+    "tag": "#GLJGRQGC",
+    "th": 19
+   },
+   {
+    "name": "ғᴜᴛᴜʀᴇ✪ɢᴏʜᴀɴ",
+    "pos": 21,
+    "tag": "#PPPPGQLG0",
+    "th": 16
+   },
+   {
+    "name": "⭐️ shiro ⭐️",
+    "pos": 19,
+    "tag": "#2PVVVG28V",
+    "th": 17
+   },
+   {
+    "name": "BunnyWhySoLame?",
+    "pos": 25,
+    "tag": "#G0V8JVJR0",
+    "th": 9
+   },
+   {
+    "name": "big daddy",
+    "pos": 17,
+    "tag": "#9GQCV0R8",
+    "th": 18
+   },
+   {
+    "name": "Goku-SS Rosé",
+    "pos": 8,
+    "tag": "#YYYRP8LYJ",
+    "th": 19
+   },
+   {
+    "name": "◇Majin Buu◇",
+    "pos": 11,
+    "tag": "#LCPLCGYP0",
+    "th": 19
+   },
+   {
+    "name": "ɢᴏʜᴀɴ✪ɢꜱᴀɪʏᴀᴍᴀɴ",
+    "pos": 5,
+    "tag": "#8Q8Q0PPG",
+    "th": 19
+   },
+   {
+    "name": "Kijang killer",
+    "pos": 13,
+    "tag": "#PRGPCG9RG",
+    "th": 19
+   },
+   {
+    "name": "Skwazzle",
+    "pos": 18,
+    "tag": "#GVUGQ9099",
+    "th": 18
+   },
+   {
+    "name": "Gohan✪SS2",
+    "pos": 14,
+    "tag": "#8Y0QRUUY9",
+    "th": 19
+   },
+   {
+    "name": "Prince Vegeta",
+    "pos": 10,
+    "tag": "#RR9QRLQR",
+    "th": 19
+   },
+   {
+    "name": "ᴜʟᴛɪᴍᴀᴛᴇ✪ɢᴏʜᴀɴ",
+    "pos": 4,
+    "tag": "#P2RPCC2UQ",
+    "th": 19
+   },
+   {
+    "name": "Shmurds",
+    "pos": 16,
+    "tag": "#Q0QP9C29R",
+    "th": 18
+   },
+   {
+    "name": "Son Goku I",
+    "pos": 22,
+    "tag": "#GYJJVJVC9",
+    "th": 15
+   },
+   {
+    "name": "Son Goku",
+    "pos": 12,
+    "tag": "#90R9VUJLL",
+    "th": 19
+   },
+   {
+    "name": "UltraEgo Vegeta",
+    "pos": 1,
+    "tag": "#YGYV8YQCY",
+    "th": 19
+   },
+   {
+    "name": "BEAST✪GOHAN",
+    "pos": 3,
+    "tag": "#Y2V90V9L9",
+    "th": 19
+   }
+  ],
+  "name": "WookieSlayers",
+  "stars": 6,
+  "tag": "#2RCRPUJGP"
+ },
+ "start": "20261229T195135.000Z",
+ "state": "inWar",
+ "teamSize": 25,
+ "type": "krieg"
+}
