@@ -395,11 +395,198 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#QLQVYVJ8",
+   "ath": 19,
+   "d": "#LY29LJ08J",
+   "dth": 19,
+   "dur": 126,
+   "o": 37,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QUVVLGC2C",
+   "ath": 19,
+   "d": "#88QUQ099V",
+   "dth": 19,
+   "dur": 116,
+   "o": 38,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QUVVLGC2C",
+   "ath": 19,
+   "d": "#2GRQGUCYV",
+   "dth": 19,
+   "dur": 122,
+   "o": 39,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#29VJ0UYQ9",
+   "ath": 19,
+   "d": "#8UPJ2RJ8R",
+   "dth": 18,
+   "dur": 96,
+   "o": 40,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#29VJ0UYQ9",
+   "ath": 19,
+   "d": "#G92GC00VY",
+   "dth": 19,
+   "dur": 109,
+   "o": 41,
+   "p": 95,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#YJY208CLC",
+   "ath": 19,
+   "d": "#2P2RL2LG2",
+   "dth": 19,
+   "dur": 140,
+   "o": 42,
+   "p": 84,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#GPPL9LRQJ",
+   "ath": 19,
+   "d": "#CC9JV2Q9",
+   "dth": 19,
+   "dur": 87,
+   "o": 43,
+   "p": 63,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#GPPL9LRQJ",
+   "ath": 19,
+   "d": "#GQPJQCVV2",
+   "dth": 19,
+   "dur": 105,
+   "o": 44,
+   "p": 77,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#QGR900VQ9",
+   "ath": 19,
+   "d": "#GL90GP2PQ",
+   "dth": 19,
+   "dur": 141,
+   "o": 45,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#JPYVP8GP",
+   "ath": 19,
+   "d": "#GQPJQCVV2",
+   "dth": 19,
+   "dur": 152,
+   "o": 46,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QGR900VQ9",
+   "ath": 19,
+   "d": "#QRGLV2PUQ",
+   "dth": 19,
+   "dur": 165,
+   "o": 47,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#JPYVP8GP",
+   "ath": 19,
+   "d": "#9LPR22UPG",
+   "dth": 19,
+   "dur": 157,
+   "o": 48,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QRGLV2PUQ",
+   "ath": 19,
+   "d": "#G92GC00VY",
+   "dth": 19,
+   "dur": 180,
+   "o": 49,
+   "p": 97,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#QRGLV2PUQ",
+   "ath": 19,
+   "d": "#GP8UV92Q0",
+   "dth": 19,
+   "dur": 180,
+   "o": 50,
+   "p": 96,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#8UPJ2RJ8R",
+   "ath": 18,
+   "d": "#200U28R82",
+   "dth": 19,
+   "dur": 180,
+   "o": 51,
+   "p": 93,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#2CCLV0UV9",
+   "ath": 19,
+   "d": "#QVR99GLQL",
+   "dth": 19,
+   "dur": 156,
+   "o": 52,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8UPJ2RJ8R",
+   "ath": 18,
+   "d": "#29VJ0UYQ9",
+   "dth": 19,
+   "dur": 111,
+   "o": 53,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 91.12,
+  "destruction": 99.72,
   "members": [
    {
     "name": "animalbetz",
@@ -553,12 +740,12 @@
    }
   ],
   "name": "mini CYBORGS",
-  "stars": 67,
+  "stars": 74,
   "tag": "#2J9G0QPP0"
  },
  "end": "20261229T170316.000Z",
  "opponent": {
-  "destruction": 45.24,
+  "destruction": 72.64,
   "members": [
    {
     "name": "Assassin Tony",
@@ -712,7 +899,7 @@
    }
   ],
   "name": "义薄云天",
-  "stars": 30,
+  "stars": 50,
   "tag": "#8PRGQUQR"
  },
  "start": "20261228T170316.000Z",

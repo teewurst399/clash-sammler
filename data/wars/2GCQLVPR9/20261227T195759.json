@@ -538,11 +538,132 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#9YLCGL9JU",
+   "ath": 18,
+   "d": "#GGL9QQVGC",
+   "dth": 12,
+   "dur": 111,
+   "o": 50,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9YLCGL9JU",
+   "ath": 18,
+   "d": "#Q9R98ULYL",
+   "dth": 11,
+   "dur": 87,
+   "o": 51,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8Y020QQ2",
+   "ath": 19,
+   "d": "#R98Q9VGV",
+   "dth": 19,
+   "dur": 136,
+   "o": 52,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9PJJ80JYQ",
+   "ath": 19,
+   "d": "#JVQJVCPC",
+   "dth": 19,
+   "dur": 85,
+   "o": 53,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8V8JQ2C9",
+   "ath": 19,
+   "d": "#L0YG280QG",
+   "dth": 19,
+   "dur": 142,
+   "o": 54,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8V8JQ2C9",
+   "ath": 19,
+   "d": "#Y8992GYPG",
+   "dth": 19,
+   "dur": 139,
+   "o": 55,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2PRGCPC2L",
+   "ath": 19,
+   "d": "#2RJULV2LQ",
+   "dth": 18,
+   "dur": 174,
+   "o": 56,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#VCCJVLU",
+   "ath": 19,
+   "d": "#LG0JR0Y9L",
+   "dth": 19,
+   "dur": 111,
+   "o": 57,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#VCCJVLU",
+   "ath": 19,
+   "d": "#YLLP8U0V",
+   "dth": 19,
+   "dur": 145,
+   "o": 58,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#22RL22808",
+   "ath": 19,
+   "d": "#9YLCGL9JU",
+   "dth": 18,
+   "dur": 149,
+   "o": 59,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#22RL22808",
+   "ath": 19,
+   "d": "#Y2RQL9GR",
+   "dth": 19,
+   "dur": 56,
+   "o": 60,
+   "p": 24,
+   "s": 1,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 65.73333,
+  "destruction": 79.7,
   "members": [
    {
     "name": "truz",
@@ -726,12 +847,12 @@
    }
   ],
   "name": "Thirdzone",
-  "stars": 57,
+  "stars": 70,
   "tag": "#2GCQLVPR9"
  },
  "end": "20261229T185759.000Z",
  "opponent": {
-  "destruction": 85.53333,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Koning Keanu",
@@ -915,7 +1036,7 @@
    }
   ],
   "name": "Team Winter 2",
-  "stars": 77,
+  "stars": 90,
   "tag": "#2GYPYLJ00"
  },
  "start": "20261228T185759.000Z",

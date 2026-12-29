@@ -252,11 +252,132 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#PRQVLQYQ",
+   "ath": 19,
+   "d": "#P8YLJCPV",
+   "dth": 19,
+   "dur": 159,
+   "o": 24,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2YVJYGQY8",
+   "ath": 19,
+   "d": "#28UGQ09LG",
+   "dth": 19,
+   "dur": 121,
+   "o": 25,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PRQVLQYQ",
+   "ath": 19,
+   "d": "#G9P8P088U",
+   "dth": 19,
+   "dur": 160,
+   "o": 26,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2YVJYGQY8",
+   "ath": 19,
+   "d": "#P0QRCQQ2",
+   "dth": 19,
+   "dur": 144,
+   "o": 27,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#P8YLJCPV",
+   "ath": 19,
+   "d": "#2LRQJ8CPV",
+   "dth": 19,
+   "dur": 143,
+   "o": 28,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#P8YLJCPV",
+   "ath": 19,
+   "d": "#2VQ8GRU2R",
+   "dth": 19,
+   "dur": 129,
+   "o": 29,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#P0QRCQQ2",
+   "ath": 19,
+   "d": "#8GGVJQYYV",
+   "dth": 19,
+   "dur": 78,
+   "o": 30,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Q2Q98YVP",
+   "ath": 19,
+   "d": "#2PJGLL08Q",
+   "dth": 19,
+   "dur": 92,
+   "o": 31,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Q2Q98YVP",
+   "ath": 19,
+   "d": "#PC000LRJQ",
+   "dth": 19,
+   "dur": 103,
+   "o": 32,
+   "p": 95,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#28UGQ09LG",
+   "ath": 19,
+   "d": "#Q8VY9Q82",
+   "dth": 19,
+   "dur": 155,
+   "o": 33,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#28UGQ09LG",
+   "ath": 19,
+   "d": "#PC000LRJQ",
+   "dth": 19,
+   "dur": 154,
+   "o": 34,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 62.857143,
+  "destruction": 80.0,
   "members": [
    {
     "name": "Yung Gud",
@@ -470,12 +591,12 @@
    }
   ],
   "name": "#Black Stone# 2",
-  "stars": 66,
+  "stars": 84,
   "tag": "#282PGVRRJ"
  },
  "end": "20261229T180358.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 11.428572,
   "members": [
    {
     "name": "Pol Pot",
@@ -689,7 +810,7 @@
    }
   ],
   "name": "The Warrior KH",
-  "stars": 0,
+  "stars": 12,
   "tag": "#2Y20CL0RU"
  },
  "start": "20261228T180358.000Z",
