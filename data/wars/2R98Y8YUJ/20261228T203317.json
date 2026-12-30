@@ -1033,6 +1033,171 @@
    "p": 7,
    "s": 1,
    "side": "clan"
+  },
+  {
+   "a": "#YPRGG9PC",
+   "ath": 19,
+   "d": "#P9CV98Y8P",
+   "dth": 19,
+   "dur": 139,
+   "o": 95,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GVV8YJ8C",
+   "ath": 19,
+   "d": "#LGR9QP8LU",
+   "dth": 19,
+   "dur": 126,
+   "o": 96,
+   "p": 89,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#GVV8YJ8C",
+   "ath": 19,
+   "d": "#2PRGP8VU",
+   "dth": 19,
+   "dur": 91,
+   "o": 97,
+   "p": 90,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#YPRGG9PC",
+   "ath": 19,
+   "d": "#LGR9QP8LU",
+   "dth": 19,
+   "dur": 159,
+   "o": 98,
+   "p": 86,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#YVV9QU0U8",
+   "ath": 19,
+   "d": "#LGR9QP8LU",
+   "dth": 19,
+   "dur": 91,
+   "o": 99,
+   "p": 49,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#YVV9QU0U8",
+   "ath": 19,
+   "d": "#LQ2CLJVP",
+   "dth": 19,
+   "dur": 83,
+   "o": 100,
+   "p": 50,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#QPP2VPJ2",
+   "ath": 19,
+   "d": "#LGR9QP8LU",
+   "dth": 19,
+   "dur": 148,
+   "o": 101,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QPP2VPJ2",
+   "ath": 19,
+   "d": "#LQ2CLJVP",
+   "dth": 19,
+   "dur": 165,
+   "o": 102,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#80LP089QQ",
+   "ath": 19,
+   "d": "#LGR9QP8LU",
+   "dth": 19,
+   "dur": 162,
+   "o": 103,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2Y9VUY02L",
+   "ath": 19,
+   "d": "#QCLVCY8J",
+   "dth": 19,
+   "dur": 17,
+   "o": 104,
+   "p": 12,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#2Y9VUY02L",
+   "ath": 19,
+   "d": "#2P0YL88L2",
+   "dth": 19,
+   "dur": 10,
+   "o": 105,
+   "p": 7,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#22GQ8GL8",
+   "ath": 19,
+   "d": "#LGR9QP8LU",
+   "dth": 19,
+   "dur": 180,
+   "o": 106,
+   "p": 96,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#8GC9VJJP0",
+   "ath": 19,
+   "d": "#QCLVCY8J",
+   "dth": 19,
+   "dur": 91,
+   "o": 107,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8GC9VJJP0",
+   "ath": 19,
+   "d": "#2P0YL88L2",
+   "dth": 19,
+   "dur": 135,
+   "o": 108,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#22GQ8GL8",
+   "ath": 19,
+   "d": "#LQ2CLJVP",
+   "dth": 19,
+   "dur": 130,
+   "o": 109,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1046,7 +1211,7 @@
     "th": 19
    },
    {
-    "name": "Wolfsflow",
+    "name": "G!B Wolfsflow",
     "pos": 27,
     "tag": "#JQRU0C9C",
     "th": 19
@@ -1256,7 +1421,7 @@
  },
  "end": "20261230T193317.000Z",
  "opponent": {
-  "destruction": 99.457146,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Bird-Man",
@@ -1470,7 +1635,7 @@
    }
   ],
   "name": "Rampant Goblin's",
-  "stars": 104,
+  "stars": 105,
   "tag": "#QGVG9Q8J"
  },
  "start": "20261229T193317.000Z",

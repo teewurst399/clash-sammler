@@ -142,11 +142,121 @@
    "p": 60,
    "s": 1,
    "side": "gegner"
+  },
+  {
+   "a": "#2G0G2QYYL",
+   "ath": 19,
+   "d": "#V2CU0VQ",
+   "dth": 19,
+   "dur": 180,
+   "o": 14,
+   "p": 94,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#2G0G2QYYL",
+   "ath": 19,
+   "d": "#LQLCG89L",
+   "dth": 19,
+   "dur": 120,
+   "o": 15,
+   "p": 65,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#LQLCG89L",
+   "ath": 19,
+   "d": "#Q9YLG29V9",
+   "dth": 19,
+   "dur": 156,
+   "o": 16,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#28CQ9JP0R",
+   "ath": 19,
+   "d": "#90LRLUPJ",
+   "dth": 19,
+   "dur": 138,
+   "o": 17,
+   "p": 86,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#28CQ9JP0R",
+   "ath": 19,
+   "d": "#2RVJ099Y",
+   "dth": 19,
+   "dur": 159,
+   "o": 18,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#28RGP9VGV",
+   "ath": 19,
+   "d": "#G0GJ0",
+   "dth": 19,
+   "dur": 117,
+   "o": 19,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2RVJ099Y",
+   "ath": 19,
+   "d": "#9YY0GG8P",
+   "dth": 18,
+   "dur": 118,
+   "o": 20,
+   "p": 99,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#JG2V9G2P",
+   "ath": 19,
+   "d": "#29QJ08GJ",
+   "dth": 19,
+   "dur": 111,
+   "o": 21,
+   "p": 90,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#RGQ8GYV8",
+   "ath": 19,
+   "d": "#29QJ08GJ",
+   "dth": 19,
+   "dur": 81,
+   "o": 22,
+   "p": 83,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#JG2V9G2P",
+   "ath": 19,
+   "d": "#9Y8YVUVR",
+   "dth": 19,
+   "dur": 104,
+   "o": 23,
+   "p": 83,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 68.4,
+  "destruction": 94.2,
   "members": [
    {
     "name": "kdg007",
@@ -210,12 +320,12 @@
    }
   ],
   "name": "RAMMBOCK",
-  "stars": 20,
+  "stars": 26,
   "tag": "#2JU0YJUQP"
  },
  "end": "20261230T215527.000Z",
  "opponent": {
-  "destruction": 38.3,
+  "destruction": 81.4,
   "members": [
    {
     "name": "Taurus",
@@ -279,7 +389,7 @@
    }
   ],
   "name": "MiaMi 3o5",
-  "stars": 11,
+  "stars": 22,
   "tag": "#8GCCPUCR"
  },
  "start": "20261229T215527.000Z",

@@ -1,0 +1,196 @@
+{
+ "attacks": [
+  {
+   "a": "#PPU2G0UR",
+   "ath": 19,
+   "d": "#YG0P2P8",
+   "dth": 19,
+   "dur": 180,
+   "o": 1,
+   "p": 84,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#PPU2G0UR",
+   "ath": 19,
+   "d": "#2R8Y0898P",
+   "dth": 19,
+   "dur": 168,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QJJQYRLJ",
+   "ath": 19,
+   "d": "#GQ8QQ089",
+   "dth": 19,
+   "dur": 170,
+   "o": 3,
+   "p": 91,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2QR88JVY9",
+   "ath": 19,
+   "d": "#GQ8QQ089",
+   "dth": 19,
+   "dur": 165,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2QR88JVY9",
+   "ath": 19,
+   "d": "#QG0YQC2JL",
+   "dth": 19,
+   "dur": 158,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GCJPYQ92J",
+   "ath": 19,
+   "d": "#QJJQYRLJ",
+   "dth": 19,
+   "dur": 180,
+   "o": 6,
+   "p": 13,
+   "s": 0,
+   "side": "clan"
+  },
+  {
+   "a": "#GQ8QQ089",
+   "ath": 19,
+   "d": "#QJJQYRLJ",
+   "dth": 19,
+   "dur": 141,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GQ8QQ089",
+   "ath": 19,
+   "d": "#2QR88JVY9",
+   "dth": 19,
+   "dur": 117,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QJJQYRLJ",
+   "ath": 19,
+   "d": "#YG0P2P8",
+   "dth": 19,
+   "dur": 180,
+   "o": 9,
+   "p": 91,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#GCJPYQ92J",
+   "ath": 19,
+   "d": "#PPU2G0UR",
+   "dth": 19,
+   "dur": 105,
+   "o": 10,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
+ "attacksPerMember": 2,
+ "clan": {
+  "destruction": 60.0,
+  "members": [
+   {
+    "name": "Jammy",
+    "pos": 3,
+    "tag": "#QG0YQC2JL",
+    "th": 19
+   },
+   {
+    "name": "와썹",
+    "pos": 4,
+    "tag": "#GQ8QQ089",
+    "th": 19
+   },
+   {
+    "name": "Yaksh",
+    "pos": 2,
+    "tag": "#YG0P2P8",
+    "th": 19
+   },
+   {
+    "name": "Carrick",
+    "pos": 5,
+    "tag": "#2R8Y0898P",
+    "th": 19
+   },
+   {
+    "name": "♠️ ARK ♠️",
+    "pos": 1,
+    "tag": "#GCJPYQ92J",
+    "th": 19
+   }
+  ],
+  "name": "3☆ in the ⓢⓤⓝ",
+  "stars": 9,
+  "tag": "#2Y99PQGL"
+ },
+ "end": "20261231T123622.000Z",
+ "opponent": {
+  "destruction": 78.2,
+  "members": [
+   {
+    "name": "Lee",
+    "pos": 3,
+    "tag": "#PPU2G0UR",
+    "th": 19
+   },
+   {
+    "name": "Cloud Strife",
+    "pos": 5,
+    "tag": "#82C2UP2R2",
+    "th": 19
+   },
+   {
+    "name": "Roddnehh",
+    "pos": 1,
+    "tag": "#QJJQYRLJ",
+    "th": 19
+   },
+   {
+    "name": "Ace",
+    "pos": 2,
+    "tag": "#2QR88JVY9",
+    "th": 19
+   },
+   {
+    "name": "Clive",
+    "pos": 4,
+    "tag": "#PYC29RU9G",
+    "th": 19
+   }
+  ],
+  "name": "Seventh Heaven",
+  "stars": 11,
+  "tag": "#2GL0V9YVQ"
+ },
+ "start": "20261230T123622.000Z",
+ "state": "inWar",
+ "teamSize": 5,
+ "type": "krieg"
+}

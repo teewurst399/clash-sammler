@@ -76,11 +76,143 @@
    "p": 82,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#GLQ9YVJR9",
+   "ath": 9,
+   "d": "#QJJCQQ0CC",
+   "dth": 11,
+   "dur": 87,
+   "o": 8,
+   "p": 53,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#GLQ9YVJR9",
+   "ath": 9,
+   "d": "#RPP9PQ920",
+   "dth": 12,
+   "dur": 67,
+   "o": 9,
+   "p": 70,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#QUJLC9CY9",
+   "ath": 12,
+   "d": "#QJJCQQ0CC",
+   "dth": 11,
+   "dur": 65,
+   "o": 10,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QUJLC9CY9",
+   "ath": 12,
+   "d": "#RPP9PQ920",
+   "dth": 12,
+   "dur": 82,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QLJPQJC2G",
+   "ath": 14,
+   "d": "#Q0LVRYP2C",
+   "dth": 12,
+   "dur": 81,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QLJPQJC2G",
+   "ath": 14,
+   "d": "#Y900VGCCU",
+   "dth": 13,
+   "dur": 84,
+   "o": 13,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Q8RC2J8Q8",
+   "ath": 16,
+   "d": "#G8VPQQCUP",
+   "dth": 14,
+   "dur": 67,
+   "o": 14,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Q8RC2J8Q8",
+   "ath": 16,
+   "d": "#L0JYQ22J8",
+   "dth": 14,
+   "dur": 94,
+   "o": 15,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LCUCCJLC8",
+   "ath": 16,
+   "d": "#LJ2PVY9VU",
+   "dth": 19,
+   "dur": 129,
+   "o": 16,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#L0JYQ22J8",
+   "ath": 14,
+   "d": "#QRCUJG09J",
+   "dth": 16,
+   "dur": 137,
+   "o": 17,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q0LVRYP2C",
+   "ath": 12,
+   "d": "#QUJLC9CY9",
+   "dth": 12,
+   "dur": 93,
+   "o": 18,
+   "p": 69,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#Y900VGCCU",
+   "ath": 13,
+   "d": "#QUJLC9CY9",
+   "dth": 12,
+   "dur": 165,
+   "o": 19,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 60.0,
   "members": [
    {
     "name": "Arktos",
@@ -144,12 +276,12 @@
    }
   ],
   "name": "Anthrazit",
-  "stars": 0,
+  "stars": 18,
   "tag": "#2GPLC2GL8"
  },
  "end": "20261230T235708.000Z",
  "opponent": {
-  "destruction": 66.9,
+  "destruction": 87.3,
   "members": [
    {
     "name": "jude",
@@ -213,7 +345,7 @@
    }
   ],
   "name": "Demigods",
-  "stars": 17,
+  "stars": 24,
   "tag": "#2C0LQCCVY"
  },
  "start": "20261229T235708.000Z",
