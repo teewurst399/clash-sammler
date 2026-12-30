@@ -923,6 +923,116 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#PU2YJVC80",
+   "ath": 19,
+   "d": "#PQQY80RLC",
+   "dth": 19,
+   "dur": 180,
+   "o": 85,
+   "p": 87,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#PU2YJVC80",
+   "ath": 19,
+   "d": "#RCUJR0PJ",
+   "dth": 19,
+   "dur": 156,
+   "o": 86,
+   "p": 92,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#QCLVCY8J",
+   "ath": 19,
+   "d": "#PQQY80RLC",
+   "dth": 19,
+   "dur": 119,
+   "o": 87,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QCLVCY8J",
+   "ath": 19,
+   "d": "#RCUJR0PJ",
+   "dth": 19,
+   "dur": 136,
+   "o": 88,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#L22PJP8VQ",
+   "ath": 19,
+   "d": "#QCLVCY8J",
+   "dth": 19,
+   "dur": 25,
+   "o": 89,
+   "p": 23,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#L22PJP8VQ",
+   "ath": 19,
+   "d": "#2P0YL88L2",
+   "dth": 19,
+   "dur": 10,
+   "o": 90,
+   "p": 6,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#80LP089QQ",
+   "ath": 19,
+   "d": "#GUR0UCJGJ",
+   "dth": 6,
+   "dur": 31,
+   "o": 91,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#P0U8PPRJC",
+   "ath": 19,
+   "d": "#P9CV98Y8P",
+   "dth": 19,
+   "dur": 166,
+   "o": 92,
+   "p": 81,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#VL8RV0LJ",
+   "ath": 19,
+   "d": "#QCLVCY8J",
+   "dth": 19,
+   "dur": 161,
+   "o": 93,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#VL8RV0LJ",
+   "ath": 19,
+   "d": "#2P0YL88L2",
+   "dth": 19,
+   "dur": 14,
+   "o": 94,
+   "p": 7,
+   "s": 1,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
@@ -1146,7 +1256,7 @@
  },
  "end": "20261230T193317.000Z",
  "opponent": {
-  "destruction": 95.91428,
+  "destruction": 99.457146,
   "members": [
    {
     "name": "Bird-Man",
@@ -1360,7 +1470,7 @@
    }
   ],
   "name": "Rampant Goblin's",
-  "stars": 99,
+  "stars": 104,
   "tag": "#QGVG9Q8J"
  },
  "start": "20261229T193317.000Z",
