@@ -318,11 +318,121 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#2UYUY8YP",
+   "ath": 19,
+   "d": "#G9Q8QVQ9L",
+   "dth": 18,
+   "dur": 130,
+   "o": 30,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2UYUY8YP",
+   "ath": 19,
+   "d": "#QPRQC2U9C",
+   "dth": 19,
+   "dur": 74,
+   "o": 31,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PPC2C2YY2",
+   "ath": 19,
+   "d": "#GL20Q0CR",
+   "dth": 19,
+   "dur": 124,
+   "o": 32,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#C0J02RGJ",
+   "ath": 19,
+   "d": "#2U20C2VQU",
+   "dth": 19,
+   "dur": 157,
+   "o": 33,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#22J0YRRRP",
+   "ath": 19,
+   "d": "#PPC2C2YY2",
+   "dth": 19,
+   "dur": 154,
+   "o": 34,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#22J0YRRRP",
+   "ath": 19,
+   "d": "#YY89RY2",
+   "dth": 19,
+   "dur": 135,
+   "o": 35,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#UJ2LLJL8",
+   "ath": 19,
+   "d": "#2QLG0RQPG",
+   "dth": 19,
+   "dur": 78,
+   "o": 36,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#UJ2LLJL8",
+   "ath": 19,
+   "d": "#GLVVYPYJP",
+   "dth": 19,
+   "dur": 119,
+   "o": 37,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2QLG0RQPG",
+   "ath": 19,
+   "d": "#UJ2LLJL8",
+   "dth": 19,
+   "dur": 143,
+   "o": 38,
+   "p": 59,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#2QLG0RQPG",
+   "ath": 19,
+   "d": "#L8QQ9J9GL",
+   "dth": 19,
+   "dur": 154,
+   "o": 39,
+   "p": 77,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 61.2,
+  "destruction": 83.6,
   "members": [
    {
     "name": "Luc",
@@ -476,12 +586,12 @@
    }
   ],
   "name": "HolzFrucht",
-  "stars": 44,
+  "stars": 61,
   "tag": "#2JVU2R8Y9"
  },
  "end": "20261230T194205.000Z",
  "opponent": {
-  "destruction": 30.52,
+  "destruction": 40.88,
   "members": [
    {
     "name": "Rudi",
@@ -635,7 +745,7 @@
    }
   ],
   "name": "Warborn",
-  "stars": 22,
+  "stars": 29,
   "tag": "#2JV2U0G89"
  },
  "start": "20261229T194205.000Z",
