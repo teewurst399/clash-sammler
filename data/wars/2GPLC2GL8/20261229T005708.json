@@ -208,11 +208,154 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#LGPQVL2L2",
+   "ath": 16,
+   "d": "#9LU0QPGP",
+   "dth": 16,
+   "dur": 14,
+   "o": 20,
+   "p": 57,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#LGPQVL2L2",
+   "ath": 16,
+   "d": "#LCUCCJLC8",
+   "dth": 16,
+   "dur": 13,
+   "o": 21,
+   "p": 57,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#LQQVURRPU",
+   "ath": 15,
+   "d": "#LGPQVL2L2",
+   "dth": 16,
+   "dur": 123,
+   "o": 22,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LQQVURRPU",
+   "ath": 15,
+   "d": "#QLJPQJC2G",
+   "dth": 14,
+   "dur": 84,
+   "o": 23,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#G00CVPL99",
+   "ath": 16,
+   "d": "#QUVCR80GL",
+   "dth": 14,
+   "dur": 120,
+   "o": 24,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QPYL0UQRG",
+   "ath": 18,
+   "d": "#9LU0QPGP",
+   "dth": 16,
+   "dur": 85,
+   "o": 25,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QPYL0UQRG",
+   "ath": 18,
+   "d": "#LCUCCJLC8",
+   "dth": 16,
+   "dur": 74,
+   "o": 26,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LJ2PVY9VU",
+   "ath": 19,
+   "d": "#G00CVPL99",
+   "dth": 16,
+   "dur": 73,
+   "o": 27,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LJ2PVY9VU",
+   "ath": 19,
+   "d": "#LQQVURRPU",
+   "dth": 15,
+   "dur": 73,
+   "o": 28,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QRCUJG09J",
+   "ath": 16,
+   "d": "#9LU0QPGP",
+   "dth": 16,
+   "dur": 18,
+   "o": 29,
+   "p": 58,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#QRCUJG09J",
+   "ath": 16,
+   "d": "#LCUCCJLC8",
+   "dth": 16,
+   "dur": 25,
+   "o": 30,
+   "p": 54,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#QYQJRQ2CV",
+   "ath": 16,
+   "d": "#9LU0QPGP",
+   "dth": 16,
+   "dur": 15,
+   "o": 31,
+   "p": 52,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#QYQJRQ2CV",
+   "ath": 16,
+   "d": "#LCUCCJLC8",
+   "dth": 16,
+   "dur": 30,
+   "o": 32,
+   "p": 46,
+   "s": 0,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 60.0,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Arktos",
@@ -276,12 +419,12 @@
    }
   ],
   "name": "Anthrazit",
-  "stars": 18,
+  "stars": 30,
   "tag": "#2GPLC2GL8"
  },
  "end": "20261230T235708.000Z",
  "opponent": {
-  "destruction": 87.3,
+  "destruction": 100.0,
   "members": [
    {
     "name": "jude",
@@ -345,7 +488,7 @@
    }
   ],
   "name": "Demigods",
-  "stars": 24,
+  "stars": 30,
   "tag": "#2C0LQCCVY"
  },
  "start": "20261229T235708.000Z",

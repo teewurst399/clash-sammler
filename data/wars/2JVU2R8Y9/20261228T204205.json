@@ -857,6 +857,160 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#YL0LC9JLJ",
+   "ath": 19,
+   "d": "#8JJYL2JRP",
+   "dth": 18,
+   "dur": 76,
+   "o": 79,
+   "p": 50,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#JJG02CG9",
+   "ath": 19,
+   "d": "#Y9R92LRUP",
+   "dth": 19,
+   "dur": 8,
+   "o": 80,
+   "p": 8,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#JJG02CG9",
+   "ath": 19,
+   "d": "#2QLG0RQPG",
+   "dth": 19,
+   "dur": 8,
+   "o": 81,
+   "p": 11,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#2L0L0YQ80",
+   "ath": 19,
+   "d": "#8JJYL2JRP",
+   "dth": 18,
+   "dur": 80,
+   "o": 82,
+   "p": 68,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#QGRVPLUVP",
+   "ath": 19,
+   "d": "#Q9QGUVGVR",
+   "dth": 19,
+   "dur": 131,
+   "o": 83,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2L0L0YQ80",
+   "ath": 19,
+   "d": "#29G922VYR",
+   "dth": 19,
+   "dur": 77,
+   "o": 84,
+   "p": 64,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#8JJYL2JRP",
+   "ath": 18,
+   "d": "#QQ8LV2RLV",
+   "dth": 19,
+   "dur": 85,
+   "o": 85,
+   "p": 55,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#8JJYL2JRP",
+   "ath": 18,
+   "d": "#JCVVRCYY",
+   "dth": 19,
+   "dur": 100,
+   "o": 86,
+   "p": 69,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#LRR2LJYL2",
+   "ath": 19,
+   "d": "#C0J02RGJ",
+   "dth": 19,
+   "dur": 10,
+   "o": 87,
+   "p": 26,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#LRR2LJYL2",
+   "ath": 19,
+   "d": "#Y9R92LRUP",
+   "dth": 19,
+   "dur": 4,
+   "o": 88,
+   "p": 13,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#QQ8LV2RLV",
+   "ath": 19,
+   "d": "#GQ92Y99YV",
+   "dth": 19,
+   "dur": 135,
+   "o": 89,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QQ8LV2RLV",
+   "ath": 19,
+   "d": "#UYVY92PG",
+   "dth": 19,
+   "dur": 180,
+   "o": 90,
+   "p": 82,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#JCVVRCYY",
+   "ath": 19,
+   "d": "#2UYUY8YP",
+   "dth": 19,
+   "dur": 135,
+   "o": 91,
+   "p": 76,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#29G922VYR",
+   "ath": 19,
+   "d": "#QQ8LV2RLV",
+   "dth": 19,
+   "dur": 160,
+   "o": 92,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
@@ -1020,7 +1174,7 @@
  },
  "end": "20261230T194205.000Z",
  "opponent": {
-  "destruction": 89.84,
+  "destruction": 91.56,
   "members": [
    {
     "name": "Rudi",
@@ -1174,11 +1328,11 @@
    }
   ],
   "name": "Warborn",
-  "stars": 62,
+  "stars": 64,
   "tag": "#2JV2U0G89"
  },
  "start": "20261229T194205.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 25,
  "type": "krieg"
 }

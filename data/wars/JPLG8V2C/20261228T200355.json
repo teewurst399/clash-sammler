@@ -1374,6 +1374,94 @@
    "p": 6,
    "s": 1,
    "side": "gegner"
+  },
+  {
+   "a": "#80JY822V8",
+   "ath": 19,
+   "d": "#8UP0U0JC2",
+   "dth": 19,
+   "dur": 18,
+   "o": 126,
+   "p": 5,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#80JY822V8",
+   "ath": 19,
+   "d": "#Q9CPYRC2C",
+   "dth": 19,
+   "dur": 32,
+   "o": 127,
+   "p": 23,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#QRJYLCRL",
+   "ath": 19,
+   "d": "#2PVGYRVY8",
+   "dth": 18,
+   "dur": 19,
+   "o": 128,
+   "p": 50,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#QRJYLCRL",
+   "ath": 19,
+   "d": "#LGPC22CR8",
+   "dth": 19,
+   "dur": 24,
+   "o": 129,
+   "p": 74,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#QUUVCRU2",
+   "ath": 19,
+   "d": "#89G2JJQGC",
+   "dth": 19,
+   "dur": 146,
+   "o": 130,
+   "p": 78,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#2Y0PQRP9Y",
+   "ath": 19,
+   "d": "#PLU0RJ0G2",
+   "dth": 19,
+   "dur": 157,
+   "o": 131,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QUUVCRU2",
+   "ath": 19,
+   "d": "#VCQLGC8Q",
+   "dth": 19,
+   "dur": 143,
+   "o": 132,
+   "p": 75,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#2Y0PQRP9Y",
+   "ath": 19,
+   "d": "#8UP0U0JC2",
+   "dth": 19,
+   "dur": 156,
+   "o": 133,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1875,7 +1963,7 @@
   "tag": "#2P8JUCR9C"
  },
  "start": "20261229T190355.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 40,
  "type": "krieg"
 }

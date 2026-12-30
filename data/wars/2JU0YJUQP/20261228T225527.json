@@ -252,11 +252,44 @@
    "p": 83,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#Q9YLG29V9",
+   "ath": 19,
+   "d": "#LQLCG89L",
+   "dth": 19,
+   "dur": 156,
+   "o": 24,
+   "p": 78,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#Q9YLG29V9",
+   "ath": 19,
+   "d": "#28RGP9VGV",
+   "dth": 19,
+   "dur": 136,
+   "o": 25,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#28RGP9VGV",
+   "ath": 19,
+   "d": "#8UQ8PUVG",
+   "dth": 19,
+   "dur": 130,
+   "o": 26,
+   "p": 70,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 94.2,
+  "destruction": 97.1,
   "members": [
    {
     "name": "kdg007",
@@ -320,12 +353,12 @@
    }
   ],
   "name": "RAMMBOCK",
-  "stars": 26,
+  "stars": 27,
   "tag": "#2JU0YJUQP"
  },
  "end": "20261230T215527.000Z",
  "opponent": {
-  "destruction": 81.4,
+  "destruction": 88.4,
   "members": [
    {
     "name": "Taurus",
@@ -389,11 +422,11 @@
    }
   ],
   "name": "MiaMi 3o5",
-  "stars": 22,
+  "stars": 24,
   "tag": "#8GCCPUCR"
  },
  "start": "20261229T215527.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 10,
  "type": "krieg"
 }
