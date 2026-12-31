@@ -1352,6 +1352,127 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#VL0V9PPV",
+   "ath": 19,
+   "d": "#LR9JU8090",
+   "dth": 19,
+   "dur": 120,
+   "o": 124,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#28L988RG2",
+   "ath": 19,
+   "d": "#2P9Q2UPG0",
+   "dth": 19,
+   "dur": 13,
+   "o": 125,
+   "p": 10,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#28L988RG2",
+   "ath": 19,
+   "d": "#22V0Q9GJC",
+   "dth": 19,
+   "dur": 6,
+   "o": 126,
+   "p": 2,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#2RRV98GYC",
+   "ath": 19,
+   "d": "#PLYLL92PV",
+   "dth": 19,
+   "dur": 6,
+   "o": 127,
+   "p": 2,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#2RRV98GYC",
+   "ath": 19,
+   "d": "#8QL9Q8Q9Y",
+   "dth": 19,
+   "dur": 9,
+   "o": 128,
+   "p": 3,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#LR9JU8090",
+   "ath": 19,
+   "d": "#PLYLL92PV",
+   "dth": 19,
+   "dur": 7,
+   "o": 129,
+   "p": 2,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#LR9JU8090",
+   "ath": 19,
+   "d": "#8QL9Q8Q9Y",
+   "dth": 19,
+   "dur": 8,
+   "o": 130,
+   "p": 2,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#G0QGGR0RY",
+   "ath": 19,
+   "d": "#98G9RQLYG",
+   "dth": 19,
+   "dur": 114,
+   "o": 131,
+   "p": 98,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#G0QGGR0RY",
+   "ath": 19,
+   "d": "#G82G8J2V2",
+   "dth": 19,
+   "dur": 180,
+   "o": 132,
+   "p": 97,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#P9JP00GCU",
+   "ath": 19,
+   "d": "#98G9RQLYG",
+   "dth": 19,
+   "dur": 151,
+   "o": 133,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#P9JP00GCU",
+   "ath": 19,
+   "d": "#G82G8J2V2",
+   "dth": 19,
+   "dur": 157,
+   "o": 134,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1605,7 +1726,7 @@
  },
  "end": "20261231T090602.000Z",
  "opponent": {
-  "destruction": 98.5,
+  "destruction": 100.0,
   "members": [
    {
     "name": "chin",
@@ -1849,7 +1970,7 @@
    }
   ],
   "name": "War_虛幻",
-  "stars": 117,
+  "stars": 120,
   "tag": "#8PJ2800V"
  },
  "start": "20261230T090602.000Z",

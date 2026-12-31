@@ -472,11 +472,66 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#PG0JJ9U",
+   "ath": 19,
+   "d": "#LVQGJ0YRL",
+   "dth": 19,
+   "dur": 122,
+   "o": 44,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PG0JJ9U",
+   "ath": 19,
+   "d": "#Q200892RC",
+   "dth": 19,
+   "dur": 180,
+   "o": 45,
+   "p": 94,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#LRLJR8YU2",
+   "ath": 19,
+   "d": "#UUV2R80",
+   "dth": 19,
+   "dur": 151,
+   "o": 46,
+   "p": 80,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#LGR90YRVQ",
+   "ath": 19,
+   "d": "#80LURJ9YQ",
+   "dth": 19,
+   "dur": 138,
+   "o": 47,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LGR90YRVQ",
+   "ath": 19,
+   "d": "#Q200892RC",
+   "dth": 19,
+   "dur": 148,
+   "o": 48,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 57.028572,
+  "destruction": 62.857143,
   "members": [
    {
     "name": "WB Teewurst",
@@ -690,12 +745,12 @@
    }
   ],
   "name": "Wurstbude",
-  "stars": 59,
+  "stars": 66,
   "tag": "#2LCGGC22L"
  },
  "end": "20261231T195345.000Z",
  "opponent": {
-  "destruction": 57.771427,
+  "destruction": 60.057144,
   "members": [
    {
     "name": "ETOPASHA",
@@ -909,7 +964,7 @@
    }
   ],
   "name": "Afyon Haşhaş",
-  "stars": 57,
+  "stars": 58,
   "tag": "#2R2YRYY0R"
  },
  "start": "20261230T195345.000Z",

@@ -274,11 +274,33 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#RQJ2P2LV",
+   "ath": 19,
+   "d": "#PC8L8LPG8",
+   "dth": 19,
+   "dur": 153,
+   "o": 26,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#RQJ2P2LV",
+   "ath": 19,
+   "d": "#PVUVRQC8",
+   "dth": 19,
+   "dur": 180,
+   "o": 27,
+   "p": 94,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 35.0,
+  "destruction": 44.7,
   "members": [
    {
     "name": "Sinan |",
@@ -402,7 +424,7 @@
    }
   ],
   "name": "\"Der Weltclan\"",
-  "stars": 21,
+  "stars": 26,
   "tag": "#CQVPRJR"
  },
  "end": "20261231T190348.000Z",
