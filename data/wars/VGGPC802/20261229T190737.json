@@ -417,11 +417,110 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#GRYU00P09",
+   "ath": 18,
+   "d": "#2CLPG0Y9C",
+   "dth": 19,
+   "dur": 46,
+   "o": 39,
+   "p": 27,
+   "s": 0,
+   "side": "clan"
+  },
+  {
+   "a": "#GRYU00P09",
+   "ath": 18,
+   "d": "#GYL0V282Y",
+   "dth": 19,
+   "dur": 13,
+   "o": 40,
+   "p": 4,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#Y22QYU90P",
+   "ath": 19,
+   "d": "#GYV9PCYUR",
+   "dth": 19,
+   "dur": 112,
+   "o": 41,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GPP9VP9QU",
+   "ath": 19,
+   "d": "#Y22QYU90P",
+   "dth": 19,
+   "dur": 106,
+   "o": 42,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#28LU00QVQ",
+   "ath": 19,
+   "d": "#GPQCY9RL9",
+   "dth": 19,
+   "dur": 115,
+   "o": 43,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GRV0UJC8U",
+   "ath": 19,
+   "d": "#PY89UPY92",
+   "dth": 19,
+   "dur": 117,
+   "o": 44,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LRJU9YJY9",
+   "ath": 19,
+   "d": "#GYL0V282Y",
+   "dth": 19,
+   "dur": 9,
+   "o": 45,
+   "p": 12,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#LRJU9YJY9",
+   "ath": 19,
+   "d": "#8LQ0R80PC",
+   "dth": 19,
+   "dur": 6,
+   "o": 46,
+   "p": 6,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#28LU00QVQ",
+   "ath": 19,
+   "d": "#GYL0V282Y",
+   "dth": 19,
+   "dur": 137,
+   "o": 47,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 90.0,
+  "destruction": 100.0,
   "members": [
    {
     "name": "HarzDer5te",
@@ -545,12 +644,12 @@
    }
   ],
   "name": "RAINBOW",
-  "stars": 54,
+  "stars": 60,
   "tag": "#VGGPC802"
  },
  "end": "20261231T180737.000Z",
  "opponent": {
-  "destruction": 57.75,
+  "destruction": 67.75,
   "members": [
    {
     "name": "Monkey●D●Luffy",
@@ -674,7 +773,7 @@
    }
   ],
   "name": "OLIMP",
-  "stars": 34,
+  "stars": 40,
   "tag": "#2JGLQYQJY"
  },
  "start": "20261230T180737.000Z",

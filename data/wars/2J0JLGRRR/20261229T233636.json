@@ -263,11 +263,187 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#R8R00YJ0",
+   "ath": 18,
+   "d": "#QPGU2V0LV",
+   "dth": 18,
+   "dur": 85,
+   "o": 25,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9UYYR0LPC",
+   "ath": 16,
+   "d": "#GRRRCPLPY",
+   "dth": 16,
+   "dur": 92,
+   "o": 26,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9UYYR0LPC",
+   "ath": 16,
+   "d": "#R2CRLU2Y9",
+   "dth": 16,
+   "dur": 79,
+   "o": 27,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YCPV2L02L",
+   "ath": 19,
+   "d": "#8QLQU29Y",
+   "dth": 17,
+   "dur": 141,
+   "o": 28,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YCPV2L02L",
+   "ath": 19,
+   "d": "#98VQ90GQJ",
+   "dth": 17,
+   "dur": 138,
+   "o": 29,
+   "p": 80,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#8VUR2UJRY",
+   "ath": 19,
+   "d": "#98VQ90GQJ",
+   "dth": 17,
+   "dur": 115,
+   "o": 30,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8VUR2UJRY",
+   "ath": 19,
+   "d": "#89299QPG0",
+   "dth": 16,
+   "dur": 113,
+   "o": 31,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LJG9JJQQC",
+   "ath": 16,
+   "d": "#Q82JCQU88",
+   "dth": 17,
+   "dur": 89,
+   "o": 32,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LJG9JJQQC",
+   "ath": 16,
+   "d": "#GQLU99U2C",
+   "dth": 18,
+   "dur": 115,
+   "o": 33,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QPGU2V0LV",
+   "ath": 18,
+   "d": "#GRJLUQYLU",
+   "dth": 18,
+   "dur": 99,
+   "o": 34,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#288GG888L",
+   "ath": 17,
+   "d": "#8JL0VV0GL",
+   "dth": 16,
+   "dur": 162,
+   "o": 35,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QPGU2V0LV",
+   "ath": 18,
+   "d": "#288GG888L",
+   "dth": 17,
+   "dur": 122,
+   "o": 36,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#288GG888L",
+   "ath": 17,
+   "d": "#9UYYR0LPC",
+   "dth": 16,
+   "dur": 120,
+   "o": 37,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8JL0VV0GL",
+   "ath": 16,
+   "d": "#QL9JLR88P",
+   "dth": 16,
+   "dur": 178,
+   "o": 38,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#R99VLP0QY",
+   "ath": 17,
+   "d": "#LRRRJ0QJG",
+   "dth": 16,
+   "dur": 89,
+   "o": 39,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8JL0VV0GL",
+   "ath": 16,
+   "d": "#P0R29U0PP",
+   "dth": 17,
+   "dur": 176,
+   "o": 40,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 32.0,
+  "destruction": 56.0,
   "members": [
    {
     "name": "VortieOG",
@@ -421,12 +597,12 @@
    }
   ],
   "name": "Get Smurfed!",
-  "stars": 24,
+  "stars": 42,
   "tag": "#2J0JLGRRR"
  },
  "end": "20261231T223636.000Z",
  "opponent": {
-  "destruction": 46.68,
+  "destruction": 79.24,
   "members": [
    {
     "name": "rrsgrc25",
@@ -580,7 +756,7 @@
    }
   ],
   "name": "AUDIOSUMMER",
-  "stars": 34,
+  "stars": 59,
   "tag": "#9220C2P"
  },
  "start": "20261230T223636.000Z",

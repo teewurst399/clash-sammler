@@ -505,11 +505,198 @@
    "p": 85,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#82U8VQR9G",
+   "ath": 19,
+   "d": "#GP8CPYYRY",
+   "dth": 19,
+   "dur": 171,
+   "o": 47,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Y0VCYJ9LY",
+   "ath": 19,
+   "d": "#G8PVYLJGP",
+   "dth": 19,
+   "dur": 110,
+   "o": 48,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#82U8VQR9G",
+   "ath": 19,
+   "d": "#R9LRP8J2",
+   "dth": 19,
+   "dur": 175,
+   "o": 49,
+   "p": 93,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#8QR8VG8V0",
+   "ath": 19,
+   "d": "#QJLJU2UYY",
+   "dth": 19,
+   "dur": 126,
+   "o": 50,
+   "p": 58,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#QUVYJG2LY",
+   "ath": 19,
+   "d": "#G8RRPJ0UP",
+   "dth": 19,
+   "dur": 127,
+   "o": 51,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QUVYJG2LY",
+   "ath": 19,
+   "d": "#G9VR0CPGU",
+   "dth": 19,
+   "dur": 144,
+   "o": 52,
+   "p": 76,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#9QJVQ8CJ",
+   "ath": 19,
+   "d": "#2JJCPY2LC",
+   "dth": 19,
+   "dur": 96,
+   "o": 53,
+   "p": 90,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#YYRCJ2GR8",
+   "ath": 19,
+   "d": "#82U8VQR9G",
+   "dth": 19,
+   "dur": 127,
+   "o": 54,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YYRCJ2GR8",
+   "ath": 19,
+   "d": "#88RGJ88P0",
+   "dth": 19,
+   "dur": 142,
+   "o": 55,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LRGURGV2C",
+   "ath": 19,
+   "d": "#99RGRCLY8",
+   "dth": 19,
+   "dur": 120,
+   "o": 56,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LRGURGV2C",
+   "ath": 19,
+   "d": "#2JJCPY2LC",
+   "dth": 19,
+   "dur": 89,
+   "o": 57,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2YRGJ208L",
+   "ath": 19,
+   "d": "#PC9PJQ89U",
+   "dth": 19,
+   "dur": 151,
+   "o": 58,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2YRGJ208L",
+   "ath": 19,
+   "d": "#280202P8",
+   "dth": 19,
+   "dur": 144,
+   "o": 59,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#R9LRP8J2",
+   "ath": 19,
+   "d": "#9RPY0RUVY",
+   "dth": 19,
+   "dur": 120,
+   "o": 60,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9GJR0R90G",
+   "ath": 19,
+   "d": "#RP8G8CJL",
+   "dth": 19,
+   "dur": 178,
+   "o": 61,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9GJR0R90G",
+   "ath": 19,
+   "d": "#LLGPQ9CVU",
+   "dth": 19,
+   "dur": 166,
+   "o": 62,
+   "p": 86,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#Y08QYR9RJ",
+   "ath": 19,
+   "d": "#2G0QQJG9Y",
+   "dth": 19,
+   "dur": 95,
+   "o": 63,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 85.2,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Clash Joni",
@@ -693,12 +880,12 @@
    }
   ],
   "name": "Gammazone",
-  "stars": 76,
+  "stars": 90,
   "tag": "#YG20CR0U"
  },
  "end": "20261231T175239.000Z",
  "opponent": {
-  "destruction": 54.233334,
+  "destruction": 79.433334,
   "members": [
    {
     "name": "Max kapila",
@@ -882,7 +1069,7 @@
    }
   ],
   "name": "AmazingFighters",
-  "stars": 46,
+  "stars": 67,
   "tag": "#QG080GGL"
  },
  "start": "20261230T175239.000Z",
