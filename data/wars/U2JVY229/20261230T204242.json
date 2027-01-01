@@ -1407,6 +1407,94 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#20U2P99JP",
+   "ath": 19,
+   "d": "#28JRLQRJR",
+   "dth": 19,
+   "dur": 130,
+   "o": 129,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2PC9RJ8LY",
+   "ath": 19,
+   "d": "#QYQ9V8R2Y",
+   "dth": 19,
+   "dur": 165,
+   "o": 130,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#20U2P99JP",
+   "ath": 19,
+   "d": "#VLQJCU90",
+   "dth": 19,
+   "dur": 176,
+   "o": 131,
+   "p": 90,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#9VC8C9U9G",
+   "ath": 19,
+   "d": "#QYC9VY8YY",
+   "dth": 19,
+   "dur": 180,
+   "o": 132,
+   "p": 99,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#9RLJLGPP8",
+   "ath": 19,
+   "d": "#QYC9VY8YY",
+   "dth": 19,
+   "dur": 150,
+   "o": 133,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9RLJLGPP8",
+   "ath": 19,
+   "d": "#PUG09CCUU",
+   "dth": 19,
+   "dur": 160,
+   "o": 134,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8PRCQLC8U",
+   "ath": 19,
+   "d": "#9UJ2RPU0P",
+   "dth": 19,
+   "dur": 122,
+   "o": 135,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8PRCQLC8U",
+   "ath": 19,
+   "d": "#9YUJY9YV",
+   "dth": 19,
+   "dur": 139,
+   "o": 136,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1660,7 +1748,7 @@
  },
  "end": "20270101T194242.000Z",
  "opponent": {
-  "destruction": 93.425,
+  "destruction": 99.225,
   "members": [
    {
     "name": "KATANA",
@@ -1904,11 +1992,11 @@
    }
   ],
   "name": "KOMANDO",
-  "stars": 109,
+  "stars": 117,
   "tag": "#2GPUGGYC0"
  },
  "start": "20261231T194242.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 40,
  "type": "krieg"
 }

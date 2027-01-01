@@ -1,0 +1,223 @@
+{
+ "attacks": [
+  {
+   "a": "#GJVV29JCY",
+   "ath": 16,
+   "d": "#LJ2PVY9VU",
+   "dth": 19,
+   "dur": 96,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GJVV29JCY",
+   "ath": 16,
+   "d": "#QPYL0UQRG",
+   "dth": 18,
+   "dur": 93,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GC8Q9R92P",
+   "ath": 16,
+   "d": "#LGPQVL2L2",
+   "dth": 16,
+   "dur": 81,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LGPQVL2L2",
+   "ath": 16,
+   "d": "#G0YLLU9QP",
+   "dth": 17,
+   "dur": 130,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GC8Q9R92P",
+   "ath": 16,
+   "d": "#QUVCR80GL",
+   "dth": 14,
+   "dur": 108,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LGPQVL2L2",
+   "ath": 16,
+   "d": "#LC9Q9P9YC",
+   "dth": 16,
+   "dur": 180,
+   "o": 6,
+   "p": 84,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#R228CRL0V",
+   "ath": 10,
+   "d": "#GLQ9YVJR9",
+   "dth": 9,
+   "dur": 55,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  }
+ ],
+ "attacksPerMember": 2,
+ "clan": {
+  "destruction": 18.4,
+  "members": [
+   {
+    "name": "Arktos",
+    "pos": 2,
+    "tag": "#QPYL0UQRG",
+    "th": 18
+   },
+   {
+    "name": "Lavados",
+    "pos": 7,
+    "tag": "#QYQJRQ2CV",
+    "th": 16
+   },
+   {
+    "name": "Arceus",
+    "pos": 3,
+    "tag": "#Q8RC2J8Q8",
+    "th": 16
+   },
+   {
+    "name": "⚡️EuS⚡️Wolfi",
+    "pos": 6,
+    "tag": "#QLJPQJC2G",
+    "th": 14
+   },
+   {
+    "name": "Shanks",
+    "pos": 10,
+    "tag": "#GLQ9YVJR9",
+    "th": 9
+   },
+   {
+    "name": "Rayquaza",
+    "pos": 1,
+    "tag": "#LJ2PVY9VU",
+    "th": 19
+   },
+   {
+    "name": "Monkey D. Ruffy",
+    "pos": 9,
+    "tag": "#QUJLC9CY9",
+    "th": 12
+   },
+   {
+    "name": "Zapdos",
+    "pos": 8,
+    "tag": "#QRCUJG09J",
+    "th": 16
+   },
+   {
+    "name": "reytu",
+    "pos": 5,
+    "tag": "#QUVCR80GL",
+    "th": 14
+   },
+   {
+    "name": "Pinguin",
+    "pos": 4,
+    "tag": "#LGPQVL2L2",
+    "th": 16
+   }
+  ],
+  "name": "Anthrazit",
+  "stars": 4,
+  "tag": "#2GPLC2GL8"
+ },
+ "end": "20270102T204836.000Z",
+ "opponent": {
+  "destruction": 50.0,
+  "members": [
+   {
+    "name": "mostafa",
+    "pos": 2,
+    "tag": "#LC9Q9P9YC",
+    "th": 16
+   },
+   {
+    "name": "moein",
+    "pos": 6,
+    "tag": "#LPLRR8L2U",
+    "th": 15
+   },
+   {
+    "name": "RahGozar",
+    "pos": 7,
+    "tag": "#2Y88GQJ8Q",
+    "th": 14
+   },
+   {
+    "name": "Arnick",
+    "pos": 3,
+    "tag": "#GJVV29JCY",
+    "th": 16
+   },
+   {
+    "name": "AMIRALI±",
+    "pos": 4,
+    "tag": "#GC8Q9R92P",
+    "th": 16
+   },
+   {
+    "name": "apocalictuS",
+    "pos": 8,
+    "tag": "#2QUC0GC2",
+    "th": 14
+   },
+   {
+    "name": "یا سمین",
+    "pos": 9,
+    "tag": "#R2Q0UUYVQ",
+    "th": 14
+   },
+   {
+    "name": "حسين",
+    "pos": 1,
+    "tag": "#G0YLLU9QP",
+    "th": 17
+   },
+   {
+    "name": "zahra",
+    "pos": 5,
+    "tag": "#GYR2LRGU8",
+    "th": 15
+   },
+   {
+    "name": "Ywitchr",
+    "pos": 10,
+    "tag": "#R228CRL0V",
+    "th": 10
+   }
+  ],
+  "name": "AR.IR",
+  "stars": 15,
+  "tag": "#2J0JYY9PJ"
+ },
+ "start": "20270101T204836.000Z",
+ "state": "inWar",
+ "teamSize": 10,
+ "type": "krieg"
+}
