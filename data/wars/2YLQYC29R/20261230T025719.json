@@ -472,6 +472,17 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#J9LCJ8J",
+   "ath": 19,
+   "d": "#9UGPYU9YU",
+   "dth": 17,
+   "dur": 125,
+   "o": 44,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 1,
@@ -635,7 +646,7 @@
  },
  "end": "20261231T225719.000Z",
  "opponent": {
-  "destruction": 83.76,
+  "destruction": 87.76,
   "members": [
    {
     "name": "JonyNation",
@@ -789,11 +800,11 @@
    }
   ],
   "name": "#Black Stone# 3",
-  "stars": 61,
+  "stars": 64,
   "tag": "#2LQYPR2GQ"
  },
  "start": "20261230T225719.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 25,
  "type": "krieg"
 }
