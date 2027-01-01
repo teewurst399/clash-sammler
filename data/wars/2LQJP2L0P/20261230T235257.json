@@ -65,11 +65,55 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#PRRV0P2G",
+   "ath": 16,
+   "d": "#GL82YR098",
+   "dth": 17,
+   "dur": 92,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LG8CVPYLG",
+   "ath": 19,
+   "d": "#LG9GGUYRR",
+   "dth": 19,
+   "dur": 84,
+   "o": 8,
+   "p": 51,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#LG8CVPYLG",
+   "ath": 19,
+   "d": "#PYQGGYV",
+   "dth": 19,
+   "dur": 125,
+   "o": 9,
+   "p": 83,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#GYRYJQYQQ",
+   "ath": 17,
+   "d": "#G098C90V8",
+   "dth": 17,
+   "dur": 114,
+   "o": 10,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 19.5,
+  "destruction": 25.0,
   "members": [
    {
     "name": "Rediza2",
@@ -193,12 +237,12 @@
    }
   ],
   "name": "Beta-Beeren",
-  "stars": 10,
+  "stars": 15,
   "tag": "#2LQJP2L0P"
  },
  "end": "20270101T225257.000Z",
  "opponent": {
-  "destruction": 6.5,
+  "destruction": 13.2,
   "members": [
    {
     "name": "IIII",
@@ -322,7 +366,7 @@
    }
   ],
   "name": "Nordfrond",
-  "stars": 3,
+  "stars": 7,
   "tag": "#2PGQ20J0"
  },
  "start": "20261231T225257.000Z",
