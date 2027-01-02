@@ -1,8 +1,163 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#YG092QRVY",
+   "ath": 17,
+   "d": "#GV2R8R8QG",
+   "dth": 16,
+   "dur": 60,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QY2LU2VP",
+   "ath": 19,
+   "d": "#GQCUQ0JPQ",
+   "dth": 19,
+   "dur": 126,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2GUVY2JPL",
+   "ath": 18,
+   "d": "#92VCQVY0G",
+   "dth": 17,
+   "dur": 143,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GJRUJPR90",
+   "ath": 18,
+   "d": "#GCUP2UJVG",
+   "dth": 18,
+   "dur": 81,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YRV98LQ8R",
+   "ath": 17,
+   "d": "#QCGV9RQL0",
+   "dth": 18,
+   "dur": 179,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#92VCQVY0G",
+   "ath": 17,
+   "d": "#2GUVY2JPL",
+   "dth": 18,
+   "dur": 180,
+   "o": 6,
+   "p": 95,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#R2L90QPQC",
+   "ath": 15,
+   "d": "#QYJVY20CP",
+   "dth": 16,
+   "dur": 127,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2RJJU2LGY",
+   "ath": 15,
+   "d": "#29V0GPJLU",
+   "dth": 17,
+   "dur": 180,
+   "o": 8,
+   "p": 83,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#JC99RY9C",
+   "ath": 17,
+   "d": "#2LJVYQ2LR",
+   "dth": 15,
+   "dur": 133,
+   "o": 9,
+   "p": 95,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#R2GV9929Y",
+   "ath": 15,
+   "d": "#2LC9PVCU9",
+   "dth": 15,
+   "dur": 156,
+   "o": 10,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#80RQVYYQ9",
+   "ath": 16,
+   "d": "#PJLUCYQU8",
+   "dth": 17,
+   "dur": 180,
+   "o": 11,
+   "p": 98,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#GQCUQ0JPQ",
+   "ath": 19,
+   "d": "#8UYYUV2J9",
+   "dth": 19,
+   "dur": 111,
+   "o": 12,
+   "p": 66,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#PL8LVGPP",
+   "ath": 15,
+   "d": "#GC9QCCPYV",
+   "dth": 17,
+   "dur": 164,
+   "o": 13,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9GGGY8VGC",
+   "ath": 15,
+   "d": "#8LR0JVQG2",
+   "dth": 15,
+   "dur": 137,
+   "o": 14,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 13.166666666666666,
   "members": [
    {
     "name": "mc expert de",
@@ -32,7 +187,7 @@
     "name": "Its coming rome",
     "pos": 13,
     "tag": "#99R0VRLQR",
-    "th": 17
+    "th": 18
    },
    {
     "name": "Angelo",
@@ -186,12 +341,12 @@
    }
   ],
   "name": "New Get",
-  "stars": 0,
+  "stars": 10,
   "tag": "#2JQ9PLJJJ"
  },
  "end": "20270103T082616.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 31.4,
   "members": [
    {
     "name": "Okkotsu Yuta",
@@ -210,12 +365,6 @@
     "pos": 5,
     "tag": "#92VCQVY0G",
     "th": 17
-   },
-   {
-    "name": "™Pain™",
-    "pos": 20,
-    "tag": "#89PLQJ9Q0",
-    "th": 15
    },
    {
     "name": "IGRIS ™",
@@ -254,6 +403,12 @@
     "th": 15
    },
    {
+    "name": "JANGN DITANYA♂️",
+    "pos": 47,
+    "tag": "#GV2R8R8QG",
+    "th": 16
+   },
+   {
     "name": "ayamJago20",
     "pos": 36,
     "tag": "#R2GV9929Y",
@@ -284,12 +439,6 @@
     "th": 15
    },
    {
-    "name": "Crazy Legs",
-    "pos": 29,
-    "tag": "#G82YUVQ99",
-    "th": 15
-   },
-   {
     "name": "暗•ɪʟʟᴜᴍɪ",
     "pos": 8,
     "tag": "#88PY02V9U",
@@ -300,6 +449,12 @@
     "pos": 14,
     "tag": "#2RJJU2LGY",
     "th": 15
+   },
+   {
+    "name": "⚜️ Keysha ⚜️",
+    "pos": 44,
+    "tag": "#R0RCGLQP2",
+    "th": 16
    },
    {
     "name": "T I R A M I S U",
@@ -375,13 +530,13 @@
    }
   ],
   "name": "REGNUM 1NVICTA",
-  "stars": 0,
+  "stars": 26,
   "tag": "#2J0RGGCRJ"
  },
  "round": 1,
  "season": "2027-01-01",
  "start": "20270102T082616.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 30,
  "type": "cwl",
  "warTag": "#8LVQ29RJ2"
