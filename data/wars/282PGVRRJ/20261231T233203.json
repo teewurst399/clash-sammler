@@ -1,8 +1,141 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#2LCGYJR0C",
+   "ath": 19,
+   "d": "#20CLJ829Q",
+   "dth": 19,
+   "dur": 67,
+   "o": 1,
+   "p": 61,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#2PPJU2LQV",
+   "ath": 19,
+   "d": "#G9P8P088U",
+   "dth": 19,
+   "dur": 122,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2PPJU2LQV",
+   "ath": 19,
+   "d": "#P8YLJCPV",
+   "dth": 19,
+   "dur": 128,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9CJPLPU8R",
+   "ath": 19,
+   "d": "#Q2Q98YVP",
+   "dth": 19,
+   "dur": 144,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9CJPLPU8R",
+   "ath": 19,
+   "d": "#92YRGJ8",
+   "dth": 19,
+   "dur": 143,
+   "o": 5,
+   "p": 89,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#82JV0VPL",
+   "ath": 19,
+   "d": "#JULGY9LV",
+   "dth": 19,
+   "dur": 167,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GGP8GJ89",
+   "ath": 19,
+   "d": "#82JV0VPL",
+   "dth": 19,
+   "dur": 152,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GGP8GJ89",
+   "ath": 19,
+   "d": "#RGU82RQG",
+   "dth": 19,
+   "dur": 138,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#82JV0VPL",
+   "ath": 19,
+   "d": "#2PPJU2LQV",
+   "dth": 19,
+   "dur": 156,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#P8YLJCPV",
+   "ath": 19,
+   "d": "#GGP8GJ89",
+   "dth": 19,
+   "dur": 131,
+   "o": 10,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#P8YLJCPV",
+   "ath": 19,
+   "d": "#QQ08C092Y",
+   "dth": 19,
+   "dur": 126,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#JULGY9LV",
+   "ath": 19,
+   "d": "#PGRLLPQ09",
+   "dth": 19,
+   "dur": 180,
+   "o": 12,
+   "p": 88,
+   "s": 2,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 26.666666,
   "members": [
    {
     "name": "Fighter",
@@ -96,12 +229,12 @@
    }
   ],
   "name": "#Black Stone# 2",
-  "stars": 0,
+  "stars": 12,
   "tag": "#282PGVRRJ"
  },
  "end": "20270102T223203.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 49.2,
   "members": [
    {
     "name": "DiegoPapai",
@@ -195,7 +328,7 @@
    }
   ],
   "name": "United™",
-  "stars": 0,
+  "stars": 20,
   "tag": "#90CLLU0Q"
  },
  "start": "20270101T223203.000Z",

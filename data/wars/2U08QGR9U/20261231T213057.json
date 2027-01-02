@@ -439,11 +439,198 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#QPVU09VYG",
+   "ath": 19,
+   "d": "#2QLPUVRVR",
+   "dth": 19,
+   "dur": 116,
+   "o": 41,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#P0VLYQG20",
+   "ath": 18,
+   "d": "#Y08UJPY0P",
+   "dth": 16,
+   "dur": 104,
+   "o": 42,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#P0VLYQG20",
+   "ath": 18,
+   "d": "#29YUUYVC8",
+   "dth": 15,
+   "dur": 71,
+   "o": 43,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PJ0C9R00U",
+   "ath": 19,
+   "d": "#PC0LCUP9G",
+   "dth": 19,
+   "dur": 150,
+   "o": 44,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PJ0C9R00U",
+   "ath": 19,
+   "d": "#GCPJPG9V",
+   "dth": 19,
+   "dur": 84,
+   "o": 45,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Y02RV2922",
+   "ath": 19,
+   "d": "#8GRVQVVCJ",
+   "dth": 19,
+   "dur": 131,
+   "o": 46,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Y02RV2922",
+   "ath": 19,
+   "d": "#20UQLQRC8",
+   "dth": 19,
+   "dur": 133,
+   "o": 47,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#R0YQYLRQ2",
+   "ath": 17,
+   "d": "#GCG2PC9GY",
+   "dth": 17,
+   "dur": 140,
+   "o": 48,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#R0YQYLRQ2",
+   "ath": 17,
+   "d": "#QULLVVLCQ",
+   "dth": 17,
+   "dur": 130,
+   "o": 49,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QJJ8G2CGQ",
+   "ath": 16,
+   "d": "#RYRPVJ29J",
+   "dth": 2,
+   "dur": 13,
+   "o": 50,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QJJ8G2CGQ",
+   "ath": 16,
+   "d": "#GR0CGVYPY",
+   "dth": 15,
+   "dur": 100,
+   "o": 51,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QRLV0L88P",
+   "ath": 16,
+   "d": "#RPQQ82GQ2",
+   "dth": 8,
+   "dur": 29,
+   "o": 52,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QRLV0L88P",
+   "ath": 16,
+   "d": "#QVR008R08",
+   "dth": 17,
+   "dur": 114,
+   "o": 53,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QV2CCVQQG",
+   "ath": 17,
+   "d": "#GCQYC8QL",
+   "dth": 19,
+   "dur": 14,
+   "o": 54,
+   "p": 6,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#QV2CCVQQG",
+   "ath": 17,
+   "d": "#2CRYLYJR2",
+   "dth": 19,
+   "dur": 15,
+   "o": 55,
+   "p": 15,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#QULLVVLCQ",
+   "ath": 17,
+   "d": "#GCQYC8QL",
+   "dth": 19,
+   "dur": 16,
+   "o": 56,
+   "p": 5,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#QULLVVLCQ",
+   "ath": 17,
+   "d": "#2CRYLYJR2",
+   "dth": 19,
+   "dur": 17,
+   "o": 57,
+   "p": 17,
+   "s": 1,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 24.571428,
+  "destruction": 38.857143,
   "members": [
    {
     "name": "huk",
@@ -657,12 +844,12 @@
    }
   ],
   "name": "Obstgarten",
-  "stars": 25,
+  "stars": 40,
   "tag": "#2U08QGR9U"
  },
  "end": "20270102T203057.000Z",
  "opponent": {
-  "destruction": 77.14286,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Dean LOL 20",
@@ -876,7 +1063,7 @@
    }
   ],
   "name": "SUPERSTARS",
-  "stars": 81,
+  "stars": 105,
   "tag": "#JJ89208C"
  },
  "start": "20270101T203057.000Z",
